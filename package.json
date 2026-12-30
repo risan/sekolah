@@ -1,0 +1,22 @@
+{
+  "name": "sekolah",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "scrape": "node scrapers/collect.js",
+    "test": "node --test 'scrapers/*.test.js'",
+    "lint": "oxlint --threads=2 scrapers",
+    "format": "oxfmt --threads=2 package.json .oxlintrc.json .oxfmtrc.json scrapers",
+    "format:check": "npm run format -- --check"
+  },
+  "dependencies": {
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0"
+  }
+}
