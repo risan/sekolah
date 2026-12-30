@@ -1,0 +1,760 @@
+npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
+10501822,SD Negeri 049 Tanjung Jabung Barat,SD,public,15.06.05,,Merlung,"Jl. Lapangan Kuntala RT. 07, Desa Merlung, Kecamatan Merlung",C,376,14,18,20261,-1.26230,103.04800,district
+10501833,SMAN 4 TANJUNG JABUNG BARAT,SMA,public,15.06.05,,Merlung,JL. MT. FACHRUDDIN DESA MERLUNG,A,332,10,22,20261,-1.26800,103.04300,district
+10501875,SMP Negeri 06 Tanjung Jabung Barat,SMP,public,15.06.05,,Merlung,"Jl. Jenderal Ahmad Yani RT. 01, Kelurahan Merlung, Kecamatan Merlung",A,369,12,24,20261,-1.26680,103.05030,district
+10502076,SD Negeri 008 Tanjung Jabung Barat,SD,public,15.06.05,,Merlung,"Jl. Sisiwa RT. 04, Kelurahan Merlung, Kelurahan Merlung, Kecamatan Merlung",B,472,18,24,20261,-1.26060,103.05130,district
+10505803,SMKN 3 TANJUNG JABUNG BARAT,SMK,public,15.06.05,,Merlung,JL. LINTAS TIMUR KM 120 KELURAHAN MERLUNG,B,259,11,20,20261,-1.27250,103.05540,district
+10506022,TK PERTIWI,TK,private,15.06.05,,Merlung,DESA TANJUNG BENANAK,C,22,2,1,20261,,,
+10506107,TK Negeri 3 Tanjung Jabung Barat,TK,public,15.06.05,,Merlung,Jl. Lintas Timur Sumatera,B,121,8,8,20261,,,
+10506108,TK LESTARI,TK,private,15.06.05,,Merlung,PINANG GADING,C,19,2,,20261,,,
+10507383,SLBN MERLUNG,SLB,public,15.06.05,,Merlung,Jl. Tanjung Paku,B,52,25,8,20261,,,
+69791988,KB.ANANDA,KB,private,15.06.05,,Merlung,MAHA RAJA GAGAK,B,18,2,2,20261,,,
+69792001,TK. ANANDA,TK,private,15.06.05,,Merlung,Jl. Maha Raja Gagak,A,52,4,4,20261,-1.26680,103.07163,district
+69859459,SPS. TERATAI,SPS,private,15.06.05,,Merlung,LAPANGAN KUNTALA RT. 01,C,21,2,2,20261,,,
+69902971,TK. PERMATA AGRI,TK,private,15.06.05,,Merlung,TK. PERMATA AGRI,B,74,4,3,20261,,,
+69902972,SD SWASTA PERMATA AGRI,SD,private,15.06.05,,Merlung,PT. Indosawit Subur,B,167,7,7,20261,-1.33270,103.03700,district
+70005072,TPA PERMATA AGRI IIS KEBUN TUNGKAL ULU,TPA,private,15.06.05,,Merlung,Jl. PerumahanPT. IIS Kebun Tungkal Ulu Base Camp I,B,46,4,2,20261,,,
+70034253,MTs Suryah Khairuddin Merlung,MTs,private,15.06.05,,Merlung,Jl. Lintas Timur KM. 101 RT. 06,A,,,,20261,-1.30710,103.07600,district
+70058466,MA SURYAH KHAIRUDDIN MERLUNG,MA,private,15.06.05,,Merlung,Jl. Lintas Timur KM. 101 RT. 06,,,,,20261,-1.30660,103.07610,district
+10501835,SMAN 3 TANJUNG JABUNG BARAT,SMA,public,15.06.01,15.06.01.1005,Pelabuhan Dagang,JL. LINTAS TIMUR SUMATERA,B,311,10,18,20261,-1.14330,103.07570,village
+10501877,SMP Negeri 02 Tanjung Jabung Barat,SMP,public,15.06.01,15.06.01.1005,Pelabuhan Dagang,"Jl. Raden Usman RT. 06, Kelurahan Pelabuhan Dagang, Kecamatan Tungkal ulu",A,287,9,16,20261,-1.14810,103.08590,village
+10502077,SD Negeri 009 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.1005,Pelabuhan Dagang,"Jl. Ahmad Yani RT 07 , Kelurahan Pelabuhan Dagang, Kecamatan Tungkal ulu",A,176,8,11,20261,-1.14580,103.08060,village
+69791968,TK. KASIH IBU,TK,private,15.06.01,15.06.01.1005,Pelabuhan Dagang,JL.A.YANI,C,40,3,4,20261,-1.14470,103.08434,village
+P9970656,UPT Satuan Pendidikan Non Formal Sanggar Kegiatan Belajar (SKB),SKB,public,15.06.01,15.06.01.1005,Pelabuhan Dagang,Jl. Raden Usman Rt. 06,C,154,9,7,20261,-1.11641,103.09882,district
+10501781,SD Negeri 036 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2001,Badang,"Jl. Lintas Timur KM. 129, Desa Badang, Kecamatan Tungkal ulu",B,94,6,9,20261,-1.20540,103.06580,village
+10505125,SMP Negeri 30 Tanjung Jabung Barat,SMP,public,15.06.01,15.06.01.2001,Badang,"Jl. Lintas Timur KM. 128, Desa Badang, Kecamatan Tungkal ulu",C,67,3,8,20261,-1.20530,103.06600,village
+69790767,KB. CINTA DAMAI,KB,private,15.06.01,15.06.01.2001,Badang,LINTAS TIMUR,B,14,1,1,20261,,,
+69948867,TK. CINTA DAMAI,TK,private,15.06.01,15.06.01.2001,Badang,JALAN LINTAS TIMUR KM. 129,C,10,1,,20261,,,
+P9934627,PKBM SUNAN KALIJAGA,PKBM,private,15.06.01,15.06.01.2001,Badang,JL. LINTAS TIMUR KM 129,B,23,1,1,20261,-1.21252,103.05956,village
+10501922,SD Negeri 159 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2002,Tanjung Tayas,"Jl.Trans Tanjung Tayas RT. 01, Desa Tanjung Tayas, Kecamatan Tungkal ulu",C,115,6,9,20261,,,
+69943395,KB. MASITOH,KB,private,15.06.01,15.06.01.2002,Tanjung Tayas,JL. LINTAS TIMUR,C,13,1,2,20261,,,
+70015247,TK MUARA BUNDA,TK,private,15.06.01,15.06.01.2002,Tanjung Tayas,RT. 01 DESA TANJUNG TAYAS,C,10,1,1,20261,,,
+10501726,SD Negeri 087 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2003,Kuala Dasal,"Jl. Lintas Kuala Dasal, Desa Kuala Dasal, Kecamatan Tungkal Ulu.",B,76,6,6,20261,-1.17710,103.11940,village
+69811370,TK. Kasih Bunda,TK,private,15.06.01,15.06.01.2003,Kuala Dasal,Jalan Datuk Darah Putih Rt. 04,C,13,2,1,20261,,,
+69811375,KB. Kasih Bunda,KB,private,15.06.01,15.06.01.2003,Kuala Dasal,JALAN RAJO MUDO,,19,2,,20261,,,
+10501823,SD Negeri 050 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2004,Pematang Pauh,"Jl. Raden Usman RT. 02, Desa Pematang Pauh, Kecamatan Tungkal ulu",B,235,8,9,20261,-1.15120,103.08620,village
+69792007,KB MUTIARA,KB,private,15.06.01,15.06.01.2004,Pematang Pauh,JL.LINTAS TIMUR,B,16,2,1,20261,,,
+70054538,TK ISLAM TERPADU EL HAFIZ,TK,private,15.06.01,15.06.01.2004,Pematang Pauh,"Rt. 02, Pematang Pauh, Tungkal Ulu",,46,3,2,20261,,,
+10501724,SD Negeri 085 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2006,Taman Raja,"Jl. Lintas Timur KM. 143, Desa Taman Raja, Kecamatan Tungkal ulu",B,100,6,7,20261,-1.11490,103.05380,village
+10502090,SD SWASTA YPCU TAMAN RAJA,SD,private,15.06.01,15.06.01.2006,Taman Raja,Perumahan Karyawan PT. STUD Taman Raja,C,94,6,5,20261,-1.10940,103.03850,village
+10506119,TK. YPCU,TK,private,15.06.01,15.06.01.2006,Taman Raja,JALAN LINTAS TIMUR,C,13,2,,20261,-1.10148,103.02197,district
+10507275,SMP Negeri 45 Tanjung Jabung Barat,SMP,public,15.06.01,15.06.01.2006,Taman Raja,"Jl. Lintas Timur RT. 01, Desa Taman Raja, Kecamatan Tungkal Ulu.",B,39,3,9,20261,-1.09679,103.02531,district
+69811372,KB. HARAPAN IBU,KB,private,15.06.01,15.06.01.2006,Taman Raja,Jl. Lintas Timur RT 12 Desa Taman Raja,B,34,3,3,20261,-1.10870,103.05080,village
+P9952502,PKBM HARAPAN IBU,PKBM,private,15.06.01,15.06.01.2006,Taman Raja,JL. LINTAS SUMATERA,C,45,6,2,20261,-1.10670,103.03930,village
+10501852,SD Negeri 183 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2017,Brasau,"Jl. Pinang RT. 04, Desa Brasau, Kecamatan Tungkal ulu",C,160,6,7,20261,-1.06580,103.08820,village
+10506121,TK ISTIQOMAH,TK,private,15.06.01,15.06.01.2017,Brasau,JALAN SALAK RT. 03,B,55,4,4,20261,-1.06540,103.08700,village
+69830479,SMP Negeri 50 Tanjung Jabung Barat,SMP,public,15.06.01,15.06.01.2017,Brasau,"Jl. Pinang RT. 04, Desa Brasau, Kecamatan Tungkal ulu",B,58,3,7,20261,,,
+69921129,KB. PELANGI,KB,private,15.06.01,15.06.01.2017,Brasau,JL. PINANG,C,21,2,1,20261,,,
+10501728,SD Negeri 089 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2019,Gemuruh,"Jl. Inpres RT. 04, Desa Gemuruh, Kecamatan Tungkal ulu",B,167,6,7,20261,-1.12110,103.06410,village
+10505804,SMKN 4 TANJUNG JABUNG BARAT,SMK,public,15.06.01,15.06.01.2019,Gemuruh,Jalan Lintas Timur Jambi-Riau KM 140 Desa Gemuruh,B,341,16,27,20261,-1.13520,103.06650,village
+69925308,KB. MAWADDAH,KB,private,15.06.01,15.06.01.2019,Gemuruh,JL. M.SALEH RT.07,C,26,2,2,20261,,,
+70042249,MTSS Soleh Al Mubarok,MTs,private,15.06.01,15.06.01.2019,Gemuruh,Jln. Wahidin RT. 008,A,,,,20261,-1.12820,103.05730,village
+70042383,MAS SOLEH AL MUBAROK,MA,private,15.06.01,15.06.01.2019,Gemuruh,Jln. Wahidin RT. 008,A,,,,20261,,,
+70042551,RA Soleh Al Mubarok,RA,private,15.06.01,15.06.01.2019,Gemuruh,Jln. Wahidin RT. 008,B,,,,20261,-1.12850,103.05800,village
+72395339,MI SOLEH AL MUBAROK,MI,private,15.06.01,15.06.01.2019,Gemuruh,JL. SOLEH AL MUBAROK RT 08,,,,,20261,-1.12687,103.05604,village
+10501884,SD Negeri 135 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2020,Pematang Tembesu,"Jl. Lintas Timur KM. 148, Desa Pematang Tembesu, Kecamatan Tungkal ulu",B,302,12,16,20261,-1.10410,103.02810,village
+69790747,KB. PELANGI FLAMBOYAN,KB,private,15.06.01,15.06.01.2020,Pematang Tembesu,JL. LINTAS TIMUR,B,31,3,3,20261,-1.14585,103.08043,district
+69811377,KB. WAHIDAH,KB,private,15.06.01,15.06.01.2020,Pematang Tembesu,Lintas Timur KM. 147,B,41,5,5,20261,-1.10470,103.02900,village
+69949170,TK. NAZARETH,TK,private,15.06.01,15.06.01.2020,Pematang Tembesu,JALAN LINTAS TIMUR SUMATERA RT.06,B,14,2,2,20261,,,
+10501914,SD Negeri 163 Tanjung Jabung Barat,SD,public,15.06.01,15.06.01.2021,Badang Sepakat,"Dusun 01 RT. 02, Desa Badang Sepakat, Kecamatan Tungkal ulu",C,72,6,8,20261,-1.20500,103.04130,village
+69838762,KB. MELATI,KB,private,15.06.01,15.06.01.2021,Badang Sepakat,Jl. Melati,B,30,2,2,20261,-1.20553,103.04166,village
+10501874,SMP Negeri 01 Tanjung Jabung Barat,SMP,public,15.06.02,15.06.02.1004,Tungkal Iv Kota,"Jl. H. Asmuni, Kelurahan Tungkal IV Kota, Kecamatan Tungkal Ilir",A,689,21,44,20261,-0.82077,103.46241,village
+10501879,SMP Negeri 03 Tanjung Jabung Barat,SMP,public,15.06.02,15.06.02.1004,Tungkal Iv Kota,"Jl. H. Asmuni, Kelurahan Tungkal IV Kota, Kecamatan Tungkal Ilir",A,662,21,35,20261,-0.82120,103.46250,village
+10502068,MTSS NURUL FALAH,MTs,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JL. BAHAGIA/PALEMBANG,B,,,,20261,-0.81470,103.45970,village
+10502073,SD Negeri 005 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1004,Tungkal Iv Kota,"Jl. H. Asmuni, Kelurahan Tungkal IV Kota, Kecamatan Tungkal Ilir",A,493,18,24,20261,-0.82150,103.46250,village
+10502085,SD Negeri 003 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1004,Tungkal Iv Kota,Jl. Imam Bonjol,A,306,13,14,20261,-0.82070,103.46210,village
+10502095,SD Negeri 001 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1004,Tungkal Iv Kota,"Jl. Imam Bonjol No.189, Kelurahan Tungkal IV Kota, Kecamatan Tungkal Ilir",B,301,12,15,20261,-0.82040,103.46200,village
+10505131,MAS NURUL FALAH,MA,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JL. PALEMBANG,C,,,,20261,-0.81510,103.45910,village
+10505626,TK. PERTIWI,TK,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JL. H. ASMUNI NO.03,B,91,5,5,20261,-0.82220,103.46220,village
+69790769,KB NUSANTARA,KB,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JALAN GAGAK RT. 12,B,48,5,6,20261,,,
+69791965,TK. HAPPY KIDS,TK,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JL. UTAMA RT. 08,C,64,5,6,20261,-0.81550,103.46160,village
+69791980,TK. KEMALA BHAYANGKARI,TK,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,Jl. NUSA INDAHNO. 1 RT.08,B,74,5,5,20261,-0.81520,103.46070,village
+69791992,TK ASY-SYUHADA,TK,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JENDRAL SUDIRMAN,B,88,6,8,20261,,,
+69891147,KB ASY SYUHADA,KB,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JENDERAL SUDIRMAN LORONG KOMBAT,B,13,1,1,20261,,,
+69920328,KB. ANGGREK PERDANA,KB,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JL. SRIWIJAYA LRG. BANTEN RT.10,C,12,2,2,20261,,,
+K9980896,LKP. Hj. INDUT,Kursus,private,15.06.02,15.06.02.1004,Tungkal Iv Kota,JL. KIHAJAR DHEWANTARA,,,,,20261,,,
+10501771,SD Negeri 105 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1005,Tungkal Iii,Jl. Balai Marga,B,106,6,4,20261,-0.81820,103.46600,village
+10501774,SD Negeri 017 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1005,Tungkal Iii,"Jl. Panglima Cama, Kelurahan Tungkal III, Kecamatan Tungkal Ilir",A,691,25,34,20261,-0.82160,103.46660,village
+10501840,SMP MUHAMMADIYAH,SMP,private,15.06.02,15.06.02.1005,Tungkal Iii,Jl. Bhayangkara,B,86,4,9,20261,-0.81720,103.46450,village
+10502015,MAS PHI,MA,private,15.06.02,15.06.02.1005,Tungkal Iii,"JL.KH.M,DAUD ARIF",B,,,,20261,,,
+10502086,SD SWASTA MUHAMMADIYAH KUALA TUNGKAL,SD,private,15.06.02,15.06.02.1005,Tungkal Iii,Jl. Bhayangkara No. 83,B,95,6,7,20261,-0.81730,103.46430,village
+10502089,SD SWASTA PHI Kuala Tungkal,SD,private,15.06.02,15.06.02.1005,Tungkal Iii,Jln K.H. M . Daud Arif,C,112,6,7,20261,-0.86040,103.54160,district
+10505625,TK Negeri 1 Tanjung Jabung Barat,TK,public,15.06.02,15.06.02.1005,Tungkal Iii,Jl. Bhayangkara Kelurahan Tungkal III,B,102,7,6,20261,-0.82856,103.46876,village
+10508155,MTSS AL HIDAYATUL ISLAMIYAH,MTs,private,15.06.02,15.06.02.1005,Tungkal Iii,JL. MOH. DAUD ARIF,C,,,,20261,-0.81460,103.46360,village
+69790750,KB. ANGGREK 1,KB,private,15.06.02,15.06.02.1005,Tungkal Iii,JL. KAPTEN PIERE TENDEAN,C,25,3,3,20261,,,
+69790763,KB. MASYITA,KB,private,15.06.02,15.06.02.1005,Tungkal Iii,Jln Bhayangkara,B,46,3,4,20261,,,
+69791994,TK. AISYIYAH BUSTANUL ATHFAL,TK,private,15.06.02,15.06.02.1005,Tungkal Iii,BHAYANGKARA NO. 81,C,24,2,2,20261,,,
+69792015,TPA HALIMATUSSA ADAH,TPA,private,15.06.02,15.06.02.1005,Tungkal Iii,KOMP. BTN. PENGABUAN PERMAI,C,16,2,3,20261,,,
+69946536,SDIT AL-HIKMAH KUALA TUNGKAL,SD,private,15.06.02,15.06.02.1005,Tungkal Iii,Jl. Panglima Cama,B,348,14,7,20261,-0.82260,103.46740,district
+69958565,TK. ISLAM TERPADU AL-HIKMAH,TK,private,15.06.02,15.06.02.1005,Tungkal Iii,JALAN PANGLIMA CAMA,C,82,6,7,20261,,,
+69974042,SMK MUHAMMADIYAH KUALA TUNGKAL,SMK,private,15.06.02,15.06.02.1005,Tungkal Iii,Jln. Bhayangkara No.83 Kuala Tungkal,C,33,3,6,20261,-0.81730,103.46420,village
+70050653,SMPIT AL-HIKMAH KUALA TUNGKAL,SMP,private,15.06.02,15.06.02.1005,Tungkal Iii,JL. PANGLIMA CAMA,,98,4,4,20261,-0.82223,103.46709,village
+K5660053,LKP Letal Computer,Kursus,private,15.06.02,15.06.02.1005,Tungkal Iii,Jl. Syarif Hidayatullah Komplek Bea dan Cukai No.09 Rt 07 Kel. Tungkal 11. Kab.,C,,,,20261,,,
+P9954095,PKBM AS- SALAM,PKBM,private,15.06.02,15.06.02.1005,Tungkal Iii,JALAN KAPT.PIERRE TENDEAN RT.09,B,106,7,4,20261,-0.82147,103.46649,village
+10501735,SD Negeri 070 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1006,Tungkal Harapan,"Jl. Harapan RT. 02, Kelurahan Tungkal Harapan, Kecamatan Tungkal Ilir.",B,246,12,16,20261,-0.81690,103.46050,district
+10501757,SD Negeri 117 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1006,Tungkal Harapan,"Jl. Kelapa Gading RT. 17, Kelurahan Tungkal Harapan, Kecamatan Tungkal Ilir.",B,274,12,14,20261,-0.82180,103.45457,village
+10501936,SD Negeri 016 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1006,Tungkal Harapan,"JL. Pangeran Diponegoro No. 4, Kelurahan Tungkal Harapan, Kecamatan Tungkal Ilir",B,347,16,21,20261,-0.82480,103.45780,village
+10502053,MTSS SAADATUDDARAINI,MTs,private,15.06.02,15.06.02.1006,Tungkal Harapan,JL. AKBAR,C,,,,20261,,,
+10502087,SD SWASTA NASIONAL,SD,private,15.06.02,15.06.02.1006,Tungkal Harapan,Jln Sisingamangaraja No.206,B,45,6,5,20261,-0.81780,103.45640,village
+10502096,SD Negeri 002 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1006,Tungkal Harapan,"Jl. Ketapang RT.06, Kelurahan Tungkal Harapan, Kecamatan Tungkal Ilir",B,237,12,16,20261,-0.81910,103.45640,village
+10505627,TK Negeri 4 Tanjung Jabung Barat,TK,public,15.06.02,15.06.02.1006,Tungkal Harapan,Jl. Pangeran Diponegoro Kel. Tungkal Harapan,B,60,4,4,20261,,,
+60704647,MIS NURUSSAADAH,MI,private,15.06.02,15.06.02.1006,Tungkal Harapan,JL. PADAT KARYA,C,,,,20261,-0.84086,103.45591,district
+69731143,RA/BA/TA RA. AL MUSLIMAT,RA,private,15.06.02,15.06.02.1006,Tungkal Harapan,JL. BINA KARYA,B,,,,20261,-0.81580,103.47190,district
+69731147,RA SA ADATUL ABADIYAH,RA,private,15.06.02,15.06.02.1006,Tungkal Harapan,JL. KI HAJAR DEWANTAPARIT 2,B,,,,20261,-0.85295,103.47041,district
+69790753,KB. CAHAYA BUNDA,KB,private,15.06.02,15.06.02.1006,Tungkal Harapan,MULIA RT. 01,C,10,2,2,20261,-0.81747,103.45559,village
+69790759,KB. AL- KAUTSAR,KB,private,15.06.02,15.06.02.1006,Tungkal Harapan,JL. H. Mustafa,B,17,2,3,20261,,,
+69792029,KB. TUNAS KENCANA,KB,private,15.06.02,15.06.02.1006,Tungkal Harapan,PANGERAN DIPONEGORO LRG. SEDERHANA,C,37,3,3,20261,-0.82500,103.45540,district
+69792032,POS PAUD AMAL INSANI,SPS,private,15.06.02,15.06.02.1006,Tungkal Harapan,Jl. Ahmad I NO.16 RT. 17,C,65,5,5,20261,-0.82260,103.45490,village
+69994294,RA CAHAYA BUNDA,RA,private,15.06.02,15.06.02.1006,Tungkal Harapan,JL. MULIA NO 45 KELURAHAN TUNGKAL HARAPAN KECAMATAN TUNGKAL ILIR,C,,,,20261,,,
+10501745,SD Negeri 079 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1007,Tungkal Ii,"Parit 4 Darat RT. 04, Kelurahan Tungkal II, Kecamatan Tungkal Ilir",C,41,6,8,20261,-0.82580,103.47540,village
+10501770,SD Negeri 104 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1007,Tungkal Ii,"JALAN PARIT V Darat, RT 22.",C,68,6,7,20261,-0.82673,103.47699,village
+10501836,SMAN 2 TANJUNG JABUNG BARAT,SMA,public,15.06.02,15.06.02.1007,Tungkal Ii,JL. GATOT SUBROTO KUALA TUNGKAL,B,533,16,33,20261,-0.82380,103.47220,village
+10501838,SMKN 1 TANJUNG JABUNG BARAT,SMK,public,15.06.02,15.06.02.1007,Tungkal Ii,JL. MANUNGGAL II KUALA TUNGKAL,B,704,28,57,20261,-0.82870,103.47790,village
+10501866,SMP Negeri 24 Tanjung Jabung Barat,SMP,public,15.06.02,15.06.02.1007,Tungkal Ii,Jl. Panglima A. Hamid,B,162,6,13,20261,-0.81948,103.48224,village
+10501930,SD Negeri 153 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1007,Tungkal Ii,"Jl. Manunggal II RT. 08, Kelurahan Tungkal II, Kecamatan Tungkal Ilir",A,515,19,23,20261,-0.82390,103.47330,village
+10501990,MAN 1 TANJUNG JABUNG BARAT,MA,public,15.06.02,15.06.02.1007,Tungkal Ii,JL. SYARIF HIDAYATULLAH No. 44 RT. 13,A,,,,20261,-0.82080,103.46830,village
+10502084,SD Negeri 004 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1007,Tungkal Ii,"Jl. Syarif Hidayatullah No.77, Kelurahan Tungkal II, Kecamatan Tungkal Ilir",A,472,18,23,20261,-0.81630,103.46660,village
+10506031,TK Negeri 5 Tanjung Jabung Barat,TK,public,15.06.02,15.06.02.1007,Tungkal Ii,Jl. Manunggal 2 Kel. Tungkal II,B,76,4,4,20261,,,
+60704642,MIS NURUL ISLAM,MI,private,15.06.02,15.06.02.1007,Tungkal Ii,JL. KOMISARIS POLISI ZAINAL ABIDIN,B,,,,20261,-0.81660,103.46610,village
+60704645,MIS HIDAYATUL IHSAN,MI,private,15.06.02,15.06.02.1007,Tungkal Ii,Jl. H.Adam Parit 3 Darat,C,,,,20261,-0.84280,103.48320,village
+69790770,KB. AL-FAATIHAH,KB,private,15.06.02,15.06.02.1007,Tungkal Ii,SYARIF HIDAYATULLAH LRG. GELATIK,B,17,3,1,20261,,,
+69790785,KB. AL MUSLIMAT,KB,private,15.06.02,15.06.02.1007,Tungkal Ii,BINA KARYA TIMUR,C,18,2,2,20261,,,
+69791998,TPA. AL- HIKMAH,TPA,private,15.06.02,15.06.02.1007,Tungkal Ii,JL.Panglima Cama Rt.025,B,54,5,5,20261,,,
+69792023,TK. BAITURRAHIM AZKIA,TK,private,15.06.02,15.06.02.1007,Tungkal Ii,BINA KARYA BARAT RT.12,B,20,2,2,20261,-0.81660,103.47020,village
+69792026,TK. AL-FAATIHAH,TK,private,15.06.02,15.06.02.1007,Tungkal Ii,SYARIF HIDAYATULLAH LRG. GELATIK,B,35,3,2,20261,,,
+69860720,KB. AL-ISLAH,KB,private,15.06.02,15.06.02.1007,Tungkal Ii,PARIT IV. RT. 03,C,19,2,2,20261,,,
+69907264,SPS IQRA NURUL QURAN,SPS,private,15.06.02,15.06.02.1007,Tungkal Ii,Jl. Manunggal II,B,38,4,3,20261,,,
+69922122,TPA. AL- FAATIHAH,TPA,private,15.06.02,15.06.02.1007,Tungkal Ii,JL. SYARIF HIDAYATULLAH LRG. GELATIK,C,59,6,4,20261,,,
+69956664,KB. AISYIYAH AZ- ZAHRA,KB,private,15.06.02,15.06.02.1007,Tungkal Ii,JL. CENDANA BTN PERMATA UNGU 1 BLOK I MANUNGGAL II,C,21,4,3,20261,,,
+69990511,KB. AN- NUR,KB,private,15.06.02,15.06.02.1007,Tungkal Ii,JL. SYARIF HIDAYATULLAH,C,30,3,3,20261,,,
+70044094,TK HASAN ALBANNA,TK,private,15.06.02,15.06.02.1007,Tungkal Ii,Jln. Manunggal II Kelurahan Tungkal II Kec. Tungkal Ilir,B,6,2,1,20261,,,
+P9934618,PKBM AL-FATH,PKBM,private,15.06.02,15.06.02.1007,Tungkal Ii,JL. SYARIF HIDAYATULLAH RT.025 NO.170,C,326,18,3,20261,-0.82995,103.47237,village
+P9948626,PKBM AL-FAATIHAH,PKBM,private,15.06.02,15.06.02.1007,Tungkal Ii,JL. SYARIF HIDAYATULLAH LORONG GELATIK,B,183,8,1,20261,-0.81657,103.46735,village
+10501795,SD Negeri 023 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,"Jl. Senangin RT. 03, Kelurahan Kampung Nelayan, Kecamatan Tungkal Ilir",B,504,18,22,20261,-0.81260,103.46780,village
+10502082,SD Negeri 014 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,"Jl. Kampung Nelayan RT. 04, Kelurahan Kampung Nelayan, Kecamatan Tungkal Ilir",B,88,6,9,20261,-0.81160,103.46810,village
+10505141,SD Negeri 186 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,Jln.setia Kawan,B,470,19,24,20261,-0.81360,103.47200,village
+69790768,KB. MIFTAHU KHAIR,KB,private,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,Jalan Musyawarah,B,45,4,5,20261,-0.81390,103.46800,village
+69790773,KB. DAARUTTAUFIQ,KB,private,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,BAHARI RT. 016,C,44,4,3,20261,,,
+69791995,KB CERIA,KB,private,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,JALAN DELIMA,C,12,2,2,20261,,,
+69792028,KB. ANGGREK 2,KB,private,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,GANG SENTRAL,C,19,2,1,20261,,,
+69910222,KB SAKINAH,KB,private,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,JL.BAHARI UJUNG RT.12,B,48,4,3,20261,-0.81470,103.47230,village
+70052166,SPS HUSNUL KHATIMAH,SPS,private,15.06.02,15.06.02.1015,KAMPUNG NELAYAN,JL. SD 014,C,80,4,4,20261,,,
+10501772,SD Negeri 119 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1016,PATUNAS,"JL. Beringin Ujung RT. 01, Kelurahan Patunas, Kecamatan Tungkal Ilir",B,159,7,10,20261,-0.84450,103.46440,village
+10501806,SD Negeri 059 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1016,PATUNAS,"Jl. Kihajar Dewantara Parit II, Kelurahan Patunas, Kecamatan Tungkal Ilir",B,212,12,16,20261,-0.85360,103.47050,village
+10502005,MAS SADATUL ABADIYAH,MA,private,15.06.02,15.06.02.1016,PATUNAS,JL.KI HAJAR DEWANTARA PRT II,C,,,,20261,,,
+10502056,MTSS SAADATUL ABADIYAH,MTs,private,15.06.02,15.06.02.1016,PATUNAS,Jl.Kihajar Dewantara RT.03,C,,,,20261,-0.85100,103.47370,village
+10502071,SD SWASTA BKMT AN-NISA KA. TUNGKAL,SD,private,15.06.02,15.06.02.1016,PATUNAS,Jalan Beringin Lorong Hikmah,B,284,11,12,20261,-0.82383,103.46298,village
+10505075,SMAN 8 TANJUNG JABUNG BARAT,SMA,public,15.06.02,15.06.02.1016,PATUNAS,JL. BERINGIN KUALA TUNGKAL,A,264,9,18,20261,-0.85020,103.46450,village
+10507193,MAN 2 TANJUNG JABUNG BARAT,MA,public,15.06.02,15.06.02.1016,PATUNAS,JL. BERINGIN RAYA KUALA TUNGKAL,A,,,,20261,,,
+60704648,MIS TARBIYAH ISLAMIYAH,MI,private,15.06.02,15.06.02.1016,PATUNAS,JL. LEMATANG RT.007,B,,,,20261,-0.82410,103.46450,village
+69790749,KB.SAADATUL ABADIYAH,KB,private,15.06.02,15.06.02.1016,PATUNAS,JLN. KIHAJAR DEWANTARA PARIT 2 RT.03,C,14,3,,20261,,,
+69791990,TK. ISLAM BKMT AN - NISA,TK,private,15.06.02,15.06.02.1016,PATUNAS,JL. BERINGIN LRG. HIKMAH,A,112,8,12,20261,-0.82360,103.46330,village
+69792024,TPA. FIRST STEP,TPA,private,15.06.02,15.06.02.1016,PATUNAS,JL. BERINGIN KOMPLEK A NO.37,C,15,2,3,20261,,,
+69812847,KB. KELUARGA SAKINAH,KB,private,15.06.02,15.06.02.1016,PATUNAS,LETKOL POL TOEGINO,C,34,3,2,20261,,,
+69951093,PPS Sa adatul Abadiyah,Pondok Pesantren,private,15.06.02,15.06.02.1016,PATUNAS,JL.KIHAJAR DEWANTAR RT 03 PARIT 2,A,,,,20261,,,
+K9990150,BIMBEL RBR,Kursus,private,15.06.02,15.06.02.1016,PATUNAS,Perum Permata Hiau,,,,,20261,,,
+10501736,SD Negeri 071 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1017,SRIWIJAYA,"Jl. Balam, Kelurahan Sriwijaya, Kecamatan Tungkal Ilir",A,220,12,15,20261,-0.82150,103.45930,village
+10501832,SMAN 1 TANJUNG JABUNG BARAT,SMA,public,15.06.02,15.06.02.1017,SRIWIJAYA,Jl. Jend. Sudirman No. 172,A,935,27,48,20261,-0.82340,103.46080,village
+10501858,SMP Negeri 04 Tanjung Jabung Barat,SMP,public,15.06.02,15.06.02.1017,SRIWIJAYA,"Jl. Jend. Sudirman, Kelurahan Sriwijaya, Kecamatan Tungkal Ilir",A,501,17,29,20261,-0.83250,103.46030,village
+10502136,MTSN 1 TANJUNG JABUNG BARAT,MTs,public,15.06.02,15.06.02.1017,SRIWIJAYA,JL. SYARIF HIDAYATULLAH NO.03,A,,,,20261,-0.82100,103.46700,district
+60704639,MIN 1 TANJUNG JABUNG BARAT,MI,public,15.06.02,15.06.02.1017,SRIWIJAYA,JL. JEND. SUDIRMAN,A,,,,20261,,,
+69790751,POS PAUD MAWAR,SPS,private,15.06.02,15.06.02.1017,SRIWIJAYA,PRT. 1 DARAT,C,24,2,1,20261,,,
+69790755,KB. AS- SALAM,KB,private,15.06.02,15.06.02.1017,SRIWIJAYA,Jend. Sudirman lrg. Suka Mulya,C,17,2,3,20261,,,
+70008287,TK. IT AL- KHAIRAT,TK,private,15.06.02,15.06.02.1017,SRIWIJAYA,JL. SABILAL HUDA RT. 012,B,56,4,4,20261,-0.82860,103.45940,village
+P2961320,PKBM. SELEMPANG MERAH,PKBM,private,15.06.02,15.06.02.1017,SRIWIJAYA,Jalan ke Teluk Sialang,A,428,16,12,20261,-0.83770,103.45720,village
+10501737,SD Negeri 072 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.1018,SUNGAI NIBUNG,Jl. Prof. Dr. Sri Soedewi MS. SH.,B,136,7,10,20261,-0.83910,103.44610,village
+10501871,SMP XAVERIUS KUALA TUNGKAL,SMP,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,"JALAN PROF DR. SRI SOEDEWI MS,SH",B,49,3,7,20261,-0.83010,103.45400,village
+10502094,SLBN Kuala Tungkal,SLB,public,15.06.02,15.06.02.1018,SUNGAI NIBUNG,"Jl. Prof. Dr. Soedewi Maschun Sofwan,SH, Pembengis",B,107,44,14,20261,,,
+10505115,SD SWASTA XAVERIUS KUALA TUNGKAL,SD,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,"JALAN PROF DR SRI SOEDEWI MS,SH",B,116,6,5,20261,-0.82992,103.45426,village
+10505185,MTSS AL - BAQIYATUSSHALIHAT,MTs,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,"JL. PROF. DR. SRI SOEDEWI, MS. SH",A,,,,20261,,,
+69792014,TK. XAVERIUS,TK,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,JL. Prof. Dr. Sri Soedewi MS SH,B,8,1,,20261,,,
+69792036,SPS MELATI,SPS,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,PROF. SRI SOEDEWI MS,C,37,3,2,20261,,,
+69971384,MAS Al Baqiyatus Shalihat,MA,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,Jl. Prof. DR Sri Soedewi MS. SH,B,,,,20261,-0.83400,103.45100,village
+70012656,SPS. AL-IKHLAS,SPS,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,JL. H. HALIK SUNGAI TIRAM,C,25,2,3,20261,,,
+P9999070,PKBM PANGLIMA SAMAN,PKBM,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,"Jl Prof Dr. Sri Soedewi MS, SH Kec. Tungkal Ilir",B,352,19,3,20261,-0.83647,103.44770,village
+P9999121,PKBM PONDASI GENERASI BANGSA,PKBM,private,15.06.02,15.06.02.1018,SUNGAI NIBUNG,Jl. Jarkasi RT.04 Kelurahan Sungai Nibung,C,59,9,3,20261,-0.83700,103.44020,village
+10501783,SD Negeri 038 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.2003,Tungkal I,"Jl. Mangun Wijaya RT. 11, Desa Tungkal I, Kecamatan Tungkal Ilir",C,100,6,8,20261,-0.81690,103.49250,village
+10501807,SD Negeri 060 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.2003,Tungkal I,"Jl. Parit 10 Dusun Bahagia RT. 05, Desa Tungkal I, Kecamatan Tungkal Ilir",C,93,6,7,20261,-0.83904,103.52781,village
+10501839,SMKN 2 TANJUNG JABUNG BARAT,SMK,public,15.06.02,15.06.02.2003,Tungkal I,JL. MANGUN WIJAYA NO. 7,A,261,11,25,20261,-0.81310,103.48920,village
+69792018,KB. AR- RAHMAH,KB,private,15.06.02,15.06.02.2003,Tungkal I,Parit Gantung Dsn Bahagia RT 09 DUSUN BAHAGIA,C,19,2,3,20261,,,
+69792038,POS PAUD BUNGA TANJUNG,SPS,private,15.06.02,15.06.02.2003,Tungkal I,MANGUN WIJAYA PARIT 7,C,19,2,3,20261,,,
+70050897,SMP NURUL QURAN KUALA TUNGKAL,SMP,private,15.06.02,15.06.02.2003,Tungkal I,PARIT 6 RT. 03,,18,3,4,20261,,,
+10501738,SD Negeri 073 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.2014,TELUK SIALANG,"Sungai Limau RT. 11 , Desa Teluk Sialang, Kecamatan Tungkal Ilir",B,62,6,8,20261,-0.86290,103.44870,village
+10501779,SD Negeri 034 Tanjung Jabung Barat,SD,public,15.06.02,15.06.02.2014,TELUK SIALANG,"Jl. Kampung Hidayat RT. 07, Desa Teluk Sialang, Kecamatan Tungkal Ilir",C,50,6,7,20261,-0.88980,103.44320,village
+60704640,MIS SAADATUDDARAINI,MI,private,15.06.02,15.06.02.2014,TELUK SIALANG,JL. AKBAR,C,,,,20261,,,
+69731144,RA BAITURRAHIM,RA,private,15.06.02,15.06.02.2014,TELUK SIALANG,JL. JENDRAL SUDIRMAN,A,,,,20261,-0.82900,103.45420,district
+69731145,RA KELUARGA SAKINAH,RA,private,15.06.02,15.06.02.2014,TELUK SIALANG,JL. LETKOL TUGINO,B,,,,20261,-0.82944,103.46880,district
+69790744,SPS. KAMBOJA,SPS,private,15.06.02,15.06.02.2014,TELUK SIALANG,Dsn. Hidayat,C,30,2,3,20261,,,
+69790748,POS PAUD DARUSSAWAB,SPS,private,15.06.02,15.06.02.2014,TELUK SIALANG,Sungai Limau,C,35,2,2,20261,,,
+69790778,KB. KASIH IBU,KB,private,15.06.02,15.06.02.2014,TELUK SIALANG,JALAN KABAR 1 RT O3 DESA TELUK SIALANG,C,28,3,3,20261,,,
+69882493,POS PAUD AZ- ZAHRA,SPS,private,15.06.02,15.06.02.2014,TELUK SIALANG,JL. P.H BASLAN RT. 02,B,45,4,4,20261,,,
+70042121,KB NURUSSAADAH,KB,private,15.06.02,15.06.02.2014,TELUK SIALANG,"Parit 10, RT. 008 Desa Teluk Sialang Kec. Tungkal Ilir",C,33,2,2,20261,,,
+10501723,SD Negeri 084 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Parit 5 RT. 30, Kelurahan Teluk Nilau, Kecamatan Pengabuan",C,88,6,8,20261,-0.86110,103.23220,village
+10501739,SD Negeri 074 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Lintas Senyerang RT. 03, Desa Parit Bilal, Kecamatan Pengabuan.",B,85,6,9,20261,-0.84300,103.19610,district
+10501747,SD Negeri 094 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Parit 6 RT. 02 Desa Suak Samin, Kecamatan Pengabuan",B,136,6,7,20261,-0.86760,103.23480,district
+10501749,SD Negeri 109 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Parit 2 RT. 22, Kelurahan Teluk Nilau, Kecamatan Pengabuan",B,63,6,6,20261,-0.86500,103.20640,village
+10501790,SD Negeri 018 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Sulthan Thaha RT. 03 , Kelurahan Teluk Nilau, Kecamatan Pengabuan",B,180,10,12,20261,-0.85040,103.21320,village
+10501834,SMAN 5 TANJUNG JABUNG BARAT,SMA,public,15.06.03,15.06.03.1001,Teluk Nilau,JL. SULTAN THAHA NO.42 TELUK NILAU,B,333,11,23,20261,-0.93030,103.22440,village
+10501876,SMP Negeri 05 Tanjung Jabung Barat,SMP,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Dharma Bakti RT. 13, Kelurahan Teluk Nilau, Kecamatan Pengabuan",B,116,6,12,20261,-0.85213,103.21068,village
+10502007,MAS AL KHAIRIYAH,MA,private,15.06.03,15.06.03.1001,Teluk Nilau,Jl. KH. M. Yusuf Kel. Teluk Nilau Kec. Pengabuan Kab. Tanjun Jabung Barat,B,,,,20261,,,
+10502079,SD Negeri 011 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.1001,Teluk Nilau,"Jl. Sultan Thaha RT. 17, Kelurahan Teluk Nilau, Kecamatan Pengabuan",B,165,8,10,20261,-0.84570,103.20980,village
+10502127,MTSN 3 TANJUNG JABUNG BARAT,MTs,public,15.06.03,15.06.03.1001,Teluk Nilau,JL.KH. M. YUSUF,B,,,,20261,,,
+10508143,MTSS MIMBATUL AKHLAQ,MTs,private,15.06.03,15.06.03.1001,Teluk Nilau,DUSUN SUNGAI NYIUR NO 13,B,,,,20261,,,
+60704628,MIN 2 TANJUNG JABUNG BARAT,MI,public,15.06.03,15.06.03.1001,Teluk Nilau,Jln. Kh. M Yusuf,B,,,,20261,-0.85570,103.21730,village
+69786909,SMKN 8 TANJUNG JABUNG BARAT,SMK,public,15.06.03,15.06.03.1001,Teluk Nilau,JALAN SULTAN THAHA,C,179,9,13,20261,-0.84600,103.20870,village
+69791993,KB. AL- AMIN,KB,private,15.06.03,15.06.03.1001,Teluk Nilau,LORONG BANJAR RT. 18,C,26,4,5,20261,-0.84681,103.21338,village
+69792025,TK YAYASAN PENGABUAN,TK,private,15.06.03,15.06.03.1001,Teluk Nilau,JALAN TARMUM,C,61,3,1,20261,,,
+69838763,KB. TAMAN PENGABUAN,KB,private,15.06.03,15.06.03.1001,Teluk Nilau,JL. M. YUSUF,B,31,2,2,20261,,,
+69953987,KB. DARUL IKHSAN,KB,private,15.06.03,15.06.03.1001,Teluk Nilau,JALAN PARIT LIMA RT. 03,C,36,3,3,20261,,,
+70024472,KB TAHFIDZ NURUL IMAN,KB,private,15.06.03,15.06.03.1001,Teluk Nilau,JALAN H. BHAKRI RT.011,C,12,2,2,20261,,,
+P9948568,PKBM PENGABUAN,PKBM,private,15.06.03,15.06.03.1001,Teluk Nilau,JL. SULTAN TAHA R. 01 KELURAHAN TELUK NILAU,B,187,9,,20261,,,
+10501722,SD Negeri 083 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2006,Parit Pudin,"Dusun Mutiara Indah RT. 08, Desa Parit Pudin, Kecamatan Pengabuan",B,94,6,5,20261,-0.85302,103.31599,village
+10501776,SD Negeri 032 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2006,Parit Pudin,"Dusun Setia Parit 14 RT. 13, Desa Parit Pudin, Kecamatan Pengabuan",C,87,6,5,20261,-0.85982,103.29567,village
+10501797,SD Negeri 025 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2006,Parit Pudin,"Dusun Pudin Pasar RT. 04, Desa Parit Pudin, Kecamatan Pengabuan",B,97,6,8,20261,-0.82130,103.31270,village
+10501882,SD Negeri 121 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2006,Parit Pudin,"Dusun Cempaka RT. 17, Desa Parit Pudin, Kecamatan Pengabuan",C,39,6,9,20261,,,
+10505069,SMP Negeri 25 Tanjung Jabung Barat,SMP,public,15.06.03,15.06.03.2006,Parit Pudin,"Jl. Lintas Parit Pudin RT. 15, Desa Parit Pudin, Kecamatan Pengabuan",B,47,3,8,20261,-0.87010,103.30160,village
+60704634,MIS HIDAYATUL ISLAMIYAH,MI,private,15.06.03,15.06.03.2006,Parit Pudin,RT.30 PARIT LEMPIHUNG T.NILAU,C,,,,20261,-0.84022,103.19954,district
+69791967,KB. BINTANG PENGABUAN,KB,private,15.06.03,15.06.03.2006,Parit Pudin,DUSUN SETIA RT. 14,C,18,2,3,20261,,,
+69791997,POS PAUD SETIA,SPS,private,15.06.03,15.06.03.2006,Parit Pudin,JL. LINTAS PARIT PUDIN DUSUN SETIA RT. 13,C,14,2,1,20261,,,
+69811379,KB. AL- JINAN,KB,private,15.06.03,15.06.03.2006,Parit Pudin,DUSUN PUDIN PASAR RT. 04,C,30,2,4,20261,,,
+69942539,KB. MUTIARA ANANDA,KB,private,15.06.03,15.06.03.2006,Parit Pudin,DUSUN MUTIARA INDAH RT. 09,C,17,2,2,20261,,,
+69951095,PPS Isti dadul Mu allimien,Pondok Pesantren,private,15.06.03,15.06.03.2006,Parit Pudin,Jalan Dusun Setia,A,,,,20261,-0.87610,103.30620,village
+10501798,SD Negeri 026 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2007,Sungai Serindit,RT 04 Dusun Nusa Indah Desa Sungai Serindit,B,139,6,8,20261,-0.84030,103.25240,village
+10505126,SMP Negeri 32 Tanjung Jabung Barat,SMP,public,15.06.03,15.06.03.2007,Sungai Serindit,"Jl. Nusa Indah RT. 03, Desa Sungai Serindit, Kecamatan Pengabuan",C,57,3,9,20261,-0.84008,103.25198,village
+10505191,MTSS NURUL WATHAN,MTs,private,15.06.03,15.06.03.2007,Sungai Serindit,NUSA INDAH,C,,,,20261,-0.82011,103.24997,village
+69754708,MAS ISTIDADUL MUALLIMIEN,MA,private,15.06.03,15.06.03.2007,Sungai Serindit,DUSUN SETIA,B,,,,20261,,,
+69792011,KB HAMZAH,KB,private,15.06.03,15.06.03.2007,Sungai Serindit,DUSUN NUSA IINDAH RT.04,C,34,3,3,20261,,,
+70014097,SMA YAYASAN TITIAN ILMU PENGABUAN,SMA,private,15.06.03,15.06.03.2007,Sungai Serindit,Desa Sungai Serindit,C,88,4,8,20261,-0.83990,103.25290,village
+10501740,SD Negeri 075 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2008,Mekar Jati,Dusun Sido Makmur RT 09 RW 00,C,40,6,7,20261,-0.78828,103.16756,village
+10501895,SD Negeri 144 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2008,Mekar Jati,Jl. Parit 13 Sungai Nibung,C,51,6,7,20261,-0.77825,103.17072,village
+69849199,KB MIFTAHUL HUDA,KB,private,15.06.03,15.06.03.2008,Mekar Jati,SUNGAI NBUNG,C,55,4,4,20261,-0.78340,103.17130,village
+10501750,SD Negeri 110 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2012,Sungai Pampang,"Dusun Makmur RT. 02, Desa Sungai Pampang, Kecamatan Pengabuan",C,72,6,5,20261,-0.82043,103.21321,village
+10502066,MTSS MIFTAHUL HUDA,MTs,private,15.06.03,15.06.03.2012,Sungai Pampang,SUNGAI NIBUNG,C,,,,20261,,,
+10505418,MAS MIFTAHUL HUDA,MA,private,15.06.03,15.06.03.2012,Sungai Pampang,SUNGAI NIBUNG,C,,,,20261,-0.78140,103.17140,district
+10507368,SMP Negeri 48 Tanjung Jabung Barat,SMP,public,15.06.03,15.06.03.2012,Sungai Pampang,"Dusun Makmur RT. 02, Desa Sungai Pampang, Kecamatan Pengabuan",C,71,3,10,20261,-0.82067,103.21338,village
+69912358,KB HASBUNALLAH,KB,private,15.06.03,15.06.03.2012,Sungai Pampang,RT 02 DESA SUNGAI PAMPANG,C,30,2,2,20261,,,
+10501816,SD Negeri 043 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2013,Parit Sidang,"Dusun Tani Utama RT. 02, Desa Parit Sidang, Kecamatan Pengabuan",C,75,6,8,20261,-0.83160,103.22350,village
+10502057,MTSS WATHONIYAH ISLAMIYAH,MTs,private,15.06.03,15.06.03.2013,Parit Sidang,PARIT GANTUNG,C,,,,20261,-0.87346,103.24972,district
+60704630,MIS NURUL HUDA,MI,private,15.06.03,15.06.03.2013,Parit Sidang,PARIT SERUN MEKAR JATI,C,,,,20261,,,
+60704632,MIS WATHONIYAH ISLAMIYAH,MI,private,15.06.03,15.06.03.2013,Parit Sidang,PARIT 10 PARIT GANTUNG,C,,,,20261,-0.79265,103.21322,district
+60704633,MIS HIDAYATUL ISLAMIYAH,MI,private,15.06.03,15.06.03.2013,Parit Sidang,PARIT SIDANG TELUK NILAU,C,,,,20261,-0.77506,103.15914,district
+69819466,MIS Nurul Ihsan,MI,private,15.06.03,15.06.03.2013,Parit Sidang,Parit Indra Giri,B,,,,20261,-0.87672,103.17999,district
+69907250,KB AL-HIDAYAH,KB,private,15.06.03,15.06.03.2013,Parit Sidang,Desa parit Sidang,C,37,3,3,20261,,,
+10501743,SD Negeri 077 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2014,Sungai Jering,"Parit Baru RT.05, Dusun Tanjung Baru, Desa Sungai Jering, Kecamatan Pengabuan",C,102,6,7,20261,-0.81540,103.20360,village
+10501897,SD Negeri 132 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2014,Sungai Jering,"Dusun Tanjung Sari RT. 02, Desa Sungai Jering, Kecamatan Pengabuan",C,45,6,7,20261,-0.80022,103.20788,village
+60704631,MIS MIFTAHUL HUDA,MI,private,15.06.03,15.06.03.2014,Sungai Jering,SUNGAI NIBUNG MEKAR JATI,C,,,,20261,-0.84348,103.27122,district
+69909699,KB AS-SIMIN,KB,private,15.06.03,15.06.03.2014,Sungai Jering,Dusun Tanjung Sari RT.01,C,26,2,1,20261,,,
+10508454,MTSS PERGURUAN ISLAM TELUK NILAU,MTs,private,15.06.03,15.06.03.2015,Parit Bilal,PENGABUAN TELUK NILAU,C,,,,20261,,,
+69790745,POS PAUD PARIT UNDUNG,SPS,private,15.06.03,15.06.03.2015,Parit Bilal,Jalan Parit Bilal,C,27,2,2,20261,-0.89218,103.19882,district
+69914747,KB BAITURRAHMAN,KB,private,15.06.03,15.06.03.2015,Parit Bilal,RT 05 PARIT GALOH,C,20,2,2,20261,,,
+69914297,KB AN-NADWAH,KB,private,15.06.03,15.06.03.2016,Suak Samin,Dusun Pancasila RT.04,B,40,3,2,20261,,,
+10501759,SD Negeri 107 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2017,Sungai Baung,Parit 09 Dusun Beringin,B,177,10,10,20261,-0.88530,103.27020,village
+69790776,SPS AL - IHSAN,SPS,private,15.06.03,15.06.03.2017,Sungai Baung,"Parit 09, Dusun Beringin",C,34,3,3,20261,,,
+69859457,KB. AL- FALAH,KB,private,15.06.03,15.06.03.2017,Sungai Baung,JL. LINTAS TELUK PARIT 8 PUDIN,C,25,2,2,20261,,,
+10501742,SD Negeri 076 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2018,Karya Maju,"Dusun Karya Indah RT 03.Desa Karya Maju, Kecamatan Pengabuan",C,80,6,7,20261,-0.84644,103.27203,village
+10501748,SD Negeri 108 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2018,Karya Maju,"Jl. Lintas Pengabuan RT. 12, Desa Karya Maju, Kecamatan Pengabuan",B,153,8,10,20261,-0.88440,103.29380,village
+10501761,SD Negeri 095 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2018,Karya Maju,Parit No.11 Dsn. Muliya,C,76,6,9,20261,-0.88640,103.28010,village
+10505420,MAS SABILUL MUTTAQIN,MA,private,15.06.03,15.06.03.2018,Karya Maju,Dusun Simpang Raya RT. 012,B,,,,20261,,,
+10507374,MTS SWASTA HIDAYATUL ISLAMIYAH PARIT XII KUALA,MTs,private,15.06.03,15.06.03.2018,Karya Maju,Dusun Karya Indah Desa Karya Maju Kec. Pengabuan,C,,,,20261,-0.84610,103.27340,village
+69790762,KB. TAMAN MIFTAHUL JANNAH,KB,private,15.06.03,15.06.03.2018,Karya Maju,Dusun Karya Indah RT.05 Parit 12 Kuala,C,21,2,2,20261,,,
+69792035,POS PAUD WILDAN,SPS,private,15.06.03,15.06.03.2018,Karya Maju,DUSUN SIMPANG RAYA RT.01,C,37,4,4,20261,,,
+69886278,MTsS Nurul Khair,MTs,private,15.06.03,15.06.03.2018,Karya Maju,Jl. Swadaya Parit Pudin,C,,,,20261,-0.91715,103.24173,district
+10501756,SD Negeri 116 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2019,Sungai Raya,"Parit 4 Dusun Mujirahayu RT. 06, Desa Sungai Raya, Kecamatan Pengabuan.",B,44,6,7,20261,-0.82230,103.25950,village
+10501809,SD Negeri 062 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2019,Sungai Raya,"Jl. Nyiur Gading, Desa Sungai Raya, Kecamatan Pengabuan",C,87,6,6,20261,-0.81670,103.28210,village
+10505120,MTSS SABILUL MUTTAQIN,MTs,private,15.06.03,15.06.03.2019,Sungai Raya,SIMPANG RAYA PRT PUDIN,C,,,,20261,-0.80699,103.27122,village
+69859328,KB. AT- TAQWA,KB,private,15.06.03,15.06.03.2019,Sungai Raya,RT.03 DESA SUNGAI RAYA,C,28,2,1,20261,,,
+69914203,KB ANUGRAH,KB,private,15.06.03,15.06.03.2019,Sungai Raya,Dusun Nyiur Gading RT.03,C,20,2,2,20261,,,
+69920967,KB. ZASKIA,KB,private,15.06.03,15.06.03.2019,Sungai Raya,JL. DUSUN MUJI RAHAYU,C,16,1,1,20261,,,
+10501769,SD Negeri 103 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2020,Pasar Senin,"Jl. Pendidikan RT. 05, Dusun Indragiri, Desa Pasar Senin, Kecamatan Pengabuan.",C,26,6,7,20261,,,
+10501826,SD Negeri 053 Tanjung Jabung Barat,SD,public,15.06.03,15.06.03.2020,Pasar Senin,"Jl. Kesehatan RT. 08, Dusun Utama, Desa Pasar Senin, Kecamatan Pengabuan",B,76,6,7,20261,-0.80050,103.18480,village
+10505072,SMP Negeri 21 Tanjung Jabung Barat,SMP,public,15.06.03,15.06.03.2020,Pasar Senin,"Jl. Parit Lapis RT.06, Desa Pasar Senin, Kecamatan Pengabuan",B,56,3,10,20261,-0.79840,103.18660,village
+60704629,MIS HIDAYATUL ISLAMIYAH,MI,private,15.06.03,15.06.03.2020,Pasar Senin,PASAR SEI.SERINDIT PENGABUAN,,,,,20261,,,
+69727090,SMAN 14 TANJUNG JABUNG BARAT,SMA,public,15.06.03,15.06.03.2020,Pasar Senin,"JL. LINTAS KUALA TUNGKAL - PULAU KIJANG KM. 2,5",C,81,4,10,20261,,,
+69812836,KB. PELANGI NUSANTARA,KB,private,15.06.03,15.06.03.2020,Pasar Senin,JL. KESEHATAN,C,19,2,2,20261,,,
+70056813,KB AL _ MUHAIMIN,KB,private,15.06.03,15.06.03.2020,Pasar Senin,RT 05 DUSUN INDRAGIRI DUSUN MAKMUR DESA PASAR SENIN,,12,1,1,20261,,,
+P9934826,PKBM PENUS,PKBM,private,15.06.03,15.06.03.2020,Pasar Senin,Jl. Kesehatan Rt.08 Dusun Utama,B,205,13,4,20261,,,
+10501805,SD Negeri 058 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.1007,Mekar Jaya,Jl. Lintas Kuala Tungkal - Jambi KM.23,B,330,13,17,20261,-1.11870,103.41760,district
+10501831,SMAN 6 TANJUNG JABUNG BARAT,SMA,public,15.06.04,15.06.04.1007,Mekar Jaya,PARIT TOMO,B,515,15,25,20261,,,
+10501873,SMP Negeri 08 Tanjung Jabung Barat,SMP,public,15.06.04,15.06.04.1007,Mekar Jaya,"Jl. Lintas Kuala Tungkal - Jambi KM. 24, Kelurahan Mekar Jaya, Kecamatan Betara",A,169,7,13,20261,-0.97588,103.37904,village
+10507308,SD Negeri 194 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.1007,Mekar Jaya,DESA PARIT TEKAD,C,126,6,9,20261,,,
+69791957,KB. TARBIATUT TALAMIDZ,KB,private,15.06.04,15.06.04.1007,Mekar Jaya,RT. 01 PARIT PANGLONG,C,56,4,4,20261,-0.96760,103.37700,village
+69791969,KB KENANGA,KB,private,15.06.04,15.06.04.1007,Mekar Jaya,PARIT TOMO RT. 06,B,,,3,20261,,,
+69812838,KB. KASIH IBU,KB,private,15.06.04,15.06.04.1007,Mekar Jaya,Lintas Jambi Tungkal,C,31,3,4,20261,,,
+69972923,TK. RAUDHATUL HIDAYAH,TK,private,15.06.04,15.06.04.1007,Mekar Jaya,PARIT TOMO RT.06,C,45,3,3,20261,-0.97823,103.37826,village
+K9997371,LKP IPTEK KOMPUTER,Kursus,private,15.06.04,15.06.04.1007,Mekar Jaya,JALAN PARIT PANGLONG RT 001,,,,,20261,,,
+10501793,SD Negeri 021 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2001,Pematang Lumut,"Dusun Pasar RT. 16, Desa Pematang Lumut, Kecamatan Betara.",B,375,14,18,20261,-1.11170,103.39450,village
+10501878,SMP Negeri 12 Tanjung Jabung Barat,SMP,public,15.06.04,15.06.04.2001,Pematang Lumut,"Jl. Lintas Kuala Tungkal - Jambi KM. 40, Desa Pematang Lumut, Kecamatan Betara",A,365,12,20,20261,-1.11150,103.40260,village
+10505163,SMAS ARADAL HAQ,SMA,private,15.06.04,15.06.04.2001,Pematang Lumut,JL. UTAMA PASAR PEMATANG LUMUT,C,66,3,7,20261,-1.10750,103.39960,village
+10505419,MAS NURUL IMAN,MA,private,15.06.04,15.06.04.2001,Pematang Lumut,JL.LINTAS KUALA TUNGKAL JAMBI KM. 28,C,,,,20261,,,
+10508445,MTSS ARADAL HAQ,MTs,private,15.06.04,15.06.04.2001,Pematang Lumut,JL. UTAMA PEMATANG LUMUT,C,,,,20261,,,
+69787282,MTsS HIDAYATUL HIKMAH,MTs,private,15.06.04,15.06.04.2001,Pematang Lumut,PARIT PA.BUNGAN,C,,,,20261,-1.21172,103.40376,district
+69790764,KB. PETRO CEMPAKA,KB,private,15.06.04,15.06.04.2001,Pematang Lumut,Lintas Ka. Tungkal-Jambi Rt.18 Dusun. Kampung Tengah Tengah,B,103,5,5,20261,-1.10190,103.40250,village
+69892901,SD Negeri 196 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2001,Pematang Lumut,Jl. Lintas Ka. Tungkal - Jambi Km.24,C,462,18,24,20261,-1.10347,103.40446,village
+70002308,SPS. CEMPEDAK EMAS,SPS,private,15.06.04,15.06.04.2001,Pematang Lumut,Jl. Sutinah Rt.19 Dusun Pasar,C,64,4,4,20261,,,
+10501800,SD Negeri 028 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2008,Makmur Jaya,"Jl. Telanai RT. 03, Dusun Pasar Senin, Desa Makmur jaya, Kecamatan Betara",B,102,6,6,20261,-0.93140,103.40840,village
+10501908,SD Negeri 131 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2008,Makmur Jaya,"Jl. Parit 6 RT. 008, Dusun Rantau Panjang, Desa Makmur Jaya, Kec Betara.",B,68,6,7,20261,-1.05090,103.44750,district
+10502064,MTSS HIDAYATUL MUBTADIEN,MTs,private,15.06.04,15.06.04.2008,Makmur Jaya,MAKMUR JAYA,C,,,,20261,-0.90970,103.42890,village
+10508444,MTSS PHI BANGUN JAYA,MTs,private,15.06.04,15.06.04.2008,Makmur Jaya,PARIT CABANG,C,,,,20261,,,
+69942495,KB. MEKAR SARI,KB,private,15.06.04,15.06.04.2008,Makmur Jaya,JALAN DUSUN RANTAU PANJANAG,C,1,1,1,20261,,,
+69945922,KB. SENIN INDAH,KB,private,15.06.04,15.06.04.2008,Makmur Jaya,Rt.02 Dusun Pasar Senin,C,27,3,1,20261,,,
+10501892,SD Negeri 141 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2009,Serdang Jaya,"Jl. Sri Menanti RT. 09, Desa Serdang Jaya, Kecamatan Betara",C,50,6,9,20261,-1.18890,103.30940,district
+10502083,SD Negeri 015 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2009,Serdang Jaya,"Jl. Lintas Kuala Tungkal - Jambi KM. 29, Desa Serdang Jaya, Kecamatan Betara",A,535,21,26,20261,-1.01540,103.38000,village
+69792027,TK. TUNAS HARAPAN,TK,private,15.06.04,15.06.04.2009,Serdang Jaya,Jl. Drs. LETKOL TOEGINO LORONG 2 UJUNG RT. 02,B,48,3,3,20261,,,
+69792040,POS PAUD CEMPAKA BIRU,SPS,private,15.06.04,15.06.04.2009,Serdang Jaya,Rt. 012,C,89,6,6,20261,,,
+70054476,KB PELITA,KB,private,15.06.04,15.06.04.2009,Serdang Jaya,RT 09. DUSUN SRI MENANTI,,15,1,1,20261,,,
+K5660069,LKP INTER MEDIA COMPUTER,Kursus,private,15.06.04,15.06.04.2009,Serdang Jaya,Jln. Lintas Tangkal Jambi Serdang jaya No 1 Tanjung Jabang Barat Jambi,C,,,,20261,,,
+10501829,SD Negeri 173 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2010,Terjun Gajah,Jalan Lintas Kuala Tungkal - Jambi KM. 48 Terjun Jaya,C,313,12,16,20261,-1.15720,103.41020,village
+10505114,SD Negeri 192 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2010,Terjun Gajah,"Jl. Kuala Tungkal-Jambi, Simpang Abadi, Desa Terjun Gajah, Kecamatan Betara",C,104,6,8,20261,-1.19433,103.41376,village
+10505129,SMP Negeri 34 Tanjung Jabung Barat,SMP,public,15.06.04,15.06.04.2010,Terjun Gajah,"Jl. Lintas Kuala Tungkal - Jambi KM. 48, Desa Terjun Gajah, Kecamatan Betara",C,112,5,13,20261,-1.15680,103.41070,village
+69790784,KB. PETRO MAWAR,KB,private,15.06.04,15.06.04.2010,Terjun Gajah,JALAN LINTAS TUNGKAL RT. 05,B,37,3,3,20261,,,
+69791991,KB. AL-HIJAZI,KB,private,15.06.04,15.06.04.2010,Terjun Gajah,Jl. Terjun Jaya,C,28,2,2,20261,,,
+69870327,SMP ISLAM TERPADU DARUSSHOLIHIN,SMP,private,15.06.04,15.06.04.2010,Terjun Gajah,Jalan Lintas Kuala Tungkal - Jambi,C,22,3,3,20261,-1.18084,103.42178,village
+70010410,SMA ISLAM DARUSSHOLIHIN,SMA,private,15.06.04,15.06.04.2010,Terjun Gajah,Jln.Lintas Ka.Tungkal Jambi Rt.06 Desa Terjun Gajah Kec.Batara Kab.Tanjung Jabun,C,39,3,4,20261,-1.18086,103.42178,village
+10501853,SD Negeri 184 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2011,Lubuk Terentang,"Dusun Kampung Baru RT. 03, Desa Lubuk Terentang, Kecamatan Betara",B,244,9,12,20261,-1.12300,103.39050,village
+69786908,SMKN 7 TANJUNG JABUNG BARAT,SMK,public,15.06.04,15.06.04.2011,Lubuk Terentang,Jl. Lintas Kuala Tungkal - Jambi,B,366,12,25,20261,-1.09330,103.44740,district
+69791976,KB TERATAI,KB,private,15.06.04,15.06.04.2011,Lubuk Terentang,DUSUN KAMPUNG BARU,C,30,3,4,20261,,,
+10501746,SD Negeri 069 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2012,Pematang Buluh,"Dusun 1 RT. 04, Desa Pematang Buluh, Kecamatan Betara",C,102,6,7,20261,,,
+10505939,SMP Negeri 42 Tanjung Jabung Barat,SMP,public,15.06.04,15.06.04.2012,Pematang Buluh,"Dusun 1 RT. 04, Desa Pematang Buluh, Kecamatan Betara",C,67,3,7,20261,-1.09034,103.35240,village
+60704623,MIS NURUL IHSAN,MI,private,15.06.04,15.06.04.2012,Pematang Buluh,PARIT KERBAU,C,,,,20261,,,
+69792039,POS PAUD ARWANA,SPS,private,15.06.04,15.06.04.2012,Pematang Buluh,Pematang Buluh RT.005,C,28,2,2,20261,,,
+10505112,SD Negeri 191 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2013,Muntialo,"Jl. Pertamina Karya Jaya RT. 06, Desa Muntialo, Kecamatan Betara",C,49,6,8,20261,-1.05740,103.40810,village
+69910999,POS PAUD CEMPAKA UNGU,SPS,private,15.06.04,15.06.04.2013,Muntialo,LORONG PAUD RT.01 DUSUN KARYA LESTARI,C,30,3,3,20261,-1.05190,103.38390,village
+10501847,SD Negeri 178 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2014,Teluk Kulbi,"Jl. Lintas Serdang - Kuala Betara KM. 04, Desa Teluk Kulbi, Kecamatan Betara",B,206,9,9,20261,-0.98010,103.39830,village
+10505113,SD Negeri 193 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2014,Teluk Kulbi,"Jl. Pertamina, Parit Lopon RT. 10, Desa Teluk Kulbi, Kecamatan Betara",B,167,9,13,20261,-1.21710,103.33330,district
+69849206,KB. ANUGRAH,KB,private,15.06.04,15.06.04.2014,Teluk Kulbi,RT. 04 TELUK KULBI,C,20,2,2,20261,,,
+69949267,SMPS AL-ANWAR,SMP,private,15.06.04,15.06.04.2014,Teluk Kulbi,JL. Lintas Serdang Jaya - Kuala Betara KM.02 Parit Panji,C,181,6,8,20261,-1.00464,103.39226,village
+69953710,KB. TUNAS BANGSA,KB,private,15.06.04,15.06.04.2014,Teluk Kulbi,JALAN LINTAS SERDANG- TELUK KULBI,C,48,4,3,20261,,,
+69959689,TK. AL -ANWAR,TK,private,15.06.04,15.06.04.2014,Teluk Kulbi,JL. LINTAS SERDANG JAYA- KUALA BETARA KM. 02 PARIT PANJI,C,21,2,2,20261,,,
+69967963,SMAS AL ANWAR,SMA,private,15.06.04,15.06.04.2014,Teluk Kulbi,Jln. Lintas Serdang Jaya - Kuala Betara,C,166,6,12,20261,-1.01193,103.37826,district
+70001753,KB. BUNDA MAWAR,KB,private,15.06.04,15.06.04.2014,Teluk Kulbi,Jl. Tanjung Mas Rt. 011,C,20,2,2,20261,,,
+P9999120,PKBM AL - ANWAR,PKBM,private,15.06.04,15.06.04.2014,Teluk Kulbi,"Jln. Lintas Serdang Jaya, KM 02 Parit Panji Desa Telukm Kulbi",B,18,4,7,20261,,,
+10501764,SD Negeri 098 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2015,Bunga Tanjung,"Dusun Tri Jaya RT 09, Desa Bunga Tanjung, Kecamatan Betara",C,45,6,7,20261,,,
+10501907,SD Negeri 130 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2015,Bunga Tanjung,"Jl. Lintas Kuala Tungkal - Jambi KM. 20, Desa Bunga Tanjung, Kecamatan Betara",C,195,10,13,20261,-0.94070,103.37860,village
+60704641,MIS HIDAYATUL ISLAMIYAH,MI,private,15.06.04,15.06.04.2015,Bunga Tanjung,JL.LINTAS KUALA TUNGKAL - JAMBI,C,,,,20261,-1.13920,103.26387,district
+69790781,KB.BUNGA LESTARI 1,KB,private,15.06.04,15.06.04.2015,Bunga Tanjung,PARIT PABUNGA,C,27,2,3,20261,,,
+70034410,MA Hidayatul Hikmah,MA,private,15.06.04,15.06.04.2015,Bunga Tanjung,Parit Pabunga RT 06,B,,,,20261,,,
+10501730,SD Negeri 091 Tanjung Jabung Barat,SD,public,15.06.04,15.06.04.2016,Sungai Terap,"Jl. H. Ali RT. 12, Desa Sungai Terap, Kecamatan Betara",C,97,6,7,20261,-1.02480,103.45120,district
+10501862,SMP Negeri 23 Tanjung Jabung Barat,SMP,public,15.06.04,15.06.04.2016,Sungai Terap,"Dusun Sungai Haji RT. 09, Desa Sungai Terap, Kecamatan Betara",B,93,4,11,20261,-0.95840,103.40890,village
+60704625,MIS JAMIATUL MUTAALLIMIN,MI,private,15.06.04,15.06.04.2016,Sungai Terap,JL. PARIT H. TARMUM,C,,,,20261,,,
+69791985,KB. KAMBOJA,KB,private,15.06.04,15.06.04.2016,Sungai Terap,JALAN LINTAS SERDANG SEI DUALAP,C,24,2,3,20261,,,
+69792034,POS PAUDAL- ANSOR,SPS,private,15.06.04,15.06.04.2016,Sungai Terap,H. ALI RT 12,B,27,2,3,20261,,,
+10505189,MTSN 2 TANJUNG JABUNG BARAT,MTs,public,15.06.04,15.06.04.2017,Mandala Jaya,JL. LINTAS TUNGKL JAMBI,B,,,,20261,,,
+69968924,SMK Agribisnis Luqman Al-Hakim,SMK,private,15.06.04,15.06.04.2017,Mandala Jaya,Jln. Mubarok Desa Mandala Jaya,C,28,3,8,20261,-0.94320,103.37840,district
+69987375,KB. CEMPAKA PUTIH,KB,private,15.06.04,15.06.04.2017,Mandala Jaya,RT.10 BLOK M,C,28,2,3,20261,,,
+10502075,SD Negeri 007 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2005,Penyabungan,"Jl. H. Ahmad RT. 01, Desa Penyabungan, Kecamatan Merlung",C,109,6,8,20261,-1.27720,103.00800,district
+10505071,SMP Negeri 26 Tanjung Jabung Barat,SMP,public,15.06.05,15.06.05.2005,Penyabungan,"Jl. H. Ahmad RT. 01, Desa Penyabungan, Kecamatan Merlung",C,39,3,7,20261,-1.26452,103.00006,village
+69914751,KB. AL - HIDAYAH,KB,private,15.06.05,15.06.05.2005,Penyabungan,JLN.HAJI AHMAD RT. 01,B,33,3,3,20261,,,
+10501773,SD Negeri 068 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2006,Lubuk Terap,"Dusun1 RT. 01 , Desa Lubuk Terap, Kecamatan Merlung",C,115,6,6,20261,-1.26090,103.01560,village
+69915986,KB. MUTIARA,KB,private,15.06.05,15.06.05.2006,Lubuk Terap,RT 06 DUSUN 02,C,6,1,2,20261,,,
+73265277,TAMAN KANAK - KANAK AL - IQRO,TK,private,15.06.05,15.06.05.2006,Lubuk Terap,JL. DESA LUBUK TERAP,,,,3,20261,-1.26363,103.01353,village
+10501824,SD Negeri 051 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2008,Tanjung Paku,"Jl. Beringin RT 03, Desa Tanjung Paku, Kecamatan Merlung",C,99,6,8,20261,-1.25480,103.07950,village
+69792008,SPS BUNGA TANJUNG,SPS,private,15.06.05,15.06.05.2008,Tanjung Paku,BERINGIN,C,36,2,2,20261,,,
+10501920,SD Negeri 169 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2012,Tanjung Benanak,"Jl. Apel Kecil RT.02, Desa Tanjung Benanak, Kecamatan Merlung",A,106,6,7,20261,,,
+10501932,SD Negeri 155 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2012,Tanjung Benanak,"Jl. Cempedak No. 10, Desa Tanjung Benanak, Kecamatan Merlung",B,178,8,10,20261,-1.34430,102.97210,village
+10505070,SMP Negeri 20 Tanjung Jabung Barat,SMP,public,15.06.05,15.06.05.2012,Tanjung Benanak,"Jl. Apel Besar RT. 08, Desa Tanjung Benanak, Kecamatan Merlung",B,110,5,14,20261,-1.34460,102.97120,village
+69882495,SPS PERTIWI,SPS,private,15.06.05,15.06.05.2012,Tanjung Benanak,CEMPEDAK,B,20,2,2,20261,,,
+10501868,SMP Negeri 11 Tanjung Jabung Barat,SMP,public,15.06.05,15.06.05.2013,Bukit Harapan,"Jl. Jelutung No. 401, Desa Bukit Harapan, Kecamatan Merlung",B,102,5,12,20261,-1.34260,103.01370,village
+10501933,SD Negeri 156 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2013,Bukit Harapan,"Jl. Bulian No. 136 B, Desa Bukit Harapan, Kecamatan Merlung",B,167,8,10,20261,-1.34650,103.01180,village
+10505134,SMAN 10 TANJUNG JABUNG BARAT,SMA,public,15.06.05,15.06.05.2013,Bukit Harapan,JL. BERINGIN DESA BUKIT HARAPAN,B,210,8,16,20261,,,
+69790746,POS. PAUD WIJAYA KUSUMA,SPS,private,15.06.05,15.06.05.2013,Bukit Harapan,Cendana I No. 13B,C,3,1,,20261,,,
+69792005,TK. MELATI,TK,private,15.06.05,15.06.05.2013,Bukit Harapan,Cendana 2 No. 13B,B,29,2,1,20261,,,
+10501934,SD Negeri 157 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2014,Adi Purwa,"Jl. Tuna No. 19, Desa Adi Purwa, Kecamatan Merlung",B,154,7,10,20261,-1.36340,103.04170,village
+69918754,KB. MUTIARA IBU,KB,private,15.06.05,15.06.05.2014,Adi Purwa,Jl. Tuna Rt.05/02,C,20,2,1,20261,,,
+69970184,TK. MUTIARA IBU,TK,private,15.06.05,15.06.05.2014,Adi Purwa,JALAN TUNA,C,25,2,1,20261,,,
+10501935,SD Negeri 171 Tanjung Jabung Barat,SD,public,15.06.05,15.06.05.2018,Pinang Gading,"Jl. Kantil RT. 07, Desa Pinang Gading, Kecamatan Merlung",B,152,7,10,20261,-1.31190,103.06200,village
+69859456,KB. SAYANG IBU,KB,private,15.06.05,15.06.05.2018,Pinang Gading,NUSA INDAH BLOK A,C,27,2,3,20261,,,
+69906835,KB KENANGA,KB,private,15.06.05,15.06.05.2021,TANJUNG MAKMUR,Jl. Melon RT.02 Dusun 01,B,19,2,1,20261,,,
+10501794,SD Negeri 022 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.1001,TEBING TINGGI,"Jl. Suka Damai RT. 13, Kelurahan Tebing Tinggi, Kecamatan Tebing Tinggi",B,310,12,15,20261,-1.03350,103.08280,village
+10501830,SMAS YPMM TEBING TINGGI,SMA,private,15.06.06,15.06.06.1001,TEBING TINGGI,KOMPLEK PT. LPPPI/PT. WKS TEBING TINGGI,A,238,9,10,20261,-1.01830,103.08770,village
+10501851,SD Negeri 182 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.1001,TEBING TINGGI,Tsm Tebing Tinggi,C,67,6,6,20261,-1.04800,103.10840,district
+10501865,SMP Negeri 18 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.1001,TEBING TINGGI,"Jl. Silaturahmi RT. 24, Kelurahan Tebing Tinggi, Kecamatan Tebing Tinggi",A,512,18,28,20261,-1.03779,103.08789,village
+10501872,SMP YPMM TEBING TINGGI,SMP,private,15.06.06,15.06.06.1001,TEBING TINGGI,Tebing Tinggi,A,216,9,9,20261,-1.01790,103.08860,village
+10502091,SD SWASTA YPMM TEBING TINGGI,SD,private,15.06.06,15.06.06.1001,TEBING TINGGI,Tebing Tinggi,A,524,22,25,20261,-1.01770,103.08720,village
+10505086,SMAN 15 TANJUNG JABUNG BARAT,SMA,public,15.06.06,15.06.06.1001,TEBING TINGGI,JL. SILATURRAHMI KM. 04 TEBING TINGGI,B,216,7,14,20261,-1.03780,103.08760,village
+10505087,SMKN 5 TANJUNG JABUNG BARAT,SMK,public,15.06.06,15.06.06.1001,TEBING TINGGI,JL. SILATURAHMI KM 4,B,573,21,31,20261,-1.03700,103.08610,village
+10505110,SD SWASTA ISLAM YPIU,SD,private,15.06.06,15.06.06.1001,TEBING TINGGI,Jalan H. Samsi RT 23,B,353,13,13,20261,-1.01760,103.08220,village
+10505117,MTSS AL-MUJAHIDIN,MTs,private,15.06.06,15.06.06.1001,TEBING TINGGI,TEBING TINGGI,C,,,,20261,,,
+10506109,TK NURUL HASANAH,TK,private,15.06.06,15.06.06.1001,TEBING TINGGI,TEBING TINGGI,B,18,2,3,20261,,,
+10506110,TK ANAK BANGSA,TK,private,15.06.06,15.06.06.1001,TEBING TINGGI,"JL. TELKOM KM. 2,5 PIJOAN BARU",C,47,4,3,20261,,,
+60704649,MIS HIDAYATUSSYAM,MI,private,15.06.06,15.06.06.1001,TEBING TINGGI,"JALAN TELKOM KM 2,5",B,,,,20261,-1.01970,103.08060,village
+69791970,KB TERATAI INDAH,KB,private,15.06.06,15.06.06.1001,TEBING TINGGI,JL. HICING KM. 1,,16,2,3,20261,,,
+69791973,TK. YAYASAN PENDIDIKAN MAYANG MANGURAI (YPMM),TK,private,15.06.06,15.06.06.1001,TEBING TINGGI,PT. LPPPI/ WKS,A,126,8,9,20261,-1.01800,103.08930,village
+69792009,KB. PERMATA BUNDA,KB,private,15.06.06,15.06.06.1001,TEBING TINGGI,JL. MASJID FATIMAH PASAR SAYUR RT.23,C,42,4,3,20261,,,
+69811387,TK. DANIEL HKBP,TK,private,15.06.06,15.06.06.1001,TEBING TINGGI,Cinta Damai km.3,C,13,1,1,20261,,,
+69881405,MAS Fathul Ulum,MA,private,15.06.06,15.06.06.1001,TEBING TINGGI,"Jl.H.Syamsi Pasar baru Km 2,5",B,,,,20261,,,
+69980339,SD SWASTA IT FATHUL ULUM,SD,private,15.06.06,15.06.06.1001,TEBING TINGGI,"JL. H. SYAMSI PASAR PIJOAN BARU KM 2,5",C,40,6,3,20261,-1.05042,103.09085,district
+70000048,TK. ISLAM TERPADU AL- HIKMAH TEBING TINGGI,TK,private,15.06.06,15.06.06.1001,TEBING TINGGI,JL. BUDIMAN RT.015,B,36,3,3,20261,-1.02320,103.09540,village
+70005626,TK. FATHUL ULUM,TK,private,15.06.06,15.06.06.1001,TEBING TINGGI,Jl. Pasar Baru Pijoan Baru Rt. 010 Kelurahan Tebing Tinggi,C,22,2,1,20261,,,
+70034378,MTs FATHUL ULUM,MTs,private,15.06.06,15.06.06.1001,TEBING TINGGI,"Jl. H. Syamsi KM 2,5",B,,,,20261,,,
+10501856,SMP Negeri 09 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.2002,PURWODADI,"Jl. Merdeka Barat, Desa Purwodadi, Kecamatan Tebing Tinggi",B,427,15,29,20261,-1.12110,103.16050,village
+10501926,SD Negeri 149 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2002,PURWODADI,"Jl. Kenanga RT. 09 , Desa Purwodadi, Kecamatan Tebing Tinggi",B,501,20,22,20261,-1.11990,103.15990,village
+10506182,TK TRI MITRA LESTARI,TK,private,15.06.06,15.06.06.2002,PURWODADI,PT. TRIMITRA LESTARI,B,56,4,4,20261,,,
+10507309,SD SWASTA Tri Mitra Lestari,SD,private,15.06.06,15.06.06.2002,PURWODADI,PT. Tri Mitra Lestari,B,215,12,13,20261,,,
+60704637,MIS NURUL HIKAM,MI,private,15.06.06,15.06.06.2002,PURWODADI,JALAN HIDAYAH NO.02 SIDOREJO,B,,,,20261,,,
+69791963,TK. AL- FATTAH,TK,private,15.06.06,15.06.06.2002,PURWODADI,JL. MERDEKA BARAT,,,,1,20261,,,
+69811376,TK. PELANGI KASIH,TK,private,15.06.06,15.06.06.2002,PURWODADI,JL. KEMIRI,C,19,2,2,20261,-1.11960,103.16750,village
+69811386,KB. AULIA,KB,private,15.06.06,15.06.06.2002,PURWODADI,JL. KENANGA,C,44,3,3,20261,,,
+69995121,MTs NURUL HIKAM,MTs,private,15.06.06,15.06.06.2002,PURWODADI,JALAN KENANGA,C,,,,20261,-1.08610,103.18630,district
+70036053,RA DARUL MUSTAQIM,RA,private,15.06.06,15.06.06.2002,PURWODADI,JL. TERATAI RT. 11,C,,,,20261,,,
+K5660063,LKP Vimalia Komputer,Kursus,private,15.06.06,15.06.06.2002,PURWODADI,"Jl. Melati No.156 Ds. Purwodadi Kec. Tebing Tinggi, Tanjung Jabung Barat - Jambi",,,,,20261,,,
+P9999785,PKBM AULIA,PKBM,private,15.06.06,15.06.06.2002,PURWODADI,Jl. Kenanga RT. 09,C,113,7,1,20261,,,
+10501887,SD Negeri 138 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2003,SUKADAMAI,"Jl. Taqwa RT 06, Desa Suka Damai, Kecamatan Tebing Tinggi.",B,222,8,9,20261,-1.03060,103.14520,village
+10505122,SMP Negeri 29 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.2003,SUKADAMAI,Jl.Sehat RT 06,B,110,6,9,20261,-1.03270,103.14650,village
+10506116,TK NUR HIDAYAH,TK,private,15.06.06,15.06.06.2003,SUKADAMAI,JL. TAQWA RT. 06,B,47,3,3,20261,,,
+69956376,KB. FITRIANI,KB,private,15.06.06,15.06.06.2003,SUKADAMAI,JALAN TAQWA,B,36,4,4,20261,,,
+10501889,SD Negeri 139 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2004,ADI JAYA,"Jl. Samosir RT. 04, Desa Adi Jaya, Kecamatan Tebing Tinggi",B,165,6,9,20261,-1.01458,103.14188,village
+69731142,RA/BA/TA RA. NURUL HIKAM,RA,private,15.06.06,15.06.06.2004,ADI JAYA,JALAN HIDAYAH,B,,,,20261,,,
+69791964,TK IBUNDA AULIA,TK,private,15.06.06,15.06.06.2004,ADI JAYA,JL.ADI,C,39,3,2,20261,,,
+69943339,KB. CINTA IBU,KB,private,15.06.06,15.06.06.2004,ADI JAYA,JL. ADI RT.06,C,16,2,2,20261,,,
+10501725,SD Negeri 086 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2005,KELAGIAN,"Dusun Rantau Panjang RT. 09 , Desa Kelagian, Kecamatan Tebing Tinggi",C,62,6,6,20261,-0.91980,103.04310,village
+10501883,SD Negeri 134 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2005,KELAGIAN,"Dusun Kuala Lumahan RT. 11, Desa Kelagian, Kecamatan Tebing Tinggi",C,33,6,5,20261,-0.95680,103.04850,village
+10501885,SD Negeri 136 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2005,KELAGIAN,"Dusun Rantau Panjang RT.07, Desa Kelagian Kecamatan Tebing Tinggi",C,51,6,4,20261,-0.93270,103.05400,village
+10501909,SD Negeri 145 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2005,KELAGIAN,"Jl. Kelagian Lama RT 17, Desa Kelagian, Kecamatan Tebing Tinggi",B,75,6,6,20261,-0.96030,103.05610,village
+10505168,SD Negeri 187 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2005,KELAGIAN,"Jl. Kelagian Baru, Desa Kelagian, Kecamatan Tebing Tinggi",B,129,6,7,20261,-0.98270,103.08640,village
+10505211,MTSS NURUL ISLAM,MTs,private,15.06.06,15.06.06.2005,KELAGIAN,TEBING TINGGI,B,,,,20261,,,
+10505941,SMP Negeri 38 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.2005,KELAGIAN,"Jl. Lintas Kelagian, Desa Kelagian, Kecamatan Tebing Tinggi",B,61,3,9,20261,-0.96790,103.07600,village
+69786910,SMP Negeri 57 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.2005,KELAGIAN,"Dusun Rantau Panjang RT. 09, Desa Kelagian, Kecamatan Tebing Tinggi",C,21,3,6,20261,-1.01170,102.98360,village
+69787281,MTsS AL-IKHSAN,MTs,private,15.06.06,15.06.06.2005,KELAGIAN,KELAGIAN BARU,C,,,,20261,,,
+69849197,TK AL-IKHSAN,TK,private,15.06.06,15.06.06.2005,KELAGIAN,JL.LINTAS KELAGIAN,B,29,2,1,20261,,,
+69921840,TPA. NURUL HIDAYAH,TPA,private,15.06.06,15.06.06.2005,KELAGIAN,RT.04 SUNGAI BAUNG,C,24,2,3,20261,,,
+69994295,MA Al-Ikhsan,MA,private,15.06.06,15.06.06.2005,KELAGIAN,JL. LINTAS KELAGIAN BARU,C,,,,20261,,,
+10501918,SD Negeri 167 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2006,Teluk Pengkah,"Jl. Karnu RT.14, Desa Teluk Pengkah, Kecamatan Tebing Tinggi",B,98,6,9,20261,-1.01930,103.07380,district
+60704650,MIS NURUL HUDA,MI,private,15.06.06,15.06.06.2006,Teluk Pengkah,RT.01 TEBING TINGGI,C,,,,20261,-1.11530,103.17560,district
+10502092,SD SWASTA YPPA,SD,private,15.06.06,15.06.06.2007,Talang Makmur,PT. Agrowiyana Bsp Reg Jambi,B,173,10,14,20261,-1.08230,103.10830,district
+10506030,TK YPPAB,TK,private,15.06.06,15.06.06.2007,Talang Makmur,Jalan Raya WKS Km. 11 PT. Agrowiyana,C,41,3,3,20261,-1.08350,103.10870,district
+69786546,SMP YPPAB Tebing Tinggi,SMP,private,15.06.06,15.06.06.2007,Talang Makmur,Jl.Besar WKS KM 11 PT Agrowiyana,C,54,3,8,20261,-1.00530,103.14060,district
+69892902,SD Negeri 197 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2007,Talang Makmur,"Jl. Lintas WKS KM. 6, Desa Talang Makmur, Kecamatan Tebing Tinggi.",B,144,6,6,20261,-1.04209,103.08917,village
+69920044,KB. TUNAS MUDA,KB,private,15.06.06,15.06.06.2007,Talang Makmur,DUSUN SUMBER MAKMUR,C,20,2,,20261,,,
+70037696,TK HARAPAN BUNDA TALANG MAKMUR,TK,private,15.06.06,15.06.06.2007,Talang Makmur,KM. 06 RT.001 Desa Talang Makmur Kecamatan Tebing Tinggi,C,26,2,2,20261,,,
+69786911,SMP Negeri 51 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.2008,Sungai Keruh,"Jl. Pandawa TSM Blok B, Desa Sungai Keruh, Kecamatan Tebing Tinggi",B,93,4,9,20261,-1.10485,103.19657,village
+69811388,KB. AD- DARRUNAFIS,KB,private,15.06.06,15.06.06.2008,Sungai Keruh,JL. PANDAWA BLOK C,C,26,2,3,20261,,,
+69892903,SD Negeri 195 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2008,Sungai Keruh,"Jl. Merdeka, TSM Blok C, Desa Sungai Keruh, Kecamatan Tebing Tinggi",C,80,6,8,20261,-1.11520,103.19500,village
+10501837,SMAN 7 TANJUNG JABUNG BARAT,SMA,public,15.06.06,15.06.06.2009,Dataran Kempas,JL. MERPATI NO.1 DESA DATARAN KEMPAS,A,471,15,30,20261,-1.11530,103.17660,village
+10501927,SD Negeri 150 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2009,Dataran Kempas,"Jl. Cendrawasih RT. 04, Desa Dataran Kempas, Kecamatan Tebing Tinggi",B,332,12,16,20261,-1.11630,103.17770,village
+69790771,KB. BAITUL MUSLIMIN,KB,private,15.06.06,15.06.06.2009,Dataran Kempas,JL. MERPATI RT. 02 DATARAN KEMPAS,C,26,2,2,20261,,,
+10501896,SD Negeri 133 Tanjung Jabung Barat,SD,public,15.06.06,15.06.06.2010,Delima,"Jl. Pendidikan RT. 01 , Desa Delima, Kecamatan Tebing Tinggi",B,167,7,7,20261,,,
+10505073,SMP Negeri 27 Tanjung Jabung Barat,SMP,public,15.06.06,15.06.06.2010,Delima,"Jl. Pendidikan RT. 01, Desa Delima, Kecamatan Tebing Tinggi",B,77,3,9,20261,,,
+69811382,KB. MUTIARA BUNDA,KB,private,15.06.06,15.06.06.2010,Delima,JL. MAKMUR,C,26,3,3,20261,,,
+10501861,SMP Negeri 10 Tanjung Jabung Barat,SMP,public,15.06.07,15.06.07.1001,DUSUN KEBON,"Jl. Lintas Timur Sumatera KM. 157, Kelurahan Dusun Kebun, Kecamatan Batang Asam",B,280,10,17,20261,-1.06370,102.95850,village
+10502081,SD Negeri 013 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.1001,DUSUN KEBON,"Jl. Lintas Timur Sumatera KM. 157, Kelurahan Dusun Kebun, Kecamatan Batang Asam",B,322,13,17,20261,-1.06020,102.95630,village
+10505076,SMAN 9 TANJUNG JABUNG BARAT,SMA,public,15.06.07,15.06.07.1001,DUSUN KEBON,JL. LINTAS TIMUR SUMATERA KM.157,A,688,21,33,20261,-1.06300,102.95610,village
+69905613,KB TERATAI II,KB,private,15.06.07,15.06.07.1001,DUSUN KEBON,Jl. Lintas Timur RT.04,C,48,3,3,20261,-1.06587,102.95477,village
+10501911,SD Negeri 160 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2002,Sri Agung,"Jl. Flamboyan RT. 08 , Desa Sri Agung, Kecamatan Batang Asam",B,641,20,25,20261,-1.04260,102.92580,village
+69791971,KB. NOVIA,KB,private,15.06.07,15.06.07.2002,Sri Agung,JL. KAMBOJA,C,18,1,1,20261,-1.04706,102.92451,village
+69791978,TK. NOVIA,TK,private,15.06.07,15.06.07.2002,Sri Agung,JL. KAMBOJA,C,24,2,4,20261,,,
+69959015,TK ANNAHRIYAH,TK,private,15.06.07,15.06.07.2002,Sri Agung,JALAN FLAMBOYAN,B,70,5,5,20261,-1.04280,102.92520,village
+69994723,MTs NURUL HIKMAH,MTs,private,15.06.07,15.06.07.2002,Sri Agung,"JLN. FLAMBOYAN DESA SRI AGUNG, KECAMATAN BATANG ASAM KBUPATEN TANJUNG JABU",B,,,,20261,,,
+P9952844,PKBM BINA MANDIRI,PKBM,private,15.06.07,15.06.07.2002,Sri Agung,JALAN KAMBOJA DESA SRI AGUNG,A,126,9,,20261,-1.03807,102.92500,village
+10501821,SD Negeri 048 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2003,Suban,"Jl. lintas Timur KM. 161 Suban, Desa Suban, Kecamatan Batang Asam",C,240,9,11,20261,-1.05467,102.91799,village
+10501843,SD Negeri 174 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2003,Suban,"Jl. Lintas Timur KM. 168, Desa Suban, Kecamatan Batang Asam",B,1187,44,52,20261,-1.02700,102.87230,village
+10501880,SMP Negeri 19 Tanjung Jabung Barat,SMP,public,15.06.07,15.06.07.2003,Suban,"Jl. Lintas Timur Sumatera KM.165 RT.08, Desa Suban, Kec. Batang Asam",A,489,15,25,20261,-1.05815,102.90550,village
+69849198,TK. BINA KASIH,TK,private,15.06.07,15.06.07.2003,Suban,Lintas Timur Sumatera,B,52,3,2,20261,,,
+69894152,TK TELADAN,TK,private,15.06.07,15.06.07.2003,Suban,JL. BLOK O SIMPANG RAMBUTAN RT.18 DESA SUBAN,C,38,2,4,20261,,,
+69953730,TK. NOMMENSEN,TK,private,15.06.07,15.06.07.2003,Suban,BLOK KOSONG SIMPANG RAMBUTAN RT. 18,C,21,2,2,20261,,,
+69955301,KB. CHAIRUL UMAM,KB,private,15.06.07,15.06.07.2003,Suban,JALAN LINTAS TIMUR KM. 166,C,22,2,1,20261,-1.01712,102.86448,district
+69955303,SDS CHAIRUL UMAM,SD,private,15.06.07,15.06.07.2003,Suban,Jl. Lintas Timur KM.166,B,194,7,5,20261,-1.01984,102.87395,village
+69955305,SMPS CHAIRUL UMAM,SMP,private,15.06.07,15.06.07.2003,Suban,Jl. Lintas Timur KM.166,C,83,3,4,20261,-0.99581,102.81971,district
+69969106,TK PELITA BANGSA,TK,private,15.06.07,15.06.07.2003,Suban,JL. SIMPANG 4 KEM-A RT. 19,C,53,3,3,20261,,,
+70004093,KB. KASIH NUSANTARA,KB,private,15.06.07,15.06.07.2003,Suban,RT.022,C,44,3,2,20261,,,
+70055616,TK XAVERIUS SIMPANG RAMBUTAN,TK,private,15.06.07,15.06.07.2003,Suban,Jl. Lintas Timur KM.168,,35,2,1,20261,-1.02859,102.87217,village
+70055666,SD XAVERIUS SIMPANG RAMBUTAN,SD,private,15.06.07,15.06.07.2003,Suban,"Jl. Lintas Timur Km. 166, Desa Suban, Kec. Batang Asam",,155,5,5,20261,-1.03685,102.87630,village
+10501812,SD Negeri 065 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2004,Tanjung Bojo,"Jl. Lintas Timur Sumatera, Desa Tanjung Bojo, Kecamatan Batang Asam",C,186,10,12,20261,-1.07240,102.96920,village
+10505942,SMP Negeri 39 Tanjung Jabung Barat,SMP,public,15.06.07,15.06.07.2004,Tanjung Bojo,"Dusun II Rt. 25, Desa Lubuk Bernai Kecamatan Batang Asam",B,63,3,7,20261,-1.13813,102.95808,village
+10501775,SD Negeri 031 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2005,Kampung Baru,"Jl. Lintas Timur Sumatera KM. 155, Desa Kampung Baru, Kecamatan Batang Asam",B,241,11,14,20261,-1.07710,102.97870,village
+10501913,SD Negeri 162 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2005,Kampung Baru,"Jl. Lintas Timur, Desa Kampung Baru, Kecamatan Batang Asam",C,342,16,19,20261,-1.07760,102.98270,village
+69811371,TK. PERTIWI,TK,private,15.06.07,15.06.07.2005,Kampung Baru,JL. LINTAS TIMUR SUMATERA,C,32,2,2,20261,,,
+69811385,KB. ASY- SYARIF,KB,private,15.06.07,15.06.07.2005,Kampung Baru,Lintas Timur,,,,,20261,,,
+69903113,SMKN 9 TANJUNG JABUNG BARAT,SMK,public,15.06.07,15.06.07.2005,Kampung Baru,Jl. Lintas Timur Sumatera KM 154,C,202,9,16,20261,,,
+69953998,KB. PERTIWI,KB,private,15.06.07,15.06.07.2005,Kampung Baru,JL. LINTAS SUMATERA,C,34,2,2,20261,,,
+10501827,SD Negeri 067 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2006,Lubuk Bernai,"Jl. Lubuk bernai, Desa Lubuk Bernai, Kecamatan Batang Asam",C,240,8,10,20261,-1.14700,102.95060,district
+10501844,SD Negeri 175 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2006,Lubuk Bernai,"Jl. PT. DAS KM 09, Dusun 05 , Desa Lubuk Bernai, Kecamatan Batang Asam",B,313,12,13,20261,-1.18490,102.91820,village
+10501848,SD Negeri 179 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2006,Lubuk Bernai,"Jl. PT. DAS KM. 19, Desa Lubuk Bernai, Kecamatan Batang Asam",C,169,6,7,20261,-1.18590,102.92670,district
+10505128,SMP Negeri 33 Tanjung Jabung Barat,SMP,public,15.06.07,15.06.07.2006,Lubuk Bernai,"Jl. PT.DAS KM.09 RT 017, Dusun 05, Desa Lubuk Bernai, Kecamatan Batang Asam.",C,160,6,11,20261,-1.19090,102.91260,village
+10506179,TK RAUDHATUL JANNAH,TK,private,15.06.07,15.06.07.2006,Lubuk Bernai,LUBUK BERNAI,C,36,2,3,20261,-1.16730,103.02180,village
+69791960,KB AISYAH,KB,private,15.06.07,15.06.07.2006,Lubuk Bernai,RT. 004 DESA LUBUK BERNAI,C,54,4,2,20261,,,
+69952915,TK PERMATA AGRI,TK,private,15.06.07,15.06.07.2006,Lubuk Bernai,JL. PT. DASA ANUGRAH SEJATI,B,119,8,5,20261,,,
+70005071,TPA PERMATA AGRI DASA ANUGRAH SEJATI,TPA,private,15.06.07,15.06.07.2006,Lubuk Bernai,Jl.Perumahan PT DAS KM. 17,C,82,7,6,20261,,,
+10501912,SD Negeri 161 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2007,Rawa Medang,"Jl. Bunga Tanjung RT. 08, Desa Rawa Medang, Kecamatan Batang Asam",B,319,12,16,20261,-1.03510,102.93270,village
+10506175,TK AL HUDA,TK,private,15.06.07,15.06.07.2007,Rawa Medang,JALAN NIRWANA,C,31,2,1,20261,-1.03330,102.93020,village
+69727097,SMAS NURUL YAQIN,SMA,private,15.06.07,15.06.07.2007,Rawa Medang,JL. MATAHARI RT 04 RW 01 DESA RAWA MEDANG,C,40,3,3,20261,-1.18200,102.93210,district
+69761968,SD SWASTA NURUL YAQIN,SD,private,15.06.07,15.06.07.2007,Rawa Medang,Jl. Matahari RT/RW 004/001,C,100,6,4,20261,-1.00400,102.84080,district
+69761969,SMPS NURUL YAQIN,SMP,private,15.06.07,15.06.07.2007,Rawa Medang,JL. Matahari,B,62,3,2,20261,-1.03382,102.92769,village
+69790761,KB. NURUL YAQIN,KB,private,15.06.07,15.06.07.2007,Rawa Medang,MATAHARI,C,19,2,,20261,,,
+69830446,SMP Negeri 49 Tanjung Jabung Barat,SMP,public,15.06.07,15.06.07.2007,Rawa Medang,"Jl. Bunga Tanjung RT. 08, Desa Rawa Medang, Kecamatan Batang Asam",B,234,9,14,20261,-1.03560,102.93380,village
+10505169,SD Negeri 188 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2008,Sungai Penoban,"Jl. Lintas Timur Sumatera, Desa Sungai Penoban, Kecamatan Batang Asam",C,296,12,10,20261,-0.99600,102.83820,village
+69871013,TK. PONDASI MITRA BANGSA,TK,private,15.06.07,15.06.07.2008,Sungai Penoban,JL. LINTAS TIMUR KM 176 DESA PANOBAN,C,7,2,1,20261,,,
+69947142,SMP Negeri 54 Tanjung Jabung Barat,SMP,public,15.06.07,15.06.07.2008,Sungai Penoban,"Jl. Lintas Timur KM. 170, Desa Sungai Penoban, Kecamatan Batang Asam",C,146,6,11,20261,-1.01353,102.86620,village
+70008016,KB. PELITA MAPAO,KB,private,15.06.07,15.06.07.2008,Sungai Penoban,Jl. Lintas Timur KM. 178,C,21,3,3,20261,,,
+70047321,SMA Wasinton Heroel,SMA,private,15.06.07,15.06.07.2008,Sungai Penoban,Jl. Lintas Timur KM. 173,B,94,4,3,20261,-0.99963,102.84322,village
+70051362,SMP YAYASAN PENDIDIKAN WASINTON HEROEL,SMP,private,15.06.07,15.06.07.2008,Sungai Penoban,"Jl. Lintas Timur Km.173 Gudang Arang, Kec. Batang Asam, Kab. Tanjung Jabung Bar",C,44,3,3,20261,,,
+10501929,SD Negeri 152 Tanjung Jabung Barat,SD,public,15.06.07,15.06.07.2010,Lubuk Lawas,"Jl. Lubuk Lawas RT. 01, Desa Lubuk Lawas, Kecamatan Batang Asam",C,105,6,8,20261,-1.19080,102.89480,district
+10506023,TK TUNAS HARAPAN,TK,private,15.06.07,15.06.07.2010,Lubuk Lawas,KAMPUNG BARU,C,,,,20261,,,
+10506117,TK ASY-SYARIF,TK,private,15.06.07,15.06.07.2010,Lubuk Lawas,KAMPUNG BARU,,,,,20261,,,
+70055669,KELOMPOK BERMAIN (KB) HIMMATUL ULYA,KB,private,15.06.07,15.06.07.2010,Lubuk Lawas,JALAN LINGKAR DESA LUBUK LAWAS KECAMATAN BATANG ASAM,,33,3,2,20261,,,
+10506018,TK Negeri 2 Tanjung Jabung Barat,TK,public,15.06.07,15.06.07.2011,Sungai Badar,"Jl. Lintas Sumatera, Dusun Kebun",B,68,4,4,20261,-1.06400,102.94490,village
+10502074,SD Negeri 006 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.1001,LUBUK KAMBING,"Jl. Lintas Tengah RT. 06, Kelurahan Lubuk Kambing, Kecamatan Renah Mendaluh",B,252,11,10,20261,-1.27610,102.84450,district
+10505945,SMP Negeri 41 Tanjung Jabung Barat,SMP,public,15.06.08,15.06.08.1001,LUBUK KAMBING,Jalan Lintas Tengah RT.06 Dusun Aur Gading,B,156,6,12,20261,-1.27870,102.84040,district
+69727102,SMKN 6 TANJUNG JABUNG BARAT,SMK,public,15.06.08,15.06.08.1001,LUBUK KAMBING,JL. LINTAS TENGAH SIMPANG NIAM-MERLUNG,B,148,9,14,20261,-1.22790,102.78160,district
+69953515,SD Negeri 198 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.1001,LUBUK KAMBING,"Jl. Karya RT. 08, Kelurahan Lubuk Kambing, Kecamatan Renah Mendaluh.",B,133,6,8,20261,-1.31247,102.83295,district
+69969510,KB CAHAYA,KB,private,15.06.08,15.06.08.1001,LUBUK KAMBING,JL. LINTAS TENGAH,C,41,3,2,20261,,,
+70060369,TAMAN KANAK - KANAK NURUL IKHSAN,TK,private,15.06.08,15.06.08.1001,LUBUK KAMBING,JALAN BERINGIN,,18,2,2,20261,,,
+10501727,SD Negeri 088 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2002,Pulau Pauh,"Jl. Lintas Tengah RT 09, Desa Pulau Pauh, Kecamatan Renah Mendaluh.",B,144,7,8,20261,-1.27150,102.94970,village
+69754699,MTSS MAUIZHAH,MTs,private,15.06.08,15.06.08.2002,Pulau Pauh,JL. PANGLIMA SUPI,B,,,,20261,,,
+69925591,KB. PELANGI,KB,private,15.06.08,15.06.08.2002,Pulau Pauh,JL. LINTAS TENGAH,B,43,3,3,20261,,,
+10501787,SD Negeri 030 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2003,Rantau Benar,"Jl. Lintas Tengah RT. 07, Desa Rantau Benar, Kecamatan Renah Mendaluh",C,348,14,15,20261,-1.27080,102.93870,district
+69790782,TK. PUTRI BUNGSU,TK,private,15.06.08,15.06.08.2003,Rantau Benar,PT. BUKIT KAUTSAR,B,29,3,2,20261,,,
+69970294,KB. NURUL HIKMAH,KB,private,15.06.08,15.06.08.2003,Rantau Benar,JL. LINTAS TENGAH,C,26,2,2,20261,,,
+10501845,SD Negeri 176 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2004,Lampisi,JL.Merpati 3,C,87,6,7,20261,-1.31001,102.94069,village
+10501855,SMP Negeri 31 Tanjung Jabung Barat,SMP,public,15.06.08,15.06.08.2004,Lampisi,"Jl. Poros Garuda No. 11, Desa Lampisi, Kecamatan Renah Mendaluh",B,132,6,11,20261,-1.31675,102.94457,village
+10501931,SD Negeri 154 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2004,Lampisi,"Jl. Bangau 1 RT. 16, Desa Lampisi, Kecamatan Renah Mendaluh",B,254,12,13,20261,-1.31417,102.94641,village
+10505135,SMAN 11 TANJUNG JABUNG BARAT,SMA,public,15.06.08,15.06.08.2004,Lampisi,JL. GARUDA DESA LAMPISI,B,133,6,13,20261,-1.37070,102.91770,district
+69791979,KB. MUTIARA BUNDA,KB,private,15.06.08,15.06.08.2004,Lampisi,JL. Bangau I,C,16,1,1,20261,,,
+69791983,TK. PERMATA BUNDA,TK,private,15.06.08,15.06.08.2004,Lampisi,Jl.Bangau 2,C,28,2,2,20261,,,
+69791987,TK. KARTINI,TK,private,15.06.08,15.06.08.2004,Lampisi,JL. KUTILANG RT.03,C,31,2,4,20261,,,
+10501916,SD Negeri 165 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2005,Cinta Damai,"Jl. Kusuma, Desa Cinta Damai, Kecamatan Renah Mendaluh",A,124,6,7,20261,-1.33940,102.91830,village
+69791955,TK. DEWI SARTIKA,TK,private,15.06.08,15.06.08.2005,Cinta Damai,Kusuma Rt.06/Rw.01,C,28,2,1,20261,,,
+10501825,SD Negeri 052 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2006,Sungai Rotan,"Jl. Lintas Tengah RT. 02, Desa Sungai Rotan, Kecamatan Renah Mendaluh.",A,183,8,11,20261,-1.28650,102.89060,village
+10501864,SMP Negeri 17 Tanjung Jabung Barat,SMP,public,15.06.08,15.06.08.2006,Sungai Rotan,"Jl. Lintas Tengah KM. 24, Desa Sungai Rotan, Kecamatan Renah Mendaluh",C,162,6,12,20261,-1.28698,102.88973,village
+69791972,KB. MELATI,KB,private,15.06.08,15.06.08.2006,Sungai Rotan,JL. LINTAS TENGAH,C,42,3,3,20261,,,
+69905601,SMAN 18 TANJUNG JABUNG BARAT,SMA,public,15.06.08,15.06.08.2006,Sungai Rotan,JL. Lintas Tengah Desa Sungai Rotan RT 01 RW 01 Kecamatan Renah Mendaluh,B,166,5,9,20261,-1.28590,102.88750,village
+10501928,SD Negeri 151 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2007,Muara Danau,JL. AMD KM.03 RT.01 RW.01 Dusun Sungai Gelugur,C,279,11,12,20261,-1.26560,102.82640,district
+69970071,TK. TUNAS BANGSA,TK,private,15.06.08,15.06.08.2007,Muara Danau,JL. AMD Km.1,C,59,3,3,20261,,,
+11501850,SD Negeri 181 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2008,Tanah Tumbuh,"Jl. Lintas Tengah KM. 28 RT 03, Desa Tanah Tumbuh, Kecamatan Renah Mendaluh",C,234,11,10,20261,-1.26220,102.77020,village
+69786912,SMP Negeri 52 Tanjung Jabung Barat,SMP,public,15.06.08,15.06.08.2008,Tanah Tumbuh,"Jl. Lintas Tengah KM. 28 RT 09, Desa Tanah Tumbuh, Kecamatan Renah Mendaluh",C,94,4,10,20261,-1.29918,102.80779,village
+69882491,KB TUMBUH MEKAR,KB,private,15.06.08,15.06.08.2008,Tanah Tumbuh,LINTAS TENGAH SUMATRA SIMP NIAM MERLUNG,C,20,3,3,20261,,,
+70041497,SMAS TANAH TUMBUH,SMA,private,15.06.08,15.06.08.2008,Tanah Tumbuh,"Jln. Lintas Tengah Km. 28 Rt.08 Desa Tanah Tumbuh, Tanah Tumbuh Tanjab Barat",,50,3,5,20261,,,
+10502088,SD Negeri 190 Tanjung Jabung Barat,SD,public,15.06.08,15.06.08.2009,Sungai Paur,"Jl. Beringin RT. 08, Dusun Sungai Jelatang",C,217,9,11,20261,-1.35080,102.81690,district
+69921325,KB. HARAPAN BANGSA,KB,private,15.06.08,15.06.08.2009,Sungai Paur,JL. LINTAS TENGAH SUMATERA KM.22 SIMPANG BERINGIN,B,56,4,1,20261,,,
+72398827,PAUD KB TUNAS GEMILANG,KB,private,15.06.08,15.06.08.2010,Bukit Bakar,JALAN PERJUANGAN,,,,1,20261,-1.35701,102.81870,district
+10501915,SD Negeri 164 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.1001,RANTAU BADAK,"Jl. Poros Rantau Sari RT. 06, Kelurahan Rantau Badak, Kecamatan Muara Papalik",C,73,6,8,20261,-1.28490,103.10010,village
+69790757,TK. FAJAR ANANDA,TK,private,15.06.09,15.06.09.1001,RANTAU BADAK,Jalan sungai medang Rantau Sari,A,45,4,3,20261,-1.28626,103.10197,village
+10501813,SD Negeri 066 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2002,Dusun Mudo,"Jl. Ketam Putih RT. 03 , Desa Dusun Mudo, Kecamatan Muara Papalik",B,86,6,9,20261,-1.25830,103.12390,village
+10505944,SMP Negeri 40 Tanjung Jabung Barat,SMP,public,15.06.09,15.06.09.2002,Dusun Mudo,"Jl. Lintas Timur KM. 92, Desa Dusun Mudo, Kecamatan Muara Papalik",A,135,6,11,20261,-1.25900,103.13970,village
+10505960,SMAN 12 TANJUNG JABUNG BARAT,SMA,public,15.06.09,15.06.09.2002,Dusun Mudo,JL. LINTAS TIMUR SUMATERA KM 86,B,160,6,14,20261,-1.28150,103.16950,village
+69791975,KB. TUNAS BANGSA,KB,private,15.06.09,15.06.09.2002,Dusun Mudo,Jalan Lintas Timur km 92,C,21,2,3,20261,,,
+69792030,TK. TUNAS BANGSA,TK,private,15.06.09,15.06.09.2002,Dusun Mudo,JL. LINTAS TIMUR KM. 92,C,32,2,2,20261,,,
+69894962,SD Negeri 189 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2002,Dusun Mudo,"Jl. Lintas Timur KM. 91 , Desa Dusun Mudo, Kecamatan Muara Papalik",C,208,11,11,20261,-1.26180,103.14930,village
+10501921,SD Negeri 170 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2003,Intan Jaya,"Jl. Danau Toba No. 02, Desa Intan Jaya, Kecamatan Muara Papalik",B,103,6,7,20261,,,
+69790780,KB. KASIH IBU,KB,private,15.06.09,15.06.09.2003,Intan Jaya,JL. DANAU TOBA,C,22,2,2,20261,,,
+69871012,TK. PERMATA,TK,private,15.06.09,15.06.09.2003,Intan Jaya,JLN. DANAU TOBA,C,22,2,2,20261,,,
+10501859,SMP Negeri 14 Tanjung Jabung Barat,SMP,public,15.06.09,15.06.09.2004,Bukit Indah,"Jl. Jend. Sudirman RT 01, Desa Bukit Indah, Kecamatan Muara Papalik",B,91,3,14,20261,-1.32160,103.12620,village
+10501917,SD Negeri 166 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2004,Bukit Indah,"Jl.Jenderal Sudirman RT. 02, Desa Bukit Indah, Kecamatan Muara Papalik.",C,117,6,7,20261,-1.32080,103.12800,village
+69792022,TK. BUDI UTAMA,TK,private,15.06.09,15.06.09.2004,Bukit Indah,Jend. Sudirman,C,48,3,4,20261,,,
+10501910,SD Negeri 146 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2005,Kemang Manis,"Jl. Perintis No. 01, Desa Kemang Manis, Kecamatan Muara Papalik",B,122,6,8,20261,-1.32015,103.16831,village
+10501919,SD Negeri 168 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2005,Kemang Manis,"Jl. Merbabu RT. 06, Desa Kemang Manis, Kecamatan Muara Papalik",B,56,6,6,20261,-1.29870,103.20770,district
+69792017,TK. KASIH IBU,TK,private,15.06.09,15.06.09.2005,Kemang Manis,JL. KRAKATAU,C,36,3,2,20261,,,
+69860719,KB. BINTANG KECIL,KB,private,15.06.09,15.06.09.2005,Kemang Manis,JL. KRAKATAU,B,17,2,2,20261,,,
+10501782,SD Negeri 037 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2006,Rantau Badak Lamo,Jl. Lintas Timur KM. 112,B,178,9,12,20261,-1.26540,103.09960,village
+10502008,MAS AL-MUSTHAFA TSANI,MA,private,15.06.09,15.06.09.2006,Rantau Badak Lamo,JL.LINTAS TIMUR KM.112,C,,,,20261,-1.26480,103.10050,village
+10505187,MTSS AL MUSTHAFA TSANI,MTs,private,15.06.09,15.06.09.2006,Rantau Badak Lamo,JL. LINTAS TIMUR KM 112,B,,,,20261,-1.26490,103.10040,village
+69964783,KB NURUL ULUM,KB,private,15.06.09,15.06.09.2006,Rantau Badak Lamo,DUSUN TANJUNG KEMANG RT 06,B,52,4,3,20261,,,
+10501923,SD Negeri 158 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2007,Lubuk Sebontan,"Jl. Sumber Makmur RT. 05, Desa Lubuk Sebontan, Kecamatan Muara Papalik",C,47,6,7,20261,-1.22340,103.11550,district
+69919878,KB. BUNDA,KB,private,15.06.09,15.06.09.2007,Lubuk Sebontan,JL. SUMBER MAKMUR NO. 01,C,28,3,3,20261,,,
+10501846,SD Negeri 177 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2008,Sungai Papauh,"Jl. Danau Belida RT. 06, Desa Sungai Papauh, Kecamatan Muara Papalik",C,49,6,8,20261,-1.34760,103.08380,village
+10507276,SMP Negeri 46 Tanjung Jabung Barat,SMP,public,15.06.09,15.06.09.2008,Sungai Papauh,"Jl. Danau Toba RT 01, Desa Sungai Papauh, Kecamatan Muara Papalik",C,48,3,9,20261,-1.24220,103.19420,district
+69790741,KB. MUTIARA BUNDA,KB,private,15.06.09,15.06.09.2008,Sungai Papauh,DANAU LUAR,C,18,2,2,20261,,,
+10501924,SD Negeri 147 Tanjung Jabung Barat,SD,public,15.06.09,15.06.09.2009,Sungai Muluk,"Jl. RA. Kartini RT. 02, Desa Sungai Muluk, Kecamatan Muara Papalik",B,128,6,8,20261,-1.31125,103.12736,village
+69893977,KB BHAKTI MULIA,KB,private,15.06.09,15.06.09.2009,Sungai Muluk,"JLN. SUNGAI MULUK, DESA SUNGAI MULUK",B,29,3,4,20261,,,
+69909721,KB WILIS BAKTI,KB,private,15.06.09,15.06.09.2010,Pematang Balam,Jl. Tentudung RT.02,B,49,4,3,20261,,,
+10501796,SD Negeri 024 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.1001,TUNGKAL V,"Jl. Lintas SD Parit 20 RT. 03, Kelurahan Tungkal V, Kecamatan Seberang Kota.",C,73,6,6,20261,-0.82520,103.35420,village
+10502055,MTSS SAADATUDDINIYAH,MTs,private,15.06.10,15.06.10.1001,TUNGKAL V,TUNGKAL IV DESA,C,,,,20261,-0.79390,103.42060,district
+10505940,SMP Negeri 37 Tanjung Jabung Barat,SMP,public,15.06.10,15.06.10.1001,TUNGKAL V,"Jl. Dungun Sari RT. 07, Kelurahan Tungkal V, Kecamatan Seberang Kota",C,38,3,8,20261,-0.82635,103.34771,village
+69790779,KB. KEMUNING JAYA,KB,private,15.06.10,15.06.10.1001,TUNGKAL V,JALAN DUNGUN SARI,C,43,3,3,20261,,,
+70040577,SMKN 10 TANJUNG JABUNG BARAT,SMK,public,15.06.10,15.06.10.1001,TUNGKAL V,"JL. LINTAS KEC. SEBERANG KOTA, KEL.TUNGKAL V, RT 07 PROV. JAMBI",B,81,4,9,20261,-0.82670,103.34070,village
+10501784,SD Negeri 039 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2002,Tungkal Iv Desa,"Jl. Inpres RT. 04, Dusun Pidada, Desa Tungkal IV Desa, Kecamatan Seberang Kota",C,98,6,7,20261,-0.80670,103.42140,village
+69754709,MAS SAADATUDDINIYAH,MA,private,15.06.10,15.06.10.2002,Tungkal Iv Desa,DUSUN API-API,C,,,,20261,,,
+69906839,KB SAADATUDDINIYAH,KB,private,15.06.10,15.06.10.2002,Tungkal Iv Desa,Jl. Dusun Api-api,B,24,2,3,20261,,,
+10501803,SD Negeri 056 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2003,KUALA BARU,"Jl. Parit Timur RT.03, Desa Kuala Baru, Kecamatan Seberang Kota",B,144,6,10,20261,-0.79720,103.43250,village
+10502046,MTSS DARUL ULUM,MTs,private,15.06.10,15.06.10.2003,KUALA BARU,PARIT IJAB UJUNG,C,,,,20261,,,
+69906471,KB NURUL-INSAN,KB,private,15.06.10,15.06.10.2003,KUALA BARU,Jl. Rawai Jaya,C,28,2,3,20261,,,
+69949732,SMP Negeri 56 Tanjung Jabung Barat,SMP,public,15.06.10,15.06.10.2003,KUALA BARU,"Jl. Parit Timur RT. 03, Desa Kuala Baru, Kecamatan Seberang Kota",C,49,3,9,20261,-0.78810,103.42680,village
+10501785,SD Negeri 040 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2004,TELUK PULAI RAYA,Parit Lapis Sungai Raya,C,63,6,8,20261,-0.78710,103.27730,village
+10501828,SD Negeri 120 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2004,TELUK PULAI RAYA,"Dusun Karya Bhakti RT. 12 , Desa Teluk Pulai Raya, Kecamatan Seberang Kota",C,47,6,5,20261,-0.81720,103.29420,village
+60704644,MIS DARUL ULUM,MI,private,15.06.10,15.06.10.2004,TELUK PULAI RAYA,JL. PARIT IJAB,B,,,,20261,,,
+69790743,KB. DARUL ULUM,KB,private,15.06.10,15.06.10.2004,TELUK PULAI RAYA,PARIT IJAB,C,14,1,3,20261,,,
+69811374,SPS DAHLIA,SPS,private,15.06.10,15.06.10.2004,TELUK PULAI RAYA,RT.01 PASAR PARIT IJAB,B,26,2,2,20261,,,
+69849201,KB. AL- UMMI,KB,private,15.06.10,15.06.10.2004,TELUK PULAI RAYA,PARIT GANTUNG DEA TELUK PULAI RAYA,C,18,2,2,20261,,,
+69859329,KB. EDELWEISS,KB,private,15.06.10,15.06.10.2004,TELUK PULAI RAYA,09 PARIT LAPIS SUNGAI RAYA,C,19,2,1,20261,,,
+69949333,SMP Negeri 55 Tanjung Jabung Barat,SMP,public,15.06.10,15.06.10.2004,TELUK PULAI RAYA,"Dusun Karya Bhakti RT. 12, Desa Teluk Pulai Raya, Kecamatan Seberang Kota",C,19,3,7,20261,-0.81728,103.29374,village
+10501744,SD Negeri 078 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2005,Mekar Alam,Parit Batu Pahat,C,51,6,7,20261,-0.80790,103.37813,village
+10501881,SD Negeri 172 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2005,Mekar Alam,"Jl. Parit Kerbau RT. 02, Desa Mekar Alam, Kecamatan Seberang Kota",C,48,6,6,20261,-0.81038,103.39810,village
+10502098,MTSS DARUL IHSAN BATU PAHAT,MTs,private,15.06.10,15.06.10.2005,Mekar Alam,PARIT BATU PAHAT,C,,,,20261,,,
+69882489,KB MEKAR INDAH,KB,private,15.06.10,15.06.10.2005,Mekar Alam,P. 12 RT 03,C,34,2,4,20261,,,
+10501762,SD Negeri 096 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2006,Harapan Jaya,"Jl. Parit Itur RT. 05, Desa Harapan Jaya, Kecamatan Seberang Kota",B,149,6,5,20261,-0.80120,103.32450,village
+10507387,MTSS DARUSSALAM,MTs,private,15.06.10,15.06.10.2006,Harapan Jaya,PARIT ITUR,C,,,,20261,-0.79010,103.32040,village
+69871014,KB. NURUL HIDAYAH,KB,private,15.06.10,15.06.10.2006,Harapan Jaya,JL. PARIT GABIS BAWAH DESA HARAPAN JAYA,C,12,2,2,20261,,,
+69948321,KB. FLORIDA,KB,private,15.06.10,15.06.10.2006,Harapan Jaya,PARIT ITUR RT.05,C,25,2,3,20261,,,
+10501760,SD Negeri 106 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2007,Kuala Kahar,Parit Satam,C,96,6,5,20261,-0.78980,103.30660,village
+10508455,MTSS HIDAYATUL ISLAMIYAH,MTs,private,15.06.10,15.06.10.2007,Kuala Kahar,PARIT KAHAR,C,,,,20261,,,
+69791961,KB AR-RIDHA,KB,private,15.06.10,15.06.10.2007,Kuala Kahar,PARIT LAPIS KAHAR,C,40,3,3,20261,,,
+10501766,SD Negeri 100 Tanjung Jabung Barat,SD,public,15.06.10,15.06.10.2008,Muara Seberang,"Jl. Parit Najar RT. 03, Desa Muara Seberang, Kecamatan Seberang Kota",C,55,6,6,20261,-0.77348,103.46817,village
+10505416,MAS DARUL ULUM,MA,private,15.06.10,15.06.10.2008,Muara Seberang,PARIT IJAB,C,,,,20261,,,
+69882490,KB KHUSNUL KHATIMAH,KB,private,15.06.10,15.06.10.2008,Muara Seberang,P.BAKAU,C,20,2,2,20261,,,
+69963533,Zadul Ma ad,MA,private,15.06.10,15.06.10.2008,Muara Seberang,PARIT SATAM RT.05 DUSUN KARYA ARJUNA DESA KUALA KAHAR,C,,,,20261,,,
+69983429,MAS DARUSSALAM,MA,private,15.06.10,15.06.10.2008,Muara Seberang,PARIT ITUR,C,,,,20261,,,
+10501778,SD Negeri 033 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.1001,BERAM ITAM KIRI,"Jl. Kesaktian RT. 03, Kelurahan Bram Itam Kiri, Kecamatan Bram Itam",B,320,13,16,20261,-0.87750,103.39960,village
+10502047,MTSS NURUSSAADAH,MTs,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,JL. KESAKTIAN,B,,,,20261,-0.87920,103.40060,village
+10505632,TK AL-HIDAYAH,TK,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,JL. KESAKTIAN RT.03,B,92,5,5,20261,-0.87720,103.39860,village
+10508157,MTSS AL ISLAMIYAH,MTs,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,PARIT NO. 8 B.ITAM KANAN,C,,,,20261,,,
+60704643,MIS NURUSAADAH,MI,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,SEI.SAREN BERAM ITAM KIRI,C,,,,20261,-0.87810,103.39550,district
+69811381,KB. NURUSSA ADAH,KB,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,Rt.02 Jl. Papadaan Sungai Saren,C,30,3,3,20261,,,
+69963275,Riyadhul Jannah,RA,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,Bram Itam Raya,B,,,,20261,,,
+70058467,MA NURUSSA'ADAH,MA,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,Jl. Kesaktian Sungai Saren,,,,,20261,,,
+P2970987,PKBM DIN,PKBM,private,15.06.11,15.06.11.1001,BERAM ITAM KIRI,JALAN LINTAS KUALA TUNGKAL,,,,4,20261,-0.89962,103.39601,village
+10501799,SD Negeri 027 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2002,BERAM ITAM KANAN,"Jl. Lintas Teluk Nilau RT 05, Desa Bram Itam Kanan, Kecamatan Bram Itam",B,162,6,7,20261,-1.05740,103.31120,district
+69791977,KB. MELATI,KB,private,15.06.11,15.06.11.2002,BERAM ITAM KANAN,Lintas Teluk Nilau RT. 03 DuSuka Mulya,C,43,3,3,20261,-0.87963,103.36332,village
+69792031,POS PAUD AMANAH,SPS,private,15.06.11,15.06.11.2002,BERAM ITAM KANAN,Parit 3/9 RT. 14,C,35,3,3,20261,-0.89998,103.32127,village
+69897216,SMAS ISLAM AL-ISLAMIYAH BERAM ITAM KANAN,SMA,private,15.06.11,15.06.11.2002,BERAM ITAM KANAN,Jl. Lintas Teluk Nilau RT.03,C,63,3,10,20261,,,
+10501801,SD Negeri 042 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2003,Tanjung Senjulang,"jln. kopral ajad RT 01, dusun harapan 1",B,61,6,7,20261,-0.83433,103.35069,village
+69790774,KB. AL- MUNADA,KB,private,15.06.11,15.06.11.2003,Tanjung Senjulang,Rt.01 Dusun Harapan 1,C,33,3,3,20261,,,
+10501780,SD Negeri 035 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2004,Pembengis,"Jl. Lintas Kuala Tungkal - Jambi RT. 11, Desa Pembengis, Kecamatan Bram Itam",B,324,15,19,20261,-0.85020,103.42070,village
+10508164,MTSS RAUDHATUL ISLAMIYAH,MTs,private,15.06.11,15.06.11.2004,Pembengis,JL. KUALA TUNGKAL JAMBI,C,,,,20261,-0.85250,103.41720,village
+69731146,RA/BA/TA RA. RAUDHATUL ISLAMIYAH,RA,private,15.06.11,15.06.11.2004,Pembengis,DESA PEMBENGIS,B,,,,20261,,,
+69791996,KB. PANGLIMA SAMAN,KB,private,15.06.11,15.06.11.2004,Pembengis,Lintas Jambi Ka. Tungkal,C,31,2,4,20261,,,
+69849208,POS PAUD KENANGA,SPS,private,15.06.11,15.06.11.2004,Pembengis,Jalan Lintas Kuala Tungkal,C,30,3,4,20261,,,
+69919693,KB. PANGLIMA SAMAN 2,KB,private,15.06.11,15.06.11.2004,Pembengis,JL. KAMPUNG DURIAN RT. 15,C,11,1,3,20261,,,
+69995306,MA RAUDHATUL ISLAMIYAH,MA,private,15.06.11,15.06.11.2004,Pembengis,JL. LINTAS JAMBI- KUALA TUNGKAL RT.04 DESA PEMBENGIS,C,,,,20261,,,
+10501804,SD Negeri 057 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2005,Bram Itam Raya,Jl.lintas Jambi - Kuala Tungkal,B,42,6,8,20261,-0.92510,103.37520,village
+10501863,SMP Negeri 16 Tanjung Jabung Barat,SMP,public,15.06.11,15.06.11.2005,Bram Itam Raya,"JL. Kuala Tungkal-Jambi KM.15 RT.03, Desa Bram Itam Raya , Kecamatan Bram Itam",B,76,4,10,20261,-0.90499,103.39599,village
+10501903,SD Negeri 127 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2005,Bram Itam Raya,"Jl. Melati Bumi Suci RT. 04 , Desa Bram Itam Raya, Kecamatan Bram Itam",C,70,6,7,20261,-0.91279,103.39119,village
+10502051,MTSS RIYADHUL JANNAH,MTs,private,15.06.11,15.06.11.2005,Bram Itam Raya,Dusun Bumi Suci RT 06,B,,,,20261,-0.91290,103.38130,village
+69790756,KB. ZULEHA,KB,private,15.06.11,15.06.11.2005,Bram Itam Raya,Jalan Lintas Kuala Tungkal - Jambi,C,20,2,4,20261,-0.91924,103.37476,village
+69881839,MIS Hidayatul Islamiyah,MI,private,15.06.11,15.06.11.2005,Bram Itam Raya,Jalan lintas tungkal jambi RT.06 Desa Bram Itam Raya,B,,,,20261,,,
+10501768,SD Negeri 102 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2006,Pantai Gading,"Jln. Pasar Rebo RT 01 Dusun Perdana Desa Pantai Gading , Kec. Bram Itam",B,43,6,7,20261,-0.84720,103.40000,village
+10502016,MAS RIYADHUL JANNAH,MA,private,15.06.11,15.06.11.2006,Pantai Gading,PARIT IV BRAM ITAM,B,,,,20261,,,
+69860721,KB. HIDAYAH,KB,private,15.06.11,15.06.11.2006,Pantai Gading,JL. PERKANTORAN - BENUA HANYAR KEL. BETARA,C,13,1,1,20261,,,
+70028096,KB AS - SYIFA,KB,private,15.06.11,15.06.11.2006,Pantai Gading,DUSUN PELAYANGAN RT 005,C,15,2,2,20261,,,
+10501817,SD Negeri 044 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2007,Jati Emas,"Jalan Parit 4 RT. 03, Dusun Jati Mulyo, Desa Jati Emas, Kecamatan Bram Itam",C,87,6,7,20261,-0.89020,103.33600,village
+10501902,SD Negeri 126 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2007,Jati Emas,"Jl. Parit 9 Ujung RT. 02, Dusun Teladan, Desa Jati Emas, Kecamatan Bram Itam",C,74,6,9,20261,-0.87530,103.32270,village
+69811384,KB. AR- RAUDHAH,KB,private,15.06.11,15.06.11.2007,Jati Emas,Lintas Teluk Nilau RT. 08 Dusun Pinang Emas,C,30,2,2,20261,-0.88130,103.32840,village
+10501731,SD Negeri 092 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2008,Kemuning,"Jl. Parit Cegat RT 003, Dusun Permata Indah, Desa Kemuning, Kecamatan Bramitam.",C,122,6,6,20261,-0.86416,103.38312,village
+69909731,KB DARUL MUTTAQIN,KB,private,15.06.11,15.06.11.2008,Kemuning,Jl. Harmoko RT.04,C,61,4,3,20261,-0.86450,103.38560,village
+10501734,SD Negeri 080 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2009,Mekar Tanjung,"Jl. Beringin RT. 01, Desa Mekar Tanjung, Kecamatan Bram Itam",C,68,6,8,20261,-0.85220,103.33690,village
+10505119,MTSS NURUL ISLAM,MTs,private,15.06.11,15.06.11.2009,Mekar Tanjung,Mekar I RT 001 Desa Mekar Tanjung,C,,,,20261,,,
+69811373,SPS. AL- MA ARIF,SPS,private,15.06.11,15.06.11.2009,Mekar Tanjung,PARIT 6 RT. 05,C,16,2,3,20261,,,
+69849205,KB. RINTISAN BUNDA,KB,private,15.06.11,15.06.11.2009,Mekar Tanjung,Jl. Sabar Rt.01 Desa Mekar Tanjung,B,25,2,3,20261,,,
+10501819,SD Negeri 046 Tanjung Jabung Barat,SD,public,15.06.11,15.06.11.2010,Semau,"Jl. Pendidikan, RT. 03, Desa Semau, Kecamatan Bram Itam",B,115,6,7,20261,-0.89320,103.41120,village
+10505192,MTSS RAUDHATUL JANNAH,MTs,private,15.06.11,15.06.11.2010,Semau,PARIT SEMAU,C,,,,20261,-0.88972,103.40190,district
+69791986,KB. AR- RAUDHAH SEMAU,KB,private,15.06.11,15.06.11.2010,Semau,KH. Rasyidi RT. 01,C,30,4,5,20261,,,
+10501788,SD Negeri 029 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.1001,BETARA KIRI,"Jl. Ibrahim A. Gani N0.30, RT.04, Kelurahan Betara Kiri, Kecamatan Kuala Betara",B,85,6,7,20261,-0.87820,103.48700,village
+10501857,SMP Negeri 13 Tanjung Jabung Barat,SMP,public,15.06.12,15.06.12.1001,BETARA KIRI,"Jl. Lintas Desa KM 01, Kelurahan Betara Kiri, Kecamatan Kuala Betara",B,75,3,8,20261,-0.88677,103.49624,village
+10501925,SD Negeri 148 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.1001,BETARA KIRI,"Jln. Lintas Betara Kiri RT. 003, Kelurahan Betara Kiri.",C,95,6,7,20261,-0.88380,103.49410,village
+10505186,MTSS AL-HIDAYAH,MTs,private,15.06.12,15.06.12.1001,BETARA KIRI,DUSUN BARAT RT 13,B,,,,20261,,,
+60704624,MIS 017 NURUL MUTTAQIN,MI,private,15.06.12,15.06.12.1001,BETARA KIRI,RT.22 PARIT 10,C,,,,20261,,,
+69786907,SMAN 16 TANJUNG JABUNG BARAT,SMA,public,15.06.12,15.06.12.1001,BETARA KIRI,JL. LINTAS DESA,B,133,4,8,20261,-0.89120,103.50000,village
+69791982,KB. DELI INDAH,KB,private,15.06.12,15.06.12.1001,BETARA KIRI,Jl. Lintas Perkantoran Benua hanyar,C,57,4,5,20261,,,
+69882494,SPS.AL-HUDA,SPS,private,15.06.12,15.06.12.1001,BETARA KIRI,DUSUN DELIMA PUTIH PARIT 02 RT.02,C,34,2,3,20261,,,
+69942603,SPS. IQRA AN-NURUL BAQI,SPS,private,15.06.12,15.06.12.1001,BETARA KIRI,JL.LINTAS SERDANG SUNGAI DUALAP RT 03 KELURAHAN BETARA KIRI,C,20,2,4,20261,,,
+10501815,SD Negeri 054 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2002,SUNGAI DUALAP,"Dusun Teladan RT. 06, Desa Sungai Dualap, Kecamatan Kuala Betara",B,105,6,8,20261,,,
+10501820,SD Negeri 047 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2002,SUNGAI DUALAP,"Dusun Tanjung Harapan RT. 09 , Desa Sungai Dualap, Kecamatan Kuala Betara",C,29,6,7,20261,,,
+10502052,MTSS RIYADHUL JANNAH,MTs,private,15.06.12,15.06.12.2002,SUNGAI DUALAP,Jl. H. Syamsuddin rt 09 tanjung harapan,C,,,,20261,-0.91350,103.56270,village
+10505074,SMP Negeri 28 Tanjung Jabung Barat,SMP,public,15.06.12,15.06.12.2002,SUNGAI DUALAP,Jl. Kihajar Dewantara RT.06/RW.00. Dusun Teladan,C,47,3,6,20261,-0.87640,103.56620,village
+10505133,MAS RIYADHUL JANNAH,MA,private,15.06.12,15.06.12.2002,SUNGAI DUALAP,Jl. H. Syamsuddin RT.09 Tanjung Harapan,C,,,,20261,-0.91320,103.56330,village
+60704626,MIS SALAFIAH,MI,private,15.06.12,15.06.12.2002,SUNGAI DUALAP,SUNGAI GEBAR,C,,,,20261,,,
+69790754,KB.MUTIARA HATI,KB,private,15.06.12,15.06.12.2002,SUNGAI DUALAP,DUSUN TELADAN,C,30,2,3,20261,,,
+10501849,SD Negeri 180 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2003,BETARA KANAN,"Jl. Lintas Ponco Rejo, Desa Betara Kanan, Kecamatan Kuala Betara",C,47,6,7,20261,-0.85600,103.49310,village
+10502080,SD Negeri 012 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2003,BETARA KANAN,"Jl. Betara Kanan RT. 05, Desa Betara Kanan, Kecamatan Kuala Betara",B,83,6,8,20261,-0.87690,103.47950,village
+69790772,KB. PONCO INDAH,KB,private,15.06.12,15.06.12.2003,BETARA KANAN,Parit Ponco,C,16,2,2,20261,,,
+69812840,SPS. MAWAR INDAH,SPS,private,15.06.12,15.06.12.2003,BETARA KANAN,PULAU PINANG RT.04,C,37,3,4,20261,,,
+69849207,KB. MAKMUR INDAH,KB,private,15.06.12,15.06.12.2003,BETARA KANAN,JALAN DUSUN BETARA MAKMUR,B,17,2,3,20261,,,
+10501754,SD Negeri 114 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2004,SUNGAI GEBAR,Parit Satu Ilir,C,15,6,6,20261,,,
+10501763,SD Negeri 097 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2004,SUNGAI GEBAR,"Dusun Alam Sari RT. 06, Desa Sungai Gebar, Kecamatan Kuala Betara",B,51,6,7,20261,-0.92990,103.48330,village
+10505124,SMP Negeri 22 Tanjung Jabung Barat,SMP,public,15.06.12,15.06.12.2004,SUNGAI GEBAR,"Dusun mekar kencana RT. 08, Desa Sungai Gebar Barat, Kecamatan Kuala Betara",C,45,3,10,20261,-0.91510,103.46400,district
+69790777,KB SMART KIDS CENTER,KB,private,15.06.12,15.06.12.2004,SUNGAI GEBAR,FAJAR JAYA RT 04,B,17,2,3,20261,,,
+69791958,KB SRI GUNTING 1,KB,private,15.06.12,15.06.12.2004,SUNGAI GEBAR,Sungai Gebar,C,16,2,2,20261,,,
+69792020,KB-RAUDHATUT THULLAB,KB,private,15.06.12,15.06.12.2004,SUNGAI GEBAR,RT.04 DUSUN ALAM SARI,C,13,2,2,20261,-0.93620,103.48320,village
+10501729,SD Negeri 090 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2005,Dataran Pinang,"Parit 8 tengah RT. 02, Desa Dataran Pinang, Kecamatan Kuala Betara",C,51,6,8,20261,-0.93630,103.51210,village
+10501767,SD Negeri 101 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2005,Dataran Pinang,"Jl. Parit 15 RT. 04 , Desa Dataran Pinang, Kecamatan Kuala Betara",C,94,6,8,20261,-0.97910,103.52480,village
+69811378,KB. AMANAH,KB,private,15.06.12,15.06.12.2005,Dataran Pinang,PRT. 8 TENGAH,C,11,2,2,20261,,,
+69909636,KB AS-SHIDDIQ,KB,private,15.06.12,15.06.12.2005,Dataran Pinang,Jl. Parit 14 RT.06 Dusun Selatan,C,41,3,4,20261,,,
+10501810,SD Negeri 063 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2006,Tanjung Pasir,"Jl. Parit 9 RT. 02, Desa Tanjung Pasir, Kecamatan Kuala Betara",B,77,6,7,20261,-0.91270,103.49030,village
+10501891,SD Negeri 140 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2006,Tanjung Pasir,"Jl. Parit 10, Desa Tanjung Pasir, Kecamatan Kuala Betara.",C,54,6,6,20261,-0.92772,103.48858,village
+10501904,SD Negeri 128 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2006,Tanjung Pasir,"Jl. Parit 9 Darat RT. 04, Desa Tanjung Pasir, Kecamatan Kuala Betara",B,56,6,8,20261,-0.94280,103.50040,village
+69915150,POS PAUD AZKIA,SPS,private,15.06.12,15.06.12.2006,Tanjung Pasir,PARIT 10 RT 12,C,48,4,4,20261,,,
+69958783,SPS. AL-KHASANAH,SPS,private,15.06.12,15.06.12.2006,Tanjung Pasir,PARIT 9 RT. 04 DUSUN BARAT,C,29,3,2,20261,,,
+70005448,SPS. AL- ABRAR,SPS,private,15.06.12,15.06.12.2006,Tanjung Pasir,Jl. Lintas Lapis Parit 10 Darat Rt. 09,C,30,2,3,20261,,,
+P9999043,PKBM AL - IRSYAD,PKBM,private,15.06.12,15.06.12.2006,Tanjung Pasir,Dusun Barat Desa Tanjung Pasir Kecamatan Kuala Betara,C,88,7,1,20261,,,
+10501818,SD Negeri 045 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2007,Sungai Gebar Barat,Jl. Parit Lapis RT.02 Dusun Mekar Kencana,B,83,6,8,20261,-0.93670,103.46120,village
+10502054,MTSS SALAFIYAH,MTs,private,15.06.12,15.06.12.2007,Sungai Gebar Barat,DUSUN PAJAR JAYA RT.05,C,,,,20261,-1.00178,103.45585,district
+69812845,KB. MEKAR INDAH,KB,private,15.06.12,15.06.12.2007,Sungai Gebar Barat,JALAN DUSUN MEKAR KENCANA,B,26,2,3,20261,,,
+69882492,KB AL-ISHLAH,KB,private,15.06.12,15.06.12.2007,Sungai Gebar Barat,DUSUN FAJAR JAYA RT. 06,C,19,2,2,20261,,,
+K9998904,LKP RUMAH KREATIF AL-ISLAH,Kursus,private,15.06.12,15.06.12.2007,Sungai Gebar Barat,PARIT 1 RT 06 DUSUN FAJAR JAYA,,,,,20261,,,
+10501721,SD Negeri 082 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2008,Sungai Dungun,Jl.H.Abdul Hadi RT 05 dusun Bina Karya,B,122,6,8,20261,-0.94720,103.54790,village
+10507367,SMP Negeri 47 Tanjung Jabung Barat,SMP,public,15.06.12,15.06.12.2008,Sungai Dungun,JL. ABDUL HADI DUSUN BINA KARYA,C,67,3,7,20261,-0.94796,103.54749,village
+69812841,KB. MUTIARA BUNDA,KB,private,15.06.12,15.06.12.2008,Sungai Dungun,JL. H. ABDUL HADI,C,38,3,2,20261,,,
+10502065,MTSS MAFATIHUL HUDA,MTs,private,15.06.12,15.06.12.2009,Kuala Indah,KARYA JAYA,B,,,,20261,,,
+10502072,SD Negeri 185 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2009,Kuala Indah,"Dusun Indah RT. 04, Desa Kuala Indah, Kecamatan Kuala Betara",C,84,6,7,20261,-0.86930,103.46040,village
+69792021,KB. AL- IHSAN,KB,private,15.06.12,15.06.12.2009,Kuala Indah,PARIT 2 RT.02,C,29,2,2,20261,,,
+10501733,SD Negeri 081 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2010,Suak Labu,"Parit 1 RT. 01, Desa Suak Labu, Kecamatan Kuala Betara",C,41,6,7,20261,-0.89570,103.44990,village
+10501755,SD Negeri 115 Tanjung Jabung Barat,SD,public,15.06.12,15.06.12.2010,Suak Labu,"Jl. Lintas Serdang - Sungai Dualap RT.03, Desa Suak Labu, Kecamatan Kuala Betara",C,78,6,8,20261,-1.01260,103.46420,district
+10502010,MAS MAFATIHUL HUDA,MA,private,15.06.12,15.06.12.2010,Suak Labu,JL.KARYA JAYA,C,,,,20261,-0.92758,103.55136,district
+69792037,POS PAUD PERMATA HATI,SPS,private,15.06.12,15.06.12.2010,Suak Labu,RT.03 PARIT DUA,C,17,1,2,20261,,,
+70000564,KB. NURUL WATHON,KB,private,15.06.12,15.06.12.2010,Suak Labu,PARIT 1,C,19,2,3,20261,,,
+70043596,TK ISLAM MAFATIHUL HUDA,TK,private,15.06.12,15.06.12.2010,Suak Labu,RT.03 Desa Suak Labu,C,15,1,1,20261,,,
+10501732,SD Negeri 093 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.1001,SENYERANG,"Jl. Parit 17, Kelurahan Senyerang, Kecamatan Senyerang",C,87,6,6,20261,-0.81170,103.13280,village
+10501765,SD Negeri 099 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.1001,SENYERANG,"Jl. Lintas Senyerang , Desa Sungai Landak, Kecamatan Senyerang",C,133,6,8,20261,-0.82810,103.16720,district
+10501786,SD Negeri 041 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.1001,SENYERANG,"Jl. Lintas RT. 06, Kelurahan Senyerang, Kecamatan Senyerang",C,103,6,8,20261,-0.82650,103.14560,village
+10501867,SMP Negeri 07 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.1001,SENYERANG,Jl. Lintas Timur,C,88,4,8,20261,-0.82844,103.15436,village
+10502061,MTSS FARUSSAADAH ARABIYAH,MTs,private,15.06.13,15.06.13.1001,SENYERANG,JL. LINTAS TIMUR,B,,,,20261,,,
+10502078,SD Negeri 010 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.1001,SENYERANG,"Jl. Lintas Senyerang RT. 04, Kelurahan Senyerang, Kecamatan Senyerang",B,194,12,12,20261,-0.82730,103.14950,village
+10505136,SMAS YAYASAN PENGABUAN,SMA,private,15.06.13,15.06.13.1001,SENYERANG,JL. LINTAS TIMUR SENYERANG,C,57,3,2,20261,-0.82840,103.15450,village
+69790766,KB. RIYADUL JANNAH,KB,private,15.06.13,15.06.13.1001,SENYERANG,Parit 18 Yunus Rt. 09,C,30,2,2,20261,,,
+69812843,KB AN-NISA,KB,private,15.06.13,15.06.13.1001,SENYERANG,JALAN TEBAR,C,29,2,1,20261,,,
+69860722,KB. PERMATA BUNDA,KB,private,15.06.13,15.06.13.1001,SENYERANG,JL. DUSUN SUNGAI RAMBAI BESAR RT. 43,C,24,2,2,20261,,,
+69920987,KB. RA. KARTINI,KB,private,15.06.13,15.06.13.1001,SENYERANG,JL. LINTS TIMUR RT.07,C,49,5,5,20261,,,
+69943103,KB. MELATI,KB,private,15.06.13,15.06.13.1001,SENYERANG,JL. PARIT DAUT RT.03,C,23,4,4,20261,,,
+69969781,KB LASKAR PELANGI,KB,private,15.06.13,15.06.13.1001,SENYERANG,JL. TEBAR RT. 06,C,10,2,2,20261,,,
+70028994,KB KASIH IBU,KB,private,15.06.13,15.06.13.1001,SENYERANG,JLN. AHMAD ADAM,C,34,2,3,20261,,,
+10501811,SD Negeri 064 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2002,SUNGAI KAYU ARO,"Parit 6 RT. 11 Tanjung Kalimantan, Desa Sungai Kayu Aro, Kecamatan Senyerang",B,89,6,7,20261,-0.77770,103.13220,village
+10501906,SD Negeri 129 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2002,SUNGAI KAYU ARO,Dusun Usaha Karya Desa Sungai Kayu Aro,C,70,6,9,20261,-0.77780,103.15240,village
+10502013,MAS NURUL IMAN,MA,private,15.06.13,15.06.13.2002,SUNGAI KAYU ARO,SUNGAI RAMBAI,C,,,,20261,-0.86030,103.05200,district
+10505943,SMP Negeri 43 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.2002,SUNGAI KAYU ARO,"Jl. Parit 4, Desa Sungai Kayu Aro, Kecamatan Senyerang",C,41,3,10,20261,-0.77780,103.14320,village
+69968194,KB AL- MARWA,KB,private,15.06.13,15.06.13.2002,SUNGAI KAYU ARO,JL. LINTAS MEKAR SARI,B,33,4,3,20261,,,
+10501808,SD Negeri 061 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2003,TELUK KETAPANG,"Jl. Parit 7 RT. 18, Desa Kempas Jaya, Kecamatan Senyerang",B,106,6,8,20261,-0.80930,103.10790,district
+10501898,SD Negeri 122 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2003,TELUK KETAPANG,"Jl. Parit Benteng RT 01, Desa Teluk Ketapang, Kecamatan Senyerang",C,181,7,6,20261,-0.80677,103.09650,village
+10502069,MTSS NURUL HUDA,MTs,private,15.06.13,15.06.13.2003,TELUK KETAPANG,TELUK KEMPAS,C,,,,20261,-0.79090,103.08490,district
+10505903,SMP Negeri 36 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.2003,TELUK KETAPANG,"Jl. Lintas Timur RT.07, Desa Teluk Ketapang, Kecamatan Senyerang",C,54,3,9,20261,-0.80820,103.10430,village
+69727092,SMAN 17 TANJUNG JABUNG BARAT,SMA,public,15.06.13,15.06.13.2003,TELUK KETAPANG,"JL. LINTAS TIMUR, DESA TELUK KETAPANG",B,68,3,11,20261,-0.81020,103.11280,district
+69849202,KB. BINTANG KETAPANG,KB,private,15.06.13,15.06.13.2003,TELUK KETAPANG,PARIT PISANG RT. 01,C,30,2,3,20261,,,
+69984468,KB. BAITUL ILMI,KB,private,15.06.13,15.06.13.2003,TELUK KETAPANG,RT.10 SUAK KASAI,C,20,2,2,20261,,,
+10501753,SD Negeri 113 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2004,SUNGAI RAMBAI,Rt.043.Sungai Rambai Besar Desa Sungai Rambai Kecamatan Senyerang,C,79,6,5,20261,-0.84820,103.05500,village
+10501792,SD Negeri 020 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2004,SUNGAI RAMBAI,"Pasar Minggu RT. 01, Dusun Suka Mulya, Desa Sungai Rambai, Kecamatan Senyerang",C,131,6,4,20261,-0.84690,103.03880,village
+10501842,SMAN 13 TANJUNG JABUNG BARAT,SMA,public,15.06.13,15.06.13.2004,SUNGAI RAMBAI,JL. PEMUDA SUNGAI RAMBAI,B,214,7,11,20261,-0.85220,103.04490,village
+10501860,SMP Negeri 15 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.2004,SUNGAI RAMBAI,"Jl. Pemuda RT. 06, Dusun Suka Mulya, Desa Sungai Rambai, Kecamatan Senyerang",C,94,4,7,20261,-0.84870,103.03880,village
+10501899,SD Negeri 123 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2004,SUNGAI RAMBAI,"Kuala Dua RT. 02, Dusun Mekar Sari, Desa Sungsang, Kecamatan Senyerang",C,169,8,7,20261,-0.84570,103.07560,district
+10501901,SD Negeri 125 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2004,SUNGAI RAMBAI,"Parit Delima RT. 10, Dusun Srikaton, Desa Sungai Rambai, Kecamatan Senyerang",C,51,6,7,20261,-0.87250,103.04280,village
+10508456,MTSS NURUL IMAN,MTs,private,15.06.13,15.06.13.2004,SUNGAI RAMBAI,JL. PUSKESMAS RT. 06 PASAR MINGGU,C,,,,20261,,,
+69791984,KB. AL- MUTTAQIN,KB,private,15.06.13,15.06.13.2004,SUNGAI RAMBAI,JL. BALAI DESA DUSUN SUKA MULYA,C,45,2,2,20261,,,
+69972664,TK AQIDAH,TK,private,15.06.13,15.06.13.2004,SUNGAI RAMBAI,RT.01 PASAR MINGGU,C,15,1,1,20261,,,
+10501752,SD Negeri 112 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2005,MARGO RUKUN,"Jl. Suak Patin RT. 11, Desa Margo Rukun, Kecamatan Senyerang",C,104,6,6,20261,-0.82328,103.05639,village
+10501758,SD Negeri 118 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2005,MARGO RUKUN,"RT. 04, Desa Margo Rukun, Kecamatan Senyerang",B,142,6,7,20261,-0.84610,103.03130,village
+10501894,SD Negeri 143 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2005,MARGO RUKUN,"Jl. Parit Gempal RT 01, Desa Margo Rukun, Kecamatan Senyerang.",C,69,6,8,20261,-0.86080,103.01480,district
+10507228,SMP Negeri 44 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.2005,MARGO RUKUN,"Jl. Lapangan RT. 04, Desa Margo Rukun, Kecamatan Senyerang",C,103,5,9,20261,-0.84650,103.02850,village
+69920986,KB. PERTIWI,KB,private,15.06.13,15.06.13.2005,MARGO RUKUN,RT.04 MARGO RUKUN,B,58,4,4,20261,,,
+69949823,KB. NURUL IHSAN,KB,private,15.06.13,15.06.13.2005,MARGO RUKUN,RT.12 DUSUN SIDO MULYO,B,20,2,2,20261,,,
+10501751,SD Negeri 111 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2006,KEMPAS JAYA,"Teluk Kempas RT. 21, Desa Kempas Jaya, Kecamatan Senyerang",B,172,8,7,20261,-0.79150,103.08380,village
+10501886,SD Negeri 137 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2006,KEMPAS JAYA,"Dusun Cemara, Desa Kempas Jaya, Kecamatan Senyerang",C,107,6,7,20261,-0.80081,103.07106,village
+10505130,SMP Negeri 35 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.2006,KEMPAS JAYA,"Parit 07. RT. 18, Dusun Selayang Pandang, Desa Kempas Jaya, Kecamatan Senyerang",C,77,3,11,20261,-0.78215,103.10948,village
+10506158,SMAS ISLAM NURUL HUDA,SMA,private,15.06.13,15.06.13.2006,KEMPAS JAYA,JL. Papadaan RT 20 Teluk Kempas,C,33,3,5,20261,-0.79080,103.08490,village
+69791954,KB ASH - SYAFA,KB,private,15.06.13,15.06.13.2006,KEMPAS JAYA,JL. DUSUN SELAYANG PANDANG,C,49,4,3,20261,,,
+69791959,KB DARUL ULUM,KB,private,15.06.13,15.06.13.2006,KEMPAS JAYA,SUNGAI DUNGUN RT. 15,C,13,1,2,20261,,,
+69792004,KB. NURUL HUDA,KB,private,15.06.13,15.06.13.2006,KEMPAS JAYA,Jalan Lintas RT.09 RW.00 Teluk Kempas,C,34,3,5,20261,-0.83770,103.18490,district
+69909631,KB BINTANG CEMARA,KB,private,15.06.13,15.06.13.2006,KEMPAS JAYA,"Jalan Cemara, RT 24",C,29,2,2,20261,,,
+70031530,MA THORIQUL HUDA,MA,private,15.06.13,15.06.13.2006,KEMPAS JAYA,Parit 08 RT.003,C,,,,20261,,,
+10501814,SD Negeri 055 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2007,LUMAHAN,"Jl. Meranti RT. 03, Desa Lumahan, Kecamatan Senyerang",C,95,6,6,20261,,,
+10501900,SD Negeri 124 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2007,LUMAHAN,"Parit Antara RT. 09, Desa Lumahan, Kecamatan Senyerang",C,131,6,7,20261,,,
+69792019,KB. MUTIARA AYAH BUNDA,KB,private,15.06.13,15.06.13.2007,LUMAHAN,JALAN JAMRUD RT.004,B,39,5,5,20261,,,
+69812844,KB CAHAYA ANANDA,KB,private,15.06.13,15.06.13.2007,LUMAHAN,DUSUN NUSANTARA,C,42,3,3,20261,,,
+10501893,SD Negeri 142 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2008,Sungai Landak,"Jl. Parit 8 Dusun Mekar , Desa Sungai Landak, Kecamatan Senyerang",A,67,6,6,20261,-0.83190,103.18250,village
+10502009,MAS FARUSSAADAH ARABIYAH,MA,private,15.06.13,15.06.13.2008,Sungai Landak,JL.LINTAS TIMUR,B,,,,20261,,,
+69790752,KB. TAMAN MEKAR SARI,KB,private,15.06.13,15.06.13.2008,Sungai Landak,Jalan Parit 3,C,33,2,1,20261,,,
+69970001,KB. AL- ISLAMIYAH,KB,private,15.06.13,15.06.13.2008,Sungai Landak,JL. LINTAS SENYERANG,B,30,2,3,20261,,,
+70025865,KB TAMAN MEKAR MAKMUR,KB,private,15.06.13,15.06.13.2008,Sungai Landak,JL. MAKMUR RT 002,C,13,2,2,20261,,,
+69786913,SMP Negeri 53 Tanjung Jabung Barat,SMP,public,15.06.13,15.06.13.2009,SUNGSANG,"Jl. Lintas Senyerang - Sungai Rambai RT.02, Desa Sungsang, Kecamatan Senyerang",C,52,3,6,20261,-0.84584,103.07528,village
+69849203,KB. HARAPAN BUNDA,KB,private,15.06.13,15.06.13.2009,SUNGSANG,JALAN LINTAS SENYERANG RT. 03,C,27,3,2,20261,,,
+10501791,SD Negeri 019 Tanjung Jabung Barat,SD,public,15.06.13,15.06.13.2010,Sungai Kepayang,"Jl. Parit Pasirah RT. 01, Desa Sungai Kepayang, Kecamatan Senyerang",B,131,6,5,20261,-0.80330,103.10920,village
+10505188,MTSS NURUDDIEN,MTs,private,15.06.13,15.06.13.2010,Sungai Kepayang,"Jl. Lintas Timur, RT. 9 RW. 1",B,,,,20261,-0.80720,103.11100,village
+60704635,MIS NURUL HUDA,MI,private,15.06.13,15.06.13.2010,Sungai Kepayang,RT.01 DUSUN MEKAR SENYERANG,C,,,,20261,,,
+60704636,MIS HIDAYATUL AULAD,MI,private,15.06.13,15.06.13.2010,Sungai Kepayang,PARIT YUNUS DESA SENYERANG,C,,,,20261,,,
+69812846,KB. TUNAS BANGSA,KB,private,15.06.13,15.06.13.2010,Sungai Kepayang,JL. Parit tiga,C,33,2,2,20261,,,
+70042809,MAS NURUDDIEN,MA,private,15.06.13,15.06.13.2010,Sungai Kepayang,Jl. Lintas Timur Senyerang-Lumahan,C,,,,20261,,,

@@ -1,0 +1,878 @@
+npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
+50101693,SMKS PANDAWA BALI GLOBAL ABIANSEMAL,SMK,private,51.03.03,,Dauh Yeh Cani,JALAN JANGER NO. 1,B,100,8,15,20261,-8.52430,115.20750,district
+50101801,SD No. 1 Abiansemal Dauh Yeh Cani,SD,public,51.03.03,,Dauh Yeh Cani,"Jln. Janger, Br. Kedampal",B,157,6,8,20261,-8.52483,115.20797,district
+50101836,SD No. 4 Abiansemal Dauh Yeh Cani,SD,public,51.03.03,,Dauh Yeh Cani,Br Banjaran,A,127,6,9,20261,-8.53090,115.20720,district
+50101878,SD No. 2 Abiansemal Dauh Yeh Cani,SD,public,51.03.03,,Dauh Yeh Cani,Br. Kedampal,A,118,6,10,20261,-8.52370,115.20290,district
+50101897,SD No. 3 Abiansemal Dauh Yeh Cani,SD,public,51.03.03,,Dauh Yeh Cani,Br. Batanbuah,B,148,6,8,20261,,,
+50104726,TK KUNTALA DEWI III,TK,private,51.03.03,,Dauh Yeh Cani,"Br. Banjaran, SD No. 4 Abiansemal DYC",B,55,4,3,20261,-8.53089,115.20759,district
+70061336,KB.ANANDARA BALI SCHOOL,KB,private,51.03.03,,Dauh Yeh Cani,BANJAR KEDAMPAL,,25,2,2,20261,-8.52593,115.20787,district
+70061337,TK.ANANDARA BALI SCHOOL,TK,private,51.03.03,,Dauh Yeh Cani,BANJAR KEDAMPAL,,17,2,2,20261,-8.52595,115.20788,district
+50101507,SD No. 6 Tuban,SD,public,51.03.01,51.03.01.1001,Tuban,Jl. Raya Tuban No. 51,A,335,12,18,20261,-8.74070,115.17840,village
+50101577,SD No. 4 Tuban,SD,public,51.03.01,51.03.01.1001,Tuban,JL. Masjapur No. 4 Tuban,A,478,17,21,20261,-8.74380,115.17760,village
+50101582,SD No. 5 Tuban,SD,public,51.03.01,51.03.01.1001,Tuban,Jl. Uluwatu,A,169,6,8,20261,-8.75410,115.17880,village
+50101613,SMP K SOVERDI,SMP,private,51.03.01,51.03.01.1001,Tuban,Jl. Komplek Burung No. 46,A,287,9,12,20261,-8.74200,115.17270,village
+50101624,SMP ANGKASA,SMP,private,51.03.01,51.03.01.1001,Tuban,Jl. Nusantara XX Br. Pesalakan tuban,A,122,5,11,20261,-8.74380,115.17700,village
+50101682,SMAS KATOLIK SOVERDI TUBAN,SMA,private,51.03.01,51.03.01.1001,Tuban,JL. KOMPLEK BURUNG 46,A,210,7,20,20261,-8.74160,115.17250,village
+50101728,SD No. 1 Tuban,SD,public,51.03.01,51.03.01.1001,Tuban,Jl Pelita,A,353,12,20,20261,-8.74320,115.18000,village
+50101770,SD K SOVERDI TUBAN,SD,private,51.03.01,51.03.01.1001,Tuban,Jl. Komplek Burung No 46,A,322,11,16,20261,-8.74160,115.17270,village
+50101834,SD No. 3 Tuban,SD,public,51.03.01,51.03.01.1001,Tuban,Br Kelan Desa,A,275,10,14,20261,-8.75120,115.17830,village
+50101908,SD No. 2 Tuban,SD,public,51.03.01,51.03.01.1001,Tuban,Jl.Taman Geriya IV No. 6 Tuban,A,358,13,22,20261,-8.74010,115.17550,village
+50104693,TK GEMA ANGKASA,TK,private,51.03.01,51.03.01.1001,Tuban,JL. MANDALA 16 TUBAN,B,18,2,3,20261,-8.74236,115.17015,village
+50104697,TK ISLAM PEMBANGUNAN,TK,private,51.03.01,51.03.01.1001,Tuban,Jl. Air Port Ngurah Rai Tuban,A,76,5,5,20261,-8.74440,115.18120,village
+50104705,TK KARTIKA VII - 4 TUBAN,TK,private,51.03.01,51.03.01.1001,Tuban,"Jl. Raya Tuban, Asrama Kipan A Yonif Raider 900",C,45,3,2,20261,-8.74063,115.17832,village
+50104708,TK KARTINI TUBAN,TK,private,51.03.01,51.03.01.1001,Tuban,JLN.PELITA 08 TUBAN,B,60,3,3,20261,-8.74025,115.17984,village
+50104709,TK KATOLIK SOVERDI,TK,private,51.03.01,51.03.01.1001,Tuban,JL. Komplek Burung No. 46,A,132,7,7,20261,-8.74290,115.17250,village
+50104806,TK WIPARA,TK,private,51.03.01,51.03.01.1001,Tuban,JL.NUSANTARA XX TUBAN,A,124,7,7,20261,-8.74370,115.17670,village
+50105577,TK ADI WIDYA KUMARA,TK,private,51.03.01,51.03.01.1001,Tuban,JL. RAYA ULUWATU BR. KELAN DESA,B,102,6,6,20261,-8.75370,115.17800,village
+60721540,MIS AL AZHAR,MI,private,51.03.01,51.03.01.1001,Tuban,JL. AIRPORT NGURAH RAI NO. 22 TUBAN,A,,,,20261,-8.73507,115.17644,district
+69965975,KB. WIPARA,KB,private,51.03.01,51.03.01.1001,Tuban,JL. NUSANTARA XX TUBAN,B,15,1,2,20261,-8.74339,115.17604,village
+69973233,TK WIDYA KUSUMA,TK,private,51.03.01,51.03.01.1001,Tuban,"Jl. Sempati No. 2 Tuban, Kecamatan Kuta, Kabupaten Badung",A,25,2,2,20261,-8.74060,115.17770,village
+69986422,TK Darma Pertiwi,TK,private,51.03.01,51.03.01.1001,Tuban,Jl. Bay Pas No.8,B,32,3,4,20261,-8.76391,115.17835,district
+69986607,TK SCUOLA DELL INFANZIA DON DOMENICO MASI,TK,private,51.03.01,51.03.01.1001,Tuban,JL. PURI GRENCENG No. 45,B,23,2,2,20261,-8.73985,115.16667,district
+70000738,KB JALAK,KB,private,51.03.01,51.03.01.1001,Tuban,"Jl. I Gusti Gede Swandi, Flat Dahlia Lt.I, Komplek Perumahan Lanud I Gusti Ngura",B,14,2,3,20261,,,
+70030156,KB Paud Scuola Dell Infanzia Don Domenico Masi,KB,private,51.03.01,51.03.01.1001,Tuban,Jl. Puri Grenceng No. 45,B,9,1,1,20261,,,
+K5650087,LKP Bina Ilmu Courses Institution (BICI),Kursus,private,51.03.01,51.03.01.1001,Tuban,Jl Kubu Anyar No 18 Kuta Badung Bali 80362,,,,,20261,,,
+K5650095,LKP Widya Guna,Kursus,private,51.03.01,51.03.01.1001,Tuban,Jl. Raya Tuban No 20 Badung Bali,,,,,20261,,,
+K9997481,LKP. PACIFIC INTERNATIONAL BEAUTY INSTITUTE,Kursus,private,51.03.01,51.03.01.1001,Tuban,"Komplek Pertokoan Tuban Plaza No.11-12, By Pass Ngurah Rai",,,,,20261,,,
+50101520,SD No. 6 Kuta,SD,public,51.03.01,51.03.01.1002,Kuta,Jl. Mataram Br. Pelasa,A,308,11,16,20261,-8.72750,115.17390,village
+50101581,SD No. 5 Kuta,SD,public,51.03.01,51.03.01.1002,Kuta,Jl. Kubu Anyar No. 33,A,339,12,18,20261,-8.73370,115.17070,village
+50101614,SMP SUNARI LOKA KUTA,SMP,private,51.03.01,51.03.01.1002,Kuta,Jln. Kartika Kuta,A,192,8,14,20261,-8.72630,115.17090,village
+50101620,SMKS PRSHANTI NILAYAM KUTA,SMK,private,51.03.01,51.03.01.1002,Kuta,Jl. Kubu Anyar No. 21,A,751,26,32,20261,-8.73070,115.17330,village
+50101651,SMP NEGERI 1 KUTA,SMP,public,51.03.01,51.03.01.1002,Kuta,Jl. Dewi Sartika Kuta,A,1267,35,64,20261,-8.72490,115.17400,village
+50101683,SMAS KUTA PURA,SMA,private,51.03.01,51.03.01.1002,Kuta,JL. KARTIKA PLAZA KUTA,A,84,3,8,20261,-8.72650,115.17120,village
+50101778,SD JEMBATAN BUDAYA,SD,private,51.03.01,51.03.01.1002,Kuta,Jl. Raya Kuta No 1,A,732,28,71,20261,-8.73211,115.18004,village
+50101808,SD No. 1 Kuta,SD,public,51.03.01,51.03.01.1002,Kuta,Jl Raya Kuta,A,435,15,19,20261,-8.72470,115.17670,village
+50101829,SD No. 3 Kuta,SD,public,51.03.01,51.03.01.1002,Kuta,Jl Kayangan suci,A,278,10,16,20261,-8.72320,115.17260,village
+50101841,SD No. 4 Kuta,SD,public,51.03.01,51.03.01.1002,Kuta,Jl. Dewi Sartika,A,339,12,18,20261,-8.72620,115.17090,village
+50101871,SD No. 2 Kuta,SD,public,51.03.01,51.03.01.1002,Kuta,Jl. Kubu Anyar,A,349,12,15,20261,-8.72650,115.17090,village
+50103607,SMP Jembatan Budaya,SMP,private,51.03.01,51.03.01.1002,Kuta,"Jl. Raya Kuta No. 1, Kuta, Badung",A,491,18,35,20261,-8.70610,115.18130,district
+50103878,SMA Jembatan Budaya,SMA,private,51.03.01,51.03.01.1002,Kuta,"JL. Raya Kuta, No.1, Kuta",A,499,16,31,20261,-8.72260,115.17537,village
+50104684,TK DHARMA PUTRA,TK,private,51.03.01,51.03.01.1002,Kuta,BR KEDONGANAN KUTA,A,125,7,7,20261,-8.76140,115.17510,district
+50104696,TK INDRA PRASTA KUTA,TK,private,51.03.01,51.03.01.1002,Kuta,JL. BY PASS NGURAH RAI KUTA,A,63,4,2,20261,-8.72440,115.18050,village
+50104702,TK JEMBATAN BUDAYA,TK,private,51.03.01,51.03.01.1002,Kuta,JLN. RAYA KUTA NO. 1 KUTA,A,179,11,12,20261,,,
+50104749,TK PRSHANTI NILAYAM,TK,private,51.03.01,51.03.01.1002,Kuta,Jl. Kubu Anyar No. 21 Kuta,A,51,4,3,20261,-8.73059,115.17271,village
+60721541,MIS RAUDLATUL MUSTARSYIDIN,MI,private,51.03.01,51.03.01.1002,Kuta,Jl. Merthanadi II. No. 50 Br. Abian Base Kuta,A,,,,20261,-8.71040,115.18420,village
+69878302,TK PERMATA BUNI KUTA,TK,private,51.03.01,51.03.01.1002,Kuta,BUNI SARI KUTA,B,38,2,3,20261,-8.72386,115.17515,village
+69878303,Kartika Pradnya Kumara,TK,private,51.03.01,51.03.01.1002,Kuta,Jalan Majapahit Banjar Pelasa Kuta,B,56,4,4,20261,-8.71320,115.17790,village
+69878304,TK WIDYA KUMARA DHARMA,TK,private,51.03.01,51.03.01.1002,Kuta,JALAN KUBU ANYAR NO. 40 KUTA,B,100,5,4,20261,-8.73298,115.17060,village
+69912017,TK Mutiara Hati,TK,private,51.03.01,51.03.01.1002,Kuta,Jl. Merdeka Raya IV No. 8,B,51,4,3,20261,-8.71372,115.18317,village
+69950472,KB JEMBATAN BUDAYA,KB,private,51.03.01,51.03.01.1002,Kuta,JL. RAYA KUTA NO 1 KUTA,B,41,5,5,20261,,,
+69978015,TK EMBUN PAGI,TK,private,51.03.01,51.03.01.1002,Kuta,Jl. Raya Kuta No. 75,B,92,5,4,20261,,,
+70004550,TK MUSLIMAT NAHDLATUL ULAMA,TK,private,51.03.01,51.03.01.1002,Kuta,"Bypass Ngurah Rai, Jl. Tuan Langa No. 13",B,63,5,2,20261,-8.72904,115.17919,village
+70025274,TK AISYIYAH BUSTANUL ATHFAL AMANAH KUTA,TK,private,51.03.01,51.03.01.1002,Kuta,"Jl. Bhineka Jati Jaya XI, Gang Turi No. 10",B,29,3,3,20261,,,
+K5650089,Lembaga Kursus English 1 Bali Kuta,Kursus,private,51.03.01,51.03.01.1002,Kuta,Jl. Boulevard Sunset Road 819 Blok 2-3 Kuta Badung,B,,,,20261,,,
+K5650141,LKP Prshanty Nilayam,Kursus,private,51.03.01,51.03.01.1002,Kuta,"Jl. Kubu Anyar No.21 Kuta, Bandung, Bali 80361",B,,,,20261,,,
+K5667896,LKP Dekadi Dwipa Jagadhita,Kursus,private,51.03.01,51.03.01.1002,Kuta,"Ruko Segitiga Emas No. 11A, Jl. By Pass Ngurah Rai Kuta",,,,,20261,,,
+K9990205,UCMAS INDONESIA,Kursus,private,51.03.01,51.03.01.1002,Kuta,"Jl. Pura Mertasari II No.9 Sunset Road, Lingk. Abianbase",,,,,20261,,,
+K9990380,LKP Bali Education Center,Kursus,private,51.03.01,51.03.01.1002,Kuta,"Ruko Sunset Indah I, Jl. Sunset Road Nol 89 Kav.1",,,,,20261,,,
+50101694,SMA Negeri 2 Kuta,SMA,public,51.03.01,51.03.01.1003,Kedonganan,JL. PURA DALEM KEDONGANAN KUTA - BALI,A,648,20,48,20261,-8.76820,115.17950,village
+50101805,SD No. 1 Kedonganan,SD,public,51.03.01,51.03.01.1003,Kedonganan,Jl Catus Pata No. 8 Kedonganan,A,316,11,15,20261,-8.76550,115.17540,village
+50101826,SD No. 3 Kedonganan,SD,public,51.03.01,51.03.01.1003,Kedonganan,Jl. Pemelisan No 12,A,455,16,23,20261,-8.73420,115.17320,district
+69979067,SMP Negeri 3 Kuta,SMP,public,51.03.01,51.03.01.1003,Kedonganan,Kedonganan,B,686,18,34,20261,-8.76456,115.17784,village
+K9997359,LKP YAYASAN ELEMENT PELANGI,Kursus,private,51.03.01,51.03.01.1003,Kedonganan,"Jl. Uluwatu No.31.B, Lingk. Kubu Alit",,,,,20261,,,
+50101797,SD No. 1 Legian,SD,public,51.03.01,51.03.01.1004,Legian,Jl Werkudara no.513 Legian Kaja Kuta-Badung Bali,A,322,12,19,20261,-8.72000,115.17480,district
+50101831,SD No. 3 Legian,SD,public,51.03.01,51.03.01.1004,Legian,Jl Sriwijaya No.1,A,342,12,18,20261,-8.71990,115.17500,district
+50103566,SD No. 2 Legian,SD,public,51.03.01,51.03.01.1004,Legian,Jl Patimura.,A,281,10,11,20261,-8.71150,115.17480,village
+50104704,TK KARANG KEMANISAN,TK,private,51.03.01,51.03.01.1004,Legian,"Jl. Bunut Sari, Lingk. Legian Kelod, Kel. Legian",A,84,7,7,20261,-8.70770,115.17330,village
+69878305,TK SISWA INDAH PRIMA,TK,private,51.03.01,51.03.01.1004,Legian,Jl. Sri Rama No. 99,B,117,7,6,20261,-8.70330,115.17250,village
+69878344,KB SISWA INDAH PRIMA,KB,private,51.03.01,51.03.01.1004,Legian,Jl. Sri Rama No. 99,A,37,4,3,20261,-8.70340,115.17250,village
+69878345,KB LILA PRABATA,KB,private,51.03.01,51.03.01.1004,Legian,"Jalan Bunut Sari, Lingkungan Legian Kelod, Kelurahan Legian, Kuta",B,19,2,3,20261,-8.70790,115.17310,village
+70035980,TK. BLUE DOLPHIN PLAYSKOOL,TK,private,51.03.01,51.03.01.1004,Legian,JL. DEWI SRI NO. 88,A,31,2,2,20261,-8.69970,115.17730,village
+70035981,KB. BLUE DOLPHIN PLAYSKOOL,KB,private,51.03.01,51.03.01.1004,Legian,JL. DEWI SRI NO. 88,B,13,2,3,20261,-8.69970,115.17730,village
+70035982,TPA. BLUE DOLPHIN PLAYSKOOL,TPA,private,51.03.01,51.03.01.1004,Legian,JL. DEWI SRI NO. 88,A,5,3,7,20261,-8.69970,115.17730,village
+50101642,SMP NEGERI 2 KUTA,SMP,public,51.03.01,51.03.01.1005,Seminyak,Jl. Dewi Saraswati Seminyak - Kuta,A,1004,33,60,20261,,,
+50101705,SMA Negeri 1 Kuta,SMA,public,51.03.01,51.03.01.1005,Seminyak,JL. DEWI SARASWATI,A,1093,32,77,20261,-8.68420,115.17220,village
+50101708,SD No. 1 Seminyak,SD,public,51.03.01,51.03.01.1005,Seminyak,Jl Raya Seminyak,A,296,12,18,20261,-8.68800,115.16620,village
+50103570,SD No. 2 Seminyak,SD,public,51.03.01,51.03.01.1005,Seminyak,Jl Raya Basangkasa Seminyak,A,184,7,9,20261,-8.68790,115.16700,village
+69914839,TK NEGERI PEMBINA KECAMATAN KUTA,TK,public,51.03.01,51.03.01.1005,Seminyak,JL. SARASWATI,A,87,6,6,20261,-8.68610,115.17260,village
+K9997065,LKP SIP SPA,Kursus,private,51.03.01,51.03.01.1005,Seminyak,"Jl. Basangkasa No.35, Lingk. Basangkasa",,,,,20261,,,
+50101518,SD No. 6 Kapal,SD,public,51.03.02,51.03.02.1004,Kapal,Br.tegal Saat,A,155,6,9,20261,-8.58210,115.16930,village
+50101565,SD No. 5 Kapal,SD,public,51.03.02,51.03.02.1004,Kapal,Br. Ganggasari,A,212,9,11,20261,-8.57090,115.17810,village
+50101616,SMP SWASTIKA,SMP,private,51.03.02,51.03.02.1004,Kapal,"Jl. Tunjung, Br. Tambak Sari",B,161,6,14,20261,-8.57090,115.17810,village
+50101633,SMP NEGERI 2 MENGWI,SMP,public,51.03.02,51.03.02.1004,Kapal,"Br. Tegal Saat, Kapal, Mengwi, Badung",A,1088,33,53,20261,-8.58290,115.17120,village
+50101667,SMAS KATOLIK THOMAS AQUINO,SMA,private,51.03.02,51.03.02.1004,Kapal,JL. RAYA KAPAL-MUNGGU,A,165,6,19,20261,-8.58790,115.16510,district
+50101804,SD No. 1 Kapal,SD,public,51.03.02,51.03.02.1004,Kapal,Br Celuk,A,202,8,10,20261,-8.56850,115.18040,village
+50101825,SD No. 3 Kapal,SD,public,51.03.02,51.03.02.1004,Kapal,Br. Panglan,A,164,6,7,20261,-8.56830,115.18020,village
+50101838,SD No. 4 Kapal,SD,public,51.03.02,51.03.02.1004,Kapal,"Br. Peken Baleran, Kapal",A,149,6,9,20261,-8.57200,115.18210,village
+50101882,SD No. 2 Kapal,SD,public,51.03.02,51.03.02.1004,Kapal,Lingkungan Tambak Sari,A,222,9,11,20261,-8.57890,115.17600,village
+50104719,TK KUMARASTANA I KAPAL,TK,private,51.03.02,51.03.02.1004,Kapal,BR. TITIH,B,15,1,1,20261,-8.57250,115.18187,village
+50104720,TK KUMARASTANA II KAPAL,TK,private,51.03.02,51.03.02.1004,Kapal,BR. LANGON,A,17,1,1,20261,-8.57255,115.17798,village
+50104721,TK KUMARASTANA III KAPAL,TK,private,51.03.02,51.03.02.1004,Kapal,BR. PANGLAN,B,42,2,2,20261,-8.56250,115.18700,village
+69878319,TK GRAHA KUMARA,TK,private,51.03.02,51.03.02.1004,Kapal,JL. TUNJUNG BR. TAMBAK SARI,A,122,7,7,20261,-8.58106,115.17458,village
+69878367,KB GRAHA KUMARA,KB,private,51.03.02,51.03.02.1004,Kapal,JL.TUNJUNG BR. TAMBAK SARI,C,19,2,2,20261,,,
+K9981008,LKP TRISULA,Kursus,private,51.03.02,51.03.02.1004,Kapal,"Jln. Cempaka, No.4 Br. Uma",C,,,,20261,,,
+50101722,SD No. 1 Sempidi,SD,public,51.03.02,51.03.02.1005,Sempidi,Br Sebita Sempidi,A,284,12,17,20261,-8.60970,115.18630,village
+50101816,SD No. 3 Sempidi,SD,public,51.03.02,51.03.02.1005,Sempidi,Lingkungan Umagunung,A,329,12,18,20261,-8.60620,115.18220,village
+50101904,SD No. 2 Sempidi,SD,public,51.03.02,51.03.02.1005,Sempidi,Lingkungan Br.Grokgak,A,267,11,13,20261,-8.60590,115.18750,village
+50104761,TK SHANTI KUMARA III SEMPIDI,TK,private,51.03.02,51.03.02.1005,Sempidi,"Jl. Raya Langon, Lingk. Tengah Sempidi",B,102,5,4,20261,-8.60554,115.18808,village
+50104762,TK SHANTI KUMARA IV MENGWI,TK,private,51.03.02,51.03.02.1005,Sempidi,Lingk. Gede,B,19,3,3,20261,-8.60616,115.18221,village
+70042270,TK. MEKAR JAYA 2 SEMPIDI,TK,private,51.03.02,51.03.02.1005,Sempidi,"PERUM. GRIYA WAHYU INDAH, GG. PONDOK BARU, LINGK. BANJAR GEDE",B,44,3,4,20261,-8.61460,115.18720,village
+K9997732,LKP INFINITY TRAINING CENTRE,Kursus,private,51.03.02,51.03.02.1005,Sempidi,Jl. Raya Sempidi No. 40,,,,,20261,,,
+50101621,SMKS SENI UKIR TANGEB,SMK,private,51.03.02,51.03.02.1014,Abianbase,JL. RAYA TANGEB -LINGK./ BR. DELOD PEMPATAN TANGEB,A,34,6,11,20261,-8.53030,115.17510,district
+50103545,SD No. 1 Abianbase,SD,public,51.03.02,51.03.02.1014,Abianbase,Br Gede Abianbase,A,220,8,11,20261,-8.59150,115.17630,village
+50103558,SD No. 2 Abianbase,SD,public,51.03.02,51.03.02.1014,Abianbase,"Ling. Br. Jeroan, Tangeb, Abianbase, Mengwi, Badung",A,188,7,10,20261,-8.58620,115.16730,village
+50103575,SD No. 3 Abianbase,SD,public,51.03.02,51.03.02.1014,Abianbase,"Lingk/Banjar Cica, Abianbase",A,163,6,8,20261,-8.58930,115.16980,village
+50103887,SD BIMS,SD,private,51.03.02,51.03.02.1014,Abianbase,Br. Gede Abianbase,A,285,12,16,20261,-8.60490,115.16200,district
+50104659,TK ABDI KUMARA ABIANBASE,TK,private,51.03.02,51.03.02.1014,Abianbase,Lingk. Br. Gede,B,62,4,3,20261,-8.59152,115.17378,village
+50104799,TK WIDYA KUMARA TANGEB,TK,private,51.03.02,51.03.02.1014,Abianbase,"Br. Tengah Tangeb, Kel. Abianbase",A,152,8,7,20261,-8.59006,115.16447,village
+69878315,TK WIDYA BHAKTI KUMARA,TK,private,51.03.02,51.03.02.1014,Abianbase,JL.CICA-BUDUK 3X ABIANBASE,A,50,5,5,20261,-8.59230,115.17100,village
+69878316,TK BIMS,TK,private,51.03.02,51.03.02.1014,Abianbase,"JL RAYA ABIANBASE, BR. DANGIN YEH",A,33,3,2,20261,-8.59490,115.17490,village
+69878362,KB WIDYA KUMARA TANGEB,KB,private,51.03.02,51.03.02.1014,Abianbase,"Br. Tengah Tangeb, Kel. Abianbase",B,13,1,1,20261,-8.58830,115.16650,village
+K9981359,LKP FRANCISCO INTERNATIONAL HOTEL EDUCATION CENTER,Kursus,private,51.03.02,51.03.02.1014,Abianbase,Jl. Raya Abianbase No. 127,,,,,20261,,,
+K9990234,LKP TAW ACCOUNTING EDUCATION CENTER,Kursus,private,51.03.02,51.03.02.1014,Abianbase,"Jl. Raya Abianbase No.121, Lingk. Br. Gede",,,,,20261,,,
+K9998810,LKP ARTA KARIN MANDIRI INTERNATIONAL ACADEMY,Kursus,private,51.03.02,51.03.02.1014,Abianbase,"JL. SANG HYANG, BR. CICA, KEL. ABIANBASE, KEC. MENGWI, KAB. MENGWI",,,,,20261,,,
+50101570,SD No. 4 Sading,SD,public,51.03.02,51.03.02.1015,Sading,Jln. Raya Sading No. 8 Sading,A,249,10,13,20261,-8.60550,115.19210,village
+50101813,SD No. 3 Sading,SD,public,51.03.02,51.03.02.1015,Sading,Lingkungan Umahanyar Kaja Sading,A,161,6,8,20261,-8.60040,115.20050,village
+50101884,SD No. 2 Sading,SD,public,51.03.02,51.03.02.1015,Sading,Br. Negara,A,203,8,11,20261,-8.60610,115.19100,village
+50103552,SD No. 1 Sading,SD,public,51.03.02,51.03.02.1015,Sading,Br. Pengalasan,A,245,11,13,20261,-8.59340,115.19830,village
+50104739,TK NININING,TK,private,51.03.02,51.03.02.1015,Sading,"Jl. Raya Sading No.3, Lingk. Karang Suwung",A,91,5,5,20261,-8.60061,115.19506,village
+50104760,TK SHANTI KUMARA II,TK,private,51.03.02,51.03.02.1015,Sading,"JL. Kantor Lurah, Lingk. Negara Kelod",B,115,7,6,20261,-8.60770,115.19350,village
+69821177,SMP Negeri 5 Mengwi,SMP,public,51.03.02,51.03.02.1015,Sading,Jl. Kantor Lurah No.1 Sading,A,1036,33,56,20261,-8.60030,115.19100,district
+69878363,KB NININING,KB,private,51.03.02,51.03.02.1015,Sading,"Jl. Raya Sading No.3, Lingk. Karang Suwung",A,8,1,1,20261,,,
+69932586,TPA Suarcare,TPA,private,51.03.02,51.03.02.1015,Sading,Jl. Raya Negara No. 19 Sading,C,5,1,,20261,-8.60640,115.19490,village
+K9990230,LKP KRESNA DEWI,Kursus,private,51.03.02,51.03.02.1015,Sading,"Jln. Raya Lukluk Darmasaba, Sading Green Village 10",,,,,20261,,,
+K9996853,LKP BALI HOTEL COLLEGE,Kursus,private,51.03.02,51.03.02.1015,Sading,"Jl. Raya Sading No.16, Lingk. Negara",,,,,20261,,,
+50101862,SD No. 2 Lukluk,SD,public,51.03.02,51.03.02.1016,Lukluk,"Br. Gede, Anggungan",B,157,6,7,20261,-8.57250,115.19410,village
+50103550,SD No. 1 Lukluk,SD,public,51.03.02,51.03.02.1016,Lukluk,Lingkungan Br. Badung,A,249,10,13,20261,-8.58080,115.18900,village
+50103581,SD No. 3 Lukluk,SD,public,51.03.02,51.03.02.1016,Lukluk,Lingkungan Br Badung,A,174,7,10,20261,-8.58060,115.18970,village
+50103590,SD No. 4 Lukluk,SD,public,51.03.02,51.03.02.1016,Lukluk,Lingk. Br. Perang Alas,A,134,6,9,20261,-8.57870,115.19400,village
+50104758,TK SHANTI KUMARA I LUKLUK,TK,private,51.03.02,51.03.02.1016,Lukluk,Jalan Pura Dalem Desa Adat Lukluk,B,27,2,2,20261,-8.58890,115.18710,village
+50104763,TK SHANTI KUMARA V LUKLUK,TK,private,51.03.02,51.03.02.1016,Lukluk,Lingk. Br. Gede Anggungan,C,37,2,2,20261,-8.57240,115.19400,village
+50105598,SMKS KESEHATAN BALI KHRESNA MEDIKA,SMK,private,51.03.02,51.03.02.1016,Lukluk,"Jl. Leko, No.84, Gerih, Abiansemal, Badung",A,78,6,7,20261,,,
+69878317,TK KUMARA DHARMA KERTI,TK,private,51.03.02,51.03.02.1016,Lukluk,BR. TENGAH LUKLUK,A,46,4,3,20261,-8.58950,115.18500,village
+69878364,KB PRA KUMARA DHARMA KERTI,KB,private,51.03.02,51.03.02.1016,Lukluk,BR. TENGAH LUKLUK,A,9,1,1,20261,-8.58940,115.18500,village
+69978658,PRATAMA WIDYALAYA KUMARA DHARMA KERTI,Pratama Widyalaya,private,51.03.02,51.03.02.1016,Lukluk,Br. Tengah Lukluk,A,,,,20261,-8.58920,115.18450,village
+50101684,SMA Negeri 2 Mengwi,SMA,public,51.03.02,51.03.02.2001,Munggu,JL. RAYA MUNGGU - TANAH LOT,A,858,25,61,20261,-8.62420,115.12080,village
+50101787,SD No. 1 Munggu,SD,public,51.03.02,51.03.02.2001,Munggu,"JALAN RAYA MUNGGU, BANJAR BADUNG",A,328,12,15,20261,-8.61960,115.12590,village
+50101866,SD No. 2 Munggu,SD,public,51.03.02,51.03.02.2001,Munggu,Br Pemaron,A,183,7,9,20261,-8.61150,115.13310,village
+50103583,SD No. 3 Munggu,SD,public,51.03.02,51.03.02.2001,Munggu,"Br. Gambang, Munggu",A,188,7,9,20261,-8.61470,115.12760,village
+50104797,TK WIDYA KUMARA I MUNGGU,TK,private,51.03.02,51.03.02.2001,Munggu,"Jl. Sahadewa, Br. Pempatan",B,102,6,6,20261,-8.62270,115.12380,village
+50101637,SMP NEGERI 3 MENGWI,SMP,public,51.03.02,51.03.02.2002,Buduk,"Br. Sengguan, Ds.Buduk, Mengwi",A,1088,34,62,20261,-8.60430,115.16020,village
+50101767,SD No. 1 Buduk,SD,public,51.03.02,51.03.02.2002,Buduk,"Jln. Ida bagus Ngurah No. 42, Br. Tengah Buduk",A,350,12,17,20261,-8.61700,115.14330,district
+50101874,SD No. 2 Buduk,SD,public,51.03.02,51.03.02.2002,Buduk,"Jln. Pratu I Ketut Ridis, No. 1, Br. Gunung, Buduk, Mengwi, Badung",B,181,7,9,20261,-8.61530,115.15150,village
+50103576,SD No. 3 Buduk,SD,public,51.03.02,51.03.02.2002,Buduk,Br Kaja,A,347,12,17,20261,-8.60630,115.16070,village
+50104676,TK DHARMA KUMARA I BUDUK,TK,private,51.03.02,51.03.02.2002,Buduk,"Perum. Grahalia Sri Gading, Br. Bernasi",A,69,4,4,20261,-8.60200,115.16770,village
+50104683,TK DHARMA KUMARA IV BUDUK,TK,private,51.03.02,51.03.02.2002,Buduk,"Jl. Kahyangan, Br. Pasekan",B,69,5,5,20261,-8.61050,115.15710,village
+K9997707,LKP. JEMPIRING AGUNG,Kursus,private,51.03.02,51.03.02.2002,Buduk,Jl. Tunon No. 2,,,,,20261,,,
+50101597,SD No. 5 Mengwitani,SD,public,51.03.02,51.03.02.2003,Mengwitani,Br Jumpayah,B,162,6,9,20261,-8.56478,115.16395,village
+50101692,SMKS PARIWISATA MENGWITANI,SMK,private,51.03.02,51.03.02.2003,Mengwitani,JL. RAYA DENPASAR MENGWITANI KM 15,A,1367,33,33,20261,-8.56230,115.16168,village
+50101786,SD No. 1 Mengwitani,SD,public,51.03.02,51.03.02.2003,Mengwitani,"Jln. Raya Mengwitani, Br Gunung Sari",A,209,8,12,20261,-8.56370,115.16840,village
+50101833,SD No. 3 Mengwitani,SD,public,51.03.02,51.03.02.2003,Mengwitani,"Br. Culag Calig,MENGWITANI",B,155,6,8,20261,-8.55050,115.16740,district
+50101844,SD No. 4 Mengwitani,SD,public,51.03.02,51.03.02.2003,Mengwitani,"Br Dinas Pupuan, Mengwitani, Mengwi, Badung, Bali.",A,180,7,9,20261,-8.56020,115.17190,village
+50101865,SD No. 2 Mengwitani,SD,public,51.03.02,51.03.02.2003,Mengwitani,Br. Selat Beringkit,A,150,6,9,20261,-8.57140,115.16530,village
+50104753,TK SATYA KUMARA I MENGWITANI,TK,private,51.03.02,51.03.02.2003,Mengwitani,"Jln. Pratu Rai Madra, Br. Delod Sema",B,51,4,4,20261,-8.57838,115.16311,district
+50104755,TK SETYA BUDHI I MENGWITANI,TK,private,51.03.02,51.03.02.2003,Mengwitani,Jl. Astina,B,31,2,1,20261,-8.56433,115.16455,village
+50104756,TK SETYA BUDHI III MENGWITANI,TK,private,51.03.02,51.03.02.2003,Mengwitani,"Jln. Pratu Rai Madra, Br. Jumpayah",B,52,3,3,20261,-8.56480,115.16390,village
+50104757,TK SETYA BUDHI IV MENGWITANI,TK,private,51.03.02,51.03.02.2003,Mengwitani,"Jl. I Gusti Ngurah Rai, Gg. Cempaka, Br. Pupuan",B,32,2,2,20261,-8.55836,115.17148,village
+50105439,SMKS TI MENGWITANI,SMK,private,51.03.02,51.03.02.2003,Mengwitani,JL.RAYA DENPASAR-MENGWI KM 15,A,93,6,10,20261,-8.56245,115.16209,village
+69950709,KB WIDYA KENCANA,KB,private,51.03.02,51.03.02.2003,Mengwitani,"Jl.Indraprasta, Br.Loda Pura",B,2,1,1,20261,,,
+69950710,TK WIDYA KENCANA,TK,private,51.03.02,51.03.02.2003,Mengwitani,"JL. INDRAPRASTA, BR LODA PURA",C,24,2,2,20261,-8.56475,115.17005,village
+69978660,PRATAMA WIDYALAYA TAMAN MEKAR SARI,Pratama Widyalaya,private,51.03.02,51.03.02.2003,Mengwitani,Jalan lebah gunung Br Taman Sari,B,,,,20261,-8.56690,115.16860,village
+70033780,SMA BINTANG PERSADA,SMA,private,51.03.02,51.03.02.2003,Mengwitani,Jalan Kebo Iwa No.9 Desa Mengwitani Kec. Mengwi,A,32,4,4,20261,-8.56080,115.17370,village
+K9998259,LKP KANIVA INTERNATIONAL,Kursus,private,51.03.02,51.03.02.2003,Mengwitani,Jl. Keboiwa I No. 2 Banjar Panca Dharma Pupuan,,,,,20261,,,
+K9999093,LKP. GARUDA WISNU INTERNASIONAL,Kursus,private,51.03.02,51.03.02.2003,Mengwitani,"JALAN RAYA MENGWITANI, NO. 389",,,,,20261,,,
+50101554,SD No. 4 Penarungan,SD,public,51.03.02,51.03.02.2006,Penarungan,Br Bantas,B,153,6,8,20261,-8.53350,115.19680,village
+50101791,SD No. 1 Penarungan,SD,public,51.03.02,51.03.02.2006,Penarungan,Br Dauh Peken,A,123,6,8,20261,-8.53930,115.19640,village
+50101811,SD No. 3 Penarungan,SD,public,51.03.02,51.03.02.2006,Penarungan,Br. Guming,A,208,10,14,20261,-8.54120,115.20540,village
+50101869,SD No. 2 Penarungan,SD,public,51.03.02,51.03.02.2006,Penarungan,Br. Blungbang,A,140,6,9,20261,-8.54360,115.19800,village
+50104715,TK KUMARA SARI I PENARUNGAN,TK,private,51.03.02,51.03.02.2006,Penarungan,BR DAJAN PEKEN,B,134,8,8,20261,-8.53710,115.19650,village
+69878371,KB PAUD KIDS FANTASI CAMP,KB,private,51.03.02,51.03.02.2006,Penarungan,"BR.BLUNGBANG,PENARUNGAN,MENGWI",B,7,1,1,20261,,,
+69967191,TK. KIDS FANTASI CAMP,TK,private,51.03.02,51.03.02.2006,Penarungan,"BR. BLUMBANG PENARUNGAN, KECAMATAN MENGWI KABUPATEN BADUNG",B,43,3,2,20261,-8.54170,115.19926,village
+50101809,SD No. 1 Sembung,SD,public,51.03.02,51.03.02.2007,Sembung,"Jln.Arjuna, Br Dajan Peken",B,94,6,10,20261,-8.47070,115.18340,village
+50103395,SD No. 2 Sembung,SD,public,51.03.02,51.03.02.2007,Sembung,"Jl. Pandu I, Br. Pempatan",A,145,6,8,20261,-8.47510,115.18880,village
+50103397,SD No. 3 Sembung,SD,public,51.03.02,51.03.02.2007,Sembung,Lingkungan Karangjung Bhakti,A,73,6,9,20261,-8.46550,115.18600,village
+50103398,SD No. 4 Sembung,SD,public,51.03.02,51.03.02.2007,Sembung,Br Tauman,A,100,6,8,20261,-8.47500,115.18420,village
+50103608,SMP NEGERI 4 MENGWI,SMP,public,51.03.02,51.03.02.2007,Sembung,"Br. Karangenjung Bhakti, Sembung,Mengwi,Badung",A,723,24,49,20261,-8.46780,115.18420,village
+50104807,TK YUDISTIRA KUMARA I SEMBUNG,TK,private,51.03.02,51.03.02.2007,Sembung,Br. Tauman,A,55,4,4,20261,-8.47430,115.18152,village
+50104808,TK YUDISTIRA KUMARA II SEMBUNG,TK,private,51.03.02,51.03.02.2007,Sembung,"Jl. Pandu I, Br. Pempatan",B,59,4,3,20261,-8.47960,115.19020,village
+70033779,SMA Negeri 3 Mengwi,SMA,public,51.03.02,51.03.02.2007,Sembung,"Jln. Gatot Kaca, Br. Tegal, Desa Sembung, Kec Mengwi, Badung",A,100,5,19,20261,-8.46140,115.19170,village
+70034115,SMK Negeri 1 Mengwi,SMK,public,51.03.02,51.03.02.2007,Sembung,Jalan Gatot Kaca,A,523,21,40,20261,-8.46100,115.19150,village
+50101742,SD No. 2 Baha,SD,public,51.03.02,51.03.02.2008,Baha,Br Pengabatan,B,138,6,8,20261,-8.52390,115.17450,district
+50101761,SD No. 1 Baha,SD,public,51.03.02,51.03.02.2008,Baha,Br. Kedua,A,153,6,7,20261,-8.52510,115.18230,village
+50104734,TK NARA BUDHI SUARI BAHA,TK,private,51.03.02,51.03.02.2008,Baha,BR KEDUA,B,54,4,4,20261,-8.51931,115.18569,village
+69878372,KB WARA KERTA NUGRAHA,KB,private,51.03.02,51.03.02.2008,Baha,Br.Bedil,B,21,2,1,20261,-8.51401,115.18797,village
+69912198,TK Wara Kerta Nugraha,TK,private,51.03.02,51.03.02.2008,Baha,"Br. Bedil, Desa Baha, Kec. Mengwi, Badung",A,77,4,4,20261,-8.51380,115.18880,village
+50101654,SMP Negeri 1 Mengwi,SMP,public,51.03.02,51.03.02.2009,Mengwi,Jln.Danau Batur,A,1106,33,63,20261,-8.53920,115.16510,village
+50101695,SMA Negeri 1 Mengwi,SMA,public,51.03.02,51.03.02.2009,Mengwi,"JL. I Gusti Ngurah Rai no 38, Mengwi",A,1182,31,65,20261,-8.54900,115.16970,village
+50101702,SMA Taruna Widhya Garuda Bali,SMA,private,51.03.02,51.03.02.2009,Mengwi,JL. I GUSTI NGURAH RAI NO. 38 MENGWI,B,318,10,23,20261,-8.54490,115.16950,village
+50101707,SMKS PGRI 2 BADUNG,SMK,private,51.03.02,51.03.02.2009,Mengwi,JL. I GUSTI NGURAH RAI NO. 2 BR. DELOD BALE AGUNG MENGWI,A,375,15,29,20261,-8.54790,115.17000,village
+50101744,SD No. 3 Mengwi,SD,public,51.03.02,51.03.02.2009,Mengwi,Br Gambang,A,282,12,15,20261,-8.54570,115.16760,village
+50101785,SD No. 1 Mengwi,SD,public,51.03.02,51.03.02.2009,Mengwi,Jl I Gst Ngurah Rai 42,A,277,11,14,20261,-8.54790,115.17000,village
+50101843,SD No. 4 Mengwi,SD,public,51.03.02,51.03.02.2009,Mengwi,"Jln. Wibisana,br. Pregae",A,199,8,12,20261,-8.54360,115.16470,village
+50101864,SD No. 2 Mengwi,SD,public,51.03.02,51.03.02.2009,Mengwi,"Jln. Darmaja, No. 7 Br. Gambang, Mengwi, Badung",B,91,6,8,20261,-8.53790,115.17170,village
+50104737,TK NEGERI PEMBINA BADUNG,TK,public,51.03.02,51.03.02.2009,Mengwi,JLN. DANAU BATUR MENGWI,A,104,7,7,20261,-8.53930,115.16510,village
+69878320,TK WIDHYA BRATA,TK,private,51.03.02,51.03.02.2009,Mengwi,I GUSTI NGURAH RAI NO.38,B,110,7,6,20261,-8.54920,115.17010,village
+50103548,SD No. 1 Kekeran,SD,public,51.03.02,51.03.02.2010,Kekeran,Jalan Cendana Banjar Tauman,A,88,6,8,20261,-8.58670,115.15920,village
+50103563,SD No. 2 Kekeran,SD,public,51.03.02,51.03.02.2010,Kekeran,Br. Gelagah Puwun,A,195,7,8,20261,-8.57260,115.16510,district
+50103578,SD No. 3 Kekeran,SD,public,51.03.02,51.03.02.2010,Kekeran,Br Penyarikan Kekeran,A,121,6,9,20261,-8.58290,115.16220,village
+69979069,SMP Negeri 6 Mengwi,SMP,public,51.03.02,51.03.02.2010,Kekeran,Kekeran,B,543,18,31,20261,-8.58060,115.15760,village
+K5650084,Tulip SPA International School,Kursus,private,51.03.02,51.03.02.2010,Kekeran,"Br. Dangin Pangkung Kekeran, Mengwi, Badung",B,,,,20261,-8.57650,115.16800,village
+50101725,SD No. 1 Sobangan,SD,public,51.03.02,51.03.02.2011,Sobangan,Br Tegalnarungan,A,112,6,8,20261,-8.49820,115.18960,village
+50101818,SD No. 3 Sobangan,SD,public,51.03.02,51.03.02.2011,Sobangan,Br. Selat Desa Sobangan,B,142,6,9,20261,-8.50300,115.18320,district
+50103572,SD No. 2 Sobangan,SD,public,51.03.02,51.03.02.2011,Sobangan,Br. Dukuh Moncos,B,82,6,7,20261,-8.50370,115.18660,village
+50104665,TK BUDHI KUMARA SOBANGAN,TK,private,51.03.02,51.03.02.2011,Sobangan,BR TENGAH,B,30,3,3,20261,-8.49776,115.19308,village
+69878322,TK GIRI KUMARA SOBANGAN,TK,private,51.03.02,51.03.02.2011,Sobangan,BR. TEGALNARUNGAN,B,57,4,4,20261,-8.50748,115.19244,village
+69878373,KB GIRI KUMARA SOBANGAN,KB,private,51.03.02,51.03.02.2011,Sobangan,BR. TEGALNARUNGAN,B,5,1,1,20261,-8.50748,115.19244,village
+K9999462,LKP. PINATIH COMPUTER COURSE,Kursus,private,51.03.02,51.03.02.2011,Sobangan,BANJAR TENGAH SOBANGAN,,,,,20261,,,
+K9999473,LKP. PINATIH ENGLISH COURSE,Kursus,private,51.03.02,51.03.02.2011,Sobangan,BANJAR TENGAH SOBANGAN KEC. MENGWI,,,,,20261,,,
+P2966281,PKBM BUDI LUHUR,PKBM,private,51.03.02,51.03.02.2011,Sobangan,Jl. Proklamasi No. 1 Br. Tengah Desa Sobangan Kecamatan Mengwi Badung,C,76,8,4,20261,,,
+P9998673,PKBM PUTRA PINATIH,PKBM,private,51.03.02,51.03.02.2011,Sobangan,"JL. PROKLAMASI NO. 1 BR. TENGAH, DESA SOBANGAN, KEC. MENGWI",B,15,2,2,20261,,,
+50101879,SD No. 2 Gulingan,SD,public,51.03.02,51.03.02.2012,Gulingan,Br Babakan Kawan,A,109,6,9,20261,-8.55010,115.18710,village
+50103547,SD No. 1 Gulingan,SD,public,51.03.02,51.03.02.2012,Gulingan,Br. Tengah Kaler,A,107,6,6,20261,-8.54510,115.18260,village
+50103577,SD No. 3 Gulingan,SD,public,51.03.02,51.03.02.2012,Gulingan,Br. Sedahan,A,144,6,8,20261,-8.54610,115.17440,village
+50103587,SD No. 4 Gulingan,SD,public,51.03.02,51.03.02.2012,Gulingan,Br. Angkeb Canging,A,130,6,8,20261,-8.53940,115.17630,village
+50103592,SD No. 5 Gulingan,SD,public,51.03.02,51.03.02.2012,Gulingan,Br. Ulun Uma,A,85,6,8,20261,-8.53940,115.19330,village
+50103594,SD No. 6 Gulingan,SD,public,51.03.02,51.03.02.2012,Gulingan,"Jalan Gunung Agung No. 23A, Br. Batulumbung",A,119,6,7,20261,-8.54860,115.17410,village
+50104783,TK. UDIYANA KUMARA I MENGWI,TK,private,51.03.02,51.03.02.2012,Gulingan,BR.BABAKAN KAWAN,B,37,2,1,20261,,,
+50104809,TK WIDYA KUMARA TIRTA,TK,private,51.03.02,51.03.02.2012,Gulingan,JL. RATNA NO. 5,B,166,10,9,20261,-8.54670,115.18170,village
+69878321,TK KUNTI KUMARA GULINGAN,TK,private,51.03.02,51.03.02.2012,Gulingan,BANJAR BABAKAN KAWAN,C,33,2,2,20261,,,
+69878369,KB WIDYA KUMARA TIRTA,KB,private,51.03.02,51.03.02.2012,Gulingan,"JL. RATNA NO. 5 BR. TENGAH KELOD, GULINGAN",A,22,2,1,20261,-8.54650,115.18150,village
+69937734,SD Taman Tirta,SD,private,51.03.02,51.03.02.2012,Gulingan,"Jl. Ratna, No. 5, Br. Tengah Kelod, Gulingan, Mengwi",B,416,16,15,20261,-8.54670,115.18170,village
+70057970,SMP TAMAN TIRTA,SMP,private,51.03.02,51.03.02.2012,Gulingan,"JALAN RATNA NO. 5 BANJAR TENGAH KELOD, GULINGAN, MENGWI",,28,2,1,20261,,,
+K5650155,LKP Joy Lotus English,Kursus,private,51.03.02,51.03.02.2012,Gulingan,"Jl. Ratna No.5 Br. Tengah Kelod Gulingan, Mengwi Kab. Badung, Bali",B,,,,20261,,,
+K9981014,LKP PUTRI CILINAYA,Kursus,private,51.03.02,51.03.02.2012,Gulingan,Jl. Sandat No.1 Br. Sedahan,,,,,20261,,,
+50101687,SMKS KHARISMA MENGWI,SMK,private,51.03.02,51.03.02.2013,Werdi Bhuwana,JL. DENPASAR - BEDUGUL KM. 19 DENKAYU BALERAN,A,53,5,6,20261,-8.57110,115.16010,district
+50101849,SD No. 3 Werdi Bhuwana,SD,public,51.03.02,51.03.02.2013,Werdi Bhuwana,Br Sayan Delodan,B,104,6,8,20261,-8.55190,115.17630,district
+50103557,SD No. 1 Werdi Bhuwana,SD,public,51.03.02,51.03.02.2013,Werdi Bhuwana,BR SAYAN BALERAN,B,159,6,9,20261,-8.50270,115.18340,village
+50103574,SD No. 2 Werdi Bhuwana,SD,public,51.03.02,51.03.02.2013,Werdi Bhuwana,Br. Den Kayu Baleran,A,233,10,14,20261,-8.52280,115.17430,village
+50104787,TK WERDI KUMARA,TK,private,51.03.02,51.03.02.2013,Werdi Bhuwana,Br Sayan Baleran,B,28,3,3,20261,-8.50270,115.18340,village
+50104795,TK WIDYA KUMARA,TK,private,51.03.02,51.03.02.2013,Werdi Bhuwana,"Jl. Raya Denpasar Singaraja, Br. Denkayu Baleran",C,65,5,5,20261,-8.52270,115.17420,village
+K5650130,Widhya Guna English Course,Kursus,private,51.03.02,51.03.02.2013,Werdi Bhuwana,"Jl. Raya Denpasar - Singaraja Br. Sayan Delodan No. 32, Kec. Mengwi Kab. Badung",A,,,,20261,-8.51071,115.17833,village
+50101784,SD No. 1 Cemagi,SD,public,51.03.02,51.03.02.2017,Cemagi,"Br. Mengening, Cemagi",A,148,6,9,20261,-8.62890,115.11190,village
+50101848,SD No. 4 Cemagi,SD,public,51.03.02,51.03.02.2017,Cemagi,Jl Bay Pas Munggu Tanah Lot,A,181,7,10,20261,-8.61520,115.12730,district
+50101894,SD No. 3 Cemagi,SD,public,51.03.02,51.03.02.2017,Cemagi,Br Seseh,B,86,6,8,20261,-8.63640,115.12040,district
+50103562,SD No. 2 Cemagi,SD,public,51.03.02,51.03.02.2017,Cemagi,Br. Kaja Kangin,A,174,6,9,20261,-8.62460,115.11930,village
+50104786,TK WARUNA KUMARA I CEMAGI,TK,private,51.03.02,51.03.02.2017,Cemagi,"Jl. Pantai Seseh, Br. Pengayehan",B,101,6,6,20261,-8.63112,115.11545,village
+69878355,KB KUNCUP MANDIRI,KB,private,51.03.02,51.03.02.2017,Cemagi,RAYA PANTAI SESEH,C,38,3,3,20261,-8.63110,115.11550,village
+69979068,SMP Negeri 7 Mengwi,SMP,public,51.03.02,51.03.02.2017,Cemagi,Cemagi,B,436,15,25,20261,-8.61940,115.11560,village
+70048253,KB. BLOOM BOUTIQUE ATELIER,KB,private,51.03.02,51.03.02.2017,Cemagi,JL. PRATU RAI MADRA NO. 20,A,1,1,2,20261,,,
+70048326,TK. BLOOM BOUTIQUE ATELIER,TK,private,51.03.02,51.03.02.2017,Cemagi,JL. PRATU RAI MADRA NO. 20,A,2,2,1,20261,,,
+50101792,SD No. 1 Pererenan,SD,public,51.03.02,51.03.02.2018,Pererenan,"Jl. Pantai Pererenan No. 67, Br. Batu",B,112,6,7,20261,-8.63890,115.13120,village
+50103568,SD No. 2 Pererenan,SD,public,51.03.02,51.03.02.2018,Pererenan,Br Kangkang,B,153,6,8,20261,-8.63230,115.13380,village
+50104681,TK DHARMA KUMARA III PERERENAN,TK,private,51.03.02,51.03.02.2018,Pererenan,"Jl. Raya Pantai Pererenan, Br. Batu",A,49,4,4,20261,-8.63890,115.13120,village
+69911987,KB Sanjiwani Kumara Agung,KB,private,51.03.02,51.03.02.2018,Pererenan,"Jl. Pura Gede Dalem Warung, Br. Tiying Tutul badung",B,1,1,1,20261,,,
+69928902,TK SANJIWANI KUMARA AGUNG,TK,private,51.03.02,51.03.02.2018,Pererenan,JL. PURA GEDE DALEM WARUNG BR. TIYING TUTUL,B,15,2,2,20261,-8.61697,115.11929,district
+50101909,SD No. 2 Tumbakbayuh,SD,public,51.03.02,51.03.02.2019,Tumbak Bayuh,Tumbakbayuh Badung,A,153,6,9,20261,-8.62630,115.14420,village
+50103556,SD No. 1 Tumbakbayuh,SD,public,51.03.02,51.03.02.2019,Tumbak Bayuh,Br Dangin Sema,A,150,6,8,20261,-8.55570,115.17450,district
+50104680,TK DHARMA KUMARA II TUMBAKBAYUH,TK,private,51.03.02,51.03.02.2019,Tumbak Bayuh,Br. Dangin Sema,A,56,4,3,20261,-8.62130,115.14300,village
+69878359,KB MEKAR KUSUMA,KB,private,51.03.02,51.03.02.2019,Tumbak Bayuh,Br. GUNUNG PANDE,C,49,3,2,20261,-8.61350,115.14710,village
+50103393,SD No. 1 Kuwum,SD,public,51.03.02,51.03.02.2020,Kuwum,Br. Kuwum,A,77,6,7,20261,-8.48220,115.18940,district
+50103394,SD No. 2 Kuwum,SD,public,51.03.02,51.03.02.2020,Kuwum,Br. Nyelati,A,54,6,8,20261,-8.45870,115.18300,village
+50103396,SD No. 3 Kuwum,SD,public,51.03.02,51.03.02.2020,Kuwum,Br Balangan,B,87,6,8,20261,-8.48190,115.18880,district
+50104661,TK BHAKTI YOGA KUMARA,TK,private,51.03.02,51.03.02.2020,Kuwum,"Jl. Raya Denpasar-Singaraja, Kantor Perbekel Kuwum",B,37,3,3,20261,-8.45745,115.18591,village
+K5650101,LKP Giga,Kursus,private,51.03.02,51.03.02.2020,Kuwum,"Jl Denpasar - Bedugul, desa Kuwum, Kec. Mengwi, Badung Bali",B,,,,20261,,,
+K5650132,Excellent English Course,Kursus,private,51.03.02,51.03.02.2020,Kuwum,"Banjar Balangan, Ds. Kuwum, Kec. Mengwi",,,,,20261,,,
+50101562,SD No. 5 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,Br. Umahanyar,B,159,6,8,20261,-8.59670,115.20670,village
+50101605,SD No. 6 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,Br. Gulingan,B,148,6,7,20261,-8.58940,115.20240,village
+50101800,SD No. 1 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,Br Darmasaba,A,154,6,8,20261,-8.58710,115.20410,village
+50101846,SD No. 4 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,"Br. Telanga, Darmasaba, Kec. Abiansemal, Kab. Badung",B,171,6,8,20261,-8.59210,115.20930,village
+50101877,SD No. 2 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,Br Bucu,A,130,6,9,20261,-8.58700,115.20390,village
+50101896,SD No. 3 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,"Jl. Kresna No. 10, Br. Penenjoan Darmasaba",A,169,7,9,20261,-8.58710,115.20400,village
+50103595,SD No. 7 Darmasaba,SD,public,51.03.03,51.03.03.2001,Darmasaba,Br. Cabe,A,150,6,9,20261,-8.59210,115.21880,village
+50104793,TK WIDYA KUMARA,TK,private,51.03.03,51.03.03.2001,Darmasaba,BR. TAMAN,B,45,4,3,20261,-8.59380,115.20980,village
+50104805,TK WIDYA SARI,TK,private,51.03.03,51.03.03.2001,Darmasaba,BR. TAMAN,B,46,3,3,20261,-8.59380,115.20980,village
+70026289,PRATAMA WIDYALAYA KUMARA DHARMAYASA,Pratama Widyalaya,private,51.03.03,51.03.03.2001,Darmasaba,"Br. Penenjoan, Desa Darmasaba",B,,,,20261,,,
+50101575,SD No. 4 Sibangkaja,SD,public,51.03.03,51.03.03.2002,Sibang Kaja,Br. Lambing,A,137,6,8,20261,-8.56570,115.22220,village
+50101635,SMP NEGERI 3 ABIANSEMAL,SMP,public,51.03.03,51.03.03.2002,Sibang Kaja,"Br. Sintrig, Sibangkaja, Abiansemal, Badung",A,995,32,55,20261,-8.57100,115.22010,village
+50101724,SD No. 1 Sibangkaja,SD,public,51.03.03,51.03.03.2002,Sibang Kaja,Br Piakan,B,203,8,10,20261,-8.56940,115.21890,village
+50101817,SD No. 3 Sibangkaja,SD,public,51.03.03,51.03.03.2002,Sibang Kaja,Br Sintrig,A,124,6,8,20261,-8.56890,115.22260,village
+50103571,SD No. 2 Sibangkaja,SD,public,51.03.03,51.03.03.2002,Sibang Kaja,Br. Sangging,A,208,10,12,20261,-8.56160,115.21890,village
+50104685,TK DHARMAWANGSA,TK,private,51.03.03,51.03.03.2002,Sibang Kaja,Br. Sintrig,A,79,7,7,20261,-8.56922,115.21947,village
+69849418,Sekolah Dasar Green School,SPK SD,private,51.03.03,51.03.03.2002,Sibang Kaja,Jl. Raya Sibangkaja,A,224,12,24,20261,-8.56670,115.21390,village
+69849419,Sekolah Menengah Atas Green School,SPK SMA,private,51.03.03,51.03.03.2002,Sibang Kaja,Jl. Raya Sibangkaja,A,94,3,18,20261,,,
+69888331,SMP Green School,SPK SMP,private,51.03.03,51.03.03.2002,Sibang Kaja,"Banjar Saren, Desa Sibangkaja, Kec. Abiansemal",A,94,3,11,20261,,,
+69912468,TK Goval Kanthi Kumara,TK,private,51.03.03,51.03.03.2002,Sibang Kaja,Jl. Blumbungan desa Sibang Kaja Abiansemal Badung,B,13,1,2,20261,-8.56400,115.21130,village
+69972964,KB GREEN SCHOOL,SPK KB,private,51.03.03,51.03.03.2002,Sibang Kaja,"Jl Raya Sibang Kaja, Br. Saren",A,15,1,3,20261,-8.56700,115.21400,village
+70026369,PRATAMA WIDYALAYA GOVAL KANTHI KUMARA,Pratama Widyalaya,private,51.03.03,51.03.03.2002,Sibang Kaja,Jalan Raya Blumbungan sibangkaja,B,,,,20261,,,
+70059385,RA NAZAR INSAN MULIA,RA,private,51.03.03,51.03.03.2002,Sibang Kaja,Perumahan Polri Amertha Asri Block G Gang Pondok Asri Nomor 01 Banjar Saren,,,,,20261,,,
+77117682,MI NAZAR INSAN MULIA,MI,private,51.03.03,51.03.03.2002,Sibang Kaja,"Amertha Asri, Perumahan Polri, Jl. Raya Gerih Blumbungan, Sibangkaja",,,,,20261,-8.56502,115.20722,village
+90101177,Taman Kanak-kanak Green School,SPK TK,private,51.03.03,51.03.03.2002,Sibang Kaja,"Jl Raya Sibangkaja, Kecamatan Abiensemal, Kabupaten Badung, Provinsi Bali",A,44,3,10,20261,-8.56680,115.21400,village
+K5650151,LKP Green School Tari Yoga Body work,Kursus,private,51.03.03,51.03.03.2002,Sibang Kaja,"Jl. Raya Sibang Kaja, Banjar Saren, Kec.Abiansemal, Kab.Badung, Bali 80352",,,,,20261,,,
+K5650159,LKP The Kul-Kul Farm,Kursus,private,51.03.03,51.03.03.2002,Sibang Kaja,"Jl. Raya Sibang Kaja, Br. Saren, Kec. Abiansemal, Badung",,,,,20261,,,
+K5650160,LKP Green Academy Language Course,Kursus,private,51.03.03,51.03.03.2002,Sibang Kaja,"Jl. Raya Sibang Kaja, B. Saren, Kec. Abiansemal, Badung",,,,,20261,,,
+K9989956,LKP TUNAS WIDYA LEARNING CENTER (TWIDY),Kursus,private,51.03.03,51.03.03.2002,Sibang Kaja,Jl. Jepun I No. 8,,,,,20261,,,
+50101574,SD No. 4 Sibanggede,SD,public,51.03.03,51.03.03.2003,Sibang Gede,Br Dualang,A,188,7,8,20261,-8.57280,115.21740,village
+50101723,SD No. 1 Sibanggede,SD,public,51.03.03,51.03.03.2003,Sibang Gede,Br Busana,A,259,10,13,20261,-8.57730,115.21930,village
+50101905,SD No. 2 Sibanggede,SD,public,51.03.03,51.03.03.2003,Sibang Gede,Br. Tagtag,A,152,6,8,20261,-8.58330,115.21850,village
+50103585,SD No. 3 Sibanggede,SD,public,51.03.03,51.03.03.2003,Sibang Gede,"Br.pane,sibanggede",B,151,6,8,20261,-8.58190,115.21570,village
+50104736,TK NEGERI PEMBINA ABIANSEMAL,TK,public,51.03.03,51.03.03.2003,Sibang Gede,BR. DUALANG,A,141,10,10,20261,-8.57320,115.21730,village
+69920737,TK Candra Nata Kumara,TK,private,51.03.03,51.03.03.2003,Sibang Gede,"Br. Bantas Kelod, Sibang Gede, Abiansemal Badung",B,31,2,1,20261,-8.57680,115.22040,village
+50101802,SD No. 1 Jagapati,SD,public,51.03.03,51.03.03.2004,Jagapati,Banjar Pasek,B,201,9,13,20261,-8.59400,115.24130,village
+50101880,SD No. 2 Jagapati,SD,public,51.03.03,51.03.03.2004,Jagapati,"Br. Jabejero, Jagapati",A,156,6,9,20261,-8.59860,115.23970,village
+50104688,TK ERAWAN,TK,private,51.03.03,51.03.03.2004,Jagapati,Jl. Nagasari,B,96,6,4,20261,-8.59840,115.23970,village
+50101740,SD No. 2 Angantaka,SD,public,51.03.03,51.03.03.2005,Angantaka,Br. Puseh,A,138,6,9,20261,-8.56410,115.23580,district
+50101760,SD No. 1 Angantaka,SD,public,51.03.03,51.03.03.2005,Angantaka,Br. Desa,B,131,6,8,20261,-8.58200,115.23940,village
+50101900,SD No. 3 Angantaka,SD,public,51.03.03,51.03.03.2005,Angantaka,Br Kekeran,A,132,6,8,20261,-8.57810,115.23910,village
+50104662,TK BALI PUTRA,TK,private,51.03.03,51.03.03.2005,Angantaka,BR. PUSEH,B,90,5,5,20261,-8.58620,115.24160,village
+50101643,SMP NEGERI 2 ABIANSEMAL,SMP,public,51.03.03,51.03.03.2006,Sedang,Jl. Kamboja Sedang,A,873,29,54,20261,-8.57170,115.23920,village
+50101795,SD No. 1 Sedang,SD,public,51.03.03,51.03.03.2006,Sedang,"Jl. Kamboja, Br. Sigaran",A,150,6,11,20261,-8.57140,115.23920,village
+50101814,SD No. 3 Sedang,SD,public,51.03.03,51.03.03.2006,Sedang,"Jln. Batur, Br. Kauripan",B,90,6,9,20261,-8.56390,115.23960,village
+50101902,SD No. 2 Sedang,SD,public,51.03.03,51.03.03.2006,Sedang,Br.Sedang Jl Raya Kerasan,B,140,6,9,20261,-8.56440,115.23460,village
+50104692,TK GATOT KACA,TK,private,51.03.03,51.03.03.2006,Sedang,Jl. Setra Gede No. 2 Br. Sigaran,B,94,6,4,20261,-8.57150,115.24090,village
+69990577,SMA Negeri 2 Abiansemal,SMA,public,51.03.03,51.03.03.2006,Sedang,"JL. Denpasar-Abiansemal, Sedang, Abiansemal, Badung",A,930,28,60,20261,-8.57070,115.23140,village
+50101689,SMKS WIDYA MANDALA,SMK,private,51.03.03,51.03.03.2007,Mambal,JL. FLAMBOYAN III MAMBAL ABIANSEMAL,A,230,9,19,20261,-8.53100,115.21230,district
+50101796,SD No. 1 Mambal,SD,public,51.03.03,51.03.03.2007,Mambal,JALAN RAYA MAMBAL,A,145,6,8,20261,-8.55090,115.23110,district
+50101832,SD No. 3 Mambal,SD,public,51.03.03,51.03.03.2007,Mambal,Br Mambal Kajanan,A,202,9,12,20261,-8.54920,115.22310,village
+50101842,SD No. 4 Mambal,SD,public,51.03.03,51.03.03.2007,Mambal,Br. Umahanyar,A,50,6,8,20261,-8.54150,115.22140,village
+50101863,SD No. 2 Mambal,SD,public,51.03.03,51.03.03.2007,Mambal,Br. Semana,A,90,6,8,20261,-8.53110,115.22840,village
+50104640,TK PRAWIDIA DHARMA KUMARA MAMBAL,TK,private,51.03.03,51.03.03.2007,Mambal,BR. MAMBAL KAJANAN,B,72,5,5,20261,-8.54900,115.22310,village
+50104784,TK WANDIRA KUMARA I MAMBAL,TK,private,51.03.03,51.03.03.2007,Mambal,Br. Undagi,A,27,2,3,20261,-8.55260,115.21650,village
+50104785,TK WANDIRA KUMARA II MAMBAL,TK,private,51.03.03,51.03.03.2007,Mambal,BR. SEMANA,A,20,2,2,20261,-8.53200,115.22850,village
+69878378,KB WIDYA KUMARAYASA,KB,private,51.03.03,51.03.03.2007,Mambal,"RAYA MAMBAL, BR. UNDAGI MAMBAL",B,8,1,2,20261,-8.55610,115.21850,village
+69992653,PRATAMA WIDYALAYA TAMAN WIDYA KUMARAYASA,Pratama Widyalaya,private,51.03.03,51.03.03.2007,Mambal,Banjar Undagi Mambal Kelodan,B,,,1,20261,,,
+50101579,SD No. 5 Abiansemal,SD,public,51.03.03,51.03.03.2008,Abiansemal,"Br Dirgahayu, Gerih",A,133,6,8,20261,-8.55160,115.21120,village
+50101584,SD No. 6 Abiansemal,SD,public,51.03.03,51.03.03.2008,Abiansemal,"Jl. Kebyar Duduk, Br. Gunung",A,106,6,7,20261,-8.53500,115.19530,district
+50101606,SMKS PGRI 1 BADUNG,SMK,private,51.03.03,51.03.03.2008,Abiansemal,JL. LEKO LATU GERIH,A,265,10,17,20261,-8.53100,115.22600,district
+50101739,SD No. 2 Abiansemal,SD,public,51.03.03,51.03.03.2008,Abiansemal,Jl. Legong Banjar Juwet Desa Abiansemal Badung,B,99,6,9,20261,-8.52250,115.21690,village
+50101759,SD No. 1 Abiansemal,SD,public,51.03.03,51.03.03.2008,Abiansemal,Banjar Dirgahayu,A,137,6,8,20261,-8.55420,115.20950,village
+50101850,SD No. 4 Abiansemal,SD,public,51.03.03,51.03.03.2008,Abiansemal,"Br Pande,Abiansemal",A,144,6,10,20261,-8.52610,115.21120,village
+50101911,SD No. 3 Abiansemal,SD,public,51.03.03,51.03.03.2008,Abiansemal,Br Aseman,A,135,6,8,20261,-8.53370,115.21370,village
+50104691,TK DEWI GANDAWATI,TK,private,51.03.03,51.03.03.2008,Abiansemal,BR.DIRGAHAYU,B,41,3,2,20261,-8.55170,115.21080,village
+50104723,TK KUNTALA DEWI IV,TK,private,51.03.03,51.03.03.2008,Abiansemal,BR JUWET,C,35,2,2,20261,-8.52744,115.21842,village
+50104724,TK KUNTALA DEWI I,TK,private,51.03.03,51.03.03.2008,Abiansemal,"Br. Kedampal, SD No. 1 Abiansemal DYC",B,57,4,3,20261,-8.51810,115.21030,district
+50104725,TK KUNTALA DEWI II,TK,private,51.03.03,51.03.03.2008,Abiansemal,"Jln.Kijang Kencana I, Banjar Keraman",B,78,4,4,20261,-8.52610,115.21150,village
+50105580,TK WIDYA KUMARAYASA,TK,private,51.03.03,51.03.03.2008,Abiansemal,UNDAGI MAMBAL DS ABIANSEMAL,B,33,2,2,20261,-8.55580,115.21500,district
+69759186,SMKS KESEHATAN KERTI USADA,SMK,private,51.03.03,51.03.03.2008,Abiansemal,"JL. PENDET, LATUSARI, ABIANSEMAL, BADUNG, BALI",C,8,1,5,20261,-8.53781,115.21410,village
+69911962,KB Adnyani,KB,private,51.03.03,51.03.03.2008,Abiansemal,Br. Dirgahayu abiansemal badung,B,17,1,1,20261,-8.54780,115.21240,village
+69953310,KB SEKAR ALIT,KB,private,51.03.03,51.03.03.2008,Abiansemal,"Jln.Kijang Kencana I ,Br.Keraman Desa Abiansemal,Kec.Abiansemal",B,20,2,1,20261,-8.52933,115.21088,village
+69974419,TPA. ADNYANI,TPA,private,51.03.03,51.03.03.2008,Abiansemal,Br. DIRGAHAYU,B,1,1,1,20261,,,
+69974420,TK. ADNYANI,TK,private,51.03.03,51.03.03.2008,Abiansemal,Br. DIRGAHAYU,B,55,5,4,20261,-8.54780,115.21240,village
+69979113,SMP Negeri 5 Abiansemal,SMP,public,51.03.03,51.03.03.2008,Abiansemal,Abiansemal,B,1049,33,51,20261,-8.54528,115.21423,village
+70008009,PRATAMA WIDYALAYA ADNYANI,Pratama Widyalaya,private,51.03.03,51.03.03.2008,Abiansemal,"Jl.Leko No.76,Br.Dirgahayu,Abiansemal,Badung",B,,,,20261,,,
+50101639,SMP NEGERI 4 ABIANSEMAL,SMP,public,51.03.03,51.03.03.2009,Bongkasa,"Br.pengembungan, Ds.bongkasa",A,718,24,42,20261,-8.50520,115.22870,village
+50101765,SD No. 1 Bongkasa,SD,public,51.03.03,51.03.03.2009,Bongkasa,"Br. Pengembungan, Desa Bongkasa, Kec. Abiansemal, Kab. Badung",B,111,6,8,20261,-8.47880,115.24050,district
+50101855,SD No. 4 Bongkasa,SD,public,51.03.03,51.03.03.2009,Bongkasa,Br. Tanggayuda,B,81,6,8,20261,-8.47310,115.22670,district
+50101860,SD No. 2 Bongkasa,SD,public,51.03.03,51.03.03.2009,Bongkasa,Bongkasa,B,136,6,9,20261,-8.50310,115.23260,village
+50101891,SD No. 3 Bongkasa,SD,public,51.03.03,51.03.03.2009,Bongkasa,Br. Kambang,B,120,6,8,20261,-8.51060,115.22920,village
+50104730,TK MANUARA KERTI,TK,private,51.03.03,51.03.03.2009,Bongkasa,BR. TANGGA YUDA,C,62,7,5,20261,-8.50711,115.22942,village
+69878325,TK MANUARA KIRANA,TK,private,51.03.03,51.03.03.2009,Bongkasa,Br. Kutaraga,C,38,3,2,20261,,,
+50101576,SD No. 4 Taman,SD,public,51.03.03,51.03.03.2010,Taman,Br. Ketogan,A,93,6,8,20261,-8.49290,115.23300,village
+50101592,SD No. 5 Taman,SD,public,51.03.03,51.03.03.2010,Taman,Br. Pegongan.,A,88,6,7,20261,-8.48210,115.22750,village
+50101726,SD No. 1 Taman,SD,public,51.03.03,51.03.03.2010,Taman,Br. Gunung,A,95,6,8,20261,-8.48570,115.22610,village
+50101820,SD No. 3 Taman,SD,public,51.03.03,51.03.03.2010,Taman,Br. Jempeng,B,75,6,8,20261,-8.47310,115.22680,village
+50101906,SD No. 2 Taman,SD,public,51.03.03,51.03.03.2010,Taman,Br Dlodpasar,A,129,6,9,20261,-8.49070,115.22600,village
+50104782,TK UDYANA KUMARA I TAMAN,TK,private,51.03.03,51.03.03.2010,Taman,"Br. Dlodpasar, Desa Taman",A,84,4,3,20261,-8.49090,115.22620,village
+69934119,TK Udyana Kumara II Taman,TK,private,51.03.03,51.03.03.2010,Taman,Br. Jempeng Kauh,C,62,3,2,20261,,,
+50101650,SMP NEGERI 1 ABIANSEMAL,SMP,public,51.03.03,51.03.03.2011,Blahkiuh,Jl. Ciung Wanara,A,906,29,54,20261,-8.51050,115.21030,village
+50101704,SMA Negeri 1 Abiansemal,SMA,public,51.03.03,51.03.03.2011,Blahkiuh,JL. MAJAPAHIT,A,913,27,78,20261,-8.51100,115.21430,village
+50101764,SD No. 1 Blahkiuh,SD,public,51.03.03,51.03.03.2011,Blahkiuh,"Jl Kendedes Br. Benehkawan, Blahkiuh",A,95,6,9,20261,-8.51280,115.20660,village
+50101854,SD No. 4 Blahkiuh,SD,public,51.03.03,51.03.03.2011,Blahkiuh,"Br.kembangsari, Blahkiuh",A,82,6,8,20261,-8.50880,115.20830,village
+50101889,SD No. 3 Blahkiuh,SD,public,51.03.03,51.03.03.2011,Blahkiuh,"Jln. Panyembrama,Br. Benehkawan, Blahkiuh",B,139,6,8,20261,-8.51370,115.20700,village
+50103560,SD No. 2 Blahkiuh,SD,public,51.03.03,51.03.03.2011,Blahkiuh,"Br. Ulapan I, Blahkiuh",B,185,11,14,20261,-8.51720,115.20010,district
+50104765,TK SINGASARI I,TK,private,51.03.03,51.03.03.2011,Blahkiuh,BR. BENEHKAWAN,A,60,4,5,20261,-8.51270,115.20670,village
+50104766,TK SINGASARI II,TK,private,51.03.03,51.03.03.2011,Blahkiuh,BR ULAPAN II,B,36,3,4,20261,,,
+69878324,TK TUNAS WIDYA KUMARA,TK,private,51.03.03,51.03.03.2011,Blahkiuh,JL. PUPUTAN BADUNG,B,15,2,2,20261,-8.51830,115.20500,village
+69878381,KB WIDYA CHANDRA,KB,private,51.03.03,51.03.03.2011,Blahkiuh,BR. ULAPAN I,C,7,1,2,20261,-8.51010,115.21570,village
+P9948363,PKBM WIDYA CHANDRA,PKBM,private,51.03.03,51.03.03.2011,Blahkiuh,"Jl. Majapahit, Br. Ulapan I",B,78,9,5,20261,-8.51010,115.21570,village
+50103546,SD No. 1 Ayunan,SD,public,51.03.03,51.03.03.2012,Ayunan,Br Ambengan,A,80,6,9,20261,-8.49520,115.19960,village
+50103559,SD No. 2 Ayunan,SD,public,51.03.03,51.03.03.2012,Ayunan,Banjar Badung Tengah,A,111,6,8,20261,-8.50650,115.19920,village
+50104759,TK SHANTI KUMARA AYUNAN,TK,private,51.03.03,51.03.03.2012,Ayunan,Br. Badung Tengah,B,43,2,2,20261,-8.50630,115.19740,village
+69878380,KB AYUANA,KB,private,51.03.03,51.03.03.2012,Ayunan,"Jln. Rajawali, Br. Geria",B,37,3,2,20261,,,
+50101794,SD No. 1 Sangeh,SD,public,51.03.03,51.03.03.2013,Sangeh,Br Brahmana,A,130,6,8,20261,-8.48710,115.20920,village
+50101901,SD No. 2 Sangeh,SD,public,51.03.03,51.03.03.2013,Sangeh,Br. Tegal Gerana,A,157,6,9,20261,-8.46410,115.21170,village
+50103584,SD No. 3 Sangeh,SD,public,51.03.03,51.03.03.2013,Sangeh,Br. Pemijian,A,84,6,7,20261,-8.48990,115.20640,village
+50104672,TK DEWI GANGGA,TK,private,51.03.03,51.03.03.2013,Sangeh,BR.TEGAL GERANA,B,25,3,3,20261,-8.46966,115.21148,village
+50104767,TK SRIKANDI,TK,private,51.03.03,51.03.03.2013,Sangeh,BR. BRAHMANA,A,44,3,3,20261,-8.48730,115.21090,village
+69878388,KB KUMARA DHARMA KERTI II,KB,private,51.03.03,51.03.03.2013,Sangeh,"JLN. RAYA SANGEH, BR. BRAHMANA",B,14,2,1,20261,-8.48770,115.20910,village
+69950424,TK KUMARA DHARMA KERTI II,TK,private,51.03.03,51.03.03.2013,Sangeh,"jl. Raya Sangeh,, Br. Brahmana, Desa Sangeh,",A,38,3,2,20261,-8.48798,115.20890,village
+69978661,PRATAMA WIDYALAYA KUMARA DHARMA KERTI II,Pratama Widyalaya,private,51.03.03,51.03.03.2013,Sangeh,Br Brahmana,B,,,4,20261,,,
+77209342,PRATAMA WIDYALAYA KUMARA DHARMA KERTI II,Pratama Widyalaya,private,51.03.03,51.03.03.2013,Sangeh,Br Brahmana,,,,,20261,-8.48738,115.21001,village
+50103551,SD No. 1 Punggul,SD,public,51.03.03,51.03.03.2014,Punggul,Br. Tengah,A,148,6,8,20261,-8.49960,115.22010,village
+50103569,SD No. 2 Punggul,SD,public,51.03.03,51.03.03.2014,Punggul,Br. Kelodan,A,102,6,8,20261,-8.50350,115.22090,village
+50104788,TK WERDHI KUMARA,TK,private,51.03.03,51.03.03.2014,Punggul,"Jln. Raya Bongkasa, Br. Kelodan",A,90,7,8,20261,-8.50420,115.22160,village
+50101773,SD No. 1 Mekar Bhuana,SD,public,51.03.03,51.03.03.2015,MEKAR BHUANA,Br. Samu,B,114,6,8,20261,-8.55060,115.22510,village
+50101774,SD No. 2 Mekar Bhuana,SD,public,51.03.03,51.03.03.2015,MEKAR BHUANA,Br. Sigaran,B,112,6,9,20261,-8.53090,115.21970,district
+50103582,SD No. 3 Mekar Bhuana,SD,public,51.03.03,51.03.03.2015,MEKAR BHUANA,Br Bindu,B,79,6,9,20261,-8.54800,115.23020,village
+50103591,SD No. 4 Mekar Bhuana,SD,public,51.03.03,51.03.03.2015,MEKAR BHUANA,Br. Lambing,B,66,6,8,20261,-8.53440,115.21840,district
+50104654,TK SANTIKA DEWI,TK,private,51.03.03,51.03.03.2015,MEKAR BHUANA,BR. SAMU MEKAR BHUANA,B,22,2,2,20261,-8.55020,115.22390,village
+50104675,TK DEWI SARTIKA MEKAR BHUANA,TK,private,51.03.03,51.03.03.2015,MEKAR BHUANA,"BR. Lambing, Desa Mekar Bhuana, Kecamatan Abiansemal, Kabupaten Badung",B,6,1,1,20261,-8.55040,115.22640,village
+50104714,TK KUMARA PAKSIKA,TK,private,51.03.03,51.03.03.2015,MEKAR BHUANA,"Br. Sigaran, Desa Mekar Bhuana, Kecamatan Abiansemal, Kabupaten Badung",A,12,1,2,20261,-8.54860,115.23500,village
+70047156,PRATAMA WIDYALAYA SARASWATI WINDU KUMARA,Pratama Widyalaya,private,51.03.03,51.03.03.2015,MEKAR BHUANA,"Br Bindu, Mekar Bhuwana, Kec. Abiansemal, Kabupaten Badung, Bali 80352",B,,,,20261,,,
+50103553,SD No. 1 Selat,SD,public,51.03.03,51.03.03.2017,Selat,Br. Tegal Selat,B,171,7,10,20261,-8.49270,115.21000,district
+50104716,TK KUMARA SARI II,TK,private,51.03.03,51.03.03.2017,Selat,JL. GATOT KACA,B,69,4,4,20261,-8.47940,115.21790,village
+50101766,SD No. 1 Bongkasa Pertiwi,SD,public,51.03.03,51.03.03.2018,Bongkasa Pertiwi,Br. Tegalkuning,A,86,6,10,20261,-8.48830,115.23880,village
+50103561,SD No. 2 Bongkasa Pertiwi,SD,public,51.03.03,51.03.03.2018,Bongkasa Pertiwi,Br. Karang Dalem II,B,104,6,9,20261,-8.47870,115.24080,village
+50104642,TK DUTA KUSUMA PERTIWI,TK,private,51.03.03,51.03.03.2018,Bongkasa Pertiwi,SD NO. 1 BONGKASA PERTIWI,A,84,5,5,20261,,,
+50101559,SD No. 5 Carangsari,SD,public,51.03.04,51.03.04.2001,Carangsari,Carangsari,B,92,6,8,20261,-8.44880,115.21850,village
+50101768,SD No. 1 Carangsari,SD,public,51.03.04,51.03.04.2001,Carangsari,Br Pemijian,A,124,6,8,20261,-8.45050,115.22130,village
+50101893,SD No. 3 Carangsari,SD,public,51.03.04,51.03.04.2001,Carangsari,Br Telugtug,A,69,6,10,20261,-8.44310,115.22320,village
+50103602,SD No. 2 Carangsari,SD,public,51.03.04,51.03.04.2001,Carangsari,Br. Samuan Kawan,B,152,6,8,20261,-8.46110,115.21660,village
+50103859,SMP NEGERI 4 PETANG,SMP,public,51.03.04,51.03.04.2001,Carangsari,Br Anggungan,A,168,7,16,20261,-8.45340,115.22670,village
+50104712,TK KUMARA NGURAH RAI I CARANGSARI,TK,private,51.03.04,51.03.04.2001,Carangsari,BR. PEMIJIAN,B,79,6,6,20261,-8.45370,115.22000,village
+69967081,TK GIRI TUNAS KUMARA,TK,private,51.03.04,51.03.04.2001,Carangsari,"Jl. Raya Carang Sari, Br. Anggungan",B,22,2,2,20261,,,
+69967082,KB GIRI TUNAS KUMARA,KB,private,51.03.04,51.03.04.2001,Carangsari,"Jl. Raya Carang Sari, Br. Anggungan",B,12,1,1,20261,,,
+70007830,PRATAMA WIDYALAYA GIRI TUNAS KUMARA,Pratama Widyalaya,private,51.03.04,51.03.04.2001,Carangsari,BR. ANGGUNGAN – CARANGSARI – PRTANG – BADUNG - BALI,A,,,,20261,,,
+71487420,PRATAMA WIDYALAYA GIRI TUNAS KUMARA,Pratama Widyalaya,private,51.03.04,51.03.04.2001,Carangsari,BR. ANGGUNGAN,,,,,20261,-8.45014,115.22152,village
+50101644,SMP NEGERI 1 PETANG,SMP,public,51.03.04,51.03.04.2002,Petang,Jln. I Gusti Ngurah Rai No. 1 Petang,A,558,19,30,20261,-8.40140,115.21810,village
+50101793,SD No. 1 Petang,SD,public,51.03.04,51.03.04.2002,Petang,"Br. Petang Suci, Desa Petang",A,156,7,8,20261,-8.38990,115.21970,village
+50101812,SD No. 3 Petang,SD,public,51.03.04,51.03.04.2002,Petang,Br. Lipah,B,54,6,8,20261,-8.37850,115.21030,village
+50101870,SD No. 2 Petang,SD,public,51.03.04,51.03.04.2002,Petang,Br. Kerta,B,80,6,9,20261,-8.39780,115.22100,village
+50103610,SMA Negeri 1 Petang,SMA,public,51.03.04,51.03.04.2002,Petang,DESA PETANG,A,483,15,43,20261,-8.39290,115.21410,village
+50104706,TK KARTIKA YASA I PETANG,TK,private,51.03.04,51.03.04.2002,Petang,BR.PETANG,B,65,5,5,20261,-8.39970,115.21910,village
+70049450,TK NEGERI PEMBINA PETANG,TK,public,51.03.04,51.03.04.2002,Petang,"JL. MATARAM, DESA PETANG",B,26,2,2,20261,,,
+P9948365,PKBM WIDYA GIRI,PKBM,private,51.03.04,51.03.04.2002,Petang,Jln. Raya Ngurah Rai Petang,B,39,6,4,20261,-8.31957,115.23949,district
+50101568,SD No. 5 Belok,SD,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Br Lawak,B,37,6,8,20261,-8.26760,115.24210,village
+50101585,SD No. 6 Belok,SD,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Br Penikit,B,54,6,8,20261,-8.34580,115.23450,village
+50101638,SMP NEGERI 3 PETANG,SMP,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Jalan Raya Catur,A,213,8,18,20261,-8.28700,115.23910,village
+50101743,SD No. 2 Belok,SD,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Br. Jempanang,B,79,6,8,20261,-8.26900,115.23270,village
+50101762,SD No. 1 Belok,SD,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Br. Belok,B,65,6,7,20261,-8.29480,115.23910,village
+50101852,SD No. 4 Belok,SD,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Banjar Bon,B,103,6,8,20261,-8.24960,115.23580,village
+50101886,SD No. 3 Belok,SD,public,51.03.04,51.03.04.2003,BELOK/SIDAN,Jl. Raya Belok Sidan,B,97,6,7,20261,-8.32200,115.23950,village
+50104778,TK TUNAS MEKAR BELOK,TK,private,51.03.04,51.03.04.2003,BELOK/SIDAN,BR.SIDAN,B,76,5,5,20261,-8.30250,115.23490,district
+50101599,SD No. 5 Pelaga,SD,public,51.03.04,51.03.04.2004,Pelaga,Br. Semanik,C,52,6,7,20261,-8.27830,115.21150,village
+50101623,SMKN 1 PETANG,SMK,public,51.03.04,51.03.04.2004,Pelaga,JL. RAYA PUCAK MANGU,A,237,11,28,20261,-8.29520,115.22610,village
+50101634,SMP NEGERI 2 PETANG,SMP,public,51.03.04,51.03.04.2004,Pelaga,"Jl. Raya Pelaga, Petang",A,226,9,16,20261,-8.29470,115.22560,village
+50101790,SD No. 1 Pelaga,SD,public,51.03.04,51.03.04.2004,Pelaga,"Jl. Raya Pucak Mangu, Banjar Pelaga",C,131,7,7,20261,-8.29430,115.22540,village
+50101821,SD No. 3 Pelaga,SD,public,51.03.04,51.03.04.2004,Pelaga,Br. Nungnung Pelaga,B,125,6,8,20261,-8.31700,115.21980,village
+50101859,SD No. 4 Pelaga,SD,public,51.03.04,51.03.04.2004,Pelaga,Br Auman Pelaga,B,51,6,7,20261,-8.31420,115.21340,village
+50101868,SD No. 2 Pelaga,SD,public,51.03.04,51.03.04.2004,Pelaga,Br Tiyingan,B,75,6,8,20261,-8.29080,115.21180,village
+50104646,TK HINDU DHARMA SASTRA,TK,private,51.03.04,51.03.04.2004,Pelaga,BR. SEMANIK,B,33,3,3,20261,-8.28080,115.21551,village
+50104774,TK TUNAS HARAPAN II PELAGA,TK,private,51.03.04,51.03.04.2004,Pelaga,BR. PELAGA,B,29,3,3,20261,-8.29380,115.22504,village
+50104775,TK TUNAS HARAPAN I PELAGA,TK,private,51.03.04,51.03.04.2004,Pelaga,BR. NUNGNUNG,B,35,2,1,20261,-8.32010,115.22090,village
+69878395,TK.GIRI KUSUMA,TK,private,51.03.04,51.03.04.2004,Pelaga,Br. Bukit Munduk Tiying,B,12,2,2,20261,-8.35290,115.22206,village
+50103599,SD No. 1 Getasan,SD,public,51.03.04,51.03.04.2005,Getasan,Br Kauh,B,88,6,9,20261,-8.43390,115.22320,village
+50103603,SD No. 2 Getasan,SD,public,51.03.04,51.03.04.2005,Getasan,Br Ubud,A,36,6,8,20261,-8.43690,115.22250,district
+50104713,PAUD KUMARA NGURAH RAI II,TK,private,51.03.04,51.03.04.2005,Getasan,BR. KAUH,B,43,4,4,20261,-8.43345,115.22311,village
+50101823,SD No. 3 Pangsan,SD,public,51.03.04,51.03.04.2006,Pangsan,Br. Kasianan,C,32,6,8,20261,-8.41590,115.22450,village
+50103600,SD No. 1 Pangsan,SD,public,51.03.04,51.03.04.2006,Pangsan,Br Sekarmukti,B,105,6,7,20261,-8.42460,115.22310,district
+50103604,SD No. 2 Pangsan,SD,public,51.03.04,51.03.04.2006,Pangsan,Br Pangsan,B,44,6,8,20261,-8.41430,115.22180,village
+50104707,TK KARTIKA YASA IV,TK,private,51.03.04,51.03.04.2006,Pangsan,BR. PUNDUNG,B,47,4,5,20261,-8.40550,115.22240,village
+50101819,SD No. 3 Sulangai,SD,public,51.03.04,51.03.04.2007,Sulangai,Br. Abing,B,62,5,7,20261,-8.35710,115.21290,village
+50103601,SD No. 1 Sulangai,SD,public,51.03.04,51.03.04.2007,Sulangai,BR.SULANGAI,B,100,6,9,20261,-8.35270,115.20600,village
+50103605,SD No. 2 Sulangai,SD,public,51.03.04,51.03.04.2007,Sulangai,Br. Batulantang,B,36,6,8,20261,-8.35140,115.21610,village
+50103606,SD No. 4 Sulangai,SD,public,51.03.04,51.03.04.2007,Sulangai,Br.Sandakan,B,88,6,8,20261,-8.35380,115.22870,village
+50104717,TK KUMARA SARI III SULANGAI,TK,private,51.03.04,51.03.04.2007,Sulangai,BR. SULANGAI,B,67,4,3,20261,-8.35330,115.20650,village
+70005884,TK KUMARA SARI IV SULANGAI,TK,private,51.03.04,51.03.04.2007,Sulangai,Br. Sandakan Kangin,B,42,3,2,20261,,,
+50101504,SD No. 7 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Jl. Praja Sentral Nusa Dua,A,338,12,18,20261,-8.79650,115.21740,village
+50101530,SD No. 8 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Jln. Ayodya No 10,A,403,13,16,20261,-8.80120,115.22090,village
+50101586,SD No. 6 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Jl. Pratama Gg. Pendidikan Link. Terora,A,346,12,17,20261,-8.77940,115.22130,village
+50101627,SMP DWIJENDRA BUALU,SMP,private,51.03.05,51.03.05.1004,Benoa,"Jln. I Gst. Ngurah Rai, Nusa Dua. Bali",A,21,3,4,20261,-8.79610,115.21800,village
+50101680,SD No. 9 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Br. Mumbul,A,328,12,14,20261,-8.78300,115.19710,village
+50101688,SMKN 1 KUTA SELATAN,SMK,public,51.03.05,51.03.05.1004,Benoa,"JL. GEDONG SARI,BY PASS NGURAH RAI NUSA DUA LINK. MUMBUL",A,1858,57,113,20261,-8.79230,115.20040,village
+50101690,SMKS NUSA DUA,SMK,private,51.03.05,51.03.05.1004,Benoa,JL. BY PASS NGURAH RAI 108 NUSA DUA,A,679,26,43,20261,-8.78630,115.20330,village
+50101699,SMAS DWIJENDRA BUALU,SMA,private,51.03.05,51.03.05.1004,Benoa,JL. I GST. NGURAH RAI NUSA DUA,B,78,3,10,20261,-8.78640,115.19720,village
+50101736,SD No. 5 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,"Jl Calonarang, Lingkungan Banjar Penyarikan",A,346,12,17,20261,-8.80050,115.22300,village
+50101757,SD No. 2 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Jalan Celagi Nunggul Br.Sawangan,B,266,10,11,20261,-8.82610,115.21050,village
+50101763,SD No. 1 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Jln. I Gusti Ngurah Rai - Nusa Dua,A,501,18,22,20261,-8.79560,115.21750,village
+50101853,SD No. 4 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,Jln. Taman Siswa No 4 Br. Mumbul Nusa Dua,A,506,18,25,20261,-8.78570,115.19720,village
+50101887,SD No. 3 Benoa,SD,public,51.03.05,51.03.05.1004,Benoa,"Jln. Pura Dukuh Sari Kampial, Kelurahan Benoa",A,513,18,23,20261,-8.80580,115.19660,village
+50103399,SD NUSA DUA,SD,private,51.03.05,51.03.05.1004,Benoa,Jln Taman Mahardika No. 4 Mumbul Nusa Dua,A,266,11,12,20261,-8.78520,115.20360,village
+50103401,SD TUNAS KASIH,SD,private,51.03.05,51.03.05.1004,Benoa,By Pass Ngurah Rai Nusa Dua,A,108,6,9,20261,-8.78760,115.20550,village
+50103609,SMP NUSA DUA,SMP,private,51.03.05,51.03.05.1004,Benoa,Jl. By Pass Nusa Dua,A,201,6,11,20261,-8.78500,115.20360,village
+50103866,SMP Negeri 4 Kuta Selatan,SMP,public,51.03.05,51.03.05.1004,Benoa,"Jln. Praja Sentral, Benoa",A,1138,33,64,20261,-8.79630,115.21710,village
+50104690,TK GANARIA,TK,private,51.03.05,51.03.05.1004,Benoa,JL. Taman Mahardika No. 1 Mumbul,B,32,2,2,20261,,,
+50104694,TK GIRI KUMARA,TK,private,51.03.05,51.03.05.1004,Benoa,JL. TAMAN GIRI 15A MUMBUL,B,73,5,5,20261,-8.78859,115.19656,village
+50104740,TK NIRARTHA I BUALU,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Metila No. 1, Lingkungan Pande",A,67,4,3,20261,-8.80030,115.22060,village
+50104741,TK NIRARTHA II BUALU,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Pratama Gg. Pendidikan, Lingkungan Terora",B,37,2,1,20261,,,
+50104742,TK NIRARTHA III BUALU,TK,private,51.03.05,51.03.05.1004,Benoa,Jl. By Pass I Gusti Ngurah Rai Nusa Dua,C,31,3,1,20261,-8.79633,115.21882,village
+50104794,TK WIDYA KUMARA,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Darmawangsa, Br. Menesa",B,90,5,6,20261,-8.80770,115.19818,village
+69725682,SMKS KESEHATAN GANA HUSADA,SMK,private,51.03.05,51.03.05.1004,Benoa,"JL. TAMAN MAHARDIKA, NO. 8, NUSA DUA",A,68,6,7,20261,-8.80580,115.21580,village
+69819649,MIS Baitul Amin,MI,private,51.03.05,51.03.05.1004,Benoa,"Jl. Kurusetra, No. 79X Komplek Puja Mandala, Nusa Dua",A,,,,20261,-8.80060,115.21420,village
+69853271,MTs. Baitul Amin,MTs,private,51.03.05,51.03.05.1004,Benoa,Jl. Kurusetra 79X Puja Mandala Badung,A,,,,20261,-8.80275,115.20866,village
+69865311,RA Baitul Amin,RA,private,51.03.05,51.03.05.1004,Benoa,Jl Kuruksetra No 79X Sebelah Komplek Puja,B,,,,20261,-8.80061,115.21410,village
+69878286,TK GAYATRI,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Taman Giri, Gg. Banteng V No.3, Lingk. Mumbul",A,37,2,2,20261,-8.79750,115.19490,village
+69878287,TK Pradnyan,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Bay Pass I Gusti Ngurah Rai Nusa Dua, Br. Mumbul",B,49,4,2,20261,-8.78470,115.19740,village
+69878288,PAUD Permata Udayana,TK,private,51.03.05,51.03.05.1004,Benoa,JL. TEGES GEDE,A,57,3,2,20261,-8.78478,115.19611,district
+69878289,Tk Giri Sari Kumara,TK,private,51.03.05,51.03.05.1004,Benoa,"Jln Celagi Nunggul No.1, Lingk. Sawangan",B,29,3,2,20261,-8.82555,115.21208,village
+69878290,TK BINTANG PRATAMA,TK,private,51.03.05,51.03.05.1004,Benoa,Jalan Pratama No.37A,B,33,3,3,20261,-8.79300,115.22450,village
+69878299,TK Nuansa Udayana Siligita,TK,private,51.03.05,51.03.05.1004,Benoa,Jl. Siligita No. 111 A,A,165,10,9,20261,-8.79683,115.21631,village
+69878328,KB Pradnyan,KB,private,51.03.05,51.03.05.1004,Benoa,"Jl. Bay Pass I Gusti Ngurah Rai Nusa Dua, Br. Mumbul",B,3,1,,20261,-8.78470,115.19740,village
+69878329,KB Permata Udayana,KB,private,51.03.05,51.03.05.1004,Benoa,JL. TEGES GEDE,B,1,1,1,20261,-8.78480,115.19610,district
+69878330,PAUD NUANSA UDAYANA,KB,private,51.03.05,51.03.05.1004,Benoa,Jalan siligita No. 111 A Nusa Dua,A,10,1,1,20261,,,
+69878398,TPA PERMATA UDAYANA,TPA,private,51.03.05,51.03.05.1004,Benoa,JL. TEGES GEDE,B,14,2,2,20261,-8.78480,115.19610,district
+69878399,TPA NUANSA UDAYANA,TPA,private,51.03.05,51.03.05.1004,Benoa,Jalan siligita No. 111 A Nusa Dua,B,1,1,1,20261,,,
+69900166,PAUD BINTANG TIMUR,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Bisma, No. 8 Benoa",A,61,5,4,20261,-8.80560,115.21070,village
+69941782,MAS Baitul Amin,MA,private,51.03.05,51.03.05.1004,Benoa,Jln. Kuru Setra No.79X Komplek Puja Mandala Nusa Dua,A,,,,20261,,,
+69946267,SMP Tunas Kasih,SMP,private,51.03.05,51.03.05.1004,Benoa,"jln. By Pass Ngurah Rai, No. 73 X, Mumbul",B,63,3,4,20261,-8.79597,115.21714,village
+69976578,SD Bintang Timur,SD,private,51.03.05,51.03.05.1004,Benoa,"Jl. Bisma No. 8, Kurusetra",A,157,8,9,20261,-8.79722,115.20032,village
+69990384,SMA Negeri 2 Kuta Selatan,SMA,public,51.03.05,51.03.05.1004,Benoa,"JL Taman Werdi, Br. Mumbul, Benoa, Kuta Selatan",A,1039,30,63,20261,-8.78300,115.19810,village
+69993068,TK WERDI SASTRA,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Taman Giri, Perum Giri Hill Permata 7/7, Lingk. Menesa",B,36,2,2,20261,-8.79695,115.18743,village
+70006250,RA NAILUL HUDA,RA,private,51.03.05,51.03.05.1004,Benoa,JL. NUANSA UTAMA SELATAN XXPERUM KORI NUANSA,B,,,,20261,-8.80370,115.18360,village
+70008276,SMP WERDI SASTRA,SMP,private,51.03.05,51.03.05.1004,Benoa,"Jl. Taman Giri Perum Giri Hill Permata 7 No. 7, Lingk. Menesa",B,40,3,6,20261,-8.79740,115.18540,village
+70010301,TK ARUNA MULIA NUSA DUA,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Kuru Setra, Gg. Mandala No. XII Lingk Br. Pande",B,192,11,11,20261,-8.80100,115.21460,village
+70010303,KB ARUNA MULIA NUSA DUA,KB,private,51.03.05,51.03.05.1004,Benoa,"Jl. Kuru Setra, Gg. Mandala No. XII Lingk Br. Pande",A,75,5,5,20261,-8.80100,115.21460,village
+70013612,SD WERDI SASTRA,SD,private,51.03.05,51.03.05.1004,Benoa,"Jl. Taman Giri, Perum Giri Hill. Permata 7 No. 7, Lingk. Menesa, Kampial",B,179,7,9,20261,-8.79751,115.19033,village
+70025272,TK AISYIYAH BUSTANUL ATHFAL MENTARI NUSA DUA,TK,private,51.03.05,51.03.05.1004,Benoa,"Jl. Darmawangsa No. 2, Br. Ancak, Kel. Benoa",B,64,4,4,20261,-8.80280,115.20650,village
+70035777,TK.DOMINIKAN ROSARIO SUCI DARI POMPEI,TK,private,51.03.05,51.03.05.1004,Benoa,"JL. PULASARI NO. 15, LINGK. BUALU",B,38,3,2,20261,-8.79780,115.20110,village
+70037306,PRATAMA WIDYALAYA GIRI SARI KUMARA,Pratama Widyalaya,private,51.03.05,51.03.05.1004,Benoa,Jl. Celagi nunggul No. 1 Lingkungan Banjar Sawangan,B,,,,20261,,,
+70041745,SD BINTANG PRATAMA,SD,private,51.03.05,51.03.05.1004,Benoa,JL. PRATAMA NO. 37A,B,55,6,7,20261,,,
+K7785166,LEMBAGA KURSUS MARITIM NUSA DEWATA INTERNASIONAL,Kursus,private,51.03.05,51.03.05.1004,Benoa,"PERTOKOAN NIAGA NUSA DUA NO. 1, JL. I GUSTI NGURAH RAI, LINGKUNGAN BUALU",,,,,20261,-8.79785,115.21573,village
+K9997299,LKP BALI NIRWANA SPA SCHOOL INTERNATIONAL,Kursus,private,51.03.05,51.03.05.1004,Benoa,"Jl. Beranda Raya No.27, Lingk. Mumbul",,,,,20261,,,
+K9998587,LKP LEGACY INTERNATIONAL COLLEGE,Kursus,private,51.03.05,51.03.05.1004,Benoa,"JALAN TUNJUNG SARI BLOK 1/10, LINGK.MUMBUL",,,,,20261,,,
+P9948293,PKBM WERDI SASTRA,PKBM,private,51.03.05,51.03.05.1004,Benoa,"JL. TAMAN GIRI PERUM GIRI HILL, PERMATA 7 NO 7 MUMBUL",B,45,9,2,20261,-8.79740,115.19020,village
+50101636,SMP NEGERI 3 KUTA SELATAN,SMP,public,51.03.05,51.03.05.1005,Tanjung Benoa,Jalan Pratama Tanjung Benoa,A,498,17,30,20261,-8.76150,115.22210,village
+50101727,SD No. 1 Tanjung Benoa,SD,public,51.03.05,51.03.05.1005,Tanjung Benoa,Jl. Pantai Taman Sari Tanjung Benoa,A,304,12,15,20261,-8.75410,115.22060,village
+50101907,SD No. 2 Tanjung Benoa,SD,public,51.03.05,51.03.05.1005,Tanjung Benoa,Jl. Taman Sari No. 1,A,382,14,20,20261,-8.76350,115.22180,village
+69878291,TK.JALADI KUMARA,TK,private,51.03.05,51.03.05.1005,Tanjung Benoa,JL.TAMAN SARI,A,82,4,4,20261,-8.76337,115.22081,village
+70006463,KB FIRST BRIDGE TANJUNG BENOA,KB,private,51.03.05,51.03.05.1005,Tanjung Benoa,"Jl. Setra Gandamayu No. 42, Lingk. Tengkulung",A,7,2,1,20261,,,
+70006464,TK FIRST BRIDGE TANJUNG BENOA,TK,private,51.03.05,51.03.05.1005,Tanjung Benoa,"Jl. Setra Gandamayu No. 42, Lingk. Tengkulung",C,7,2,1,20261,-8.76820,115.21980,village
+50101514,SD No. 7 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jln. Wanagiri,A,289,10,13,20261,-8.78630,115.16260,village
+50101528,SD No. 6 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jln By Pass Ngurah Rai Jimbaran,B,337,12,18,20261,-8.78220,115.17950,village
+50101536,SD No. 8 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jln. Petasikan II,A,188,8,12,20261,-8.79940,115.17460,village
+50101564,SD No. 5 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jl. Pemelisan Agung,A,311,12,17,20261,-8.77030,115.17240,village
+50101630,SMP TAMAN SASTRA,SMP,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Bukit Permai Jimbaran,A,88,5,8,20261,-8.78220,115.16440,village
+50101652,SMP NEGERI 1 KUTA SELATAN,SMP,public,51.03.05,51.03.05.1006,Jimbaran,Jl. Wanagiri Jimbaran,A,1190,33,58,20261,-8.78600,115.16330,village
+50101664,SLB Negeri 1 Badung,SLB,public,51.03.05,51.03.05.1006,Jimbaran,Jl By Pass Ngurah Rai Jimbaran,A,244,51,32,20261,-8.78370,115.18370,village
+50101670,SD No. 9 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jln. Taman Jimbaran,A,377,13,17,20261,-8.78410,115.19390,village
+50101714,SD No. 11 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,"Jln Danau Tamblingan II, Perum Taman Geriya",A,447,16,21,20261,-8.78880,115.18600,village
+50101730,SD No. 10 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,"Jln Bukit Hijau Simpangan,jimbaran",A,416,15,20,20261,-8.79760,115.15800,village
+50101771,SLB D YPAC CABANG BALI-TKSDSMP,SLB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. By Pass Ngrh.Rai km 30,B,38,11,12,20261,-8.78570,115.19140,village
+50101803,SD No. 1 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jl Tegal Sari,B,282,11,14,20261,-8.77070,115.17630,village
+50101824,SD No. 3 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jl Bantas Kangin Jimbaran,A,261,10,12,20261,-8.76820,115.17510,village
+50101837,SD No. 4 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,"Jln Uluwatu,simpangan Jimbaran,kuta Sel.",A,509,18,24,20261,-8.79920,115.16110,village
+50101881,SD No. 2 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jln. Balangan Pratama Lingkungan Cengiling,A,168,6,7,20261,-8.80970,115.14160,village
+50103400,SD TAT TWAM ASI,SD,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Nuansa Raya No 1 Jimbaran,A,163,6,9,20261,-8.79400,115.18690,district
+50103402,SD WIDIATMIKA,SD,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Raya Kampus Udayana, Pondok Taman Nusantara No. 1 Jimbaran",A,525,21,34,20261,-8.78760,115.17670,village
+50103863,SD TAMAN RAMA JIMBARAN,SD,private,51.03.05,51.03.05.1006,Jimbaran,Perum Puri Gading Cenggiling Jimbaran,A,375,14,24,20261,-8.80080,115.14600,village
+50103864,SD CENDEKIA HARAPAN,SD,private,51.03.05,51.03.05.1006,Jimbaran,Jln. Seruni I/2 No. 8 Puri Gading,A,167,7,8,20261,-8.79900,115.14880,village
+50103865,SD PELANGI JIMBARAN,SD,private,51.03.05,51.03.05.1006,Jimbaran,Nuansa Utama XI A / 2,C,61,6,6,20261,-8.79910,115.18590,district
+50103881,SMP TAMAN RAMA JIMBARAN,SMP,private,51.03.05,51.03.05.1006,Jimbaran,Perum Puri Gading Cengiling,A,147,6,8,20261,-8.80120,115.14630,village
+50103889,SMA Taman Rama Jimbaran,SMA,private,51.03.05,51.03.05.1006,Jimbaran,KOMP. PERUM PURI GADING BLOK A BR. CENGILING,A,95,3,10,20261,-8.79910,115.15520,village
+50103891,SMKS ILKOM GANESHA UDAYANA,SMK,private,51.03.05,51.03.05.1006,Jimbaran,JL.ULUWATU I NO 81B JIMBARAN,B,35,5,7,20261,-8.77760,115.17050,village
+50103899,SD No. 12 Jimbaran,SD,public,51.03.05,51.03.05.1006,Jimbaran,Jalan Danau Batur Raya Lingkungan Taman Griya,A,341,12,18,20261,-8.79040,115.18720,village
+50104644,TK GARUDA BILINGUAL SCHOOL,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. PARIGATA NO. 7 KAMPUS UNUD,B,30,2,2,20261,-8.78380,115.17720,village
+50104649,TK KUSUMA DARMA,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. SMP TAMAN SASTRA,A,165,9,9,20261,-8.78230,115.16480,village
+50104656,TK TAT TWAM ASI,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. NUANSA RAYA NO. 1 Taman Griya,B,76,5,4,20261,-8.79410,115.18650,district
+50104670,TK CENDEKIA HARAPAN,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. SERUNI 12/8 PURI GADING JIMBARAN,A,25,2,2,20261,-8.79916,115.14876,village
+50104687,TK DUTA KUSUMA,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. ULUWATU GG. ALAS KUSUMA II JIMBARAN,C,33,3,2,20261,-8.82265,115.18066,district
+50104718,TK KUMARA SARI IV,TK,private,51.03.05,51.03.05.1006,Jimbaran,"JL. BATAS KANGIN GG. PUSEH JIMBARAN, Br. UBUNG",B,102,5,5,20261,-8.76855,115.17472,village
+50104743,TK NUANSA UDAYANA,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. MANDIRI NO. 72 TAMAN GRIYA JIMBARAN,A,78,5,5,20261,-8.79532,115.18266,village
+50104744,TK PELANGI JIMBARAN,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. Nuansa Utama XIa no 2 Kori Nuansa Jimbaran,A,19,2,2,20261,,,
+50104745,TK PENTA TAMAN SARI,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. RAYA ULUWATU,B,59,4,4,20261,-8.79483,115.16290,village
+50104769,TK TAMAN GRIYA,TK,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. By Pass Ngurah Rai, Gang Taman Anyar 15 Jimbaran, Kuta Selatan, Badung",B,63,4,3,20261,-8.78460,115.18590,village
+50104776,TK TUNAS KASIH,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. BY PAS NGURAH RAI 73X,A,22,2,1,20261,-8.78788,115.14557,village
+50104791,TK WIDIATMIKA,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. KEMBAR KAMPUS UNUD JIMBARAN,A,94,5,4,20261,-8.78800,115.17670,village
+50105460,SMP WIDIATMIKA,SMP,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Raya Kampus Udayana, Pondok Taman Nusantara No. 1 Jimbaran",A,374,12,27,20261,-8.78770,115.17670,village
+60721542,MIS INSAN MULIA,MI,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Goa Gong, Gg. Tanjung Sari No. 4-5, Kuta Selatan, Badung",A,,,,20261,-8.80180,115.17190,village
+69725683,SD BINTANG MANDIRI,SD,private,51.03.05,51.03.05.1006,Jimbaran,"JL. KAMPUS UNUD TAMAN AMBENGAN 9 TM, JIMBARAN",A,258,11,17,20261,-8.79200,115.15520,village
+69726419,MTSS AL-MAARIF,MTs,private,51.03.05,51.03.05.1006,Jimbaran,JL. Taman Baruna Gg. Cendana No. 1 Jimbaran,A,,,,20261,-8.78040,115.18610,village
+69750163,RA INSAN MULIA,RA,private,51.03.05,51.03.05.1006,Jimbaran,JL. GOA GONG GANG TANJUNG SARI NO.4,B,,,,20261,-8.80161,115.17177,village
+69856344,SD ASIAN INTERCULTURAL SCHOOL BALI,SPK SD,private,51.03.05,51.03.05.1006,Jimbaran,"KOMPLEK PERUM PURI GADING BUILDING SEKTOR B, BR. CENGILING",A,177,10,12,20261,-8.80140,115.14620,village
+69856345,SMP ASIAN INTERCULTURAL SCHOOL BALI,SPK SMP,private,51.03.05,51.03.05.1006,Jimbaran,"KOMPLEK PERUM PURI GADING BUILDING SEKTOR B, BR. CENGILING",A,70,4,3,20261,-8.78318,115.16759,village
+69878292,TK TADIKA PURI,TK,private,51.03.05,51.03.05.1006,Jimbaran,DANAU BUYAN BARAT BLOK E 3,B,17,2,1,20261,-8.78788,115.14557,village
+69878294,TK MENTARI FAJAR,TK,private,51.03.05,51.03.05.1006,Jimbaran,"GOA GONG GG MENTARI, BR ANGGA SWARA",B,27,2,2,20261,-8.80240,115.17380,village
+69878296,TK AISYIYAH BADUNG,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL BY PASS NGURAH RAI 41x GANG MELANTING SARI JIMBARAN,B,18,2,1,20261,-8.78188,115.18073,village
+69878297,TK MUTIARA BUNDA,TK,private,51.03.05,51.03.05.1006,Jimbaran,DANAU TAMBLINGAN IV,B,33,2,1,20261,-8.79910,115.18890,district
+69878298,PAUD DINI KUMARA,TK,private,51.03.05,51.03.05.1006,Jimbaran,Jalan Uluwatu II Jimbaran,B,47,4,4,20261,-8.78130,115.17580,village
+69878333,KB MENTARI FAJAR,KB,private,51.03.05,51.03.05.1006,Jimbaran,"GOA GONG GG MENTARI, BR ANGGA SWARA",C,7,1,3,20261,-8.80240,115.17370,village
+69878334,KB KUSUMA DHARMA,KB,private,51.03.05,51.03.05.1006,Jimbaran,JLN. SMP TAMAN SASTRA JIMBARAN,A,18,1,1,20261,-8.78334,115.16086,village
+69878336,KB NUANSA UDAYANA,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Mandiri No. 72 Lingk. Taman Griya,B,5,1,,20261,,,
+69878337,KB MUTIARA BUNDA,KB,private,51.03.05,51.03.05.1006,Jimbaran,DANAU TAMBLINGAN IV,B,9,2,1,20261,-8.79760,115.19020,district
+69878401,TPA MUTIARA BUNDA,TPA,private,51.03.05,51.03.05.1006,Jimbaran,DANAU TAMBLINGAN IV,B,19,2,1,20261,-8.78960,115.18650,village
+69885675,RA. Al Maarif,RA,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Celagi Basur 18 X Jimbaran,B,,,,20261,-8.76855,115.16944,village
+69896920,TK LENTERA HATI,TK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Taman Baruna No. 14 Jimbaran,A,95,5,5,20261,-8.77998,115.18526,village
+69911978,TK Bintang Mandiri,TK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Kampus Unud Taman Ambengan 9 TM Jimbaran Badung,A,63,4,5,20261,-8.78665,115.17726,village
+69911980,KB Bintang Mandiri,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Kampus Unud Taman Ambengan 9 TM Jimbaran Badung,A,19,2,2,20261,,,
+69912066,TK Taman Rama,TK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Perum Puri Gading Blok A Br. Cengiling Jimbaran,A,72,5,4,20261,-8.78870,115.18604,village
+69912464,KB Taman Rama,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Perum Puri Gading Blok A Br. Cengiling Jimbaran,A,16,2,2,20261,-8.80140,115.14620,village
+69914619,PAUD LENTERA HATI,KB,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Taman Baruna, No. 14 Jimbaran",A,9,1,1,20261,-8.77998,115.18526,village
+69916400,KB Garuda Bilingual School,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Parigata No. 7,A,11,1,2,20261,-8.78381,115.17727,village
+69930505,KB Widiatmika,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Kembar Kampus Udayana Pondok Taman Nusantara No. 1 Jimbaran Badung,A,11,2,2,20261,-8.77221,115.17397,village
+69937735,SMP Bintang Mandiri,SMP,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Kampus UNUD, Taman Ambengan, 9 TM, Jimbaran",A,164,6,10,20261,-8.78570,115.17680,village
+69939130,SMK TI Bali Global Jimbaran,SMK,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Raya Kampus Udayana Jimbaran, Kuta Selatan, Badung",B,167,11,17,20261,-8.78750,115.17770,village
+69940467,Sekolah Menengah Pertama Cendekia Harapan,SPK SMP,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Seruni I-2, No. 8 Perum. Puri Gading Jimbaran",A,72,4,5,20261,-8.79910,115.14860,village
+69947862,SD Lentera Hati,SD,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Taman Baruna, No. 14, Kel. Jimbaran",A,390,15,18,20261,-8.78887,115.20848,district
+69950473,TK PERMATA KASIH,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. NUANSA UTAMA VIII/15 KORI NUANSA JIMBARAN,B,4,1,1,20261,-8.79791,115.18539,district
+69957781,MIS Nailul Huda,MI,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Nuansa Utama Selatan XX, Perum Kori Nuansa",B,,,,20261,-8.80340,115.18320,district
+69965641,TK TAMAN EDEN JIMBARAN,TK,private,51.03.05,51.03.05.1006,Jimbaran,"Jalan Kampus Udayana, gang Giri Dahari No. 7, Jimbaran",B,6,1,3,20261,-8.80300,115.16390,village
+69975389,TK Mutiara,TK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Lingkar Timur Udayana No. 8,A,126,8,7,20261,-8.79510,115.17830,village
+69975390,KB Mutiara,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Lingkar Timur Udayana No. 8,A,15,1,2,20261,,,
+69983046,MIS AL-MA`ARIF NUSANTARA,MI,private,51.03.05,51.03.05.1006,Jimbaran,JL. CELAGI BASUR NO.18X LING.BR JERO KUTA,B,,,,20261,,,
+69990716,TK NEGERI PEMBINA KUTA SELATAN,TK,public,51.03.05,51.03.05.1006,Jimbaran,"Jln. Danau Tamblingan II, PERUM Taman Griya",B,45,3,3,20261,-8.78870,115.18630,village
+69993566,MTs INSAN MULIA BALI,MTs,private,51.03.05,51.03.05.1006,Jimbaran,JLN. GOA GONG GG. TANJUNG SARI NO. 4-5,A,,,,20261,,,
+69995759,SMA WIDIATMIKA,SMA,private,51.03.05,51.03.05.1006,Jimbaran,JL. KEMBAR KAMPUS UDAYANA NO. 8 JIMBARAN-BADUNG,B,115,5,14,20261,-8.78240,115.17840,village
+70000545,SMK WIDIATMIKA,SMK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Raya Kampus Universitas Udayana No. 8 Jimbaran,B,96,9,13,20261,-8.78250,115.17840,village
+70000633,KB ANAK PELANGI,KB,private,51.03.05,51.03.05.1006,Jimbaran,"JL. PURI GADING, Br. BHUANA GUBUG",A,8,3,1,20261,-8.80390,115.15630,village
+70004837,SMA CENDEKIA HARAPAN,SMA,private,51.03.05,51.03.05.1006,Jimbaran,"Jln. Seruni, Blok I2 N0. 8 Puri Gading, Jimbaran",A,27,3,3,20261,-8.83131,115.08714,district
+70004857,SDTK Anak Raja,SDTK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Baypass Ngurah Rai No 30x Jimbaran,C,,,,20261,-8.78281,115.17988,village
+70008136,TK CAHAYA BANGSA JIMBARAN,TK,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Nuansa Utama No.1, Lingk. Taman Griya",B,35,2,1,20261,-8.79104,115.18671,village
+70008141,TK BAHTERA BUKIT ZAITUN,TK,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Raya Puri Gading, Gg. Garing No.11A, Lingk. Bhuana Gubug",A,58,4,3,20261,-8.80477,115.15666,village
+70008145,TK ANAK PELANGI,TK,private,51.03.05,51.03.05.1006,Jimbaran,"JL. PURI GADING, Br. BHUANA GUBUG",B,65,4,2,20261,-8.80390,115.15630,village
+70008146,SD MUTIARA,SD,private,51.03.05,51.03.05.1006,Jimbaran,JL. LINGKAR TIMUR UDAYANA NO. 8,A,472,18,19,20261,-8.79510,115.17830,village
+70010660,SMK Widya Wisata Jimbaran,SMK,private,51.03.05,51.03.05.1006,Jimbaran,"Jalan Raya Uluwatu, Gang Cempaka N0.3 Jimbaran",B,128,6,11,20261,-8.79600,115.16330,village
+70011169,SMP MUTIARA,SMP,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Lingkar Timur Udayana 8 Jimbaran,A,181,7,11,20261,-8.79510,115.17830,village
+70011574,SD K SOVERDI,SD,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Soverdi No. 1, Batungongkong, Lingk. Angga Swara, Jimbaran, Kuta Selatan",A,508,18,22,20261,-8.80305,115.18254,village
+70026915,SMA BINTANG MANDIRI,SMA,private,51.03.05,51.03.05.1006,Jimbaran,"Jalan Taman Ambengan 9TM, Desa/Kelurahan Jimbaran, Kec.Kuta Selatan, Kab. Badung",A,93,4,14,20261,-8.78552,115.17680,village
+70029078,MA Cahaya Cendekia,MA,private,51.03.05,51.03.05.1006,Jimbaran,Jalan Taman Baruna Gg. Cendana No. 1,A,,,,20261,,,
+70030607,TK. DAMAR BALI SCHOOL,TK,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Uluwatu I No. 125B,A,108,6,9,20261,,,
+70030732,TPA. DAMAR BALI SCHOOL,TPA,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Uluwatu I No. 125B,A,21,2,2,20261,-8.78430,115.16660,village
+70030733,KB. DAMAR BALI SCHOOL,KB,private,51.03.05,51.03.05.1006,Jimbaran,Jl. Uluwatu I No. 125B,A,22,2,5,20261,,,
+70053520,TPA BLUE DOLPHIN PLAYSKOOL,TPA,private,51.03.05,51.03.05.1006,Jimbaran,"JL AMPEL GADING NO.2, LINGK. BANJAR BHUANA GUBUG",,1,1,1,20261,,,
+70053523,TK BLUE DOLPHIN PLAYSKOOL,TK,private,51.03.05,51.03.05.1006,Jimbaran,"JL AMPEL GADING NO.2, LINGK. BANJAR BHUANA GUBUG",,11,2,2,20261,,,
+70053524,KB BLUE DOLPHIN PLAYSKOOL,KB,private,51.03.05,51.03.05.1006,Jimbaran,"JL AMPEL GADING NO.2, LINGK. BANJAR BHUANA GUBUG",,7,1,,20261,,,
+70053694,TK BIOSPHERE SCHOOL,TK,private,51.03.05,51.03.05.1006,Jimbaran,"JALAN KARANG MAS, JIMBARAN HUB JLOFT- 1F",,23,2,2,20261,,,
+70053695,KB BIOSPHERE SCHOOL,KB,private,51.03.05,51.03.05.1006,Jimbaran,"JALAN KARANG MAS, JIMBARAN HUB JLOFT- 1F",,16,1,1,20261,,,
+70058394,TK. PUTRA MAHOTAMA CENGILING,TK,private,51.03.05,51.03.05.1006,Jimbaran,JL. PANTAI BALANGAN LINGKUNGAN CENGILING KELURAHAN JIMBARAN,,37,3,2,20261,,,
+70059495,MA Unggulan Ghaniya Rahmah,MA,private,51.03.05,51.03.05.1006,Jimbaran,JALAN GOA GONG GANG TANJUNG SARI NOMOR 3,,,,,20261,,,
+70061023,MTS Nailul Huda,MTs,private,51.03.05,51.03.05.1006,Jimbaran,Jalan Beo XX Perum Kori Nuansa,,,,,20261,,,
+76413771,SD LENTERA HATI JIMBARAN,SD,private,51.03.05,51.03.05.1006,Jimbaran,JL. POH GADING GANG ARUMANIS NO. 1 LINGK. KALANGANYAR,,,,,20261,,,
+76703869,SMP LENTERA HATI JIMBARAN,SMP,private,51.03.05,51.03.05.1006,Jimbaran,JL. POH GADING GANG ARUMANIS NO. 1 LINGK. KALANGANYAR,,,,,20261,,,
+K9997597,LKP. SEKOLAH BIT,Kursus,private,51.03.05,51.03.05.1006,Jimbaran,"Perumahan Samata, Blok F No.3 , Lingkungan Mumbul",,,,,20261,,,
+K9998928,LKP. OVERSEAS TRAINING CENTRE (OTC) BALI NUSA DUA,Kursus,private,51.03.05,51.03.05.1006,Jimbaran,JL. BY PASS NGURAH RAI NO. 53X LINGK. PANTAI SARI,,,,,20261,,,
+P2966283,PKBM MENTARI FAJAR,PKBM,private,51.03.05,51.03.05.1006,Jimbaran,"Jl. Goa Gong Gg. Mentari, Br. Angga Swara",B,134,12,16,20261,-8.80240,115.17380,village
+P9962990,PKBM Permata Kasih,PKBM,private,51.03.05,51.03.05.1006,Jimbaran,Nuansa Utama 8 No.15-17,B,42,11,,20261,-8.77709,115.17064,village
+P9963016,PKBM Taman Eden Jimbaran,PKBM,private,51.03.05,51.03.05.1006,Jimbaran,"Jalan Kampus Udayana, gang Giri Dahari No. 7, Jimbaran",B,149,12,10,20261,-8.80300,115.16610,village
+50101524,SD No. 6 Pecatu,SD,public,51.03.05,51.03.05.2001,Pecatu,Br. Dinas Giri Sari,A,115,6,7,20261,-8.83500,115.11260,village
+50101598,SD No. 5 Pecatu,SD,public,51.03.05,51.03.05.2001,Pecatu,Jln Temudewi No. 9,A,139,6,7,20261,-8.82850,115.13060,village
+50101619,SMP NGURAH RAI PECATU,SMP,private,51.03.05,51.03.05.2001,Pecatu,"Jl. Raya Uluwatu, Desa Pecatu",A,182,6,10,20261,-8.83210,115.12720,village
+50101788,SD No. 1 Pecatu,SD,public,51.03.05,51.03.05.2001,Pecatu,"Jl. Raya Uluwatu, Br. Dinas Kangin",B,137,6,8,20261,-8.83450,115.12710,village
+50101822,SD No. 3 Pecatu,SD,public,51.03.05,51.03.05.2001,Pecatu,Jln.Uluwatu Pecatu,A,71,6,7,20261,-8.83290,115.09480,village
+50101845,SD No. 4 Pecatu,SD,public,51.03.05,51.03.05.2001,Pecatu,Jln. Bambang Kembar No. 4 Pecatu,A,188,6,6,20261,-8.83230,115.12840,village
+50101867,SD No. 2 Pecatu,SD,public,51.03.05,51.03.05.2001,Pecatu,Br. Dinas Labuan Sait,A,134,6,6,20261,-8.81668,115.11321,village
+50104773,TK TRI EKA DHARMA LOKA,TK,private,51.03.05,51.03.05.2001,Pecatu,JL. BAMBANG KEMBAR,B,72,4,4,20261,-8.83224,115.13560,village
+70039141,TK WIDYA KUMARA PECATU,TK,private,51.03.05,51.03.05.2001,Pecatu,"JL. PURA ULUWATU, BR. DINAS KARANG BOMA",B,32,2,1,20261,-8.82940,115.09410,village
+73214766,SD ULUWATU SCHOOL,SD,private,51.03.05,51.03.05.2001,Pecatu,JALAN BELIMBING SARI NO. 13 BANJAR TAMBYAK,,8,2,4,20261,-8.83824,115.13689,village
+50101506,SD No. 6 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,Br. Santhi Karya Ungasan,B,155,6,7,20261,-8.81780,115.17300,village
+50101541,SD No. 7 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,Br. Wijaya Kusuma,A,166,6,8,20261,-8.83620,115.15050,village
+50101578,SD No. 4 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,Jl Uluwatu No. 108x. Br. Werdikosala Ungasan,A,373,13,14,20261,-8.81820,115.15420,village
+50101583,SD No. 5 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,"Jl Toyaning II, Banjar Bakung Sari, Ungasan",A,167,6,7,20261,-8.82450,115.14410,village
+50101632,SMP NEGERI 2 KUTA SELATAN,SMP,public,51.03.05,51.03.05.2002,Ungasan,Jl. Bali Cliff Resort Ungasan,A,892,29,57,20261,-8.82850,115.16380,village
+50101677,SD No. 8 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,"Jln.GWK, Br. Giri Dharma Ungasan",A,210,8,10,20261,-8.80580,115.16150,village
+50101748,SD No. 1 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,Br. Kauh Ungasan,A,322,12,13,20261,-8.82790,115.16550,village
+50101835,SD No. 3 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,Jl Bali Cliff Resort-Br.Kelod Ungasan,A,407,15,17,20261,-8.82980,115.16580,village
+50101910,SD No. 2 Ungasan,SD,public,51.03.05,51.03.05.2002,Ungasan,Br Sari Karya Ungasan,A,169,6,7,20261,-8.82980,115.15010,village
+50104648,TK KUMARA MANDALA,TK,private,51.03.05,51.03.05.2002,Ungasan,"JL, PURA BATU PAGEH, BR. KELOD UNGASAN",A,50,4,3,20261,-8.83070,115.16550,village
+50104653,TK PREMA SHANTI,TK,private,51.03.05,51.03.05.2002,Ungasan,JL. GOA GONG NO. 8,B,60,4,3,20261,-8.80645,115.17551,district
+50104686,TK DIRGAYUSA,TK,private,51.03.05,51.03.05.2002,Ungasan,JL. Bali Cliff Resort Ungasan,B,47,3,2,20261,-8.82597,115.16614,village
+50104752,TK PUTRA PERTIWI,TK,private,51.03.05,51.03.05.2002,Ungasan,JL. BALI CLIF UNGASAN,B,22,3,2,20261,-8.81714,115.15732,village
+69878284,TK SHIVAGANGGA,TK,private,51.03.05,51.03.05.2002,Ungasan,"JL. TOYANING, BR.KAUH",B,88,5,6,20261,-8.82460,115.14710,village
+69878285,TK BUKIT SUNRISE SCHOOL,TK,private,51.03.05,51.03.05.2002,Ungasan,Perum. Bali Kencana Resort I No.88,A,28,2,2,20261,-8.82040,115.16470,village
+69878327,KB BUKIT SUNRISE SCHOOL,KB,private,51.03.05,51.03.05.2002,Ungasan,Perum. Bali Kencana Resort I No.88,A,1,1,1,20261,-8.82040,115.16470,village
+69912483,TK Buana Kumara Ungasan,TK,private,51.03.05,51.03.05.2002,Ungasan,PERUM Bali Kencana Resort I Blok D 5-7,B,83,4,2,20261,-8.81930,115.16510,village
+69932580,TK Anugrah Dewata,TK,private,51.03.05,51.03.05.2002,Ungasan,Jl. Pura masuka Br. Sari Karya,B,13,1,1,20261,-8.83220,115.14951,village
+69946273,SD Bukit Sunrise,SPK SD,private,51.03.05,51.03.05.2002,Ungasan,"Perum. Bali Kencana Resort I, No. 88, Ungasan, Badung",A,150,11,13,20261,-8.78605,115.19047,district
+70004267,TPA SHANTI DAY CARE,TPA,private,51.03.05,51.03.05.2002,Ungasan,PERUM Bali Kencana Resort I Blok D 5-7,B,28,2,2,20261,,,
+70004275,TK DUNIA BINTANG,TK,private,51.03.05,51.03.05.2002,Ungasan,"JL. Giri Dharma Camplik No.9, Br. Giri Dharma",B,100,5,5,20261,-8.80792,115.16421,village
+70006719,RA AL JABAR,RA,private,51.03.05,51.03.05.2002,Ungasan,JL. GOA GONG 135 BR SANTHI KARYA,B,,,,20261,,,
+70008661,TK BALI LIFE SCHOOL,TK,private,51.03.05,51.03.05.2002,Ungasan,"Jl. Pura Masuka No.77, Br. Wanagiri",B,72,4,2,20261,-8.82664,115.15039,village
+70009299,MIS AL JABAR BALI,MI,private,51.03.05,51.03.05.2002,Ungasan,JL. GOA GONG 135 BR SANTHI KARYA,A,,,,20261,,,
+70027979,MTs Al Jabar Bali,MTs,private,51.03.05,51.03.05.2002,Ungasan,Jalan goa gong 135 Ungasan Kuta Selatan Badung,C,,,,20261,,,
+70033390,SMK Negeri 2 Kuta Selatan,SMK,public,51.03.05,51.03.05.2002,Ungasan,Jl. Pura Pengulapan,A,656,19,29,20261,-8.81230,115.16160,village
+70033778,SMA Negeri 3 Kuta Selatan,SMA,public,51.03.05,51.03.05.2002,Ungasan,"Jalan Pura Pengulapan, Desa Ungasan, Kuta Selatan",A,308,11,24,20261,-8.81171,115.16016,village
+70034816,KB BALI LIFE SCHOOL,KB,private,51.03.05,51.03.05.2002,Ungasan,JL. PURA MASUKA NO. 77,A,57,4,4,20261,,,
+P9997588,PKBM BUKIT KEHIDUPAN,PKBM,private,51.03.05,51.03.05.2002,Ungasan,"Jl. Pura Masuka No.77, Br. Wanagiri",A,6,3,3,20261,,,
+50101706,SMA Negeri 1 Kuta Selatan,SMA,public,51.03.05,51.03.05.2003,Kutuh,JL. KETUT JETUNG,A,630,20,42,20261,-8.82710,115.17700,village
+50101798,SD No. 1 Kutuh,SD,public,51.03.05,51.03.05.2003,Kutuh,"Jln Darmawangsa,Br.petangan,Kutuh",A,329,12,13,20261,-8.82840,115.17870,village
+50101830,SD No. 3 Kutuh,SD,public,51.03.05,51.03.05.2003,Kutuh,"Jalan Gunung Payung ,Desa Kutuh, Kec. Kuta Selatan Kab Badung",A,166,6,8,20261,-8.82770,115.18180,village
+50101861,SD No. 2 Kutuh,SD,public,51.03.05,51.03.05.2003,Kutuh,Jl. Darmawangsa Kutuh,A,165,6,5,20261,-8.82490,115.18470,village
+50104710,TK KENCANA KUMARA,TK,private,51.03.05,51.03.05.2003,Kutuh,Jln.Gubug Sari I no.2 Kutuh,B,22,2,1,20261,-8.82116,115.18274,village
+69899758,SMP Negeri 5 Kuta Selatan,SMP,public,51.03.05,51.03.05.2003,Kutuh,"Desa Kutuh, Kec. Kuta Selatan",A,1102,33,60,20261,-8.80471,115.14943,district
+69982521,TK WIDYA KUMARA,TK,private,51.03.05,51.03.05.2003,Kutuh,"Jl. Ketut Jetung, Br. Pantigiri",B,44,3,2,20261,-8.82752,115.17870,village
+50101807,SD No. 1 Kerobokan Kelod,SD,public,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl Petitenget No.3,A,206,8,11,20261,-8.67190,115.16390,village
+50101872,SD No. 2 Kerobokan Kelod,SD,public,51.03.06,51.03.06.1001,Kerobokan Kelod,Jln. Petitenget No. 3x,A,298,12,16,20261,-8.67190,115.16380,village
+50103580,SD No. 3 Kerobokan Kelod,SD,public,51.03.06,51.03.06.1001,Kerobokan Kelod,Pengubengan Kangin,A,329,12,19,20261,-8.67280,115.17220,village
+50103589,SD No. 4 Kerobokan Kelod,SD,public,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jl. Villa Umalas, Lingkungan Umalas Kauh",A,144,6,8,20261,-8.66810,115.15760,village
+50103593,SD No. 5 Kerobokan Kelod,SD,public,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl Pekandelan,B,164,6,7,20261,-8.66160,115.16540,village
+50104729,TK LOLLYPOP,SPK TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,JL. GUNUNG SALAK NO. 88,A,146,8,7,20261,,,
+50104747,TK PRADNYANDARI II,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,JL. PEKANDELAN DUKUH SARI,A,36,3,3,20261,-8.66160,115.16540,village
+50104772,TK TIARA KASIH,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,JL. Subak Kedampang,A,149,8,8,20261,-8.66399,115.17197,village
+50104801,TK WIDYA KUMARA UMALAS,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"JL. UMALAS II, BR. UMALAS KAUH",A,31,3,3,20261,-8.66597,115.16178,village
+50105597,SD Bali Kiddy,SD,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jln. Teuku Umar Barat 235 Badung,A,736,28,69,20261,-8.67370,115.17670,village
+69865310,RA Amanah,RA,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl Yasa Bali Sujati No 11 Br Pengubengan Kaangin,B,,,,20261,-8.66988,115.17456,village
+69911970,KB Bali Kiddy,KB,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jl. Teuku Umar Barat No. 235, Lingk. Pengipian",A,70,6,8,20261,-8.67480,115.17670,village
+69917771,TK Bali Kiddy,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jl. Teuku Umar Barat No. 235, Lingk. Pengipian",A,214,16,20,20261,-8.67390,115.17640,village
+69979059,SMP Negeri 3 Kuta Utara,SMP,public,51.03.06,51.03.06.1001,Kerobokan Kelod,Jalan Intan Permai,C,486,17,32,20261,-8.67330,115.16920,village
+69984892,SMP Bali Kiddy,SMP,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jalan Teuku Umar Barat No. 235,A,232,9,35,20261,-8.67402,115.17655,village
+70008384,TK DUTA ANAK,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jl. Intan Permai, Gg. Cendrawasih, Lingk. Pengubengan Kangin",B,13,2,1,20261,-8.67467,115.16945,village
+70008396,KB DUTA ANAK,KB,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jl. Intan Permai, Gg. Cendrawasih, Lingk. Pengubengan Kangin",B,3,1,,20261,,,
+70036248,KB. UMALAS,KB,private,51.03.06,51.03.06.1001,Kerobokan Kelod,JL. UMALAS LESTARI NO. 28 BR. UMALAS KANGIN,B,3,1,2,20261,,,
+70036249,TK. UMALAS,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,JL. UMALAS LESTARI NO. 28 BR. UMALAS KANGIN,A,2,1,1,20261,-8.66581,115.15874,village
+70036250,TPA. UMALAS,TPA,private,51.03.06,51.03.06.1001,Kerobokan Kelod,JL. UMALAS LESTARI NO. 28 BR. UMALAS KANGIN,B,1,1,1,20261,,,
+70061654,KB. KIPINA,KB,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"JALAN TEUKU UMAR BARAT, LINGK. PENGIPIAN",,,,,20261,,,
+70061655,TK. KIPINA,TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"JALAN TEUKU UMAR BARAT, LINGK. PENGIPIAN",,28,3,2,20261,,,
+90101180,Taman Kanak Kanak Sunrise School Bali,SPK TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jl. Mertasari Banjar Pengubengan Kauh Gang Sunrise Kerobokan, Badung, Bali",A,36,2,4,20261,-8.66850,115.17280,village
+K9998138,LKP. BALI COSTA,Kursus,private,51.03.06,51.03.06.1001,Kerobokan Kelod,"Jalan.Raya Kerobokan, No.888 A, Lingkungan Umalas Kangin",,,,,20261,,,
+NP547202,Taman Kanak Kanak Lycee Francais De Bali,SPK TK,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl. Umalas 1 No.78,A,51,4,7,20261,-8.66970,115.15610,village
+NP799748,Sekolah Dasar Lycee Francais De Bali,SPK SD,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl. Umalas 1 No.76,B,184,12,17,20261,-8.66920,115.15560,village
+NP836532,Sekolah Menengah Atas Lycee Francais De Bali,SPK SMA,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl. Umalas 1 No.76,A,57,3,11,20261,-8.66950,115.15570,village
+NP852950,Sekolah Menengah Pertama Lycee Francais De Bali,SPK SMP,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl. Umalas 1 No.76,A,79,4,1,20261,-8.66930,115.15510,village
+P9998303,PKBM META MORPHOO ACADEMY,PKBM,private,51.03.06,51.03.06.1001,Kerobokan Kelod,Jl. Persada No.58. Lingk. Pengipian,A,225,17,13,20261,-8.67620,115.17680,village
+50101625,SMP BUDI UTAMA KEROBOKAN,SMP,private,51.03.06,51.03.06.1002,Kerobokan,"Jl. Gunung Sangiang Kerobokan, Kuta",A,54,2,9,20261,-8.64640,115.17280,district
+50101629,SMP NGURAH RAI KEROBOKAN,SMP,private,51.03.06,51.03.06.1002,Kerobokan,Jln. Raya Kerobokan,A,98,3,5,20261,,,
+50101653,SMP NEGERI 1 KUTA UTARA,SMP,public,51.03.06,51.03.06.1002,Kerobokan,Jl. Kesambi No. 4 Kerobokan,A,1296,36,64,20261,-8.64710,115.17380,village
+50103549,SD No. 1 Kerobokan,SD,public,51.03.06,51.03.06.1002,Kerobokan,Jl Gunung Sangiang,A,525,18,27,20261,-8.64660,115.17280,village
+50103564,SD No. 2 Kerobokan,SD,public,51.03.06,51.03.06.1002,Kerobokan,Br. Peliatan,A,172,6,8,20261,-8.65600,115.16260,village
+50103579,SD No. 3 Kerobokan,SD,public,51.03.06,51.03.06.1002,Kerobokan,Jalan Raya Kesambi Kerobokan,A,393,13,17,20261,-8.64700,115.17300,village
+50103588,SD No. 4 Kerobokan,SD,public,51.03.06,51.03.06.1002,Kerobokan,Jalan Raya Anyar,A,292,12,16,20261,-8.64880,115.16250,village
+50103598,Sekolah Dasar Lentera Kasih Bali,SPK SD,private,51.03.06,51.03.06.1002,Kerobokan,Jln Gunung Salak No. 88 Kerobokan,A,355,18,24,20261,,,
+50104746,TK PRADNYANDARI I,TK,private,51.03.06,51.03.06.1002,Kerobokan,"JL. RAYA KESAMBI NO. 4 Kerobokan, Lingk. Kesambi",A,107,9,9,20261,-8.64750,115.17300,village
+50105459,SMPS LENTERA KASIH,SPK SMP,private,51.03.06,51.03.06.1002,Kerobokan,JL. GUNUNG SALAK 88 KEROBOKAN,A,128,7,10,20261,,,
+69856347,SD SUNRISE SCHOOL BALI,SPK SD,private,51.03.06,51.03.06.1002,Kerobokan,JL. METHASARI BR. PENGUBENGAN KAUH,A,83,6,18,20261,,,
+69856348,SMP SUNRISE SCHOOL BALI,SPK SMP,private,51.03.06,51.03.06.1002,Kerobokan,JL. METHASARI BR. PENGUBENGAN KAUH,A,5,2,6,20261,,,
+69912012,KB Lollypop,KB,private,51.03.06,51.03.06.1002,Kerobokan,Jl. Gunung Salak N0. 88,A,95,7,7,20261,,,
+69912020,TK Dharma Werti,TK,private,51.03.06,51.03.06.1002,Kerobokan,Jl. Raya Canggu Br. Silayukti Kerobokan,B,41,4,3,20261,-8.64675,115.16788,village
+69981706,KB Sunrise School,KB,private,51.03.06,51.03.06.1002,Kerobokan,"Jl. Merthasari Br. Pengubengan Kauh, Gang Sunrise - Kerobokan",,18,2,5,20261,,,
+69988087,RA Kencana Bhakti Semesta,RA,private,51.03.06,51.03.06.1002,Kerobokan,"Jl. Intan Permai Gg. Cendrawasih 198 , Kec. Kuta Utara, Badung",C,,,,20261,,,
+69993042,SMA LENTERA KASIH,SPK SMA,private,51.03.06,51.03.06.1002,Kerobokan,"Jalan Gunung Salak No. 88 Kerobokan, Kuta Utara, Badung, Bali",A,78,4,3,20261,-8.61611,115.16238,district
+70008644,TK PRO EDUCATION,TK,private,51.03.06,51.03.06.1002,Kerobokan,"Jl. Bumbak Gg. Villa Onga, Lingk. Umalas",A,2,1,3,20261,-8.66047,115.14713,district
+70027961,SMKS Ngurah Rai,SMK,private,51.03.06,51.03.06.1002,Kerobokan,"Jalan Raya Canggu, NO.42",B,23,2,4,20261,-8.64024,115.15246,district
+70035773,KB. BILINGUAL COMMUNITY SCHOOL,KB,private,51.03.06,51.03.06.1002,Kerobokan,JL. RAYA KEDAMPANG GG. BCS/CERRY NO. 1,A,12,1,1,20261,-8.66590,115.17070,district
+70035774,TPA. BILINGUAL COMMUNITY SCHOOL,TPA,private,51.03.06,51.03.06.1002,Kerobokan,JL. RAYA KEDAMPANG GG. BCS/CERRY NO. 1,B,5,1,2,20261,-8.66590,115.17070,district
+70035775,TK. BILINGUAL COMMUNITY SCHOOL,TK,private,51.03.06,51.03.06.1002,Kerobokan,JL. RAYA KEDAMPANG GG. BCS/CERRY NO. 1,B,34,2,2,20261,-8.66590,115.17070,district
+70043755,SD BILINGUAL COMMUNITY SCHOOL,SD,private,51.03.06,51.03.06.1002,Kerobokan,JALAN KEDAMPANG GG. BCS/ CERRY NO. 1 KEROBOKAN,A,109,6,7,20261,-8.66590,115.17070,district
+70045059,KB CETTA BEVERLY INDONESIA,KB,private,51.03.06,51.03.06.1002,Kerobokan,"JL. MUDING INDAH XIII, NO. 9 KEROBOKAN",A,16,2,2,20261,,,
+70053057,SMA ProEducation,SMA,private,51.03.06,51.03.06.1002,Kerobokan,"Jalan Bumbak, Gang Villa Onga, Lingk. Anyar,Desa Kerobokan, Kec. Kuta Utara, Kab",B,3,2,6,20261,,,
+70053477,SD PROED GLOBAL SCHOOL,SD,private,51.03.06,51.03.06.1002,Kerobokan,"JL. BUMBAK, GANG VILLA ONGA, LINGK. ANYAR KELOD",B,72,6,7,20261,,,
+70053478,SMP PROED GLOBAL SCHOOL,SMP,private,51.03.06,51.03.06.1002,Kerobokan,"JL. BUMBAK, GANG VILLA ONGA, LINGK. ANYAR KELOD",B,14,3,8,20261,,,
+K5650158,LKP Proeducation Indonesia,Kursus,private,51.03.06,51.03.06.1002,Kerobokan,"Jl. Bumbak Gg Onga Umalas Kerobokan, Kec Kuta Utara, Kab Badung, Bali",,,,,20261,,,
+K9997784,LKP. SADHANA LEARNING,Kursus,private,51.03.06,51.03.06.1002,Kerobokan,"Komplek Baliarum Green Village Ruko No. 3, Lingk Kancil",,,,,20261,,,
+K9999453,LKP. BALI CENTRAL LEARNING,Kursus,private,51.03.06,51.03.06.1002,Kerobokan,"JALAN PRAJA NOMOR 10X, BANJAR KWANJI, DESA DALUNG",,,,,20261,,,
+P2966280,PKBM WIDYA PRAMANA,PKBM,private,51.03.06,51.03.06.1002,Kerobokan,"JL. PADANG PERMAI, BR. PADANG BALI, DALUNG",C,2,1,3,20261,,,
+50101806,SD No. 1 Kerobokan Kaja,SD,public,51.03.06,51.03.06.1003,Kerobokan Kaja,Kerobokan Kaja,A,490,18,24,20261,-8.63260,115.16940,village
+50101828,SD No. 3 Kerobokan Kaja,SD,public,51.03.06,51.03.06.1003,Kerobokan Kaja,Lingkungan Beluran,A,357,12,17,20261,-8.66830,115.16920,district
+50103565,SD No. 2 Kerobokan Kaja,SD,public,51.03.06,51.03.06.1003,Kerobokan Kaja,Br. Muding Kelod,A,373,12,17,20261,-8.65530,115.17740,village
+50103597,SD KALAM KUDUS,SD,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Kuta Utara,A,405,16,25,20261,,,
+50103925,SMP KALAM KUDUS,SMP,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Sangiang Lc. Batu Bidak,A,184,7,14,20261,-8.64030,115.17460,village
+50104641,TK DUTA KASIH,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,PERUM. DALUNG PERMAI BLOK UU NO. 56,A,85,4,4,20261,-8.62940,115.16910,village
+50104650,TK MULTI-Q,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jalan Raya Gadon, Gang Liplip, Br. Gadon Kerobokan Kaja",A,67,4,3,20261,-8.62300,115.17200,district
+50104652,TK PADMA SANDY KUMARA,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Pondok Asri No.4 Ling. Br. Batu Culung,B,16,2,1,20261,-8.63625,115.17567,village
+50104674,TK DEWI KUNTI II,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Lingk. Tegal Permai Blok P3 No.52,B,59,4,3,20261,-8.63053,115.16936,village
+50104703,TK KALAM KUDUS,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Sangiang LC Batu Bidak,A,132,9,9,20261,-8.64032,115.17460,village
+50104748,TK PRADNYANDARI III,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,BR. BATU CULUNG,B,22,3,2,20261,-8.63880,115.17170,village
+50104802,TK WIDYA MAHA GANGGA,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jl. Muding Buit No. 8, Br. Muding Kelod",B,50,3,3,20261,-8.65590,115.17740,village
+60726850,SDS HIGHSCOPE INDONESIA-BALI,SPK SD,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JL. MUDING INDAH X KELURAHAN KEROBOKAN KAJA,C,255,12,25,20261,-8.67120,115.16990,district
+69725650,SMAS KALAM KUDUS,SMA,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Batu Sangian VI No.38,B,137,5,19,20261,-8.63930,115.17460,village
+69874376,SMP Veritas Intercultural School Bali,SMP,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jalan Muding Indah X Kelurahan Kerobokan Kaja, Kuta Utara, Badung",A,110,6,12,20261,-8.66742,115.16874,district
+69878309,TK POM-POM,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,MUDING MUNDEH NO.33,A,28,2,3,20261,-8.64080,115.17874,village
+69878310,TK Veritas Intercultural School Bali,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jalan Muding Indah X No.9, Lingkungan Muding Kaja",A,40,2,1,20261,-8.63984,115.18058,village
+69878311,TK SILA KUMARA,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JL. BR. BATU CULUNG,B,39,4,3,20261,-8.63859,115.17188,village
+69878347,KB POM-POM SCHOOL,KB,private,51.03.06,51.03.06.1003,Kerobokan Kaja,MUDING MUNDEH NO.33,B,13,1,1,20261,-8.64081,115.17873,village
+69878348,KB MULTI-Q,KB,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jalan Raya Gadon, Gang Liplip, Br. Gadon Kerobokan Kaja",A,13,1,1,20261,-8.62300,115.17200,district
+69878402,TPA SILA KUMARA,TPA,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JL. BR. BATU CULUNG,B,25,4,5,20261,,,
+69899251,SD Multi-Q,SD,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jl. Raya Gadon, Gang Liplip, Br. Gadon, Kel. Kerobokan Kaja",C,128,6,10,20261,-8.64808,115.15956,district
+69914842,KB SILA KUMARA,KB,private,51.03.06,51.03.06.1003,Kerobokan Kaja,BR. BATU CULUNG,B,9,1,1,20261,,,
+69941385,MIS Bina Ihsan Mulia,MI,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl Muding Indah V No 12 B,B,,,,20261,,,
+69941518,MTsS Bina Ihsan Mulia,MTs,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JL. MUDING INDAH V NO. 12 B,B,,,,20261,,,
+69948496,KB Kalam Kudus,KB,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Sangiang LC Batu Bidak Kerobokan Kaja,B,31,2,1,20261,-8.64026,115.17459,village
+69957074,SMP Tiara Nirwana,SMP,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Batu Sangian IV No.7,B,37,3,5,20261,-8.64250,115.17640,village
+69957126,SD Tiara Nirwana,SD,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Batu Sangian IV/No.7,B,144,6,8,20261,-8.64270,115.17730,village
+69959023,TK KUNCUP MEKAR,TK,public,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jl. Raya Kerobokan Kaja, Kel. Kerobokan Kaja",B,90,6,6,20261,-8.64174,115.17248,village
+69975710,RA AL-HIJRIYAH,RA,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JL. MUDING SARI GG. II NO.9,B,,,,20261,,,
+69988773,SD AL HIJRIYAH,SD,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Sari Gg. II / 9,A,318,13,17,20261,-8.64520,115.17620,village
+69991308,TPA PADMA SANDY KUMARA,TPA,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Pondok Asri No.4 Ling. Br. Batu Culung,B,10,2,2,20261,,,
+70008882,PRATAMA WIDYALAYA POM-POM,Pratama Widyalaya,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jl Muding Mundeh No.33, Kerobokan Kaja, Kuta Utara, Bandung",A,,,,20261,,,
+70011236,TK ADHYAKSA KEJAKSAAN TINGGI BALI,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jl. Raya Muding No.81, Lingk. Muding Kaja",B,72,5,5,20261,-8.62555,115.15884,district
+70013200,SMA Negeri 2 Kuta Utara,SMA,public,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jalan Raya Kerobokan No. 11, Kel. Kerobokan Kaja, Kec. Kuta Utara, Kab. Badung,",A,944,26,53,20261,-8.64012,115.17213,village
+70023745,TK CETTA BEVERLY INDONESIA,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Muding Indah XIII No. 9,A,65,4,4,20261,-8.63830,115.17970,village
+70031067,SMA Veritas Intercultural School Bali,SMA,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jalan Muding Indah X No.9 Kerobokan Kaja, Kuta Utara, Badung.",A,85,7,21,20261,-8.63981,115.17804,village
+70054863,KB. ABDI MULYA,KB,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"JL. MUDING BATU SANGIAN IV NO. 17, LINGK. BATU BIDAK",,1,1,2,20261,,,
+70054864,TK. ABDI MULYA,TK,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"JL. MUDING BATU SANGIAN IV NO. 17, LINGK. BATU BIDAK",,7,2,1,20261,,,
+70055980,SD CETTA BEVERLY INDONESIA,SD,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JL. MUDING BATU SANGIAN X NO. 9,,69,5,4,20261,,,
+75089531,KB. VERITAS INTERCULTURAL SCHOOL BALI,KB,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"JALAN MUDING INDAH X NO. 9, LINGKUNGAN MUDING KAJA, KELURAHAN KEROBOKAN KAJA",,,,6,20261,-8.63909,115.18084,village
+K5650112,LKP Widya Sentana,Kursus,private,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Br Batu Culung Kerobokan Kaja,,,,,20261,,,
+K5669041,LKP Platinum Training Centre,Kursus,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"Jl. Muding Indah No.101, Muding Kaja",,,,,20261,,,
+K9998912,LKP. ACHARYA HOSPITALITY TRAINING CENTER,Kursus,private,51.03.06,51.03.06.1003,Kerobokan Kaja,"JL. TEGAL PERMAI P3 NO. 58 LINGK. TEGAL PERMAI, KEL. KEROBOKAN KAJA",,,,,20261,,,
+K9999500,LKP ABC ANAK DUNIA,Kursus,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JLN. BATU CULUNG NO. 3X KEROBOKAN KAJA,,,,,20261,,,
+P2966282,PKBM WIDYA SENTANA,PKBM,private,51.03.06,51.03.06.1003,Kerobokan Kaja,BR. BATU CULUNG,A,668,22,18,20261,-8.63840,115.17210,village
+P9962766,SKB Kabupaten Badung,SKB,public,51.03.06,51.03.06.1003,Kerobokan Kaja,Jl. Raya Kerobokan Kaja,B,33,4,1,20261,-8.63328,115.16335,district
+P9999948,PKBM ABC ANAK DUNIA,PKBM,private,51.03.06,51.03.06.1003,Kerobokan Kaja,JLN. BATU CULUNG NO. 3X KEROBOKAN KAJA,C,57,7,10,20261,,,
+50101618,SMP PANCASILA CANGGU,SMP,private,51.03.06,51.03.06.2004,Tibubeneng,Jl. Raya Canggu - Kerobokan,A,107,5,13,20261,-8.64060,115.15320,village
+50103554,SD No. 1 Tibubeneng,SD,public,51.03.06,51.03.06.2004,Tibubeneng,Br Tibubeneng,A,322,12,17,20261,-8.63220,115.16060,village
+50103573,SD No. 2 Tibubeneng,SD,public,51.03.06,51.03.06.2004,Tibubeneng,Jl Pantai Berawa,A,458,18,26,20261,-8.64770,115.14990,village
+50103586,SD No. 3 Tibubeneng,SD,public,51.03.06,51.03.06.2004,Tibubeneng,"Jalan Pantai Berawa, Banjar Tegal Gundul",A,269,12,17,20261,-8.65810,115.14730,village
+50103596,SD FAJAR HARAPAN,SD,private,51.03.06,51.03.06.2004,Tibubeneng,Jl Raya Padonan,A,735,27,36,20261,-8.62600,115.16640,village
+50104677,TK DHARMA KUMARA I TIBUBENENG,TK,private,51.03.06,51.03.06.2004,Tibubeneng,JL. RAYA PADONAN,B,65,4,3,20261,-8.63306,115.15937,village
+50104689,TK FAJAR HARAPAN,TK,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl. Raya Padonan, Br. Dama",A,237,12,12,20261,-8.62560,115.16540,village
+50104732,TK AISYIYAH BUSTANUL ATHFAL MENTARI TIBUBENENG,TK,private,51.03.06,51.03.06.2004,Tibubeneng,BR. CANGGU PERMAI GG. JALAK VI B,B,49,3,2,20261,-8.65540,115.14260,village
+50104733,TK MONTESSORI BALI,SPK TK,private,51.03.06,51.03.06.2004,Tibubeneng,Jl. Raya Semat No.66 Tibubeneng Berawa,A,8,3,4,20261,,,
+69754457,MIS AL HASANAH,MI,private,51.03.06,51.03.06.2004,Tibubeneng,PERUM CANGGU PERMAI TIBUBENENG,B,,,,20261,,,
+69854748,Sekolah Dasar Canggu Community School,SPK SD,private,51.03.06,51.03.06.2004,Tibubeneng,BANJAR TEGAL GUNDUL,A,330,13,18,20261,-8.66240,115.14890,village
+69854749,Sekolah Menengah Pertama Canggu Community School,SPK SMP,private,51.03.06,51.03.06.2004,Tibubeneng,BANJAR TEGAL GUNDUL,A,148,6,11,20261,-8.66280,115.14860,village
+69854750,Sekolah Menengah Atas Canggu Community School,SPK SMA,private,51.03.06,51.03.06.2004,Tibubeneng,BANJAR TEGAL GUNDUL,A,137,6,15,20261,-8.66230,115.14870,village
+69856346,SD MONTESSORI BALI,SPK SD,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl. Raya Semat No.66 Tibubeneng Berawa, Kuta Utara Bali",B,57,9,4,20261,,,
+69900636,Kelompok Bermain Canggu Community School,SPK KB,private,51.03.06,51.03.06.2004,Tibubeneng,"Jalan Subak Sari, Banjar Tegal Gundul",A,4,1,8,20261,-8.66220,115.14870,village
+69912065,KB Fajar Harapan,KB,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl. Raya Padonan, Br. Dama",B,32,2,4,20261,-8.62564,115.16548,village
+69914854,TK DHARMA KUMARA II,TK,private,51.03.06,51.03.06.2004,Tibubeneng,JL. ECO BEACH BR TEGAL GUNDUL,B,76,4,4,20261,-8.65480,115.14100,village
+69946924,SMK Pratama Widya Mandala Badung,SMK,private,51.03.06,51.03.06.2004,Tibubeneng,"Br. Dawas, Desa Tibubeneng, Kecamatan Kuta Utara",A,1628,38,37,20261,-8.65309,115.14598,village
+69968965,KB Montessori Bali,SPK KB,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl. Raya Semat No.66, Tibubeneng, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",A,13,2,3,20261,,,
+69988086,RA Bina Ihsan Mulia,RA,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl. Muding Indah V No. 12 B, Kec. Kuta Utara, Badung",B,,,,20261,,,
+70032576,TK ISMILE ALAM ATELIER,TK,private,51.03.06,51.03.06.2004,Tibubeneng,"Jalan Pamelisan Agung, BR. Berawa, Desa Tibubeneng, Kecamatan Kuta Utara Kabupat",A,10,2,,20261,-8.65980,115.13740,village
+70032577,KB ISMILE ALAM ATELIER,KB,private,51.03.06,51.03.06.2004,Tibubeneng,"Jalan Pamelisan Agung, BR. Berawa, Desa Tibubeneng, Kecamatan Kuta Utara Kabupat",A,9,2,3,20261,-8.65980,115.13740,village
+74808256,SD PRATAMA WIDYA DHARMA,SD,private,51.03.06,51.03.06.2004,Tibubeneng,"BANJAR DAWAS, DESA/ KELURAHAN TIBUBENENG",,,,2,20261,-8.62757,115.16469,village
+90101182,Taman Kanak-kanak Canggu Community School,SPK TK,private,51.03.06,51.03.06.2004,Tibubeneng,"Jalan Subak Sari, Banjar Tegal Gundul",A,59,4,7,20261,-8.66220,115.14880,village
+K5650100,Bali Data Komputer,Kursus,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl Raya Padoman No 11, Aseman Kawan, Tibubeneng, Kuta Utara, Badung",,,,,20261,,,
+K9998117,LKP Jembatan Bahasa,Kursus,private,51.03.06,51.03.06.2004,Tibubeneng,"Jl. Subak Daksina Gang Ayu No. 4, Banjar Kulibul Kawan",,,,,20261,,,
+K9999274,LKP. TRANSFORME ACADEMY VOKASI,Kursus,private,51.03.06,51.03.06.2004,Tibubeneng,JL. SUBAK SARI GANG MANGO NO. 69,,,,,20261,,,
+P4175614,PKBM FAJAR HARAPAN,PKBM,private,51.03.06,51.03.06.2004,Tibubeneng,,,,,,,,,
+50101645,SMP K. THOMAS AQUINO,SMP,private,51.03.06,51.03.06.2005,Canggu,Br. Padang Tawang,A,307,9,17,20261,-8.66440,115.14840,district
+50101783,SD No. 1 Canggu,SD,public,51.03.06,51.03.06.2005,Canggu,Jl Pipitan Sari,A,183,8,8,20261,-8.63540,115.14800,village
+50101857,SD No. 4 Canggu,SD,public,51.03.06,51.03.06.2005,Canggu,Jl Batu Bolong,B,176,8,10,20261,-8.64760,115.14050,village
+50101892,SD No. 3 Canggu,SD,public,51.03.06,51.03.06.2005,Canggu,Jl. Raya Babakan No. 28,A,152,6,7,20261,-8.62950,115.15120,village
+50104679,TK DHARMA KUMARA II CANGGU,TK,private,51.03.06,51.03.06.2005,Canggu,"Jl. Umadui, Br. Babakan",B,50,3,3,20261,-8.62409,115.14843,village
+50104804,TK WIDYA PUSPITA,TK,private,51.03.06,51.03.06.2005,Canggu,"JL. Pantai Batu Bolong, Br. Canggu",B,35,3,3,20261,-8.65230,115.13300,village
+69991682,SMP Negeri 4 Kuta Utara,SMP,public,51.03.06,51.03.06.2005,Canggu,"Jalan Pantai Batu Bolong No. 54 A, Br. Canggu",B,506,17,34,20261,-8.65100,115.13480,village
+K9990290,LKP BRILLIANT ENGLISH COURSE (BEC),Kursus,private,51.03.06,51.03.06.2005,Canggu,"Jl. Raya Babakan No.123, Br. Babakan",,,,,20261,,,
+K9998215,LKP.SAMADI BALI,Kursus,private,51.03.06,51.03.06.2005,Canggu,"Jalan Pantai Batu Mejan, Banjar Padang Linjong, Desa Canggu, Kecamatan Kuta Utar",,,,,20261,-8.64410,115.13720,village
+50101561,SD No. 5 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,Jl. Raya Padang Luwih No.135 Br. Celuk Dalung,B,372,12,18,20261,-8.63110,115.17680,village
+50101591,SD No. 6 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,Perum Bumi Dalung Permai Br Campuan Asri Kauh,A,513,18,26,20261,-8.62430,115.16940,village
+50101628,SMP K 2 HARAPAN,SMP,private,51.03.06,51.03.06.2006,Dalung,Jl. Anom No.47 Untal-Untal,A,731,20,31,20261,-8.61400,115.17740,village
+50101631,SMP TEGAL JAYA,SMP,private,51.03.06,51.03.06.2006,Dalung,Jl. Kubu Gunung Br. Tegal Jaya Dalung,A,173,6,12,20261,-8.62450,115.17970,village
+50101691,SMKS PARIWISATA DALUNG,SMK,private,51.03.06,51.03.06.2006,Dalung,"JL.MUDUTAKI II GATOT SUBROTO BARAT DESA DALUNG, KUTA UTARA BADUNG",A,577,17,20,20261,-8.64520,115.15580,district
+50101696,SMAN 1 KUTA UTARA,SMA,public,51.03.06,51.03.06.2006,Dalung,JL. MADE BULET NO. 19 DALUNG KUTA UTARA,A,1143,31,80,20261,-8.61400,115.17250,village
+50101769,SD K THOMAS AQUINO TUKA,SD,private,51.03.06,51.03.06.2006,Dalung,"Jln. Raya Tuka, Dalung, Kuta Utara",A,718,22,33,20261,-8.61643,115.16047,village
+50101782,SD TEGALJAYA,SD,private,51.03.06,51.03.06.2006,Dalung,Jl. Kubu Gunung Tegal Jaya,A,527,21,33,20261,-8.63790,115.16940,district
+50101799,SD No. 1 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,JL. RAYA DALUNG BR. UNTAL - UNTAL,A,341,12,19,20261,-8.61160,115.17380,village
+50101847,SD No. 4 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,Jl Raya Padang Luwih No.133,A,343,13,18,20261,-8.62810,115.17500,village
+50101876,SD No. 2 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,"Jln. I Gusti Ngurah Gentuh, Br. Kung",A,349,12,18,20261,-8.61530,115.16930,village
+50101895,SD No. 3 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,"Jl. I Gusti Ngurah Gentuh, Br. Lebak",A,363,12,16,20261,-8.61360,115.17120,village
+50103611,SMKS PARIWISATA TRIATMA JAYA BADUNG,SMK,private,51.03.06,51.03.06.2006,Dalung,JL. KUBU GUNUNG - TEGAL JAYA,A,1389,41,52,20261,-8.63120,115.17680,village
+50103880,SMKS WIRA HARAPAN,SMK,private,51.03.06,51.03.06.2006,Dalung,"JALAN RAYA PADANG LUWIH, BR. TEGAL JAYA, DALUNG",A,1183,32,47,20261,-8.62880,115.17640,village
+50104673,TK DEWI KUNTI I,TK,private,51.03.06,51.03.06.2006,Dalung,"Jln. Dalung Permai Blok SS No.14, Br. Tegal Luwih",B,32,3,2,20261,-8.62840,115.17220,village
+50104695,TK IMANUEL,TK,private,51.03.06,51.03.06.2006,Dalung,JL. ANOM NO. 29,A,129,7,7,20261,-8.61300,115.17790,village
+50104728,TK KUSUMA BUDAYA,TK,private,51.03.06,51.03.06.2006,Dalung,JL. RAYA PADANG LUWIH,B,66,4,4,20261,-8.61285,115.17714,village
+50104731,TK MEKAR JAYA,TK,private,51.03.06,51.03.06.2006,Dalung,JL. I WAYAN GENTUH,B,42,4,3,20261,-8.62360,115.18010,village
+50104735,TK NASIONAL,TK,private,51.03.06,51.03.06.2006,Dalung,"JL. Anom, Br. Untal-Untal",B,36,3,3,20261,-8.61240,115.17630,village
+50104770,TKK TEGAL JAYA,TK,private,51.03.06,51.03.06.2006,Dalung,JL. KUBU GUNUNG 888 TEGAL JAYA DALUNG,A,101,7,6,20261,-8.63240,115.17710,village
+50104771,TK THOMAS AQUINO,TK,private,51.03.06,51.03.06.2006,Dalung,JL. RAYA TUKA,A,210,10,8,20261,-8.61790,115.15984,village
+50104779,TK TUNAS MEKAR I DALUNG,TK,private,51.03.06,51.03.06.2006,Dalung,"Jl. I Gusti Ngurah Gentuh, Br. Lebak",B,81,5,4,20261,-8.61418,115.17074,village
+50104780,TK TUNAS MEKAR II,TK,private,51.03.06,51.03.06.2006,Dalung,"Jln. Raya Padang Luwih, Br. Celuk",B,79,5,4,20261,-8.62801,115.17543,village
+50104796,TK WIDYA KUMARA DALUNG,TK,private,51.03.06,51.03.06.2006,Dalung,JL. DALUNG PERMAI,B,84,5,4,20261,-8.63270,115.16750,district
+50105406,SD Imanuel,SD,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Dalung No. 2, Br. Untal-untal, Desa Dalung",A,381,16,21,20261,-8.60950,115.17990,village
+50105462,SMKS PGRI 3 BADUNG,SMK,private,51.03.06,51.03.06.2006,Dalung,JL. WAYAN GEBYAG NO.5 DALUNG,A,797,24,32,20261,-8.63420,115.17280,village
+50105508,SD No. 7 Dalung,SD,public,51.03.06,51.03.06.2006,Dalung,"Br. Tuka, Desa Dalung",A,349,12,14,20261,-8.65260,115.15310,district
+50105571,SMP Negeri 2 Kuta Utara,SMP,public,51.03.06,51.03.06.2006,Dalung,"Jl. Made Bulet, Br. Tegeh, Desa Dalung",A,1377,37,72,20261,-8.61740,115.17200,village
+69877350,TK. PELITA KASIH,TK,private,51.03.06,51.03.06.2006,Dalung,"Padang Permai, Br. Padang Bali",A,23,2,3,20261,-8.61910,115.16870,village
+69877351,KB PELITA KASIH,KB,private,51.03.06,51.03.06.2006,Dalung,"Padang Permai, Br. Padang Bali",A,7,1,2,20261,,,
+69877352,TPA PELITA KASIH,TPA,private,51.03.06,51.03.06.2006,Dalung,"Padang Permai, Banjar Padang Bali",A,29,3,2,20261,,,
+69878313,TK JAYA TUNAS BANGSA,TK,private,51.03.06,51.03.06.2006,Dalung,JLN KORI PADANG PERMAI NO.2,B,34,4,4,20261,,,
+69878314,TK ASTHA GHANA KUMARA,TK,private,51.03.06,51.03.06.2006,Dalung,"MUDU TAKI III, BR. TEGALJAYA",A,47,4,4,20261,,,
+69878351,KB TEGALJAYA,KB,private,51.03.06,51.03.06.2006,Dalung,"Kubu Gunung, Br. Tegaljaya - Dalung - Kuta Utara",A,20,2,3,20261,-8.63243,115.17708,village
+69878352,KB IMANUEL,KB,private,51.03.06,51.03.06.2006,Dalung,"JL.ANOM NO. 29, BANJAR UNTAL - UNTAL, DALUNG, KUTA UTARA",A,17,1,1,20261,,,
+69878353,KB THOMAS AQUINO,KB,private,51.03.06,51.03.06.2006,Dalung,Jl. Raya Tuka,B,19,2,1,20261,,,
+69878354,PAUD CIS BALI,KB,private,51.03.06,51.03.06.2006,Dalung,"Perum Dalung Permai, JL. Bhineka Nusa Kangin 1-x",B,15,1,3,20261,-8.62506,115.17156,village
+69885677,RA. Bakti 5,RA,private,51.03.06,51.03.06.2006,Dalung,Perum Dalung Permai Blok FF No.31,B,,,,20261,-8.62806,115.16918,village
+69888880,SD Kusuma Budaya,SD,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Dalung, Banjar Untal-untal, Desa Dalung",B,168,8,12,20261,-8.64235,115.17023,district
+69893235,SD Cerdas Insan Sejahtera (CIS) Bali,SD,private,51.03.06,51.03.06.2006,Dalung,"Perum Dalung Permai, Jl. Bhineka Nusa Kangin 1-X Dalung, Kuta Utara, Badung",B,452,20,39,20261,,,
+69893236,PAUD CIS BALI,TK,private,51.03.06,51.03.06.2006,Dalung,"Perum Dalung Permai, JL. Bhineka Nusa Kangin 1-x",A,99,5,9,20261,-8.62506,115.17156,village
+69893244,SMP Cerdas Insan Sejahtera (CIS) Bali,SMP,private,51.03.06,51.03.06.2006,Dalung,"Jalan Bhineka Nusa Kangin 1-X, Desa Dalung, Kec. Kuta Utara, Kabupaten Badung",A,106,5,13,20261,-8.66348,115.16370,district
+69911989,KB Little Steps,KB,private,51.03.06,51.03.06.2006,Dalung,Jl. Panji no. 6 Br. Untal-untal Dalung,B,12,1,1,20261,-8.61090,115.17620,village
+69916379,TK Little Steps Preschool,TK,private,51.03.06,51.03.06.2006,Dalung,Jl. Panji no. 6 Br. Untal-untal Dalung,B,28,2,1,20261,-8.61090,115.17620,village
+69916426,KB Aisyiyah Dalung,KB,private,51.03.06,51.03.06.2006,Dalung,Jl. Tegal Luwih Blok NN 70 Dalung,C,10,1,,20261,,,
+69934126,TK Duta Bina Bhuana School,TK,private,51.03.06,51.03.06.2006,Dalung,Jl. Pandu No 61 Dalung,A,48,4,4,20261,,,
+69951950,KB KUSUMA BUDAYA,KB,private,51.03.06,51.03.06.2006,Dalung,Jl.Padang Luwih No..38 Gaji Desa Dalung,A,13,1,3,20261,,,
+69952765,TK AISYIYAH DALUNG,TK,private,51.03.06,51.03.06.2006,Dalung,Jl. Tegal Luwih Blok NN 70 Dalung,B,86,5,4,20261,,,
+69959273,SMK TI Bali Global Badung,SMK,private,51.03.06,51.03.06.2006,Dalung,"Jl. Tibung Sari, Kwanji",A,742,24,33,20261,-8.62680,115.18160,village
+69979912,TK SINAR PERSADA,TK,private,51.03.06,51.03.06.2006,Dalung,Jln. Panji Gang Pesona Taman Kwanji No. 8,B,14,2,2,20261,-8.61400,115.18050,village
+69980778,TPA UNIK DAY CARE,TPA,private,51.03.06,51.03.06.2006,Dalung,Jl. Kunyit Tawah Sari,B,64,6,6,20261,,,
+69990623,TPA GRAHA ANAK,TPA,private,51.03.06,51.03.06.2006,Dalung,"Jl. Panji No. 6, Br. Untal-Untal",A,13,1,1,20261,,,
+69990721,KB TAMAN ANAK DUNIA PLUS,KB,private,51.03.06,51.03.06.2006,Dalung,"Jl. Mudu Taki IV, Br. Tegal Jaya",B,,,,20261,,,
+69990722,TK TAMAN ANAK DUNIA PLUS,TK,private,51.03.06,51.03.06.2006,Dalung,"Jl. Mudu Taki IV, Br. Tegal Jaya",C,15,2,1,20261,-8.63110,115.17850,village
+69991784,SMPTK Presbiteri Bali,SMPTK,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Dalung No. 4. Dalung Kec. Kuta Utara Kab. Badung, Bali 80117",C,,,,20261,-8.60910,115.17960,village
+70001606,SD Duta Bina Bhuana,SD,private,51.03.06,51.03.06.2006,Dalung,"Jalan Pandu No. 61, Banjar Dukuh",A,70,6,8,20261,-8.65449,115.13039,district
+70003779,TK NEO GENESIS,TK,private,51.03.06,51.03.06.2006,Dalung,"JL. MUDU TAKI No.77, Br. TEGAL JAYA",A,41,4,2,20261,-8.63260,115.17900,village
+70004160,KB NEO GENESIS,KB,private,51.03.06,51.03.06.2006,Dalung,"JL. MUDU TAKI No.77, Br. TEGAL JAYA",A,6,1,1,20261,,,
+K5650085,Manajemen Perhotelan Indonesia,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Kubu Gunung, Tegal Jaya, Dalung, Kuta, Badung Bali",,,,,20261,,,
+K5650146,LKP Bali OSEC,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Pandu 61, Br. DUkuh Kuta Utara Badung - Bali 80361",,,,,20261,,,
+K5650157,LKP Reeva International Spa School,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl Betaka No 1A ,Pengilia,Dalung, Kuta Utara, Kab. Badung 80363",C,,,,20261,,,
+K9984362,LKP KTS SOURCING DEVELOPMENT,Kursus,private,51.03.06,51.03.06.2006,Dalung,"JL. BERINGIN NO.115, BR. PEGENDING, DESA DALUNG",,,,,20261,,,
+K9996663,LKP AMADEA Hotel & Cruise Line Training Center,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Beringin No. 34, Br. Pegending",,,,,20261,,,
+K9997077,LKP BALI INTERNATIONAL LANGUAGE CENTER,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Kubu Gunung, Br. Tegal Jaya",,,,,20261,,,
+K9997370,LKP Jolly Roger Education,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Padang luwih No.137 Blok C-D, Dalung, Badung - Bali",,10,2,,20261,-8.62902,115.17533,village
+K9997584,LKP Dueg Hospitality & Language Development,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Dalung No. 71, Br. Kaja",,,,,20261,,,
+K9997585,LKP Bali Nori SPA Training Center,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Dalung No. 71, Br. Kaja",,,,,20261,,,
+K9997964,LKP TIPS,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Beringin No. 75, Br. Pegending",,,,,20261,,,
+K9998548,LKP CERDAS INSAN SEJAHTERA,Kursus,private,51.03.06,51.03.06.2006,Dalung,"PERUM DALUNG PERMAI JL. RAYA BHINEKA NUSA KANGIN NO. 1-X, DALUNG",,,,,20261,,,
+K9998838,LKP. TARUNA SAMUDRA,Kursus,private,51.03.06,51.03.06.2006,Dalung,PERUM DALUNG PERMAI BR. TEGAL LUWIH III BLOK OO NO. 52 DALUNG,,11,5,,20261,,,
+K9998920,LKP BEC ACADEMY,Kursus,private,51.03.06,51.03.06.2006,Dalung,"Jl. Raya Tuka No.888, Banjar Tuka, Desa Dalung",,20,7,,20261,,,
+K9999000,LKP. GAYATRI BINAR ABADI,Kursus,private,51.03.06,51.03.06.2006,Dalung,"JL. PANDU NO. 48, BANJAR DUKUH, DALUNG",,,,,20261,,,
+K9999087,LKP. BALI INTERNATIONAL LANGUAGE CENTER,Kursus,private,51.03.06,51.03.06.2006,Dalung,JL. KUBU GUNUNG BR. TEGAL JAYA DALUNG,,,,,20261,,,

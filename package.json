@@ -6,7 +6,9 @@
     "node": ">=24.2"
   },
   "scripts": {
-    "scrape": "node scrapers/collect.js",
+    "download": "node scrapers/download.js",
+    "download:madrasah": "node scrapers/madrasah.js",
+    "build": "node scrapers/build.js",
     "test": "node --test 'scrapers/*.test.js'",
     "lint": "oxlint --threads=2 scrapers",
     "format": "oxfmt --threads=2 package.json .oxlintrc.json .oxfmtrc.json scrapers",

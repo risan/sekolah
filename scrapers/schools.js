@@ -25,7 +25,7 @@ export function parseRegister(html) {
   const schools = [...html.matchAll(/<tr[\s\S]*?<\/tr>/g)]
     .map(([row]) => [...row.matchAll(/<td[\s\S]*?<\/td>/g)].map(([cell]) => plainText(cell)))
     .filter((cells) => cells.length === 7)
-    .map(([, npsn, , type, status, , village]) => ({ npsn, type, status, village }));
+    .map(([, npsn, name, type, status, , village]) => ({ npsn, name, type, status, village }));
 
   if (schools.length !== Number(announced[1].replaceAll('.', ''))) {
     throw new Error(`The register page says ${announced[1]} schools, but has ${schools.length}`);
@@ -34,20 +34,139 @@ export function parseRegister(html) {
   return schools;
 }
 
-/** An address, without the phone number that some schools write in it. */
+/** The districts on the register page of a regency. The page tells how many there must be. */
+export function parseDistricts(html) {
+  const announced = plainText(html).match(/Total wilayah ?(\d+)/);
+  // Some links have spaces after the code.
+  const districts = [...html.matchAll(/<a[^>]*href="\/satpen\/\w+\/(\w+)(?:%20)*\/3[^"]*"[^>]*>([\s\S]*?)<\/a>/g)].map(
+    ([, code, name]) => ({ code, name: plainText(name) }),
+  );
+
+  if (districts.length !== Number(announced?.[1])) {
+    throw new Error(`The register page says ${announced?.[1]} districts, but has ${districts.length}`);
+  }
+
+  return districts;
+}
+
+/** The schools by number. The same school twice is fine, but two different schools with one number are not. */
+export function byNumber(schools, describe) {
+  const found = new Map();
+
+  for (const school of schools) {
+    const other = found.get(school.npsn);
+
+    if (other && describe(other) !== describe(school)) {
+      throw new Error(`${school.npsn} is two schools: ${describe(other)} and ${describe(school)}`);
+    }
+
+    found.set(school.npsn, school);
+  }
+
+  return found;
+}
+
+/** The listed schools by number. The ministry lists a few schools twice; then the one with the name in the register counts. */
+export function chooseListed(listed, register) {
+  const isOther = ({ npsn, nama }) => register.has(npsn) && register.get(npsn).name !== plainText(nama);
+  const numbers = new Set(listed.map(({ npsn }) => npsn));
+  const twice = new Set(listed.filter(({ npsn }) => !numbers.delete(npsn)).map(({ npsn }) => npsn));
+
+  return byNumber(
+    listed.filter((school) => !twice.has(school.npsn) || !isOther(school)),
+    ({ npsn, nama, kecamatan }) => (register.has(npsn) ? `${nama} in ${kecamatan}` : npsn),
+  );
+}
+
+/** What we keep from the list: nothing that can hold a phone number or email address, except a cleaned address. */
+export function pickListed({ npsn, sekolah_id, nama, kecamatan, akreditasi, alamat_jalan }) {
+  return { npsn, sekolah_id, nama, kecamatan, akreditasi, alamat_jalan: cleanAddress(alamat_jalan) };
+}
+
+/** What we keep from the page of a school. */
+export function pickDetail({ sekolah, rasio_siswa, ptk }, listed) {
+  const school = sekolah?.[0];
+
+  if (school?.npsn !== listed.npsn || school.sekolah_id !== listed.sekolah_id) {
+    throw new Error(`Asked for ${listed.npsn}, but got ${school?.npsn}`);
+  }
+
+  return {
+    npsn: school.npsn,
+    semester: school.semester_id ?? '',
+    lat: school.lintang ?? null,
+    lng: school.bujur ?? null,
+    students: rasio_siswa?.[0]?.jml_pd ?? null,
+    classes: rasio_siswa?.[0]?.jml_rombel ?? null,
+    teachers: ptk?.[0] ? ptk[0].ptk_guru_l + ptk[0].ptk_guru_p : null,
+  };
+}
+
+/** The lines of a CSV as objects. */
+export function readCsv(text) {
+  const parse = (line) =>
+    [...`,${line}`.matchAll(/,(?:"((?:[^"]|"")*)"|([^,]*))/g)].map(
+      ([, quoted, plain]) => quoted?.replaceAll('""', '"') ?? plain,
+    );
+  const [header, ...lines] = text.trimEnd().split(/\r?\n/).map(parse);
+
+  return lines.map((cells) => Object.fromEntries(header.map((name, index) => [name, cells[index]])));
+}
+
+const PHONE_LABEL = /\b(?:te?le?po?n?|telephone|tlhp|tlpn?|phone|fax|faks?|faximile|hp|wa|whatsapp)\b/;
+const CONTACTS = [
+  /\bhttps?:\/\/\S+/gi,
+  /(?:\be-?mail\b[\s.:]*)?[\w.+-]*@\s*[\w.-]*/gi,
+  /\be-?mail\b[\s.:]*/gi,
+  // A label, or two such as "Telp/Fax", with a number of at least 5 digits. "HP No. 100" is a house.
+  new RegExp(`(?:${PHONE_LABEL.source}[\\s./,:]*)+(?:no\\b[\\s.:]*)?[(+]?\\d(?:[\\s()./,-]*\\d){4,}\\)?`, 'gi'),
+  new RegExp(`(?:${PHONE_LABEL.source}[\\s./,:]*)+\\(\\d*\\)?`, 'gi'),
+  // An area code and a number, or a mobile number
+  /\(0\d{2,3}\)[\s-]*\d(?:[\s-]?\d){4,}(?:\s*\/\s*\d{5,})?/g,
+  /\b0[2-9]\d{1,2}[\s-]\d{5,}\b/g,
+  /(?:\+62|\b0)[\d-]{8,}/g,
+];
+
+/** An address, without the phone number or email address that some schools write in it. */
 export function cleanAddress(address) {
-  return (address ?? '')
-    .replace(/\b(?:telp|tlp|telepon|hp|wa)\b[.:\s]*[\d+(][\d\s()-]{6,}/gi, ' ')
-    .replace(/(?:\+62|\b0)[\d-]{8,}/g, ' ')
+  return CONTACTS.reduce((text, contact) => text.replace(contact, ' '), address ?? '')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
+const PREFIX = /^(kecamatan|kec|kelurahan|kel|desa)\b\.?/;
+const VILLAGE_WORD = /^(kampung|kampong|kp|nagari|lembang|gampong|meunasah|mns)\b\.?/;
+const NUMBERS = [
+  ['1', 'i', 'satu'],
+  ['2', 'ii', 'dua'],
+  ['3', 'iii', 'tiga'],
+  ['4', 'iv', 'empat'],
+  ['5', 'v', 'lima'],
+  ['6', 'vi', 'enam'],
+  ['7', 'vii', 'tujuh'],
+  ['8', 'viii', 'delapan'],
+  ['9', 'ix', 'sembilan'],
+  ['10', 'x', 'sepuluh'],
+];
+const DIGITS = new Map(NUMBERS.flatMap(([digits, ...words]) => words.map((word) => [word, digits])));
+
 export function nameKey(name) {
   return name
     .toLowerCase()
-    .replace(/^(kec|kel|desa)\b\.?/, '')
+    .replace(PREFIX, '')
     .replace(/[^a-z0-9]/g, '');
+}
+
+/** The key without a word for "village", and with every number as digits. */
+function looseKey(name) {
+  return name
+    .toLowerCase()
+    .replace(PREFIX, '')
+    .trim()
+    .replace(VILLAGE_WORD, '')
+    .split(/[^a-z0-9]+/)
+    .map((word) => DIGITS.get(word) ?? word)
+    .join('');
 }
 
 function isInRing(ring, x, y) {
@@ -65,49 +184,114 @@ function isInRing(ring, x, y) {
   return inside;
 }
 
-/** The code of the village around a point, or undefined outside all of them. */
-export function villageAt(villages, lng, lat) {
-  return villages.find(({ geometry }) => {
-    const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+export function isInside({ geometry }, lng, lat) {
+  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
 
-    return polygons.some(
-      ([outside, ...holes]) => isInRing(outside, lng, lat) && !holes.some((hole) => isInRing(hole, lng, lat)),
-    );
-  })?.properties.c;
+  return polygons.some(
+    ([outside, ...holes]) => isInRing(outside, lng, lat) && !holes.some((hole) => isInRing(hole, lng, lat)),
+  );
+}
+
+function editDistance(a, b) {
+  let row = Array.from({ length: b.length + 1 }, (_, index) => index);
+
+  for (let i = 1; i <= a.length; i += 1) {
+    const next = [i];
+
+    for (let j = 1; j <= b.length; j += 1) {
+      next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+
+    row = next;
+  }
+
+  return row[b.length];
+}
+
+/** The place with this name, also when only the way to write a number or the word for "village" differs. */
+export function findPlace(places, name) {
+  for (const toKey of [nameKey, looseKey]) {
+    const same = places.filter((place) => toKey(place.name) === toKey(name));
+
+    if (same.length) {
+      return same.length === 1 ? same[0] : undefined;
+    }
+  }
+}
+
+/** The only place with a name that is close. This is a guess: Sukajaya can also be another place than Sukaraya. */
+export function guessPlace(places, name) {
+  const key = looseKey(name);
+  const allowed = Math.floor(key.length / 5);
+  const close = places.filter((place) => {
+    const other = looseKey(place.name);
+
+    // Numbers must be the same: Baru 1 is not Baru 2.
+    return other.replace(/\D/g, '') === key.replace(/\D/g, '') && editDistance(other, key) <= allowed;
+  });
+
+  return close.length === 1 ? close[0] : undefined;
+}
+
+/** The code that most of the points have, or undefined. */
+export function mostCommon(codes) {
+  const counts = Object.values(Object.groupBy(codes, (code) => code)).sort((a, b) => b.length - a.length);
+
+  return counts[0]?.length > (counts[1]?.length ?? 0) ? counts[0][0] : undefined;
 }
 
 /**
  * One line of the CSV. An empty number means that the ministry has none: the schools of the Ministry of Religious
- * Affairs, such as MI and MTs, never have students or teachers here. Phone numbers and email addresses are left out,
- * because many are private ones.
+ * Affairs, such as MI and MTs, never have students or teachers here. Without students, the classes mean nothing.
  */
-export function toRow({ listed, detail, registered, village, villages }) {
-  const [school] = detail.sekolah;
-  const [students] = detail.rasio_siswa;
-  const [staff] = detail.ptk;
-  const studentCount = students?.jml_pd || '';
-  const teacherCount = staff ? staff.ptk_guru_l + staff.ptk_guru_p || '' : '';
-  const isPlaced = school.lintang && school.bujur && villageAt(villages, school.bujur, school.lintang) === village;
-
+export function toRow({ npsn, registered, listed, detail }, { district, village, position, point }) {
   return {
-    npsn: listed.npsn,
-    name: listed.nama.trim().replace(/\s+/g, ' '),
+    npsn,
+    name: (listed?.nama ?? registered.name).trim().replace(/\s+/g, ' '),
     type: registered.type,
     status: registered.status === 'NEGERI' ? 'public' : 'private',
-    village_code: village,
-    address: cleanAddress(listed.alamat_jalan),
-    accreditation: /^[ABC]$/.test(listed.akreditasi ?? '') ? listed.akreditasi : '',
-    students: studentCount,
-    classes: (studentCount && students.jml_rombel) || '',
-    teachers: teacherCount,
-    semester: school.semester_id,
-    lat: isPlaced ? school.lintang.toFixed(5) : '',
-    lng: isPlaced ? school.bujur.toFixed(5) : '',
+    district_code: district?.code ?? '',
+    village_code: village?.code ?? '',
+    village: registered.village,
+    address: cleanAddress(listed?.alamat_jalan),
+    accreditation: /^[ABC]$/.test(listed?.akreditasi ?? '') ? listed.akreditasi : '',
+    students: detail?.students || '',
+    classes: (detail?.students && detail.classes) || '',
+    teachers: detail?.teachers || '',
+    semester: detail?.semester ?? '',
+    lat: position ? point.lat : '',
+    lng: position ? point.lng : '',
+    position,
   };
 }
 
-export function toCsv(rows) {
+const PART_TIME = ['PKBM', 'SKB', 'Kursus'];
+
+/** Empties the numbers that cannot be right, and returns what it took out. */
+export function hideDoubtful(row) {
+  const hide = (columns, reason) =>
+    columns.map((column) => {
+      const value = row[column];
+      row[column] = '';
+
+      return { npsn: row.npsn, name: row.name, type: row.type, column, value, reason };
+    });
+
+  if (row.classes && row.students / row.classes > 60) {
+    return hide(['students', 'classes'], 'more than 60 students per class');
+  }
+
+  if (row.teachers && row.students / row.teachers > 100 && !PART_TIME.includes(row.type)) {
+    return hide(['teachers'], 'more than 100 students per teacher');
+  }
+
+  return [];
+}
+
+export function toCsv(rows, columns = Object.keys(rows[0])) {
   const quote = (value) => (/[",\n]/.test(value) ? `"${String(value).replaceAll('"', '""')}"` : value);
 
-  return [Object.keys(rows[0]), ...rows.map(Object.values)].map((cells) => `${cells.map(quote).join(',')}\n`).join('');
+  return [columns, ...rows.map((row) => columns.map((column) => row[column]))]
+    .map((cells) => `${cells.map(quote).join(',')}\n`)
+    .join('');
 }

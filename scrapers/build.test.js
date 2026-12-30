@@ -1,0 +1,89 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { buildDistrict, checkOnce, summarize } from './build.js';
+
+const box = (code, west, east) => ({
+  properties: { c: code },
+  geometry: {
+    type: 'Polygon',
+    coordinates: [
+      [
+        [west, 0],
+        [east, 0],
+        [east, 1],
+        [west, 1],
+        [west, 0],
+      ],
+    ],
+  },
+});
+const district = { code: 'D' };
+const villages = [
+  { code: 'D.1', name: 'Kerasaan' },
+  { code: 'D.2', name: 'Pem Kerasaan Rejo' },
+  { code: 'D.3', name: 'Melong' },
+];
+const borders = [box('D.1', 0, 1), box('D.2', 1, 2), box('D.3', 2, 3)];
+const school = (npsn, village, lng, lat = 0.5) => ({
+  npsn,
+  registered: { name: npsn, type: 'SD', status: 'NEGERI', village },
+  listed: null,
+  detail: { lat, lng },
+});
+const build = (...schools) =>
+  Object.fromEntries(
+    buildDistrict(schools, district, villages, borders).map((row) => [row.npsn, [row.village_code, row.position]]),
+  );
+
+test('says if a point is in the village, only in the district, or nowhere near', () => {
+  assert.deepEqual(build(school('a', 'Melong', 2.5), school('b', 'Melong', 0.5), school('c', 'Melong', 9)), {
+    a: ['D.3', 'village'],
+    b: ['D.3', 'district'],
+    c: ['D.3', ''],
+  });
+});
+
+test('checks the point that is published, after rounding', () => {
+  // 1.999996 is in D.2, but it is published as 2.00000, which is in D.3.
+  assert.deepEqual(build(school('a', 'Melong', 1.999996), school('b', 'Pem Kerasaan Rejo', 1.999996, 0.6)), {
+    a: ['D.3', 'village'],
+    b: ['D.2', 'district'],
+  });
+});
+
+test('accepts a guessed village only when most of its schools are in there', () => {
+  assert.deepEqual(build(school('a', 'Kerasan', 0.5), school('b', 'Kerasan', 0.6), school('c', 'Kerasan', 1.5)).c, [
+    'D.1',
+    'district',
+  ]);
+  assert.deepEqual(build(school('a', 'Kerasan', 1.5), school('b', 'Kerasan', 1.6)).a, ['', 'district']);
+  assert.deepEqual(build(school('a', 'Kerasan', 9)).a, ['', '']);
+});
+
+test('drops a point that schools of other villages have too', () => {
+  const two = build(school('a', 'Melong', 2.5), school('b', 'Kerasaan', 2.5));
+  const three = build(school('a', 'Melong', 2.5), school('b', 'Kerasaan', 2.5), school('c', 'Pem Kerasaan Rejo', 2.5));
+
+  assert.deepEqual([two.a[1], two.b[1]], ['village', '']);
+  assert.deepEqual([three.a[1], three.b[1], three.c[1]], ['', '', '']);
+  assert.equal(build(school('a', 'Melong', 2.5), school('b', 'Melong', 2.5)).b[1], 'village');
+});
+
+test('leaves a total empty when no school has a number', () => {
+  const row = { status: 'public', students: '', teachers: '' };
+  const [mi, sd] = summarize({ code: 'R' }, [
+    { ...row, type: 'MI' },
+    { ...row, type: 'SD', students: 100 },
+    { ...row, type: 'SD', students: 50, teachers: 9 },
+  ]);
+
+  assert.deepEqual([mi.schools, mi.with_students, mi.students, mi.with_teachers, mi.teachers], [1, 0, '', 0, '']);
+  assert.deepEqual([sd.schools, sd.with_students, sd.students, sd.with_teachers, sd.teachers], [2, 2, 150, 1, 9]);
+});
+
+test('refuses a school that is in two regencies', () => {
+  const seen = new Set();
+
+  checkOnce(['1', '2'], seen);
+  assert.throws(() => checkOnce(['3', '2'], seen), /2 is there twice/);
+});

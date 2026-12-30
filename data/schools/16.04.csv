@@ -1,0 +1,930 @@
+npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
+10601052,SDN 19 KIKIM TIMUR,SD,public,16.04.17,,Lubuk Tampang,Jl. Lintas Transmigrasi Bumi Lampung,C,131,6,9,20261,-3.66510,103.36200,district
+10601055,SDN 9 KIKIM SELATAN,SD,public,16.04.16,,Lubuk Lungkang,Jalan jembatan Gantung,B,88,6,9,20261,-3.63140,103.18650,district
+10601079,SDN 18 KIKIM TIMUR,SD,public,16.04.17,,Sukoharjo,Sp 2 Sukoharjo,B,207,9,13,20261,-3.56990,103.40900,district
+10601351,SMPN 2 KIKIM TIMUR,SMP,public,16.04.17,,Sukoharjo,Jln. SP 2 Palembaja,B,229,10,20,20261,-3.61240,103.46580,district
+10601516,SDN 2 LAHAT,SD,public,16.04.10,,RD. PJKA Lahat,Jl. Prof. Dr.emil Salim,B,383,16,25,20261,-3.78880,103.53020,district
+10601641,MTsS YPI An-Nur,MTs,private,16.04.17,,Marga Mulia,Sp II Marga Mulia Kikim timur,B,,,,20261,-3.72066,103.30770,district
+10601653,SDN 11 LAHAT,SD,public,16.04.10,,RD. PJKA Lahat,Jl Prof Dr Emil Salim RD.PJKA Lahat,B,325,15,19,20261,-3.78850,103.53050,district
+10601682,SDN 11 KIKIM TIMUR,SD,public,16.04.17,,Lubuk Kuta,Desa Lubuk Kute,B,72,6,8,20261,-3.65890,103.32800,district
+10601698,SDN 16 KIKIM TIMUR,SD,public,16.04.17,,Marga Mulia,Jl. Trans Bumi Lampung Marga Mulya,B,156,8,14,20261,-3.60830,103.32570,district
+10601715,SDN 7 GUMAY ULU,SD,public,16.04.25,,UPT SP II Padang Muara Dua,Trans Padang Muara Dua Sp 2,B,93,6,8,20261,,,
+10601724,SDN 5 MERAPI SELATAN,SD,public,16.04.26,,Padang Baru,Jl. Lintas Perangai,C,64,6,9,20261,-3.82810,103.64530,district
+10601748,SDN 14 LAHAT,SD,public,16.04.10,,RD. PJKA Lahat,Jln. Asrama Polisi Gunung Gajah Rd. Pjka Lahat,B,379,16,20,20261,-3.79220,103.53080,district
+10601770,SDN 5 JARAI,SD,public,16.04.06,,Pamah Salak,Pamasalak,B,49,6,9,20261,-3.93310,103.19850,district
+10643918,SDN 4 MULAK SEBINGKAI,SD,public,16.04.30,,Danau Belindang,Desa Danau Belidang,C,52,6,13,20261,,,
+10644244,SMP SP II PGRI,SMP,private,16.04.17,,Marga Mulia,SP II Cecar,C,46,3,1,20261,-3.59690,103.44920,district
+10646952,TK LANGKAH GEMILANG,TK,private,16.04.17,,Marga Mulia,Jl. Trans Bumi Lampung Desa Marga Mulya Kec. Kikim Timur,B,18,2,3,20261,-3.56125,103.36550,district
+10647826,TK TAAM AL-MUSLIMUN,TK,private,16.04.17,,Lubuk Tampang,Desa Lubuk Tampang Kec. Kikim Timur,C,8,1,3,20261,-3.63755,103.34916,district
+60704899,MIS PP YI AN NUR,MI,private,16.04.17,,Marga Mulia,DESA MARGA MULYA KEC.KIKIM TIMUR KAB.LAHAT,B,,,,20261,-3.71285,103.39389,district
+60704902,MIN 3 LAHAT,MI,public,16.04.10,,RD. PJKA Lahat,JL. KAPTEN SAIBUNA NO. 143,A,,,,20261,-3.79877,103.51741,district
+69756858,PAUD SRIKANDI,KB,private,16.04.07,,Sukarame,Desa Sukarame Kec. Kota Agung,C,17,2,2,20261,,,
+69811037,PAUD AZ ZAHRAH,KB,private,16.04.06,,Pamah Salak,Desa Pamah Salak Kec. Jarai,B,10,2,,20261,,,
+69811087,TK RIZKY AMELIA,TK,private,16.04.21,,Endikat Ilir,Komp. Bungamas Desa Endikat Ilir Kec. Gumay Talang,B,10,1,1,20261,-3.80590,103.43000,district
+69896910,SMAN 3 KIKIM TIMUR,SMA,public,16.04.17,,Sukoharjo,DESA SUKOHARJO KECAMATAN KIKIM TIMUR,A,253,9,24,20261,,,
+69897086,TK DUA PUTRA,TK,private,16.04.21,,Endikat Ilir,Desa Endikat Ilir Kec. Gumay Talang,B,34,3,6,20261,,,
+69900921,TK IZZATIN,TK,private,16.04.10,,RD. PJKA Lahat,Jl. Kirab Remaja No. 08 Kel. RD. PJKA Kec. Lahat,B,35,3,3,20261,-3.77380,103.53380,district
+69902558,PAUD PKK PADANG MUARA DUA,KB,private,16.04.25,,UPT SP II Padang Muara Dua,Desa Padang Muara Dua Kec. Gumay Ulu,B,15,1,2,20261,,,
+69903994,PAUD PKK DANAU BELIDANG,KB,private,16.04.30,,Danau Belindang,Desa Danau Belidang Kec. Mulak Sebingkai,B,12,2,2,20261,,,
+69904761,PAUD PKK LUBUK KUTE,KB,private,16.04.17,,Lubuk Kuta,Desa Lubuk Kute Kec. Kikim Timur,B,16,1,4,20261,-3.66562,103.34333,district
+69906182,PAUD PKK PENINDAIAN,KB,private,16.04.15,,Penindaian,Desa Penindaian Kec. Mulak Ulu,C,5,1,3,20261,,,
+69918145,SMPN 4 KIKIM SELATAN,SMP,public,16.04.16,,Lubuk Lungkang,Desa Lubuk Lungkang,B,71,3,9,20261,-3.63360,103.18070,district
+69940839,RA Hasan Almonasir,RA,private,16.04.21,,Endikat Ilir,Raya Tinggi Hari Talang Tabuhan,B,,,,20261,-3.84451,103.49347,district
+69966342,TK AISYIYAH BUSTANUL ATHFAL,TK,private,16.04.17,,Sukoharjo,Jl. SP 2 Palembaja Desa Sukoharjo Kec. Kikim Timur,B,36,3,4,20261,,,
+69991360,KB PKK UTAMI,KB,private,16.04.26,,Padang Baru,Jl. Kol. H. Abdul Lani Desa Padang Kec. Merapi Selatan,C,21,2,2,20261,-3.82654,103.64465,district
+70009026,TK ABDULLAH KANZUL,TK,private,16.04.19,,Babat Baru,Jl. Lintas Sumatera Desa Babat Baru Kec. Kikim Barat,B,13,2,3,20261,,,
+70047047,TK TAMAN ILMU,TK,private,16.04.21,,Endikat Ilir,Desa Indikat Ilir Kec. Gumay Talang,B,18,2,3,20261,,,
+10601677,SDN 10 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2001,Kembang Ayun,Kembang Ayun,B,69,6,10,20261,-4.10470,103.01990,village
+69903472,PAUD KASIH BUNDA,KB,private,16.04.01,16.04.01.2001,Kembang Ayun,Desa Kembang Ayun Kec. Tanjung Sakti Pumu,C,19,2,2,20261,,,
+10601622,SDN 5 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2002,Gunung Meraksa,Desa Gunung Meraksa,B,148,8,13,20261,-4.11570,103.01930,village
+69909409,TK HARAPAN,TK,private,16.04.01,16.04.01.2002,Gunung Meraksa,Desa Gunung Meraksa Kec. Tanjung Sakti Pumu,C,22,2,5,20261,-4.11580,103.01950,village
+10601627,SDN 7 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2003,Tanjung Alam,Tanjung Alam,C,125,6,9,20261,-4.11620,103.02870,village
+69904060,TK ANUGRAH,TK,private,16.04.01,16.04.01.2003,Tanjung Alam,Desa Tanjung Alam Kec. Tanjung Sakti Pumu,C,10,2,4,20261,-4.11990,103.02680,district
+70011837,TK KASIH BUNDA,TK,private,16.04.01,16.04.01.2003,Tanjung Alam,Desa Tanjung Alam Kec. Tanjung Sakti Pumu,B,19,1,4,20261,-4.12010,103.02540,district
+10643929,SD MUHAMMADIYAH BATU RANCING TANJUNG SAKTI PUMU,SD,private,16.04.01,16.04.01.2004,Batu Rancing,Desa Batu Rancing,C,74,6,9,20261,-4.12080,103.02540,village
+10644235,SMP MUHAMMADIYAH BATU RANCING TANJUNG SAKTI PUMU,SMP,private,16.04.01,16.04.01.2004,Batu Rancing,Desa Batu Rancing,C,70,4,9,20261,,,
+10644265,SMAN 1 TANJUNG SAKTI PUMU,SMA,public,16.04.01,16.04.01.2004,Batu Rancing,JLN. TUGU PERJUANGAN DESA BATU RANCING,C,360,12,38,20261,-4.12120,103.02840,district
+69903480,PAUD CENDRAWASIH BATU RANCING,KB,private,16.04.01,16.04.01.2004,Batu Rancing,Desa Batu Rancing Kec. Tanjung Sakti Pumu,C,8,2,2,20261,,,
+10601628,SDN 6 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2005,Suban,SUBAN,B,114,6,11,20261,-4.12590,103.02750,village
+69903384,PAUD PKK SUBAN,KB,private,16.04.01,16.04.01.2005,Suban,Desa Suban Kec. Tanjung Sakti Pumu,C,19,2,4,20261,,,
+10601515,SDN 8 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2006,Genting,Desa Genting Tanjung Sakti Pumu,B,90,6,14,20261,-4.12760,103.03330,village
+69811070,PAUD MELATI,KB,private,16.04.01,16.04.01.2006,Genting,Desa Genting Kec. Tanjung Sakti Pumu,C,22,2,2,20261,-4.12747,103.03341,village
+10601613,SDN 4 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2007,Gunung Ayu,Desa Gunung Ayu,B,179,8,14,20261,-4.11850,103.04120,village
+10646990,TK BINA ISLAMI,TK,private,16.04.01,16.04.01.2007,Gunung Ayu,Desa Gunung Ayu Kec. Tanjung Sakti Pumu,C,27,2,1,20261,-4.11630,103.04210,village
+10601510,SDN 12 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2008,Ujung Pulau,Desa Ujung Pulau Kecamatan Tanjung Sakti PUMU Kabupaten Lahat Sum-Sel,B,99,6,13,20261,-4.11550,103.03870,village
+69904062,PAUD BAROKAH,KB,private,16.04.01,16.04.01.2008,Ujung Pulau,Desa Ujung Pulau Kec. Tanjung Sakti Pumu,C,24,2,3,20261,,,
+10601390,SMPN 2 TANJUNG SAKTI PUMU,SMP,public,16.04.01,16.04.01.2009,Muara Cawang,Desa Muara Cawang,B,142,6,13,20261,-4.11860,103.04370,village
+10601489,SDN 2 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2010,Kepala Siring,Desa Kepala Siring,B,98,6,12,20261,-4.12660,103.04010,village
+69904066,PAUD PKK KEPALA SIRING,KB,private,16.04.01,16.04.01.2010,Kepala Siring,Desa Kepala Siring Kec. Tanjung Sakti Pumu,C,20,2,1,20261,,,
+10601505,SDN 1 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2011,Simpang III Pumu,DESA SIMPANG III PUMU,B,198,9,15,20261,-4.13360,103.03760,village
+10646991,TK DUA PUTRI,TK,private,16.04.01,16.04.01.2011,Simpang III Pumu,Desa Simpang III Pumu Kec. Tanjung Sakti Pumu,B,13,1,2,20261,,,
+69790526,PAUD ANNISA,KB,private,16.04.01,16.04.01.2011,Simpang III Pumu,Desa Simpang III Pumu Kec. Tanjung Sakti Pumu,B,24,2,5,20261,,,
+70010605,KB BERKAH,KB,private,16.04.01,16.04.01.2011,Simpang III Pumu,Desa Simpang III Pumu Kec. Tanjung Sakti PUMU,C,21,2,2,20261,-4.13182,103.03825,village
+10601391,SMPN 1 TANJUNG SAKTI PUMU,SMP,public,16.04.01,16.04.01.2012,Gunung Raya,Desa Gunung Raya,B,365,13,35,20261,,,
+10601513,SDN 9 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2012,Gunung Raya,DESA GUNUNG RAYA,B,74,6,12,20261,-4.13130,103.03470,village
+69903515,PAUD MANDIRI,KB,private,16.04.01,16.04.01.2012,Gunung Raya,Desa Gunung Raya Kec. Tanjung Sakti Pumu,C,33,2,4,20261,,,
+10601615,SDN 3 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2013,Talang Tinggi,Desa Talang Tinggi Kec Tanjung sakti Pumu Kab Lahat Provinsi Sumatera Selatan,B,16,3,4,20261,-4.13700,103.03990,village
+69904064,PAUD PKK TALANG TINGGI,KB,private,16.04.01,16.04.01.2013,Talang Tinggi,Desa Talang Tinggi Kec. Tanjung Sakti Pumu,C,10,1,2,20261,,,
+P2966239,PKBM BUNGA HARAPAN,PKBM,private,16.04.01,16.04.01.2013,Talang Tinggi,Desa Talang Tinggi Kecamatan Tanjung Sakti Pumu,C,26,3,,20261,-4.10645,102.99356,district
+10601614,SDN 11 TANJUNG SAKTI PUMU,SD,public,16.04.01,16.04.01.2014,Karang Agung,Desa Karang Agung,C,91,6,11,20261,-4.14045,103.04313,village
+69903419,PAUD PKK KARANG AGUNG,KB,private,16.04.01,16.04.01.2014,Karang Agung,Desa Karang Agung Kec. Tanjung Sakti Pumu,C,17,1,,20261,,,
+10601529,SDN 7 JARAI,SD,public,16.04.06,16.04.06.2008,Sadan,Desa Sadan,B,89,6,8,20261,-3.90470,103.22650,district
+69904044,PAUD TERPADU AL IKHLAS,TK,private,16.04.06,16.04.06.2008,Sadan,Desa Sadan Kec. Jarai,C,24,2,3,20261,-3.91401,103.16859,village
+10601775,SDN 8 JARAI,SD,public,16.04.06,16.04.06.2009,Penantian,Desa Penantian,B,82,6,11,20261,-3.94520,103.19340,district
+69904022,TK PEMBINA JARAI,TK,private,16.04.06,16.04.06.2009,Penantian,Desa Penantian Kec. Jarai,B,3,1,3,20261,,,
+69904034,PAUD PKK BANDAR AJI,KB,private,16.04.06,16.04.06.2010,Bandaraji,Desa Bandar Aji Kec. Jarai,B,10,1,2,20261,,,
+10601548,SDN 6 JARAI,SD,public,16.04.06,16.04.06.2011,Tertap,Tertap,C,94,6,9,20261,-3.94510,103.19440,district
+69904037,PAUD PKK TERTAP,KB,private,16.04.06,16.04.06.2011,Tertap,Desa Tertap Kec. Jarai,B,12,1,1,20261,-3.94421,103.19293,district
+70038269,SD EL RASYAD ISLAMIC SCHOOL,SD,private,16.04.06,16.04.06.2011,Tertap,Jl. Lingkar II Desa Tertap Kec. Jarai Kabupaten Lahat,,174,9,,20261,,,
+70057600,TK EL RASYAD ISLAMIC SCHOOL JARAI,TK,private,16.04.06,16.04.06.2011,Tertap,"355Q+X7, Tertap, Kec. Jarai, Kabupaten Lahat, Sumatera Selatan 31591",,50,3,3,20261,-3.94002,103.18829,village
+69926551,PAUD PKK SERAMBI,KB,private,16.04.06,16.04.06.2012,Serambi,Desa Serambi Kec. Jarai,B,13,1,1,20261,,,
+69911552,TK IT AL FATIH,TK,private,16.04.06,16.04.06.2014,Kedaton,Desa Kedaton Kec. Jarai,C,5,2,1,20261,,,
+69904030,PAUD PKK PELAJARAN,KB,private,16.04.06,16.04.06.2015,Pelajaran,Desa Pelajaran Kec. Jarai,C,11,1,1,20261,,,
+10601649,SD MUHAMMADIYAH 107 JARAI,SD,private,16.04.06,16.04.06.2016,Nanti Giri,Desa Nanti Giri,B,124,6,9,20261,,,
+10646969,TK AISYIYAH BUSTANUL ATHFAL,TK,private,16.04.06,16.04.06.2016,Nanti Giri,Desa Nanti Giri Kec. Jarai,B,23,2,3,20261,,,
+69904050,PAUD PKK JEMARING,KB,private,16.04.06,16.04.06.2018,Jemaring,Desa Jemaring Kec. Jarai,C,11,1,3,20261,,,
+69904027,PAUD PKK AROMANTAI,KB,private,16.04.06,16.04.06.2019,Aromantai,Desa Aromantai Kec. Jarai,C,,,1,20261,,,
+10601369,SMPN 1 JARAI,SMP,public,16.04.06,16.04.06.2020,Jarai,Jl. Mayor Ruslan No. 170,B,752,24,53,20261,-3.95340,103.19480,village
+10601509,SDN 2 JARAI,SD,public,16.04.06,16.04.06.2020,Jarai,Pasar Jarai,B,146,8,13,20261,-3.95300,103.19530,village
+10601631,SDN 1 JARAI,SD,public,16.04.06,16.04.06.2020,Jarai,Pasar Jarai,B,442,18,33,20261,-3.95460,103.19570,district
+10601648,SD MUHAMMADIYAH 092 JARAI,SD,private,16.04.06,16.04.06.2020,Jarai,Jarai,B,363,12,19,20261,-3.95240,103.19650,village
+10601751,SDN 9 JARAI,SD,public,16.04.06,16.04.06.2020,Jarai,Jl. Raya Pasar Jarai,B,92,6,12,20261,-3.95300,103.19530,village
+10644237,SMP MUHAMMADIYAH 26 JARAI,SMP,private,16.04.06,16.04.06.2020,Jarai,Jl. Ade Irma Suryani Nasution Jarai,B,389,12,22,20261,-3.95250,103.19640,village
+10644264,SMAS MUHAMMADIYAH JARAI,SMA,private,16.04.06,16.04.06.2020,Jarai,JLN. ADE IRMA SURYANI NASUTION JARAI,B,74,3,10,20261,-3.95280,103.19600,village
+10646880,TK AISYIYAH BUSTANUL ATHFAL,TK,private,16.04.06,16.04.06.2020,Jarai,Jl. AIS Nasution Komplek Perguruan Muh. Cab. Jarai Desa Jarai Kec. Jarai,B,93,6,5,20261,,,
+10646881,TK TAMAN INDRIA,TK,private,16.04.06,16.04.06.2020,Jarai,Desa Jarai Kec. Jarai,B,26,2,4,20261,-3.94802,103.19402,district
+69811061,KB AISYIYAH,KB,private,16.04.06,16.04.06.2020,Jarai,Jl. Ade Irma Suryani Nasution Desa Jarai Kec. Jarai,B,16,1,1,20261,-3.95343,103.19543,village
+69906185,PAUD PKK TANJUNG MENANG,KB,private,16.04.06,16.04.06.2021,Tanjung Menang,Desa Tanjung Menang Kec. Jarai,C,3,1,1,20261,-3.95720,103.19220,district
+10601147,SDN 4 JARAI,SD,public,16.04.06,16.04.06.2022,Mangun Sari,Desa Mangun Sari,B,148,6,10,20261,-3.97550,103.18390,village
+69790574,TK AISYIYAH,TK,private,16.04.06,16.04.06.2022,Mangun Sari,Desa Mangun Sari Kec. Jarai,C,24,3,2,20261,,,
+69883975,RA. Fathul Huda,RA,private,16.04.06,16.04.06.2022,Mangun Sari,Jln. Simpang Air Terjun Desa Lawang Agung Lama,B,,,,20261,,,
+70009829,KB BUKIT TIMUR,KB,private,16.04.06,16.04.06.2022,Mangun Sari,Desa Mangun Sari Kec. Jarai,C,11,1,1,20261,,,
+10601806,SDN 10 JARAI,SD,public,16.04.06,16.04.06.2023,Pagar Dewa,Desa Pagar Dewa,C,58,6,10,20261,,,
+69906662,PAUD KASIH BUNDA,KB,private,16.04.06,16.04.06.2023,Pagar Dewa,Desa Pagar Dewa Kec. Jarai,C,3,1,1,20261,,,
+69790573,PAUD AR-RAHMAN,KB,private,16.04.06,16.04.06.2025,Lubuk Saung,Desa Lubuk Saung Kec. Jarai,B,10,1,,20261,-3.95674,103.19734,village
+10601448,SMAN 1 JARAI,SMA,public,16.04.06,16.04.06.2026,Karang Tanding,JLN. MAYOR RUSLAN DESA KARANG TANDING,B,349,11,48,20261,-3.95860,103.19950,village
+10601153,SDN 3 JARAI,SD,public,16.04.06,16.04.06.2027,Gunung Kaya,Desa Gunung Kaya,B,18,6,7,20261,-3.96080,103.20728,village
+10647764,SMKN 1 JARAI,SMK,public,16.04.06,16.04.06.2027,Gunung Kaya,Kec. Jarai Kab. Lahat Prov. Sumatera Selatan 31591,B,692,25,65,20261,-3.96010,103.20720,village
+69756863,PAUD MELATI,KB,private,16.04.07,16.04.07.2001,Bangke,Desa Bangke Kec. Kota Agung,B,40,2,4,20261,-4.11305,103.38057,village
+69903904,PAUD PKK TEBAT LANGSAT,KB,private,16.04.07,16.04.07.2002,Tebat Langsat,Desa Tebat Langsat Kec. Kota Agung,B,13,2,3,20261,-4.11377,103.38707,village
+10601142,SDN 3 KOTA AGUNG,SD,public,16.04.07,16.04.07.2003,Singapura,DESA SINGAPURE,B,162,8,16,20261,-4.09609,103.37770,village
+10644970,SMPN 4 KOTA AGUNG,SMP,public,16.04.07,16.04.07.2003,Singapura,Singapura,C,53,3,10,20261,-4.11130,103.37770,village
+69790551,PAUD ANGGREK,KB,private,16.04.07,16.04.07.2003,Singapura,Desa Singapura Kec. Kota Agung,C,29,2,2,20261,-4.10721,103.37890,village
+10601708,SDN 2 KOTA AGUNG,SD,public,16.04.07,16.04.07.2005,Kebun Jati,Desa Kebun Jati,B,64,6,14,20261,-4.08187,103.39049,village
+10644196,SMPN 2 KOTA AGUNG,SMP,public,16.04.07,16.04.07.2005,Kebun Jati,Keban Jati,C,28,3,12,20261,-4.08360,103.38680,village
+69756860,PAUD TAQWA,KB,private,16.04.07,16.04.07.2005,Kebun Jati,Desa Kebun Jati Kec. Kota Agung,,21,2,2,20261,,,
+69756856,PAUD TUNAS BANGSA,KB,private,16.04.07,16.04.07.2006,Bintuhan,Desa Bintuhan Kec. Kota Agung,C,17,2,4,20261,-4.07799,103.39572,village
+10601197,SDN 6 KOTA AGUNG,SD,public,16.04.07,16.04.07.2008,Pandan Arang Ulu,DESA PANDAN ARANG ULU,C,39,6,10,20261,-4.11870,103.45380,district
+69903746,PAUD BUNDA DAN BUAH HATI,KB,private,16.04.07,16.04.07.2008,Pandan Arang Ulu,Desa Pandan Arang Ulu Kec. Kota Agung,C,2,1,4,20261,,,
+10601801,SDN 12 KOTA AGUNG,SD,public,16.04.07,16.04.07.2009,Muntar Alam Lama,Mutar Alam,C,61,6,13,20261,-4.07750,103.40590,village
+69756861,PAUD PERMATA HATI,KB,private,16.04.07,16.04.07.2010,Tanjung Raman,Desa Tanjung Raman Kec. Kota Agung,C,1,1,1,20261,-4.07143,103.40608,district
+10601750,SDN 11 KOTA AGUNG,SD,public,16.04.07,16.04.07.2011,Tunggul Bute,Padang Panjang,B,95,6,8,20261,-4.14930,103.43030,village
+10601773,SDN 9 KOTA AGUNG,SD,public,16.04.07,16.04.07.2011,Tunggul Bute,Desa Tunggul Bute Kec. Kota Agung Kab. Lahat Prov. Sumatera Selatan,B,148,6,14,20261,-4.16010,103.43660,village
+10645047,SMPN 3 KOTA AGUNG,SMP,public,16.04.07,16.04.07.2011,Tunggul Bute,Padang Panjang,C,59,3,9,20261,-4.16430,103.39990,village
+10646889,TK AN-NUR,TK,private,16.04.07,16.04.07.2011,Tunggul Bute,Desa Tunggul Bute Kec. Kota Agung,C,1,1,4,20261,,,
+69903751,PAUD PKK TUNGGUL BUTE,KB,private,16.04.07,16.04.07.2011,Tunggul Bute,Dusun Padang Panjang Desa Tunggul Bute Kec. Kota Agung,C,13,1,4,20261,,,
+69903828,PAUD PKK TUNGGUL BUTE DUSUN III,KB,private,16.04.07,16.04.07.2011,Tunggul Bute,Dusun III Desa Tunggul Bute Kec. Kota Agung,C,1,1,3,20261,,,
+69916056,PAUD SELEPAH JAYA,KB,private,16.04.07,16.04.07.2011,Tunggul Bute,Dusun IV Selepah Desa Tunggul Bute Kec. Kota Agung,C,8,1,5,20261,,,
+69943666,SDN 13 KOTA AGUNG,SD,public,16.04.07,16.04.07.2011,Tunggul Bute,Ds IV Desa Tunggul Bute,C,66,6,13,20261,-4.07444,103.43680,district
+10601547,SDN 7 KOTA AGUNG,SD,public,16.04.07,16.04.07.2012,Karang Endah,Desa Karang Endah,B,82,6,11,20261,-4.07330,103.42870,village
+60725249,TK MUTIARA HATI BUNDA,TK,private,16.04.07,16.04.07.2012,Karang Endah,Desa Karang Endah Kec. Kota Agung,C,,,,20261,-4.07281,103.42876,village
+69907498,PAUD LESTARI,KB,private,16.04.07,16.04.07.2012,Karang Endah,Desa Karang Endah Kec. Kota Agung,C,12,1,4,20261,-4.07434,103.42800,village
+69811095,PAUD HARAPAN BANGSA,KB,private,16.04.07,16.04.07.2013,Karang Agung,Desa Karang Agung Kec. Kota Agung,B,8,1,3,20261,-4.06940,103.44060,village
+10648555,MTSN 2 LAHAT,MTs,public,16.04.07,16.04.07.2014,Suka Raja,JLN. LETJEN HARUN SOHAR DESA SUKARAJA,B,,,,20261,-4.06860,103.44330,village
+69903750,PAUD PKK SUKA RAJA,KB,private,16.04.07,16.04.07.2014,Suka Raja,Desa Suka Raja Kec. Kota Agung,C,8,1,2,20261,,,
+10601146,SDN 4 KOTA AGUNG,SD,public,16.04.07,16.04.07.2015,Gedung Agung,Desa Gedung Agung,C,126,6,9,20261,-4.06500,103.44600,village
+69903748,PAUD DAHLIA,KB,private,16.04.07,16.04.07.2015,Gedung Agung,Desa Gedung Agung Kec. Kota Agung,C,17,1,1,20261,,,
+10601330,SMPN 1 KOTA AGUNG,SMP,public,16.04.07,16.04.07.2016,Kota Agung,Desa Kota Agung,B,267,10,23,20261,-4.06660,103.43390,village
+10601552,SDN 1 KOTA AGUNG,SD,public,16.04.07,16.04.07.2016,Kota Agung,Desa Kota Agung,B,406,18,24,20261,-4.06920,103.43330,village
+10646964,TK DHARMA WANITA,TK,private,16.04.07,16.04.07.2016,Kota Agung,Desa Kota Agung Kec. Kota Agung,C,42,2,3,20261,,,
+69756857,PAUD TUNAS HARAPAN,KB,private,16.04.07,16.04.07.2016,Kota Agung,Jl. Jend. Harun Sohar Desa Kota Agung Kec. Kota Agung,C,21,2,3,20261,,,
+P2965525,PKBM ANGGREK,PKBM,private,16.04.07,16.04.07.2016,Kota Agung,Jln. Peltu Abdul Rohim Desa Kota Agung Kec. Kota Agung,C,47,4,,20261,,,
+69908750,PAUD PERMATA BUNDA,KB,private,16.04.07,16.04.07.2017,Lawang Agung,Desa Lawang Agung Kec. Kota Agung,B,13,2,4,20261,,,
+10601745,SDN 10 KOTA AGUNG,SD,public,16.04.07,16.04.07.2019,Tanjung Beringin,Desa Tanjung Beringin,B,35,6,9,20261,-4.03530,103.46270,village
+69903745,PAUD PKK TANJUNG BERINGIN KOTA AGUNG,KB,private,16.04.07,16.04.07.2019,Tanjung Beringin,Desa Tanjung Beringin Kec. Kota Agung,C,9,1,1,20261,,,
+10601458,SMAN 1 KOTA AGUNG,SMA,public,16.04.07,16.04.07.2020,Pagar Ruyung,Jalan Ts. H. Umar Desa Pagar Ruyung Kec. Kota Agung Kab. Lahat,B,472,14,43,20261,,,
+10601528,SDN 8 KOTA AGUNG,SD,public,16.04.07,16.04.07.2020,Pagar Ruyung,Desa Pagar Ruyung,B,86,6,7,20261,-4.05940,103.43940,village
+69790532,TK AN-NAJAH,TK,private,16.04.07,16.04.07.2020,Pagar Ruyung,"Jl. Ts. H, Umar Desa Pagar Ruyung Kec. Kota Agung",C,66,4,4,20261,-4.05763,103.44320,village
+70031427,MTs AL-ASHRIYYAH NURUL IMAN,MTs,private,16.04.07,16.04.07.2020,Pagar Ruyung,JL. TS. H. UMAR,B,,,,20261,,,
+69908313,PAUD PLAMBOYAN,KB,private,16.04.07,16.04.07.2031,Muara Gula,Desa Muara Gula Kec. Kota Agung,C,10,1,,20261,,,
+10601302,SDN 5 KOTA AGUNG,SD,public,16.04.07,16.04.07.2032,Tanjung Bulan,Tanjung Bulan,B,113,6,11,20261,-4.05330,103.46390,village
+69892041,PAUD BINTANG KECIL,KB,private,16.04.07,16.04.07.2032,Tanjung Bulan,Desa Tanjung Bulan Kec. Kota Agung,B,19,2,7,20261,-4.11680,103.49770,village
+10601719,SDN 9 PULAU PINANG,SD,public,16.04.08,16.04.08.2008,Tanjung Mulak,Jln. Raya Lahat Pagar Alam Desa Tanjung Mulak,B,49,6,7,20261,,,
+10601415,SDN 1 PULAU PINANG,SD,public,16.04.08,16.04.08.2009,Pulau Pinang,Jln.lintas Lahat-pagar Alam,B,41,6,8,20261,-3.88710,103.52180,district
+69909417,PAUD PINANG JAYA,KB,private,16.04.08,16.04.08.2009,Pulau Pinang,Desa Pulau Pinang Kec. Pulau Pinang,B,21,2,2,20261,-3.89330,103.51848,village
+10643870,SDN 8 PULAU PINANG,SD,public,16.04.08,16.04.08.2010,Tanjung Sirih,Desa Tanjung Sirih,B,81,6,9,20261,-3.87940,103.52180,village
+69811065,TK DAUN SIRIH,TK,private,16.04.08,16.04.08.2010,Tanjung Sirih,Desa Tanjung Sirih Kec. Pulau Pinang,B,13,1,3,20261,-3.87929,103.52161,village
+10601125,SDN 2 PULAU PINANG,SD,public,16.04.08,16.04.08.2011,Lubuk Sepang,Desa Lubuk Sepang,B,70,6,7,20261,-3.87320,103.52710,village
+69905403,PAUD PKK LUBUK SEPANG,KB,private,16.04.08,16.04.08.2011,Lubuk Sepang,Desa Lubuk Sepang Kec. Pulau Pinang,B,9,2,3,20261,,,
+10601175,SDN 7 PULAU PINANG,SD,public,16.04.08,16.04.08.2012,Karang Dalam,Desa Karang Dalam,B,76,6,7,20261,-3.85040,103.53970,district
+69908307,TK TERPADU AL FAQIH,TK,private,16.04.08,16.04.08.2012,Karang Dalam,Desa Karang Dalam Kec. Pulau Pinang,B,11,1,1,20261,-3.85412,103.51812,village
+10601388,SMPN 1 PULAU PINANG,SMP,public,16.04.08,16.04.08.2013,Kuba,Jln. Raya Lahat Pagar Alam,B,292,11,26,20261,,,
+10646080,SDN 3 PULAU PINANG,SD,public,16.04.08,16.04.08.2013,Kuba,Desa Kuba,C,37,6,11,20261,-3.82460,103.52520,district
+69790537,TK RIMBUN RAYA,TK,private,16.04.08,16.04.08.2013,Kuba,Desa Kuba Kec. Pulau Pinang,C,8,1,1,20261,,,
+10601431,SDN 4 PULAU PINANG,SD,public,16.04.08,16.04.08.2014,Jati,Jln.raya Lahat Pagar Alam,C,157,6,9,20261,,,
+10644267,SMAN 1 PULAU PINANG,SMA,public,16.04.08,16.04.08.2014,Jati,JLN. RAYA LAHAT - PAGARALAM DESA JATI Km.09 KECAMATAN PULAU PINANG LAHAT,B,322,11,33,20261,-3.82350,103.52250,village
+10647006,TK CAHAYA BUNDA,TK,private,16.04.08,16.04.08.2014,Jati,Desa Jati Kec. Pulau Pinang,C,17,2,,20261,-3.82390,103.52050,village
+69790553,PAUD TERPADU CENDRAWASIH JATI,TK,private,16.04.08,16.04.08.2014,Jati,Jl. Lintas Lahat - Pagaralam Desa Jati Kec. Pulau Pinang,B,41,3,3,20261,-3.82220,103.52210,village
+70053514,SD IT IBNU UMAR,SD,private,16.04.08,16.04.08.2014,Jati,Komplek Bukit Indah Permai Jl. Jabon Desa Jati,,67,6,10,20261,,,
+10601416,SDN 6 PULAU PINANG,SD,public,16.04.08,16.04.08.2016,Pagar Batu,Desa Pagar Batu,C,51,6,13,20261,,,
+69913132,PAUD PKK PAGAR BATU,KB,private,16.04.08,16.04.08.2016,Pagar Batu,Desa Pagar Batu Kec. Pulau Pinang,C,12,1,3,20261,,,
+10601108,SDN 5 PULAU PINANG,SD,public,16.04.08,16.04.08.2017,Muara Siban,Jln. Letjen Harun Sohar,B,109,6,8,20261,-3.80500,103.51870,village
+69910507,PAUD PKK PERIGI,KB,private,16.04.08,16.04.08.2018,Perigi,Desa Perigi Kec. Pulau Pinang,C,9,2,3,20261,,,
+60725108,MIN 1 LAHAT,MI,public,16.04.09,16.04.09.2010,Suka Cinta,"JL.LINTAS SUMATERA KM.12, SUKA CINTA, KEC. MERAPI BARAT, KAB. LAHAT",A,,,,20261,-3.76587,103.69417,district
+69790546,PAUD PELANCU BERSAMA,KB,private,16.04.09,16.04.09.2010,Suka Cinta,Desa Suka Cinta Kec. Merapi Barat,C,35,3,5,20261,-3.78810,103.64470,village
+69949904,SDN 12 MERAPI BARAT,SD,public,16.04.09,16.04.09.2011,Gunung Agung,DESA GUNUNG AGUNG,C,124,6,12,20261,-3.76159,103.65507,district
+70008929,TK AL HIKMAH,TK,private,16.04.09,16.04.09.2011,Gunung Agung,Jl. Lintas Sumatera Desa Gunung Agung Kec. Merapi Barat,B,35,3,4,20261,,,
+69903463,PAUD PKK TANJUNG PINANG,KB,private,16.04.09,16.04.09.2012,Tanjung Pinang,Jl. Lintas Sumatera Km.9 Desa Tanjung Pinang Kec. Merapi Barat,B,25,2,2,20261,,,
+10601780,SDN 4 MERAPI BARAT,SD,public,16.04.09,16.04.09.2013,Suka Marga,Jl. Lintas Sumatera Km 09,A,275,13,21,20261,-3.77970,103.62610,village
+10646876,TK PERMATA BUNDA,TK,private,16.04.09,16.04.09.2013,Suka Marga,Jl. Lintas Sumatera Desa Suka Marga Kec. Merapi Barat,B,32,2,1,20261,-3.77830,103.62310,village
+10601813,SDN 6 MERAPI BARAT,SD,public,16.04.09,16.04.09.2014,Payo,Jl. Lintas Sumatera Km07 Desa Payo,B,233,11,18,20261,-3.77230,103.61140,village
+10646873,TK AL HUDA,TK,private,16.04.09,16.04.09.2014,Payo,Desa Payo Kec. Merapi Barat,C,26,2,2,20261,-3.77280,103.60950,village
+69900639,PAUD PKK KARANG ENDAH,KB,private,16.04.09,16.04.09.2015,Karang Endah,Desa Karang Endah Kec. Merapi Barat,C,16,1,1,20261,,,
+10601367,SMPN 2 MERAPI BARAT,SMP,public,16.04.09,16.04.09.2016,Tanjung Telang,Jalan Lintas Sumatera Km. 06,B,416,14,31,20261,-3.77620,103.60500,district
+70038361,TK INSAN HARAPAN,TK,private,16.04.09,16.04.09.2016,Tanjung Telang,Desa Tanjung Telang Kec. Merapi Barat,C,13,2,3,20261,-3.77659,103.60249,village
+10601762,SDN 5 MERAPI BARAT,SD,public,16.04.09,16.04.09.2017,Lubuk Kepayang,Jl. Lintas Sumatera Km 6,A,276,13,21,20261,-3.78020,103.59890,village
+10646928,TK MELATI,TK,private,16.04.09,16.04.09.2017,Lubuk Kepayang,Desa Lubuk Kepayang Kec. Merapi Barat,C,13,1,3,20261,-3.78058,103.59903,village
+69905435,PAUD TERPADU AS SALAM,TK,private,16.04.09,16.04.09.2018,Muara Temiang,Desa Muara Temiang Kec. Merapi Barat,B,8,1,2,20261,-3.78154,103.59870,village
+10601455,SMAN 1 MERAPI BARAT,SMA,public,16.04.09,16.04.09.2019,Ulak Pandan,JLN. LINTAS SUMATERA KM. 12 MERAPI BARAT,A,537,17,40,20261,-3.79540,103.70000,district
+10601537,SDN 3 MERAPI BARAT,SD,public,16.04.09,16.04.09.2019,Ulak Pandan,Jalan Lintas Sumatera KM. 12,B,386,16,21,20261,-3.78230,103.64930,village
+10646874,TK KEDATON ULAK PANDAN,TK,private,16.04.09,16.04.09.2019,Ulak Pandan,Jl. Lintas Sumatera Km.12 Desa Ulak Pandan Kec. Merapi Barat,C,47,3,2,20261,-3.78213,103.64908,village
+60725240,PAUD TUNAS PAJIBO,TK,private,16.04.09,16.04.09.2019,Ulak Pandan,Jl. Lintas Sumatera Km.12 Desa Ulak Pandan Kec. Merapi Barat,B,55,4,4,20261,-3.78710,103.64770,village
+10601788,SDN 7 MERAPI BARAT,SD,public,16.04.09,16.04.09.2020,Negeri Agung,Desa Negeri Agung,B,215,9,16,20261,-3.78490,103.65300,village
+69790564,PAUD CINTA KASIH,KB,private,16.04.09,16.04.09.2020,Negeri Agung,Desa Negeri Agung Kec. Merapi Barat,C,14,2,4,20261,-3.78472,103.65305,village
+60725242,PAUD KASIH IBU,KB,private,16.04.09,16.04.09.2021,Lebak Budi,Desa Lebak Budi Kec. Merapi Barat,C,30,2,4,20261,-3.78301,103.65519,district
+10601720,SDN 11 MERAPI BARAT,SD,public,16.04.09,16.04.09.2022,Tanjung Baru,Jl. Lintas Sumatera Km. 16,C,89,6,12,20261,-3.77460,103.64600,village
+69790571,KB KUSUMA,KB,private,16.04.09,16.04.09.2022,Tanjung Baru,Desa Tanjung Baru Kec. Merapi Barat,C,,,4,20261,-3.77015,103.64677,village
+10601534,SDN 2 MERAPI BARAT,SD,public,16.04.09,16.04.09.2023,Kebur,Jalan Lintas Sumatra Km.15,B,303,15,17,20261,-3.76380,103.65390,village
+10648559,MTSS ISLAMIYAH SUKACINTA,MTs,private,16.04.09,16.04.09.2023,Kebur,JLN. LINTAS SUMATERA KM.12 DESA SUKACINTA,C,,,,20261,-3.74140,103.64413,district
+69929425,PAUD DHARMA WANITA,KB,private,16.04.09,16.04.09.2023,Kebur,Desa Kebur Km.15 Kec. Merapi Barat,B,67,4,5,20261,,,
+10601694,SDN 8 MERAPI BARAT,SD,public,16.04.09,16.04.09.2025,Muara Maung,Jln. Lintas Sumatera Km 18,C,168,7,8,20261,,,
+69790557,PAUD SAYANG IBU,KB,private,16.04.09,16.04.09.2025,Muara Maung,Desa Muara Maung Kec. Merapi Barat,B,49,3,6,20261,,,
+10601328,SMPN 1 MERAPI BARAT,SMP,public,16.04.09,16.04.09.2026,Merapi,Jl. Negara Km. 20,A,660,21,40,20261,-3.74340,103.66890,village
+10601565,SDN 1 MERAPI BARAT,SD,public,16.04.09,16.04.09.2026,Merapi,Desa Merapi Barat,B,348,14,21,20261,-3.74120,103.67130,village
+10646872,TK SERELO,TK,private,16.04.09,16.04.09.2026,Merapi,Jl. Lintas Sumatera Km. 20 Desa Merapi Kec. Merapi Barat,B,84,6,9,20261,-3.74320,103.66820,village
+10601658,SDN 10 MERAPI BARAT,SD,public,16.04.09,16.04.09.2040,Purwosari,"Unit IV Pir Senabing, Desa Purwosari",B,80,6,7,20261,-3.69910,103.58900,village
+10645037,SMPN 3 MERAPI BARAT,SMP,public,16.04.09,16.04.09.2040,Purwosari,Desa Purwosari PIR Senabing Unit IV,C,39,3,10,20261,-3.69930,103.58930,village
+10646875,TK TIARA BUNDA,TK,private,16.04.09,16.04.09.2040,Purwosari,Desa Purwosari Kec. Merapi Barat,C,17,2,1,20261,-3.69916,103.58901,village
+10601662,SDN 9 MERAPI BARAT,SD,public,16.04.09,16.04.09.2041,Karang Rejo,Desa Karang Rejo,C,36,6,7,20261,,,
+69790583,PAUD SEMANGAT BARU,KB,private,16.04.09,16.04.09.2041,Karang Rejo,Jl. Persus Senabing Desa Karang Rejo Kec. Merapi Barat,C,10,2,4,20261,,,
+10601368,SMPN 4 LAHAT,SMP,public,16.04.10,16.04.10.1031,Lahat Tengah,Jl. Kapten Siin Gunung Gajah,B,201,8,20,20261,-3.79670,103.52530,village
+10601492,SDN 5 LAHAT,SD,public,16.04.10,16.04.10.1031,Lahat Tengah,Jln.mayor Said Husen Lahat,B,99,6,10,20261,-3.79630,103.52930,village
+10644253,SMAS SANGSAPURBA LAHAT,SMA,private,16.04.10,16.04.10.1031,Lahat Tengah,JLN. MAYOR SAI HUSIN,B,171,6,9,20261,-3.79660,103.52910,village
+69897091,TK KHOFIFAH,TK,private,16.04.10,16.04.10.1031,Lahat Tengah,Jln. SMPN 4 No. 50 RT/RW. 005/002 Kel. Lahat Tengah Kec. Lahat,B,9,1,2,20261,,,
+10601155,SDN 30 LAHAT,SD,public,16.04.10,16.04.10.1032,Gunung Gajah,Jl Aspol Gunung Gajah Lahat,C,86,6,7,20261,-3.79130,103.52760,village
+10601336,SMP SANTO YOSEF LAHAT,SMP,private,16.04.10,16.04.10.1032,Gunung Gajah,Jln.sekolah No.13 Gunung Gajah Lahat,A,310,9,14,20261,-3.79470,103.53000,village
+10601461,SMAS SANTO YOSEF LAHAT,SMA,private,16.04.10,16.04.10.1032,Gunung Gajah,JLN. SEKOLAH NO. 13 LAHAT,A,378,11,16,20261,-3.79490,103.52930,village
+10601645,SD SANTO YOSEF LAHAT,SD,private,16.04.10,16.04.10.1032,Gunung Gajah,Jalan Sekolah No 13 Gunung Gajah Lahat Sumatera Selatan,A,565,19,24,20261,-3.79440,103.53070,village
+10644192,SMPN 1 LAHAT,SMP,public,16.04.10,16.04.10.1032,Gunung Gajah,Jalan Gunung Gajah IV.a / 25 Lahat,A,634,20,48,20261,-3.79540,103.52950,village
+10644233,SMP TUNAS BANGSA,SMP,private,16.04.10,16.04.10.1032,Gunung Gajah,Jl. Sekuntum Rt. 05 Rw. 05 Gunung gajah Lahat,C,40,2,3,20261,-3.79340,103.52560,village
+10646907,TK BHAYANGKARI 12,TK,private,16.04.10,16.04.10.1032,Gunung Gajah,Asrama Polisi Kel. Gunung Gajah Kec. Lahat,B,68,4,4,20261,-3.79170,103.52950,village
+10646912,TK SANTO YOSEF LAHAT,TK,private,16.04.10,16.04.10.1032,Gunung Gajah,Jl. Sekolah No.13 Kel. Gunung Gajah Kec. Lahat,A,79,4,4,20261,-3.79480,103.53060,village
+10601318,SMP ARIEF BUDIMAN LAHAT,SMP,private,16.04.10,16.04.10.1033,Pagar Agung,Jalan Ahmad Yani KM 1.5 Pagar Agung Lahat,B,101,3,6,20261,-3.78880,103.52180,village
+10601335,SMPN 6 LAHAT,SMP,public,16.04.10,16.04.10.1033,Pagar Agung,Jln A Yani No 193 Pagar Agung Lahat,B,771,24,52,20261,-3.75000,103.50370,district
+10601349,SMKS PGRI 2 LAHAT,SMK,private,16.04.10,16.04.10.1033,Pagar Agung,JL. KIRAB REMAJA LAHAT RD PJKA LAHAT,A,543,23,37,20261,-3.78840,103.53090,district
+10601449,SLB NEGERI Lahat,SLB,public,16.04.10,16.04.10.1033,Pagar Agung,"Jln.Jend .A. Yani, Pagar Agung Lahat",B,117,13,12,20261,-3.78310,103.52350,village
+10601699,SDN 23 LAHAT,SD,public,16.04.10,16.04.10.1033,Pagar Agung,Jl A. Yani Pagar Agung,B,290,12,19,20261,-3.77450,103.52460,village
+10601744,SDN 13 LAHAT,SD,public,16.04.10,16.04.10.1033,Pagar Agung,Jl. Ahmad Yani,A,571,21,29,20261,-3.78350,103.52410,village
+10644251,SMAS ARIEF BUDIMAN LAHAT,SMA,private,16.04.10,16.04.10.1033,Pagar Agung,"JLN. A. YANI KM. 1,5 PAGAR AGUNG LAHAT",C,140,3,6,20261,-3.78890,103.52150,village
+10644254,SMA ISLAM TERPADU LABBAIK,SMA,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. Lingkar Masjid Al-Muttaqin Pagar Agung Lahat,A,90,3,8,20261,-3.78720,103.52770,village
+10644273,SMKS YPB LAHAT,SMK,private,16.04.10,16.04.10.1033,Pagar Agung,JLN. AHMAD YANI 298 A,B,48,3,12,20261,,,
+10646902,TK KARTIKA II-8 LAHAT,TK,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. Ahmad Yani Kel. Pagar Agung Kec. Lahat,B,60,4,4,20261,-3.77405,103.52430,village
+10646913,TK ISLAMIC CENTER LAHAT,TK,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. Ahmad Yani No. 1 Kel. Pagar Agung Kec. Lahat,B,78,5,5,20261,-3.78780,103.52910,village
+60727872,MTSS AL FATAH,MTs,private,16.04.10,16.04.10.1033,Pagar Agung,JL. RE MARTADINATA NO.110 PASAR LAMA LAHAT,B,,,,20261,-3.78002,103.50920,district
+69790548,PAUD LIMA PUTRI,TK,private,16.04.10,16.04.10.1033,Pagar Agung,Komplek Perumahan Griya Alam Sejahtera Sp. Mengkurat Kec. Lahat,B,43,3,3,20261,-3.75210,103.50070,village
+69811054,TK BUNGA MELUR 2,TK,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. Pentasan Rt.05 Rw. 01 Kel. Pagar Agung Kec. Lahat,C,24,2,2,20261,-3.76650,103.51710,village
+69811097,TK TERPADU RIZKY,TK,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. A. Yani Fatahilla Desa Talang Kabu Kel. Pagar Agung Kec. Lahat,B,15,2,5,20261,-3.76570,103.51320,village
+69881626,MTSS Assalam,MTs,private,16.04.10,16.04.10.1033,Pagar Agung,trans keban senabing km 4,C,,,,20261,-3.74369,103.57448,district
+69883982,RA. Sabilul Muttaqin,RA,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. Poros Trans KM. 3 Kelurahan Sari Bungamas,B,,,,20261,-3.73054,103.50410,district
+69889066,SD ISLAM TERPADU LABBAIK LAHAT,SD,private,16.04.10,16.04.10.1033,Pagar Agung,Jalan Lingkar Al Muttaqin Pagar Agung Lahat,B,824,28,38,20261,-3.76376,103.51551,village
+69908910,PAUD KASIH BUNDA,KB,private,16.04.10,16.04.10.1033,Pagar Agung,Jl. Aspol Rt.01 Rw.01 Kel. Pagar Agung Kec. Lahat,B,12,2,1,20261,-3.79100,103.52710,district
+69993250,MTs TERPADU LABBAIK,MTs,private,16.04.10,16.04.10.1033,Pagar Agung,JL. AHMAD YANI NO. 193 PAGAR AGUNG,B,,,,20261,,,
+70033226,RA RATQ LABBAIK LAHAT,RA,private,16.04.10,16.04.10.1033,Pagar Agung,Jalan Lingkar Masjid Al-Muttaqin RT.02 Pagar Agung,B,,,,20261,,,
+70055035,SMP AKHLAKUL KARIMAH BOARDING SCHOOL,SMP,private,16.04.10,16.04.10.1033,Pagar Agung,JL. Srikaton Gg. LDII No. 313A Kel. Pagar Agung Kec. Lahat Kab. Lahat,,55,3,7,20261,-3.77990,103.52290,village
+K5655430,LKP EVEREST EDUCATION CENTER,Kursus,private,16.04.10,16.04.10.1033,Pagar Agung,"Jl. Ahmad Yani RT.08 RW.03 No. 57 Pagar Agung, Kec Lahat, Kab. Lahat",C,,,,20261,,,
+10601168,SDN 27 LAHAT,SD,public,16.04.10,16.04.10.1038,Pasar Baru,Jln. Laskar Rukiah Pasar Baru Lahat,B,439,17,23,20261,-3.79090,103.53860,village
+10601385,SMPN 2 LAHAT,SMP,public,16.04.10,16.04.10.1038,Pasar Baru,Jl. Letnan Amir Hamzah I Lahat,A,760,24,53,20261,-3.79570,103.53350,village
+10601396,SMPN 3 LAHAT,SMP,public,16.04.10,16.04.10.1038,Pasar Baru,Serma Serip Lahat,A,533,17,43,20261,-3.79630,103.53310,village
+10601457,SMAN 1 LAHAT,SMA,public,16.04.10,16.04.10.1038,Pasar Baru,Jln. Mayor Ruslan 1 No.39 Lahat,A,832,24,53,20261,-3.79690,103.53110,village
+10601536,SDN 10 LAHAT,SD,public,16.04.10,16.04.10.1038,Pasar Baru,Jl. Letnan Amir Hamzah I Lahat,A,585,18,23,20261,-3.79700,103.53210,village
+10601642,SD KARTIKA II-8 LAHAT,SD,private,16.04.10,16.04.10.1038,Pasar Baru,Jl. Serma Jamis Pasar Baru Lahat,B,84,6,8,20261,-3.79490,103.53410,village
+10644248,SMAS MUHAMMADIYAH LAHAT,SMA,private,16.04.10,16.04.10.1038,Pasar Baru,JLN. LETNAN AMIR HAMZAH II LAHAT,,58,3,8,20261,-3.79160,103.53910,village
+10646898,TK NEGERI PEMBINA 2 LAHAT,TK,public,16.04.10,16.04.10.1038,Pasar Baru,Jl. Mayor Ruslan I Kel. Pasar Baru Kec. Lahat,B,176,10,10,20261,-3.79650,103.53130,village
+10646909,TK YWKA I,TK,private,16.04.10,16.04.10.1038,Pasar Baru,Jl. Mayor Ruslan I Kel. Pasar Baru Kec. Lahat,B,30,2,2,20261,-3.79436,103.53299,village
+10646930,TK KARTIKA II-39 LAHAT,TK,private,16.04.10,16.04.10.1038,Pasar Baru,Jl. Serma Jamis Kel. Pasar Baru Kec. Lahat,B,23,2,2,20261,-3.79460,103.53400,village
+69883983,RA. Islam Al-Fatah,RA,private,16.04.10,16.04.10.1038,Pasar Baru,Letnan Amir Hamzah 1,B,,,,20261,-3.79756,103.53106,district
+69910508,PAUD BINA ANANDA,KB,private,16.04.10,16.04.10.1038,Pasar Baru,Jl. Letnan Amir Hamzah 1 No.135 Kel. Pasar Baru Kec. Lahat,B,52,3,1,20261,-3.79668,103.53264,village
+70038823,SMP TUNAS NUSA LAHAT,SMP,private,16.04.10,16.04.10.1038,Pasar Baru,Jl. Letnan amir Hamzah I Pasar Baru Kec. Lahat Kab. Lahat,A,25,3,6,20261,-3.79790,103.53140,district
+K5655423,LKP BRITISH COLLEGE,Kursus,private,16.04.10,16.04.10.1038,Pasar Baru,"Jl. Letnan Amir Hamzah II No.193 Pasar Baru, Kab.Lahat, Sumatera Selatan 31411",,,,,20261,,,
+P9963051,SKB KABUPATEN LAHAT,SKB,public,16.04.10,16.04.10.1038,Pasar Baru,"Jl. Letnan Amir Hamzah I, Lahat, Sumatera Selatan",B,313,11,9,20261,-3.76709,103.54970,district
+10643859,SDN 3 LAHAT,SD,public,16.04.10,16.04.10.1040,Kota Baru,Jln. Letnan Aliman Kota Baru,B,279,12,18,20261,-3.78200,103.53890,village
+69981766,TK BINTANG KECIL,TK,private,16.04.10,16.04.10.1040,Kota Baru,"Jl. Kapt. Satar Rt 10 Rw 02, Kota Baru, Lahat",B,33,3,5,20261,-3.77430,103.53360,village
+K9999630,LKP SYHARUL SCHOOL FASHION,Kursus,private,16.04.10,16.04.10.1040,Kota Baru,Jl.Bhayangkara Rt. 005 Rw. 002 Kel.Kota Baru Kec. Lahat,,,,,20261,,,
+10601058,SDN 19 LAHAT,SD,public,16.04.10,16.04.10.1041,Pasar Lama,Jl. Drs. H. Solihin Daud,A,586,18,24,20261,-3.77850,103.54680,village
+10601167,SDN 28 LAHAT,SD,public,16.04.10,16.04.10.1041,Pasar Lama,"Jl.Residen Amaludin Talang Kapuk Pasar Lama, Lahat",A,323,15,22,20261,-3.78230,103.54530,village
+10601646,SD NU VIII LAHAT,SD,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Serelo,B,120,6,7,20261,-3.68870,103.52510,district
+10601710,SDN 24 LAHAT,SD,public,16.04.10,16.04.10.1041,Pasar Lama,Jl. Cemara Talang Kapuk Lahat,A,253,11,15,20261,-3.78350,103.53900,village
+10601763,SDN 12 LAHAT,SD,public,16.04.10,16.04.10.1041,Pasar Lama,Jln. Cemara 1 Talang Kapuk Lahat,B,253,12,19,20261,-3.78390,103.53970,village
+10601804,SDN 16 LAHAT,SD,public,16.04.10,16.04.10.1041,Pasar Lama,Jl.kol.barlian Belakang Gelora Serame Lahat,A,297,12,17,20261,-3.78230,103.54490,village
+10644225,SMP KARTIKA II-3 LAHAT,SMP,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Kapten Zen Ali Talang Kapuk Kel. Pasar Lama Lahat,A,30,3,5,20261,-3.78610,103.53970,district
+10646899,TK PUTRA,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Kolonel Barlian No. 10 Talang Kapuk Kec. Lahat,A,61,4,4,20261,-3.78300,103.54070,village
+10646905,TK MUSLIMAT NU,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Letnan Marzuki Talang Kapuk Kel. Pasar Lama Kec. Lahat,B,34,2,4,20261,,,
+10646923,TK HARAPAN BUNDA,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Gotong Royong No.95 RT.018 RW.006 Kel. Pasar Lama Kec. Lahat,B,19,1,1,20261,,,
+10648186,TK BUNGA FLAMBOYAN,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Sekip Sidomulyo RT.015 RW.005 Kel. Pasar Lama Kec. Lahat,C,12,2,1,20261,,,
+10648206,TK CENDRAWASIH,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Kolonel H. Barlian No.184 Talang Kapuk Kel. Pasar Lama Kec. Lahat,B,7,1,1,20261,,,
+69922164,TK PALM KIDS,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Kolonel H. Burlian No. 234 Talang Kapuk Kel. Pasar Lama Kec. Lahat,A,78,6,6,20261,-3.78380,103.54017,village
+69941609,MAS Al-Fatah,MA,private,16.04.10,16.04.10.1041,Pasar Lama,Jalan RE. Martadinata No.110 Pasar Lama Lahat,C,,,,20261,-3.78824,103.54223,village
+69962947,SD PALM KIDS,SD,private,16.04.10,16.04.10.1041,Pasar Lama,Jalan Letnan Amir Hamzah 1-Pasar Baru Lahat,A,188,10,8,20261,-3.68856,103.52789,district
+69979780,TK IT DARUN NADWAH,TK,private,16.04.10,16.04.10.1041,Pasar Lama,Jl. Kebaktian No.02 Komplek PU Talang kapuk Kel. Pasar Lama Lahat,B,10,1,1,20261,-3.78401,103.53831,village
+K5655428,LKP FIRCOM,Kursus,private,16.04.10,16.04.10.1041,Pasar Lama,"Jl. Cemara No.11 Kel.Pasar Lama Kec.Lahat, Kab.Lahat, Sumatera Selatan",C,,,,20261,,,
+K5655429,LKP PALCOMTECH,Kursus,private,16.04.10,16.04.10.1041,Pasar Lama,"Jl. Mayor Ruslan No.20 Pasar Lama, Lahat, Kab.lahat, Sumatera Selatan 31414",B,,,,20261,,,
+K5655431,LKP BINA KARYA,Kursus,private,16.04.10,16.04.10.1041,Pasar Lama,"PASAR PTM, PASAR ALAMA. RUKO A NO. 05, LAHAT",,,,,20261,,,
+10601326,SMP MUHAMMADIYAH LAHAT,SMP,private,16.04.10,16.04.10.1042,Pasar Bawah,Jl Letnan Amir Hamzah II Lahat,B,35,3,5,20261,-3.79180,103.53890,district
+10601647,SD MUHAMMADIYAH LAHAT,SD,private,16.04.10,16.04.10.1042,Pasar Bawah,Jln Letnan Amir Hamzah II,B,109,6,11,20261,-3.75630,103.58190,district
+10643854,SDN 1 LAHAT,SD,public,16.04.10,16.04.10.1042,Pasar Bawah,Gang Tembusan Pasar Bawah Lahat,B,148,8,13,20261,-3.79090,103.54070,village
+10646906,TK AISYIYAH BUSTANUL ATHFAL 1 LAHAT,TK,private,16.04.10,16.04.10.1042,Pasar Bawah,Jl. Prof. Emil Salim No.2 Kel. Pasar Bawah Kec. Lahat,B,8,1,,20261,-3.79205,103.53877,district
+69903493,TK MUSLIMIN,TK,private,16.04.10,16.04.10.1042,Pasar Bawah,Kel. Pasar Bawah Kec. Lahat,B,96,5,6,20261,-3.79280,103.54080,village
+10601166,SDN 29 LAHAT,SD,public,16.04.10,16.04.10.1046,Bandar Agung,Jln Cempaka Perumnas II Bandar Jaya,B,472,19,31,20261,-3.77310,103.55940,district
+10601170,SDN 26 LAHAT,SD,public,16.04.10,16.04.10.1046,Bandar Agung,Jl Lintas Sumatra Lembayung,A,381,14,19,20261,-3.78270,103.56200,village
+10601342,SMKN 1 LAHAT,SMK,public,16.04.10,16.04.10.1046,Bandar Agung,JLN. BANDAR AGUNG,A,1631,55,102,20261,-3.78350,103.56020,village
+10601343,SMKN 2 LAHAT,SMK,public,16.04.10,16.04.10.1046,Bandar Agung,JLN. BANDAR AGUNG,A,823,30,64,20261,-3.78490,103.55860,village
+10601350,SMKS TIARA LAHAT,SMK,private,16.04.10,16.04.10.1046,Bandar Agung,JLN. PERUMNAS ORYZA TALANG BERANGIN LAHAT,A,172,17,22,20261,-3.78310,103.55450,village
+10601364,SMPN 5 LAHAT,SMP,public,16.04.10,16.04.10.1046,Bandar Agung,Jl. Re.Martadinata Bandar Agung,A,1093,34,68,20261,-3.78590,103.55740,village
+10601462,SMAS PGRI 1 LAHAT,SMA,private,16.04.10,16.04.10.1046,Bandar Agung,JLN. KEMALA BANDAR AGUNG LAHAT,C,91,4,7,20261,-3.78030,103.55650,village
+10601487,SDN 6 LAHAT,SD,public,16.04.10,16.04.10.1046,Bandar Agung,Jln. Veteran Lahat,A,310,13,20,20261,-3.78360,103.54970,village
+10601546,SDN 9 LAHAT,SD,public,16.04.10,16.04.10.1046,Bandar Agung,Jl Vetran Lahat,B,207,9,17,20261,-3.78330,103.54940,district
+10601733,SDN 21 LAHAT,SD,public,16.04.10,16.04.10.1046,Bandar Agung,Jl. Veteran Sekip Bandar Agung,B,96,6,8,20261,-3.78360,103.54970,village
+10646390,SD IT ABA TA TSA,SD,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Raya Lembayung Rt.7a Rw. 03 Kelurahan Bandar Agung,B,811,30,49,20261,-3.77950,103.56050,village
+10646904,TK CAHAYA NURROHMAN,TK,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Lembayung Kel. Bandar Agung Kec. Lahat,B,96,5,5,20261,-3.78320,103.56310,village
+10646908,TK BHAYANGKARI 13,TK,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Jaksa Agung Suprapto Asrama Polisi Kel. Bandar Agung Kec. Lahat,B,135,8,7,20261,-3.78060,103.55270,village
+10646910,TK YWKA II,TK,private,16.04.10,16.04.10.1046,Bandar Agung,RD PJKA Kel. Bandar Agung Kec. Lahat,C,11,1,1,20261,,,
+10646918,TK TIARA,TK,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Perumnas Oryza Talang Berangin Kel. Bandar Agung Kec. Lahat,B,23,2,2,20261,-3.78360,103.55390,village
+10646920,TK IT ABA TA TSA,TK,private,16.04.10,16.04.10.1046,Bandar Agung,JL.Kolonel H. Burlian RT 7A Bandar Agung Lahat,A,111,7,12,20261,-3.79600,103.53220,district
+10647192,TK AISYIYAH BUSTANUL ATHFAL 2 LAHAT,TK,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Waru VI Komplek Prumnas Pondok Lembayung Kel. Bandar Agung Kec. Lahat,B,11,1,,20261,-3.78330,103.55740,village
+10647765,SMKN 4 LAHAT,SMK,public,16.04.10,16.04.10.1046,Bandar Agung,Jl. Kol. Barlian No.099 Bandar Agung,A,527,21,45,20261,-3.78270,103.56360,village
+69992604,TK TUT WURI HANDAYANI,TK,private,16.04.10,16.04.10.1046,Bandar Agung,"Jl. Jaksa Agung R. Suprapto, Bandar Agung, Lahat",B,33,3,3,20261,,,
+K9997887,LKP BARLIAN LAHAT,Kursus,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Jaksa R. Suprapto No. 2B RT. 12 Kel. Bandar Agung Kec. Lahat,,,,,20261,,,
+K9999127,LKP ENGLISHGO,Kursus,private,16.04.10,16.04.10.1046,Bandar Agung,Jl. Veteran RT.15 RW.05 Kel. Bandar Agung Kec. Lahat,,,,,20261,,,
+70026074,RA TAUD SAQU BANI SHOLIH,RA,private,16.04.10,16.04.10.1051,Kota Negara,jl.rivai,B,,,,20261,,,
+70028793,MI MIT SAQU Imam Malik Lahat,MI,private,16.04.10,16.04.10.1051,Kota Negara,Jalan Rivai,A,,,,20261,,,
+10601082,SDN 7 LAHAT,SD,public,16.04.10,16.04.10.1052,Kota Jaya,Kota Jaya,C,129,7,8,20261,-3.78380,103.55700,district
+69907953,PAUD PKK BUNGA TERATAI,KB,private,16.04.10,16.04.10.1052,Kota Jaya,Gg. Sepakat No. 63 RT.02 RW. 01 Kel. Kota Jaya Kec. Lahat,C,21,2,3,20261,-3.79150,103.54160,district
+70026402,KB PKK KELURAHAN KOTA JAYA,KB,private,16.04.10,16.04.10.1052,Kota Jaya,Jl. Kota Jaya Kel. Kota Jaya Kec. Lahat,C,13,2,2,20261,,,
+10601154,SDN 31 LAHAT,SD,public,16.04.10,16.04.10.1058,Sari Bunga Mas,Sari Bunga Mas,B,276,12,19,20261,,,
+10646925,TK TUNAS SARIBUNGAMAS,TK,private,16.04.10,16.04.10.1058,Sari Bunga Mas,Jl. Pemuda Km.03 Desa Saribungamas Kec. Lahat,C,5,1,,20261,-3.73984,103.50460,village
+10648557,MTSS SABILUL MUTTAQIN,MTs,private,16.04.10,16.04.10.1058,Sari Bunga Mas,JLN. POROS TRANS KM.4 DESA SARI BUNGAMAS,B,,,,20261,-3.73060,103.50450,village
+60704904,MIS SABILUL MUTTAQIN,MI,private,16.04.10,16.04.10.1058,Sari Bunga Mas,SARI BUNGAMAS,C,,,,20261,,,
+69940559,PAUD SABILUL MUTTAQIN,KB,private,16.04.10,16.04.10.1058,Sari Bunga Mas,Kel. Sari Bungamas Kec. Lahat,B,20,2,3,20261,-3.73890,103.50560,village
+10601346,SMAN 3 LAHAT,SMA,public,16.04.10,16.04.10.1059,Bandar Jaya,JLN. PENGHIJAUAN BANDAR JAYA LAHAT,A,693,21,43,20261,-3.77200,103.55580,village
+10601348,SMAN 2 LAHAT,SMA,public,16.04.10,16.04.10.1059,Bandar Jaya,JLN. JAKSA AGUNG R. SUPRAPTO LAHAT,A,1160,33,65,20261,-3.77910,103.55220,village
+10601736,SDN 20 LAHAT,SD,public,16.04.10,16.04.10.1059,Bandar Jaya,Jl. Penghijauan Bandar Jaya,B,131,6,10,20261,-3.77160,103.55390,village
+10646897,TK NEGERI PEMBINA,TK,public,16.04.10,16.04.10.1059,Bandar Jaya,Jl. Seroja Perumnas II Kel. Bandar Jaya Kec. Lahat,A,121,8,8,20261,-3.77330,103.55980,village
+10646901,TK MELATI,TK,private,16.04.10,16.04.10.1059,Bandar Jaya,Kel. Bandar Jaya Blok. C No.21 Kec. Lahat,C,1,1,1,20261,-3.77710,103.55250,village
+10648023,TK ZAMZAMI FOUNDATION CLUB,TK,private,16.04.10,16.04.10.1059,Bandar Jaya,Jl. Kol. Barlian Blok E No.37 Kel. Bandar Jaya Kec. Lahat,B,53,3,4,20261,-3.78690,103.55310,district
+69912555,TK INSAN ROBBANI,TK,private,16.04.10,16.04.10.1059,Bandar Jaya,Jl. Marlboro No.81C Kavling Blok C Kel. Bandar Jaya Kec. Lahat,B,23,2,3,20261,,,
+70001031,SD IT INSAN RABBANI LAHAT,SD,private,16.04.10,16.04.10.1059,Bandar Jaya,Jl. Marlboro Blok C Ujung No 81,B,127,7,12,20261,-3.77100,103.56300,village
+70014401,SMP IT INSAN RABBANI KABUPATEN LAHAT,SMP,private,16.04.10,16.04.10.1059,Bandar Jaya,Jl. Malboro 1 Rt.07 Rw.02 Blok C Ujung Kel. Bandar Jaya Kec. Lahat Kab. Lahat,B,28,3,5,20261,,,
+10601643,SDN 22 LAHAT,SD,public,16.04.10,16.04.10.1060,Talang Jawa Selatan,Jl Letnan Marzuki,B,64,6,10,20261,-3.78560,103.53440,village
+10646911,TK TAMAN INDRIA,TK,private,16.04.10,16.04.10.1060,Talang Jawa Selatan,Jl. Letnan Marzuki No.30 Kel. Talang Jawa Selatan Kec. Lahat,B,50,3,4,20261,-3.78580,103.53260,village
+69900790,TK ALIIF,TK,private,16.04.10,16.04.10.1060,Talang Jawa Selatan,Gang Sentosa Jl. Melati No.02 RT.10 Kel. Talang Jawa Selatan,B,,,1,20261,,,
+69909469,TK AL HAFIZ,TK,private,16.04.10,16.04.10.1060,Talang Jawa Selatan,Jl sentosa Gg.bakti RT12 Rw04 Kel.talang jawa selatan kec. lahat,B,23,2,4,20261,,,
+10648556,MTSN 1 LAHAT,MTs,public,16.04.10,16.04.10.1061,Talang Jawa Utara,JLN. KAPTEN SAIBUNA TALANG JAWA LAHAT,A,,,,20261,-3.73139,103.58248,district
+10648915,MAN 1 LAHAT,MA,public,16.04.10,16.04.10.1061,Talang Jawa Utara,JLN. KAPTEN SAIBUNA TALANG JAWA LAHAT,A,,,,20261,-3.78138,103.53439,village
+69811040,TK AZ-ZAHRA,TK,private,16.04.10,16.04.10.1061,Talang Jawa Utara,Jl. Bangsal Gg. Keluarga RT/RW 004/002 Kel. Talang Jawa Utara Kec. Lahat,B,33,3,4,20261,-3.78466,103.52877,district
+69883981,RA. Bunga Bangkawali,RA,private,16.04.10,16.04.10.1061,Talang Jawa Utara,Jalan Kapten Saibuna Komplek MIN Talang Jawa,B,,,,20261,-3.78149,103.53494,village
+69903530,PAUD PKK CENDRAWASIH PADANG LENGKUAS,KB,private,16.04.10,16.04.10.2012,Padang Lengkuas,Desa Padang Lengkuas Kec. Lahat,C,15,1,3,20261,,,
+10646916,TK HARAPAN ANAK BANGSA,TK,private,16.04.10,16.04.10.2027,Selawi,Jl. Beringin Raya Blok B Griya Selawi Indah Desa Selawi Kec. Lahat,B,25,2,2,20261,-3.80110,103.52040,village
+69965291,TK ISLAM TERPADU AISYAH AZZAHRA,TK,private,16.04.10,16.04.10.2027,Selawi,"Jl. Simpang Perumnas, Desa Selawi, Lahat",C,64,4,5,20261,,,
+70028382,MI Terpadu Insan Mulia Lahat,MI,private,16.04.10,16.04.10.2027,Selawi,Jl Hasanudin dusun 6 desa selawi Lahat,C,,,,20261,,,
+P2966348,PKBM GUNUNG SARI,PKBM,private,16.04.10,16.04.10.2027,Selawi,Griya Panuju Sejahtera Blok A 30 Jl. HBR Motik,C,235,9,1,20261,-3.79650,103.52890,district
+10601506,SDN 4 LAHAT,SD,public,16.04.10,16.04.10.2030,Sukanegara,Desa Sukanegara,B,301,13,25,20261,-3.79910,103.52400,district
+10648298,TK GUNUNG SARI,TK,private,16.04.10,16.04.10.2030,Sukanegara,Desa Sukanegara Kec. Lahat,C,7,1,1,20261,-3.80156,103.52222,district
+60727237,MIS ISLAMIYAH SUKANEGARA,MI,private,16.04.10,16.04.10.2030,Sukanegara,DESA SUKANEGARA,C,,,,20261,-3.69859,103.54058,district
+69934550,PAUD AISYAH,KB,private,16.04.10,16.04.10.2034,Kota Raya,Desa Kota Raya Kec. Lahat,B,30,3,3,20261,-3.78375,103.56442,district
+10601792,SDN 18 LAHAT,SD,public,16.04.10,16.04.10.2035,Keban,Jl. Pirsus Senabing Desa Keban,B,203,11,17,20261,-3.73570,103.57380,village
+69854392,MIS Assalam,MI,private,16.04.10,16.04.10.2035,Keban,Jalan Trans Keban Senabing KM 4 Lahat,B,,,,20261,-3.78170,103.54310,district
+69941867,TK TUNAS MUDA,TK,private,16.04.10,16.04.10.2035,Keban,Jl. PTPN 7 Desa Keban Kec. Lahat,C,12,1,3,20261,-3.73822,103.55724,village
+70005182,MAS ASSALAM LAHAT,MA,private,16.04.10,16.04.10.2035,Keban,JL. TRANS KEBAN SENABING KM. 4 LAHAT,C,,,,20261,,,
+10601303,SDN 15 LAHAT,SD,public,16.04.10,16.04.10.2036,Pagar Sari,Pagar Sari,B,75,6,7,20261,-3.77840,103.52940,village
+69920646,PAUD TERPADU ALL MAYDAH,KB,private,16.04.10,16.04.10.2036,Pagar Sari,Jl. Bangsal Desa Pagar sari Kec. Lahat,B,9,1,1,20261,-3.78121,103.53017,village
+69972013,TK AL-IMAN,TK,private,16.04.10,16.04.10.2039,Pagar Negara,Jl. H. Abdul Hamid Desa Pagar Negara Kec. Lahat,C,16,2,2,20261,-3.78068,103.53151,village
+69954890,PAUD KARYA ANANDA,KB,private,16.04.10,16.04.10.2049,Senabing,Desa Senabing Kec. Lahat,C,29,2,4,20261,,,
+10601790,SDN 17 LAHAT,SD,public,16.04.10,16.04.10.2050,Manggul,Jl. Lintas Sumatera Desa Manggul LK.1 Kec. Lahat Kab. Lahat,B,350,14,21,20261,-3.78230,103.56840,village
+10645760,SMAN 5 LAHAT,SMA,public,16.04.10,16.04.10.2050,Manggul,JLN. RAYA SENABING PERUMNAS SAGE KABUPATEN LAHAT,A,61,3,17,20261,-3.76610,103.57160,district
+69790552,PAUD BINA INSANI,KB,private,16.04.10,16.04.10.2050,Manggul,Perumnas Tebing Sage Blok B No. 14 Desa Manggul Kec. Lahat,B,45,3,5,20261,-3.76570,103.57020,village
+69903523,TK PKK CENDRAWASIH MANGGUL,TK,private,16.04.10,16.04.10.2050,Manggul,Desa Manggul Dusun I Kec. Lahat,B,14,2,4,20261,-3.78150,103.57140,village
+69953604,SD Emirates Islamic School Lahat,SD,private,16.04.10,16.04.10.2050,Manggul,DESA MANGGUL,B,69,6,6,20261,-3.76320,103.57080,village
+70013916,MI generasi Quran Indonesia,MI,private,16.04.10,16.04.10.2050,Manggul,Jl. H.M. Soleh Narim Blok C Ujung Dusun III,,,,,20261,-3.76820,103.56610,village
+70014601,RA Generasi Quran Indonesia,RA,private,16.04.10,16.04.10.2050,Manggul,Jl. H.M. Soleh Narim Blok C Ujung Dusun III,A,,,,20261,-3.76820,103.56600,village
+70039777,RA NURUL IMAN,RA,private,16.04.10,16.04.10.2050,Manggul,JALAN BARU LINTAS SUMATERA RT/000 RW/000,B,,,,20261,,,
+K9998528,LKP SEGANTI SETUNGGUAN,Kursus,private,16.04.10,16.04.10.2050,Manggul,Perumnas Arkomba Dusun VI Desa Manggul Kec. Lahat,,,,,20261,,,
+P9999167,PKBM NURUL ILMI LAHAT,PKBM,private,16.04.10,16.04.10.2050,Manggul,Jl. H. M. Rivai Desa Manggul Kec. Lahat,B,103,6,,20261,-3.77900,103.56980,village
+10645034,SMPN 8 LAHAT,SMP,public,16.04.10,16.04.10.2053,Ulak Lebar,Jalan Keban Senabing,B,376,12,30,20261,-3.76630,103.57150,village
+10647903,TK AL-HIKMAH,TK,private,16.04.10,16.04.10.2053,Ulak Lebar,Desa Ulak Lebar Kec. Lahat,B,36,2,5,20261,-3.78040,103.57929,village
+69908315,TK AL DZAKY,TK,private,16.04.10,16.04.10.2053,Ulak Lebar,Komplek Perumahan Griya Revari Desa Ulak Lebar Kec. Lahat,C,29,3,3,20261,-3.77100,103.57610,village
+10601041,SDN 32 LAHAT,SD,public,16.04.10,16.04.10.2055,Giri Mulya,Desa Giri Mulya Trans Pirsus Senabing,B,116,6,7,20261,-3.67800,103.54320,village
+60725236,TK PGRI,TK,private,16.04.10,16.04.10.2055,Giri Mulya,Jl. Lapangan Pemuda Desa Giri Mulya Kec. Lahat,B,40,3,1,20261,-3.67740,103.54370,village
+10601171,SDN 25 LAHAT,SD,public,16.04.10,16.04.10.2056,Makartitama,Desa Makartitama,B,122,6,7,20261,-3.72980,103.57770,district
+10645035,SMPN 9 LAHAT,SMP,public,16.04.10,16.04.10.2056,Makartitama,Makartitama,B,56,3,10,20261,-3.68380,103.56680,village
+10646917,TK RAHMA,TK,private,16.04.10,16.04.10.2056,Makartitama,Dusun II Desa Makartitama Kec. Lahat,B,20,2,5,20261,-3.69660,103.56530,village
+10601148,SDN 8 LAHAT,SD,public,16.04.10,16.04.10.2057,Ulak Mas,Desa Ulak Mas,B,96,6,8,20261,-3.70210,103.55080,village
+10645032,SMPN 7 LAHAT,SMP,public,16.04.10,16.04.10.2057,Ulak Mas,Jl. Talang Bengkurat KM 17,C,90,3,12,20261,-3.70210,103.55080,village
+10646921,TK TIAR MAS,TK,private,16.04.10,16.04.10.2057,Ulak Mas,Jl. Diponegoro No.02 Rt/Rw. 02/01 Desa Ulak Mas Kec. Lahat,B,20,2,3,20261,-3.67840,103.54590,district
+69910014,PAUD PKK NURUL IMAN,KB,private,16.04.12,16.04.12.2001,Talang Baru,Desa Talang Baru Kec. Pajar Bulan,B,18,1,1,20261,,,
+10601822,SDN 10 PAJAR BULAN,SD,public,16.04.12,16.04.12.2002,Talang Pagar Agung,Desa Talang Pagar Agung,C,45,6,11,20261,-3.99190,103.29320,village
+69905445,PAUD PKK TUNAS CERIA,KB,private,16.04.12,16.04.12.2002,Talang Pagar Agung,Desa Talang Pagar Agung Kec. Pajar Bulan,C,6,1,,20261,,,
+10610349,SDN 8 PAJAR BULAN,SD,public,16.04.12,16.04.12.2003,Bantunan,DESA BANTUNAN KEC. PAJAR BULAN KAB. LAHAT,B,80,6,10,20261,-3.95360,103.28870,village
+69811086,PAUD AR-ROHMAN,KB,private,16.04.12,16.04.12.2003,Bantunan,Desa Bantunan Kec. Pajar Bulan,B,23,2,2,20261,,,
+10610350,SDN 2 PAJAR BULAN,SD,public,16.04.12,16.04.12.2004,Sukabumi,Desa Suka Bumi,B,124,7,10,20261,-3.95850,103.30140,district
+10647010,TK KASIH IBU,TK,private,16.04.12,16.04.12.2004,Sukabumi,Desa Sukabumi Kec. Pajar Bulan,B,18,1,1,20261,-3.94840,103.27830,village
+69910010,KB AL HIKMAH,KB,private,16.04.12,16.04.12.2005,Pulau Panggung,Desa Pulau Panggung Kec. Pajar Bulan,B,3,1,,20261,-3.95070,103.27740,village
+10601140,SDN 6 PAJAR BULAN,SD,public,16.04.12,16.04.12.2006,Pajar Bulan,Desa Pajar Bulan,C,50,6,9,20261,-3.96680,103.25720,district
+10601352,SMPN 1 PAJAR BULAN,SMP,public,16.04.12,16.04.12.2006,Pajar Bulan,Jl. Desa Pajar Bulan,B,296,11,34,20261,-3.96350,103.26070,village
+10601755,SDN 12 PAJAR BULAN,SD,public,16.04.12,16.04.12.2006,Pajar Bulan,Desa Selepuk,B,62,6,12,20261,-3.95830,103.25210,district
+69905444,PAUD PKK CAHAYA BULAN,KB,private,16.04.12,16.04.12.2006,Pajar Bulan,Desa Pajar Bulan Kec. Pajar Bulan,B,22,2,3,20261,-3.98688,103.31715,district
+10644272,SMAN 1 PAJAR BULAN,SMA,public,16.04.12,16.04.12.2007,Kota Raya Lembak,JLN. LINGKAR KOTA RAYA LEMBAK PAJAR BULAN,B,178,7,27,20261,-3.94210,103.28850,district
+69907831,PAUD PKK AL FAHERA,KB,private,16.04.12,16.04.12.2007,Kota Raya Lembak,Desa Kota Raya Lebak Kec. Pajar Bulan,C,8,1,2,20261,,,
+10601551,SDN 1 PAJAR BULAN,SD,public,16.04.12,16.04.12.2008,Sumur,Desa Sumur,B,225,10,12,20261,-3.96350,103.25760,village
+10647007,TK NEGERI PEMBINA PAJAR BULAN,TK,public,16.04.12,16.04.12.2008,Sumur,Desa Sumur Kec. Pajar Bulan,C,47,3,2,20261,,,
+69905446,PAUD PKK MAWAR,KB,private,16.04.12,16.04.12.2008,Sumur,Desa Sumur Kec. Pajar Bulan,C,19,2,4,20261,,,
+10601738,SDN 11 PAJAR BULAN,SD,public,16.04.12,16.04.12.2009,Gelung Sakti,Desa Talang Gelung Sakti,C,33,6,8,20261,-4.01240,103.30320,district
+69911551,TK IT BINA INSANI,TK,private,16.04.12,16.04.12.2009,Gelung Sakti,Desa Gelung Sakti Kec. Pajar Bulan,C,,,2,20261,,,
+10647025,SDN 13 PAJAR BULAN,SD,public,16.04.12,16.04.12.2011,Ulak Bandung,Desa Ulak Bandung,C,36,6,9,20261,-3.95550,103.26250,village
+69908309,PAUD AL IKHLAS,KB,private,16.04.12,16.04.12.2011,Ulak Bandung,Desa Ulak Bandung Kec. Pajar Bulan,B,9,1,1,20261,-3.95680,103.26160,village
+10601798,SDN 7 PAJAR BULAN,SD,public,16.04.12,16.04.12.2012,Talang Padang Tinggi,Padang Tinggi kecamatan pajar bulan kabupaten lahat,B,63,6,12,20261,,,
+10601301,SDN 3 PAJAR BULAN,SD,public,16.04.12,16.04.12.2019,Aceh,Desa Aceh Kecamatan Pajar Bulan Kabupaten Lahat,B,37,6,15,20261,-3.99520,103.24660,district
+69790545,PAUD AISYAH,KB,private,16.04.12,16.04.12.2020,Pajar Tinggi,Desa Pajar Tinggi Kec. Pajar Bulan,C,10,1,2,20261,-3.99170,103.24800,village
+10610351,SDN 5 PAJAR BULAN,SD,public,16.04.12,16.04.12.2025,Kota Raya Darat,Desa Kota Raya,B,53,6,11,20261,-3.97719,103.25313,village
+69811071,PAUD MAHKOTA RAYA,KB,private,16.04.12,16.04.12.2025,Kota Raya Darat,Desa Kota Raya Darat Kec. Pajar Bulan,B,11,2,2,20261,-3.97240,103.25490,district
+69905438,PAUD PKK MANDIRI,KB,private,16.04.12,16.04.12.2026,Jentian,Desa Jentian Kec. Pajar Bulan,C,11,1,3,20261,,,
+10601742,SDN 9 PAJAR BULAN,SD,public,16.04.12,16.04.12.2027,Tongkok,DESA TONGKOK,C,70,6,14,20261,-3.95940,103.23600,district
+69907506,PAUD PKK MELATI,KB,private,16.04.12,16.04.12.2027,Tongkok,Desa Tongkok Kec. Pajar Bulan,C,20,2,4,20261,-3.95466,103.23761,village
+69907834,PAUD PKK PERMATA BENUA,KB,private,16.04.12,16.04.12.2028,Benua Raja,Desa Benua Raja Kec. Pajar Bulan,,6,1,2,20261,,,
+10610352,SDN 4 PAJAR BULAN,SD,public,16.04.12,16.04.12.2029,Talang Mengkenang,"Talang Mengkenang ,Kec.Pajar Bulan,Kab.Lahat",C,23,6,9,20261,-4.00100,103.27490,village
+10643919,SDN 8 MULAK ULU,SD,public,16.04.15,16.04.15.2007,Pajar Bulan,Desa Pajar Bulan,B,99,6,10,20261,-4.03790,103.55090,district
+10644198,SMPN 2 MULAK ULU,SMP,public,16.04.15,16.04.15.2007,Pajar Bulan,Jl. Letjend Harun Sohar,B,151,7,16,20261,,,
+69903982,PAUD PKK PAJAR BULAN MULAK ULU,KB,private,16.04.15,16.04.15.2007,Pajar Bulan,Desa Pajar Bulan Kec. Mulak Ulu,C,2,1,4,20261,,,
+10643916,SDN 7 MULAK ULU,SD,public,16.04.15,16.04.15.2008,Sukananti,Desa Sukananti,B,96,6,14,20261,-4.04950,103.47490,village
+69973277,TK PKK SAYANG ANAK INDONESIA,TK,private,16.04.15,16.04.15.2008,Sukananti,Desa Sukananti Kec. Mulak Ulu,C,13,1,4,20261,-4.04820,103.47380,village
+69906179,PAUD PKK BABATAN,KB,private,16.04.15,16.04.15.2011,Babatan,Desa Babatan Kec. Mulak Ulu,,9,1,1,20261,,,
+10601401,SMAN 1 MULAK ULU,SMA,public,16.04.15,16.04.15.2014,Muara Tiga,JLN. PANGERAN SOHAR DESA MUARA TIGA,B,396,12,32,20261,-4.03950,103.57870,district
+10643856,SDN 1 MULAK ULU,SD,public,16.04.15,16.04.15.2014,Muara Tiga,Jl. Letjend. H Haroen Sohar,B,108,6,11,20261,-4.03990,103.48700,village
+10646894,TK NEGERI PEMBINA,TK,public,16.04.15,16.04.15.2014,Muara Tiga,Jl. Letjen Harun Sohar Desa Muara Tiga Kec. Mulak Ulu,B,16,1,2,20261,-4.03790,103.48725,village
+10601382,SMPN 1 MULAK ULU,SMP,public,16.04.15,16.04.15.2017,Datar Balam,Jl. Letjend. Haroen Sohar Datar Balam,B,343,12,23,20261,-4.03860,103.57600,district
+10643857,SDN 2 MULAK ULU,SD,public,16.04.15,16.04.15.2017,Datar Balam,Jl. Let. Jend. Harun Sohar,B,137,7,15,20261,-4.04310,103.57270,district
+69904018,PAUD PKK DATAR BALAM,KB,private,16.04.15,16.04.15.2017,Datar Balam,Desa Datar Balam Kec. Mulak Ulu,C,18,2,3,20261,,,
+69903971,PAUD PKK TEBING TINGGI,KB,private,16.04.15,16.04.15.2018,Tebing Tinggi,Desa Tebing Tinggi Kec. Mulak Ulu,C,13,2,4,20261,,,
+10643914,SDN 6 MULAK ULU,SD,public,16.04.15,16.04.15.2019,Geramat,Desa Geramat,B,127,6,12,20261,-4.03982,103.50806,village
+69790535,PAUD FLAMBOYAN,KB,private,16.04.15,16.04.15.2019,Geramat,Desa Geramat Kec. Mulak Ulu,C,20,2,5,20261,-4.03713,103.50754,village
+60704905,MIS ISLAMIYAH PENGENTAAN,MI,private,16.04.15,16.04.15.2020,Pengentaan,DESA PENGENTAAN,B,,,,20261,-4.04840,103.50560,district
+69906178,PAUD PKK PENGENTAAN,KB,private,16.04.15,16.04.15.2020,Pengentaan,Desa Pengentaan Kec. Mulak Ulu,B,17,2,4,20261,,,
+70007293,RA ISLAMIYAH PENGENTAAN,RA,private,16.04.15,16.04.15.2020,Pengentaan,DESA PENGENTAAN,C,,,,20261,,,
+69811050,PAUD AISYIYAH BUSTANUL ATHFAL,KB,private,16.04.15,16.04.15.2021,Lesung Batu,Desa Lesung Batu Kec. Mulak Ulu,C,13,1,2,20261,-4.04892,103.51746,village
+10643865,SDN 3 MULAK ULU,SD,public,16.04.15,16.04.15.2022,Air Puar,Jl Letjen Harun Sohar,C,183,11,19,20261,-4.04880,103.52010,district
+10646891,TK BUDI PEKERTI,TK,private,16.04.15,16.04.15.2022,Air Puar,Jl. Letjen. H. Harun Sohar Desa Air Puar Kec. Mulak Ulu,C,28,2,2,20261,,,
+69906667,PAUD TUTWURI HANDAYANI,KB,private,16.04.15,16.04.15.2022,Air Puar,Desa Air Puar Kec. Mulak Ulu,B,21,2,4,20261,-4.04890,103.52440,village
+10643867,SDN 4 MULAK ULU,SD,public,16.04.15,16.04.15.2024,Mengkenang,Desa Mengkenang,B,146,6,8,20261,-4.03520,103.55410,village
+10646893,TK ANNISA,TK,private,16.04.15,16.04.15.2024,Mengkenang,Jl. Letjen Harun Sohar,C,23,2,1,20261,-4.03785,103.55091,village
+10643868,SDN 5 MULAK ULU,SD,public,16.04.15,16.04.15.2029,Lawang Agung Mulak,Jln. Letjend.H. Haroen Sohar Desa Lawang Agung Mulak Ulu,B,142,7,9,20261,,,
+10643921,SDN 10 MULAK ULU,SD,public,16.04.15,16.04.15.2029,Lawang Agung Mulak,Jalan Letjen H. Haroen Sohar,B,122,6,11,20261,-4.03930,103.57870,village
+10646892,PAUD HARAPAN BUNDA,TK,private,16.04.15,16.04.15.2029,Lawang Agung Mulak,Desa Lawang Agung Kec. Mulak Ulu,B,26,2,2,20261,-4.03440,103.57070,village
+69904008,PAUD TUNAS HARAPAN,KB,private,16.04.15,16.04.15.2029,Lawang Agung Mulak,Desa Lawang Agung Kec. Mulak Ulu,B,24,2,3,20261,,,
+10644025,SDN 9 MULAK ULU,SD,public,16.04.15,16.04.15.2030,Padang Masat,PADANG MASAT MULAK ULU,B,104,6,10,20261,-3.99950,103.52930,district
+69906183,PAUD PKK PADANG MASAT,KB,private,16.04.15,16.04.15.2030,Padang Masat,Desa Padang Masat Kec. Mulak Ulu,C,1,1,3,20261,,,
+10644027,SDN 14 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2001,Pandan Arang,Desa Pandan Arang,C,119,6,9,20261,-3.75100,103.16970,village
+10647838,TK PGRI 2 KIKIM SELATAN,TK,private,16.04.16,16.04.16.2001,Pandan Arang,Desa Pandan Arang Kec. Kikim Selatan,C,22,2,3,20261,,,
+69903520,PAUD YPB TANJUNG KURUNG,KB,private,16.04.16,16.04.16.2002,Tanjung Kurung,Desa Tanjung Kurung Kec. Kikim Selatan,C,16,2,4,20261,,,
+10601106,SDN 4 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2003,Nanjungan,Desa Nanjungan,B,156,7,10,20261,-3.73550,103.19780,village
+10644224,SMPN 2 KIKIM SELATAN,SMP,public,16.04.16,16.04.16.2003,Nanjungan,Jl. Desa Tj. Kurung,C,161,6,19,20261,-3.80750,103.20770,district
+10647194,TK TUNAS HARAPAN BANGSA,TK,private,16.04.16,16.04.16.2003,Nanjungan,Desa Nanjungan Kec. Kikim Selatan,C,10,2,1,20261,,,
+69896913,SMAN 2 KIKIM SELATAN,SMA,public,16.04.16,16.04.16.2003,Nanjungan,DESA NANJUNGAN KECAMATAN KIKIM SELATAN,C,169,6,18,20261,,,
+69965405,TK AL MAHABBA,TK,private,16.04.16,16.04.16.2003,Nanjungan,Desa Nanjungan Kec. Kikim Selatan,C,19,2,5,20261,-3.73550,103.19650,village
+70009830,TK PKK NANJUNGAN,TK,private,16.04.16,16.04.16.2003,Nanjungan,Desa Nanjungan Kec. Kikim Selatan,C,30,2,3,20261,-3.73330,103.19310,village
+10601413,SDN 6 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2004,Pagardin,Desa Pagardin,B,184,11,15,20261,-3.69990,103.18930,village
+69790578,TK GARUDA,TK,private,16.04.16,16.04.16.2004,Pagardin,Desa Pagardin Kec. Kikim Selatan,C,14,2,3,20261,,,
+10601063,SDN 11 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2005,Pulau Beringin,Desa Pulau Beringin,C,127,6,10,20261,-3.74720,103.20700,village
+69903687,PAUD YPB PULAU BERINGIN,KB,private,16.04.16,16.04.16.2005,Pulau Beringin,Desa Pulau Beringin Kec. Kikim Selatan,C,29,3,4,20261,-3.76695,103.23833,district
+10601064,SDN 8 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2006,Beringin Jaya,Desa Beringin Jaya,B,109,6,8,20261,-3.66990,103.18730,village
+69811083,PAUD MIFTAHUL JANNAH,KB,private,16.04.16,16.04.16.2006,Beringin Jaya,Desa Beringin Jaya Kec. Kikim Selatan,C,18,1,3,20261,,,
+10601195,SDN 7 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2007,Banuayu,Desa Banuayu,B,158,6,8,20261,-3.72030,103.26070,village
+10647710,TK PELANGI,TK,private,16.04.16,16.04.16.2007,Banuayu,Desa Banuayu Kec. Kikim Selatan,C,25,3,4,20261,-3.72001,103.25813,village
+10644018,SDN 3 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2008,Tanjung Alam,Desa Tanjung Alam,C,82,6,7,20261,-3.81740,103.19220,district
+69902426,TK KASIH IBU SIRAH PULAU,TK,private,16.04.16,16.04.16.2009,Sirah Pulau,Desa Sirah Pulau Kec. Kikim Selatan,C,29,2,3,20261,,,
+69902427,PAUD PKK TANJUNG BERINGIN,KB,private,16.04.16,16.04.16.2010,Tanjung Beringin,Desa Tanjung Beringin Kec. Kikim Selatan,C,39,3,3,20261,,,
+10601331,SMPN 1 KIKIM SELATAN,SMP,public,16.04.16,16.04.16.2011,Pagar Jati,Jl. Lintas Pagar Jati,B,342,12,30,20261,-3.75230,103.25970,village
+10601414,SDN 2 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2011,Pagar Jati,Desa Pagar Jati,B,221,12,14,20261,-3.74860,103.25390,village
+10601460,SMAN 1 KIKIM SELATAN,SMA,public,16.04.16,16.04.16.2011,Pagar Jati,JLN. DESA PAGAR JATI,B,443,14,34,20261,-3.77460,103.18150,district
+10644017,SDN 1 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2011,Pagar Jati,Desa Pagar Jati,B,212,12,18,20261,-3.74830,103.25360,village
+10646954,TK LP PGRI KIKIM SELATAN,TK,private,16.04.16,16.04.16.2011,Pagar Jati,Jl. Amal Pesirah Desa Pagar Jati Kec. Kikim Selatan,B,45,3,5,20261,-3.75267,103.24768,village
+69811075,PAUD HARAPAN BUNDA,KB,private,16.04.16,16.04.16.2011,Pagar Jati,Desa Pagar Jati Kec. Kikim Selatan,C,11,1,5,20261,,,
+69951119,PPS Al-Khairiyah,Pondok Pesantren,private,16.04.16,16.04.16.2011,Pagar Jati,Jl. Pesirah Amal Dusun 03 Talang Leban,C,,,,20261,-3.75220,103.25850,village
+69909410,PAUD PKK KARANG CAHAYA,KB,private,16.04.16,16.04.16.2012,Karang Cahaya,Desa Karang Cahaya Kec. Kikim Selatan,B,27,2,3,20261,,,
+10601190,SDN 12 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2013,Jaga Baya,Desa Jaga Baya,C,71,6,8,20261,-3.84670,103.23500,district
+69903718,PAUD YPB AR RAZZAQ,KB,private,16.04.16,16.04.16.2013,Jaga Baya,Desa Jaga Baya Kec. Kikim Selatan,C,17,2,2,20261,,,
+10601065,SDN 5 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2014,Keban Agung,Desa Keban Agung,B,138,12,19,20261,-3.74110,103.17360,village
+10645045,SMPN 3 KIKIM SELATAN,SMP,public,16.04.16,16.04.16.2014,Keban Agung,Desa Keban Agung,C,128,6,12,20261,-3.75580,103.15020,district
+69900846,PAUD TERPADU DOA BUNDA,TK,private,16.04.16,16.04.16.2014,Keban Agung,Desa Keban Agung Kec. Kikim Selatan,C,18,2,1,20261,-3.74769,103.17352,village
+69903676,PAUD PERMATA BUNDA,KB,private,16.04.16,16.04.16.2015,Padang Bindu,Desa Padang Bindu Kec. Kikim Selatan,B,22,2,3,20261,,,
+10644019,SDN 10 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2016,Beringin Janggut,Desa Beringin Janggut,C,74,6,9,20261,-3.65540,103.20570,district
+60727235,MIS ISLAMIYAH BERINGIN JAYA,MI,private,16.04.16,16.04.16.2016,Beringin Janggut,DESA BERINGIN JAYA,C,,,,20261,-3.82219,103.18157,district
+69903794,PAUD PKK BERINGIN JANGGUT,KB,private,16.04.16,16.04.16.2016,Beringin Janggut,Desa Beringin Janggut Kec. Kikim Selatan,C,26,2,3,20261,,,
+10644020,SDN 13 KIKIM SELATAN,SD,public,16.04.16,16.04.16.2017,Keban Raya,Desa Keban Jaya,C,74,11,13,20261,-3.70980,103.15480,village
+10601062,SDN 3 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2001,Bunga Mas,Jl. Hbr. Motik Lintas Sumatera,B,111,6,8,20261,-3.70300,103.38300,village
+10601357,SMPN 1 KIKIM TIMUR,SMP,public,16.04.17,16.04.17.2001,Bunga Mas,Jl. Palembaja Bungamas,B,566,18,31,20261,-3.69960,103.37580,village
+10601608,MIS AL - HIKMAH,MI,private,16.04.17,16.04.17.2001,Bunga Mas,Jl. Lintas Trans Palembaja Km.14,B,,,,20261,-3.67067,103.46622,village
+10601632,SDN 1 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2001,Bunga Mas,Bunga Mas,B,225,9,14,20261,-3.70120,103.37620,village
+10646213,SMKS ABDUR ROHMAN,SMK,private,16.04.17,16.04.17.2001,Bunga Mas,Jalan H.BR Motik Bungamas,B,114,8,8,20261,-3.70090,103.38280,village
+10647024,SD IT Abdurrohman Bungamas,SD,private,16.04.17,16.04.17.2001,Bunga Mas,Desa Bungamas,B,193,8,11,20261,-3.60760,103.47990,district
+10648914,MAS PP. ABDURROHMAN,MA,private,16.04.17,16.04.17.2001,Bunga Mas,JLN. HBR MOTIK BUNGAMAS,B,,,,20261,-3.70290,103.38290,village
+60727871,MTSS PP ABDURROHMAN,MTs,private,16.04.17,16.04.17.2001,Bunga Mas,JALAN H.BR. MOTIK,B,,,,20261,-3.70250,103.38190,village
+69883978,RA. Abdur Rohman,RA,private,16.04.17,16.04.17.2001,Bunga Mas,Jl. HBR Motik,B,,,,20261,-3.70104,103.37939,village
+69883980,RA. An-Nur,RA,private,16.04.17,16.04.17.2001,Bunga Mas,SP 2 Rt 07/02,B,,,,20261,-3.55833,103.36801,district
+69904759,PAUD PKK BUNGAMAS,KB,private,16.04.17,16.04.17.2001,Bunga Mas,Jl. Simpang Palembaja Desa Bungamas Kec. Kikim Timur,C,26,2,3,20261,-3.68663,103.31122,district
+10644011,SDN 20 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2002,Gunung Kembang,Jl LIntas Sumatera Desa Gunung Kembang,B,76,6,12,20261,-3.71750,103.39320,village
+10646948,TK PERMATA BUNDA,TK,private,16.04.17,16.04.17.2002,Gunung Kembang,Desa Gunung Kembang Kec. Kikim Timur,B,12,2,1,20261,-3.71420,103.41410,village
+10601466,SDN 25 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2003,Tanjung Bindu,Tanjung Bindu,B,25,6,11,20261,-3.60160,103.32220,village
+69904764,PAUD PKK TANJUNG BINDU,KB,private,16.04.17,16.04.17.2003,Tanjung Bindu,Desa Tanjung Bindu Kec. Kikim Timur,C,14,1,3,20261,,,
+10601107,SDN 8 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2005,Lubuk Nambulan,Desa Lubuk Nambulan,C,122,6,10,20261,-3.73950,103.29340,village
+69790562,TK BUNDA,TK,private,16.04.17,16.04.17.2005,Lubuk Nambulan,Jl. Simpang 3 Gunung Karto Desa Lubuk Nambulan Kec. Kikim Timur,B,17,2,3,20261,,,
+10601177,SDN 23 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2006,Gelumbang,Jl. Lintas Empayang Kikim,B,43,6,10,20261,-3.73300,103.29530,village
+69811094,TK SEJAHTERA,TK,private,16.04.17,16.04.17.2006,Gelumbang,Desa Gelumbang Kec. Kikim Timur,C,10,1,3,20261,,,
+10601193,SDN 10 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2007,Gunung Aji,Desa Gunung Aji,B,74,6,8,20261,-3.72110,103.30670,village
+69903818,PAUD AL-BAROKAH,KB,private,16.04.17,16.04.17.2007,Gunung Aji,Desa Gunung Aji Kec. Kikim Timur,C,16,2,5,20261,,,
+10601192,SDN 6 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2008,Gunung Kerto,Jl. Lintas Tengah Sumatera Km. 39,C,112,6,9,20261,-3.70850,103.31480,village
+10601325,SMPN 4 KIKIM TIMUR,SMP,public,16.04.17,16.04.17.2008,Gunung Kerto,Desa Gunung Kerto,B,121,5,12,20261,-3.70020,103.29450,village
+10646946,PAUD AMANAH BUNDA,TK,private,16.04.17,16.04.17.2008,Gunung Kerto,Desa Gunung Karto Kec. Kikim Timur,B,17,2,3,20261,-3.70820,103.31442,village
+69973213,TK TUNAS BANGSA,TK,private,16.04.17,16.04.17.2008,Gunung Kerto,Jl. Lintas Sumatera Desa Gunung Kerto Kec. Kikim Timur,B,8,1,1,20261,,,
+69903792,KB PKK KARANG ENDAH,KB,private,16.04.17,16.04.17.2009,Karang Endah,Desa Karang Endah Kec. Kikim Timur,B,10,2,3,20261,-3.69258,103.32540,village
+10601433,SDN 5 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2010,Paduraksa,Desa Paduraksa,C,96,6,10,20261,,,
+72396206,TK PELITA ILMU CEMERLANG,TK,private,16.04.17,16.04.17.2010,Paduraksa,Desa Paduraksa,,,,,20261,-3.69273,103.32781,village
+10601467,SDN 12 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2011,Seronggo,"Desa Seronggo Kec,Kikim Timur Kab, Lahat Prop, Sumatera Selatan",C,100,6,11,20261,-3.65240,103.32090,village
+69903639,PAUD PKK SERONGGO,KB,private,16.04.17,16.04.17.2011,Seronggo,Desa Seronggo Kec. Kikim Timur,B,18,2,4,20261,-3.66127,103.31981,village
+10601178,SDN 7 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2012,Datar Serdang,Datar Serdang,C,62,6,8,20261,-3.61956,103.33489,village
+69904760,PAUD PKK DATAR SERDANG,KB,private,16.04.17,16.04.17.2012,Datar Serdang,Desa Datar Serdang Kec. Kikim Timur,B,24,2,3,20261,,,
+10601481,SDN 26 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2013,Batu Urip,Dusun Transosial Desa Batu Urip,C,78,6,10,20261,-3.50520,103.41490,village
+69907115,PAUD PKK BATU URIP,KB,private,16.04.17,16.04.17.2013,Batu Urip,Desa Batu Urip Kec. Kikim Timur,C,11,1,1,20261,-3.50675,103.41533,village
+69968616,SMPN 6 SATU ATAP KIKIM TIMUR,SMP,public,16.04.17,16.04.17.2013,Batu Urip,Desa Batu Urip Kec. Kikim Timur,B,24,3,11,20261,-3.59549,103.43918,district
+10601181,SDN 4 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2014,Cecar,Desa Cecar,B,203,8,11,20261,-3.63550,103.34880,village
+10645043,SMPN 5 KIKIM TIMUR,SMP,public,16.04.17,16.04.17.2014,Cecar,Jl Transmigrasi Bumi Lampung,C,71,3,10,20261,-3.65310,103.31930,district
+10647839,TK PELANGI INDAH,TK,private,16.04.17,16.04.17.2014,Cecar,Desa Cecar Kec. Kikim Timur,C,13,2,7,20261,-3.63539,103.34897,village
+69811046,PAUD YPB CECAR,KB,private,16.04.17,16.04.17.2014,Cecar,Desa Cecar Kec. Kikim Timur,C,23,2,3,20261,,,
+10601485,SDN 9 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2015,Petikal Lama,Desa Patikal Lama Kecamatan Kikim Timur,B,78,6,6,20261,-3.67680,103.36470,village
+69790542,PAUD PERTIWI,KB,private,16.04.17,16.04.17.2015,Petikal Lama,Desa Petikal Lama Kec. Kikim Timur,C,11,2,1,20261,,,
+70009831,TK PKK PATIKAL BARU,TK,private,16.04.17,16.04.17.2018,Petikal Baru,Jl. Lintas Sumatera Desa Patikal Baru Kec. Kikim Timur,B,9,2,3,20261,-3.69110,103.35530,village
+10646943,TK BUNGA BANGSA,TK,private,16.04.17,16.04.17.2019,Gedung Agung,Jl. Trans Bumi Lampung Desa Gedung Agung Kec. Kikim Timur,B,13,2,2,20261,,,
+10644013,SDN 27 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2020,Babat Lama,Desa Babat Lama,B,47,6,11,20261,-3.57750,103.31900,village
+69913125,PAUD PKK BABAT LAMA,KB,private,16.04.17,16.04.17.2020,Babat Lama,Jl. PMKS PT. Eka Jaya Multi Perkasa Desa Babat Lama Kec. Kikim Timur,C,18,1,4,20261,-3.57458,103.31853,village
+10601479,SDN 2 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2021,Tanda Raja,Jln.lintas Sumatera,B,180,8,11,20261,-3.70260,103.36680,village
+10646947,TK TRINANDA,TK,private,16.04.17,16.04.17.2021,Tanda Raja,Jl. Lintas Sumatera Desa Tanda Raja Kec. Kikim Timur,B,28,3,3,20261,-3.68060,103.36600,district
+10601459,SMAN 1 KIKIM TIMUR,SMA,public,16.04.17,16.04.17.2022,Muara Danau,JLN. SIMPANG MUARA DANAU KIKIM TIMUR,A,629,19,36,20261,-3.70757,103.37346,village
+69949633,TK QUDWATUL HASANAH,TK,private,16.04.17,16.04.17.2022,Muara Danau,Jl. Lintas Sumatera Desa Muara Danau Kec. Kikim Timur,B,25,3,4,20261,-3.70680,103.37000,district
+10601152,SDN 22 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2023,Sendawar,Desa Sendawar,B,49,6,9,20261,-3.72903,103.39307,village
+69904762,PAUD PKK SENDAWAR,KB,private,16.04.17,16.04.17.2023,Sendawar,Desa Sendawar Kec. Kikim Timur,B,8,1,4,20261,,,
+10601071,SDN 14 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2024,Lubuk Layang Ilir,Desa Lubuk Layang Ilir,B,35,6,8,20261,,,
+69907837,PAUD PKK LUBUK LAYANG ILIR,KB,private,16.04.17,16.04.17.2024,Lubuk Layang Ilir,Desa Lubuk Layang Ilir Kec. Kikim Timur,C,9,1,1,20261,,,
+69811048,PAUD YPB BINJAI,KB,private,16.04.17,16.04.17.2025,Binjai,Desa Binjai Kec. Kikim Timur,C,10,1,4,20261,,,
+10601070,SDN 13 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2026,Lubuk Layang Ulu,Desa Lubuk Layang Ulu,C,94,9,12,20261,,,
+69952586,PAUD CLARA,KB,private,16.04.17,16.04.17.2026,Lubuk Layang Ulu,Jl. Raya Saling Ulu Desa Lubuk Layang Ulu Kec. Kikim Timur,C,,,2,20261,,,
+10601180,SDN 17 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2027,Cempaka Sakti,Desa Cempaka Sakti,C,159,7,9,20261,-3.60280,103.42960,village
+10646945,TK CEMPAKA,TK,private,16.04.17,16.04.17.2027,Cempaka Sakti,Jl. SP 1 Palembaja Desa Cempaka Sakti Kec. Kikim Timur,B,41,2,1,20261,-3.60274,103.42985,village
+69906664,PAUD AISYIYAH,KB,private,16.04.17,16.04.17.2027,Cempaka Sakti,Desa Cempaka Sakti Kec. Kikim Timur,C,40,3,4,20261,-3.59670,103.43020,village
+70031643,MTs DARUL JANNAH ASSIDIQIYAH,MTs,private,16.04.17,16.04.17.2027,Cempaka Sakti,Jl. Trans palembaja RT 06 RW 02,B,,,,20261,,,
+70060491,SMK Darul Jannah Assidiqiyah,SMK,private,16.04.17,16.04.17.2027,Cempaka Sakti,JIn. Trans Palembaja,,13,3,5,20261,,,
+10601077,SDN 24 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2030,Kencana Sari,Sp 5 Palem Baja,B,141,6,9,20261,-3.72960,103.29360,district
+10646951,TK MUTIARA,TK,private,16.04.17,16.04.17.2030,Kencana Sari,Desa Kencana Sari Kec. Kikim Timur,C,25,2,1,20261,-3.57285,103.40949,district
+10646953,TK MANDIRI,TK,private,16.04.17,16.04.17.2030,Kencana Sari,Jl. Trans SP.5 Palembaja Desa Kencana Sari Kec. Kikim Timur,C,51,4,2,20261,-3.55995,103.43751,village
+10647910,SD MUTIARA,SD,private,16.04.17,16.04.17.2030,Kencana Sari,Jl. Trans Sp V Palembaja,B,29,6,5,20261,-3.57300,103.40940,district
+10601057,SDN 15 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2031,Linggar Jaya,Linggar Jaya Jl. Trans Bumi Lampung,B,215,11,15,20261,-3.58900,103.49340,district
+10601397,SMPN 3 KIKIM TIMUR,SMP,public,16.04.17,16.04.17.2031,Linggar Jaya,Jl Sp 1 Trans Bumi Lampung,B,159,6,12,20261,-3.59920,103.33420,village
+10645758,SMAN 2 KIKIM TIMUR,SMA,public,16.04.17,16.04.17.2031,Linggar Jaya,Jln. Trans Bumi Lampung,C,88,4,14,20261,-3.60010,103.33500,village
+10646950,TK NEGERI PEMBINA KIKIM TIMUR,TK,public,16.04.17,16.04.17.2031,Linggar Jaya,Desa Linggar Jaya Kec. Kikim Timur,C,26,2,1,20261,-3.59820,103.33520,village
+10601468,SDN 21 KIKIM TIMUR,SD,public,16.04.17,16.04.17.2032,Purwaraja,Jl. SP4 Palembaja Desa Purwaraja,B,157,8,10,20261,-3.60750,103.48270,village
+60704900,MIS AL IHSAN,MI,private,16.04.17,16.04.17.2032,Purwaraja,DESA PURWA RAJA,C,,,,20261,-3.73960,103.32300,district
+69929757,TK PKK PURWARAJA,TK,private,16.04.17,16.04.17.2032,Purwaraja,Desa Purwaraja Kec. Kikim Timur,B,27,2,4,20261,-3.60752,103.48296,village
+69940837,RA Al Ihsan,RA,private,16.04.17,16.04.17.2032,Purwaraja,Jln. Brawijaya Desa Purwaraja,C,,,,20261,-3.60690,103.48340,village
+10644014,SDN 3 KIKIM TENGAH,SD,public,16.04.18,16.04.18.2001,Sungai Laru,Sungai Laru,B,250,12,16,20261,-3.64610,103.22760,village
+10645046,SMPN 2 KIKIM TENGAH,SMP,public,16.04.18,16.04.18.2001,Sungai Laru,Desa Purba Mas,B,110,6,13,20261,,,
+10646870,SMKN 1 KIKIM TENGAH,SMK,public,16.04.18,16.04.18.2001,Sungai Laru,JL. LINTAS SUMATERA DESA SUNGAI LARU KEC. KIKIM TENGAH,B,258,10,20,20261,-3.60610,103.26930,district
+10646958,TK DHARMA WANITA,TK,private,16.04.18,16.04.18.2001,Sungai Laru,Jl. Lintas Sumatera Desa Sungai Laru Kec. Kikim Tengah,C,36,2,4,20261,-3.64795,103.22995,village
+60727236,MIS AR RIDHO,MI,private,16.04.18,16.04.18.2001,Sungai Laru,JL. LINTAS SUMATERA SAMPING PUSKESMAS DESA TANJUNG AUR,C,,,,20261,-3.66988,103.26840,district
+70062221,TK Permata Bunda,TK,private,16.04.18,16.04.18.2001,Sungai Laru,Desa Sungai Laru,,36,3,2,20261,,,
+69907497,PAUD PKK MUARA LINGSING,KB,private,16.04.18,16.04.18.2002,Muara Lingsing,Desa Muara Lingsing Kec. Kikim Tengah,C,22,2,2,20261,,,
+69905061,PAUD PKK TANJUNG BARU,KB,private,16.04.18,16.04.18.2003,Tanjung Baru,Desa Tanjung Baru Kec. Kikim Tengah,C,22,2,2,20261,-3.66039,103.27264,village
+69913112,PAUD ANGGREK,KB,private,16.04.18,16.04.18.2004,Kepala Siring,Desa Kepala Siring Kec. Kikim Tengah,C,18,2,1,20261,-3.65370,103.28094,village
+69905060,PAUD PKK MASPURA,KB,private,16.04.18,16.04.18.2005,Maspura,Jl. Transmigrasi SP.7 Desa Maspura Kec. Kikim Tengah,C,19,2,3,20261,,,
+10601103,SDN 4 KIKIM TENGAH,SD,public,16.04.18,16.04.18.2006,Sukaraja,Desa Sukaraja,C,156,7,8,20261,-3.66220,103.27060,district
+69973363,TK BAROQAH,TK,private,16.04.18,16.04.18.2006,Sukaraja,Jl. Transmigrasi SP 7 Desa Sukaraja Kec. Kikim Tengah,B,8,2,,20261,-3.66552,103.27356,village
+10601096,SDN 2 KIKIM TENGAH,SD,public,16.04.18,16.04.18.2007,Tanjung Aur,Jl. Lintas Sumatera KM. 45 Tanjung Aur,B,148,6,9,20261,-3.68680,103.25990,village
+10601334,SMPN 1 KIKIM TENGAH,SMP,public,16.04.18,16.04.18.2007,Tanjung Aur,Jl. Sukaraja,B,318,11,22,20261,-3.68020,103.26200,village
+10601412,SDN 1 KIKIM TENGAH,SD,public,16.04.18,16.04.18.2007,Tanjung Aur,Jln. Lintas Sumatera Desa Tanjung Aur Kec. Kikim Tengah Kab. Lahat,B,198,8,11,20261,-3.69580,103.27150,village
+10645759,SMAN 1 KIKIM TENGAH,SMA,public,16.04.18,16.04.18.2007,Tanjung Aur,JLN. LINTAS SUMATERA KM. 46 DESA TANJUNG AUR,B,159,6,16,20261,-3.64970,103.26430,district
+10646959,TK PEMBINA SWASTA,TK,private,16.04.18,16.04.18.2007,Tanjung Aur,Jl. Lintas Sumatera Desa Tanjung Aur Kec. Kikim Tengah,C,48,4,1,20261,-3.69460,103.26470,village
+K5669193,LKP MENJAHIT TUTI,Kursus,private,16.04.18,16.04.18.2007,Tanjung Aur,"Jl. Lintas Sumatera Desa Tanjung Aur Kec. Kikim Tengah, Kab. Lahat",,,,,20261,,,
+10601445,SMAN 2 KIKIM TENGAH,SMA,public,16.04.18,16.04.18.2008,Purbamas,JLN. SUKARAJA DESA PURBA MAS KEC. KIKIM TENGAH,B,137,6,18,20261,-3.59150,103.26410,village
+10644015,SDN 6 KIKIM TENGAH,SD,public,16.04.18,16.04.18.2008,Purbamas,Desa Purbamas,C,134,6,9,20261,-3.59080,103.26160,village
+10646962,TK KARYA BAKTI,TK,private,16.04.18,16.04.18.2008,Purbamas,Desa Purbamas Kec. Kikim Tengah,C,43,4,5,20261,-3.59350,103.26070,village
+10601435,SDN 5 KIKIM TENGAH,SD,public,16.04.18,16.04.18.2009,Banyumas,Desa Banyumas,C,101,6,8,20261,-3.62830,103.25930,village
+10646961,TK BINA AHLAK,TK,private,16.04.18,16.04.18.2009,Banyumas,Desa Banyumas Kec. Kikim Tengah,C,23,2,3,20261,-3.62351,103.26369,village
+10601069,SDN 1 KIKIM BARAT,SD,public,16.04.19,16.04.19.2001,Saung Naga,Jln.Pasirah Syarif Kp.Ulu Saung Naga,B,176,9,11,20261,-3.62810,103.18380,village
+10644271,SMAN 1 KIKIM BARAT,SMA,public,16.04.19,16.04.19.2001,Saung Naga,JLN. LINTAS SUMATERA DESA SAUNG NAGA,B,411,13,28,20261,-3.54770,103.21350,district
+69790559,PAUD DOA IBU,KB,private,16.04.19,16.04.19.2001,Saung Naga,Desa Saung Naga Kec. Kikim Barat,B,29,3,3,20261,,,
+69883976,RA. Aisyah,RA,private,16.04.19,16.04.19.2002,Penantian,Lintas Kereta Api Km.485 Desa Penantian,B,,,,20261,-3.61786,103.12855,district
+10601624,SDN 2 KIKIM BARAT,SD,public,16.04.19,16.04.19.2003,Suka Merindu,Jalan Simpang Wonorejo,B,127,7,8,20261,-3.60800,103.21240,village
+69903754,TK NEGERI PEMBINA KIKIM BARAT,TK,public,16.04.19,16.04.19.2003,Suka Merindu,Desa Suka Merindu Kec. Kikim Barat,C,29,2,2,20261,-3.60818,103.21200,village
+10601189,SDN 4 KIKIM BARAT,SD,public,16.04.19,16.04.19.2004,Jajaran Baru,Jl. Lintas Sumatera,C,194,10,13,20261,-3.61440,103.20310,village
+69903787,TK PKK JAJARAN BARU,TK,private,16.04.19,16.04.19.2004,Jajaran Baru,Desa Jajaran Baru Kec. Kikim Barat,C,19,1,3,20261,-3.61522,103.19482,village
+60725109,MIN 5 LAHAT,MI,public,16.04.19,16.04.19.2005,Wonorejo,"JL.LINTAS SUMATERA, DESA WONOREJO, KECAMATAN KIKIM BARAT, KABUPATEN LAHAT",A,,,,20261,-3.59202,103.22780,district
+69980007,TK AMNUR,TK,private,16.04.19,16.04.19.2005,Wonorejo,Jl. Lintas Sumatera Km.60 Desa Wonorejo Kec. Kikim Barat,B,37,2,3,20261,-3.61492,103.20816,village
+10601188,SDN 15 KIKIM BARAT,SD,public,16.04.19,16.04.19.2007,Jajaran Lama,Desa Jajaran Lama,C,58,6,10,20261,-3.58110,103.25980,village
+69904756,PAUD ABDILLAH,KB,private,16.04.19,16.04.19.2007,Jajaran Lama,Desa Jajaran Lama Kec. Kikim Barat,B,17,2,5,20261,,,
+10601068,SDN 3 KIKIM BARAT,SD,public,16.04.19,16.04.19.2008,Lubuk Seketi,Desa Lubuk Seketi,C,55,6,9,20261,-3.55950,103.26360,village
+69903783,PAUD PKK LUBUK SEKETI,KB,private,16.04.19,16.04.19.2008,Lubuk Seketi,Desa Lubuk Seketi Kec. Kikim Barat,C,28,2,6,20261,,,
+10601482,SDN 13 KIKIM BARAT,SD,public,16.04.19,16.04.19.2009,Sukarami,Jalan Simpang Wonorejo,B,61,6,11,20261,-3.53450,103.27510,village
+10644220,SMPN 1 KIKIM BARAT,SMP,public,16.04.19,16.04.19.2009,Sukarami,Jl. Simpang Saung Naga,C,57,3,10,20261,-3.53320,103.27170,village
+69903784,PAUD PKK SUKA RAMI,KB,private,16.04.19,16.04.19.2009,Sukarami,Desa Suka Rami Kec. Kikim Barat,C,24,2,3,20261,-3.53467,103.27511,village
+10601746,SDN 16 KIKIM BARAT,SD,public,16.04.19,16.04.19.2010,Singapura,Jl. Pmks Jaya Mas Desa Singapura,C,61,6,7,20261,-3.57445,103.28881,village
+69903822,PAUD AL FATH,KB,private,16.04.19,16.04.19.2010,Singapura,Desa Singapura Kec. Kikim Barat,C,14,2,2,20261,,,
+69903760,TK PKK ULAK BANDUNG,TK,private,16.04.19,16.04.19.2011,Ulak Bandung,Desa Ulak Bandung Kec. Kikim Barat,C,30,2,4,20261,-3.61870,103.19640,village
+10601196,SDN 8 KIKIM BARAT,SD,public,16.04.19,16.04.19.2012,Bandar Jaya,Desa Bandar Jaya,C,98,6,7,20261,-3.55640,103.24910,village
+10647687,TK PKK BANDAR JAYA,TK,private,16.04.19,16.04.19.2012,Bandar Jaya,Desa Bandar Jaya Kec. Kikim Barat,C,16,1,3,20261,-3.56105,103.23572,village
+69903775,PAUD PKK BANDAR JAYA,KB,private,16.04.19,16.04.19.2012,Bandar Jaya,Desa Bandar Jaya Kec. Kikim Barat,C,18,1,2,20261,,,
+10601469,SDN 7 KIKIM BARAT,SD,public,16.04.19,16.04.19.2013,Purnamasari,Desa Purnamasari,C,76,6,10,20261,-3.57120,103.15630,village
+10644241,SMP PURNAMASARI KIKIM BARAT,SMP,private,16.04.19,16.04.19.2013,Purnamasari,Jl. Diponegoro Purnamasari,C,38,3,6,20261,-3.56930,103.15580,village
+10646956,TK AL QURAN DARUSSALAM,TK,private,16.04.19,16.04.19.2013,Purnamasari,Desa Purnamasari Kec. Kikim Barat,C,16,2,1,20261,-3.56775,103.15441,village
+60727234,MIS DARUSSALAM,MI,private,16.04.19,16.04.19.2013,Purnamasari,Jl.Diponegoro,C,,,,20261,-3.56750,103.15460,village
+69910504,TK MUTIARA BUNDA,TK,private,16.04.19,16.04.19.2013,Purnamasari,Desa Purnamasari Kec. Kikim Barat,B,23,2,3,20261,-3.54720,103.20380,district
+69939823,SMP IT DARUSSALAM KIKIM BARAT,SMP,private,16.04.19,16.04.19.2013,Purnamasari,"Desa Purnamasari Kec. Kikim Barat,",C,81,3,8,20261,-3.56780,103.15450,village
+70010116,SMA Darussalam Al Madani,SMA,private,16.04.19,16.04.19.2013,Purnamasari,Jln Batul,B,34,3,4,20261,,,
+10644016,SDN 6 KIKIM BARAT,SD,public,16.04.19,16.04.19.2014,Wanaraya,Desa Wanaraya,B,116,6,10,20261,-3.57460,103.21000,village
+10644223,SMPN 2 KIKIM BARAT,SMP,public,16.04.19,16.04.19.2014,Wanaraya,Jl. Simpang Saung Naga,C,101,5,15,20261,-3.57720,103.20990,village
+10646957,TK TUNAS KARYA,TK,private,16.04.19,16.04.19.2014,Wanaraya,Jl. Simp. Domir Tran SP 1 Desa Wanaraya Kec. Kikim Barat,C,21,2,,20261,-3.57450,103.21050,village
+69883977,RA. Asyifah,RA,private,16.04.19,16.04.19.2014,Wanaraya,Desa Wanaraya,B,,,,20261,-3.57633,103.20484,village
+69941339,MIS Asyifah,MI,private,16.04.19,16.04.19.2014,Wanaraya,Jl. Pandawa Lima Dusun 3 RT 8 Desa Wanaraya Kec. Kikim Barat Kab. Lahat 31452,B,,,,20261,-3.57700,103.20560,village
+10601067,SDN 11 KIKIM BARAT,SD,public,16.04.19,16.04.19.2015,Purwo Rejo,Desa Purworejo,B,72,6,9,20261,-3.53130,103.26400,village
+69903780,TK KASIH IBU,TK,private,16.04.19,16.04.19.2015,Purwo Rejo,Desa Purworejo Kec. Kikim Barat,C,18,2,3,20261,-3.52279,103.25169,village
+10601483,SDN 10 KIKIM BARAT,SD,public,16.04.19,16.04.19.2016,Suka Bakti,Jl. Pirsus I Desa Suka Bakti Kecamatan Kikim Barat Kabupaten Lahat,C,71,6,7,20261,-3.64680,103.13970,village
+69904757,PAUD BAKTI PERTIWI,KB,private,16.04.19,16.04.19.2016,Suka Bakti,Desa Suka Bakti Kec. Kikim Barat,B,23,2,2,20261,,,
+10601132,SDN 12 KIKIM BARAT,SD,public,16.04.19,16.04.19.2017,Mekar Jaya,Desa Mekar Jaya,C,68,6,8,20261,-3.51430,103.17380,village
+69903786,PAUD PKK MEKAR JAYA,KB,private,16.04.19,16.04.19.2017,Mekar Jaya,Desa Mekar Jaya Kec. Kikim Barat,C,10,1,3,20261,-3.52541,103.22193,village
+10601179,SDN 9 KIKIM BARAT,SD,public,16.04.19,16.04.19.2018,Darma Raharja,Desa Darma Raharja,B,71,6,7,20261,-3.65520,103.11690,village
+10648554,MTSN 3 LAHAT,MTs,public,16.04.19,16.04.19.2018,Darma Raharja,DESA JAJARAN BARU,B,,,,20261,-3.57575,103.24426,district
+69903763,PAUD ANGGREK KIKIM BARAT,KB,private,16.04.19,16.04.19.2018,Darma Raharja,Desa Darma Raharja Kec. Kikim Barat,B,13,1,1,20261,,,
+69940838,RA Prima Nusantara,RA,private,16.04.19,16.04.19.2018,Darma Raharja,Jl. Lintas Sumatera,C,,,,20261,,,
+10601066,SDN 14 KIKIM BARAT,SD,public,16.04.19,16.04.19.2019,Sidomakmur,Jalan Lintas Sumatera Desa Sidomakmur Kikim Barat,B,83,6,9,20261,-3.61340,103.13540,village
+10601307,SDN 5 KIKIM BARAT,SD,public,16.04.19,16.04.19.2019,Sidomakmur,Desa Sidomakmur,B,188,9,11,20261,-3.60630,103.13650,village
+10645044,SMPN 3 KIKIM BARAT,SMP,public,16.04.19,16.04.19.2019,Sidomakmur,Jl Lintas Sumatera Desa Sidomakmur,C,139,6,14,20261,-3.60650,103.13620,village
+69811043,PAUD BUNDA,TK,private,16.04.19,16.04.19.2019,Sidomakmur,Desa Sidomakmur Kec. Kikim Barat,C,34,2,3,20261,-3.60950,103.13280,village
+10601655,SDN 4 PSEKSU,SD,public,16.04.20,16.04.20.2001,Sukajadi,Pseksu,B,165,9,11,20261,-3.77550,103.28110,village
+10647697,PAUD PKK SUKAJADI,TK,private,16.04.20,16.04.20.2001,Sukajadi,Desa Sukajadi Kec. Pseksu,B,40,3,3,20261,,,
+10601324,SMPN 3 PSEKSU,SMP,public,16.04.20,16.04.20.2002,Tanjung Agung,Desa Tanjung Agung,B,126,6,13,20261,-3.76340,103.28310,village
+10601659,SDN 3 PSEKSU,SD,public,16.04.20,16.04.20.2002,Tanjung Agung,Pseksu,B,135,7,12,20261,-3.76300,103.28140,village
+69905436,PAUD PKK TANJUNG AGUNG,KB,private,16.04.20,16.04.20.2002,Tanjung Agung,Desa Tanjung Agung Kec. Pseksu,B,31,2,3,20261,,,
+70062701,TK NEGERI PEMBINA PSEKSU,TK,public,16.04.20,16.04.20.2003,Penandingan,Jl. Empayang Raya,,30,2,2,20261,,,
+70053214,TK PKK TALANG TINGGI,TK,private,16.04.20,16.04.20.2004,Talang Tinggi,Desa Talang Tinggi,,5,2,3,20261,,,
+10601721,SDN 5 PSEKSU,SD,public,16.04.20,16.04.20.2005,Batu Niding,Desa Batu Niding,B,70,6,9,20261,-3.77350,103.32490,village
+10646998,TK PELITA CAWANG INDAH,TK,private,16.04.20,16.04.20.2005,Batu Niding,Desa Batu Niding Kec. Pseksu,C,14,2,3,20261,-3.77350,103.32490,village
+10601674,SDN 2 PSEKSU,SD,public,16.04.20,16.04.20.2006,Tanjung Raya,Tanjung Raya,C,131,7,10,20261,-3.76010,103.34620,village
+10645036,SMPN 1 PSEKSU,SMP,public,16.04.20,16.04.20.2006,Tanjung Raya,Desa Tanjung Raya Pseksu,B,122,6,11,20261,-3.76070,103.34550,village
+10646995,TK RAUDHATUL ULUM,TK,private,16.04.20,16.04.20.2006,Tanjung Raya,Desa Tanjung Raya Kec. Pseksu,C,7,1,3,20261,-3.76006,103.34546,village
+69967077,TK PKK HARAPAN BARU,TK,private,16.04.20,16.04.20.2007,Lubuk Mabar,Jl. Lintas Saling Ulu Desa Lubuk Mabar Kec. Pseksu,C,16,2,5,20261,-3.75860,103.34560,village
+10601162,SDN 7 PSEKSU,SD,public,16.04.20,16.04.20.2008,Pagar Agung,Desa Pagar Agung,C,104,6,9,20261,-3.75170,103.34280,village
+10647686,TK KARYA MULIAH,TK,private,16.04.20,16.04.20.2008,Pagar Agung,Jl. Raya Saling Ulu Desa Pagar Agung Kec. Pseksu,B,18,2,4,20261,,,
+60725233,SMAN 1 PSEKSU,SMA,public,16.04.20,16.04.20.2008,Pagar Agung,JLN. RAYA SALING ULU,C,53,3,16,20261,-3.80370,103.38780,district
+10601150,SDN 9 PSEKSU,SD,public,16.04.20,16.04.20.2009,Lubuk Tuba,Desa Lubuk Tuba,C,29,6,7,20261,-3.77210,103.38890,district
+69904758,PAUD PKK LUBUK TUBA,KB,private,16.04.20,16.04.20.2009,Lubuk Tuba,Desa Lubuk Tuba Kec. Pseksu,C,7,1,2,20261,,,
+10601689,SDN 1 PSEKSU,SD,public,16.04.20,16.04.20.2010,Lubuk Atung,Desa Lubuk Atung,B,92,12,17,20261,-3.76970,103.39160,village
+10601718,SDN 6 PSEKSU,SD,public,16.04.20,16.04.20.2010,Lubuk Atung,Jl. Puyang Tembeling Desa Bemban Pseksu,C,31,6,9,20261,-3.75850,103.40330,village
+10647001,TK PURNAMA,TK,private,16.04.20,16.04.20.2010,Lubuk Atung,Dusun 1 Desa Lubuk Atung Kec. Pseksu,C,21,2,2,20261,,,
+69904322,PAUD HARAPAN,KB,private,16.04.20,16.04.20.2010,Lubuk Atung,Dusun Bemban Desa Lubuk Atung Kec. Pseksu,C,4,1,1,20261,,,
+69942691,TK TUNAS BANGSA,TK,private,16.04.20,16.04.20.2010,Lubuk Atung,Jl. Lintas Tembeling Jaya Desa Lubuk Atung Kec. Pseksu,C,8,1,,20261,,,
+P2966448,PKBM TEMBELING SAKTI,PKBM,private,16.04.20,16.04.20.2010,Lubuk Atung,Desa Lubuk Atung Kec. Pseksu,B,125,8,3,20261,-3.80960,103.33920,village
+10601138,SDN 8 PSEKSU,SD,public,16.04.20,16.04.20.2011,Muara Cawang,Desa Muara Cawang,C,137,7,9,20261,-3.77600,103.39240,village
+10601398,SMPN 2 PSEKSU,SMP,public,16.04.20,16.04.20.2011,Muara Cawang,Desa Muara Cawang,C,117,6,11,20261,-3.75800,103.34640,district
+10647195,TK KRIO SAKTI,TK,private,16.04.20,16.04.20.2011,Muara Cawang,Desa Muara Cawang Kec. Pseksu,B,17,2,3,20261,,,
+10601671,SDN 3 GUMAY TALANG,SD,public,16.04.21,16.04.21.2001,Sugi Waras,Lintas Sumatera Desa,B,104,6,10,20261,-3.76060,103.44580,village
+69811063,PAUD YPB SUGIWARAS,KB,private,16.04.21,16.04.21.2001,Sugi Waras,Desa Sugi Waras Kec. Gumay Talang,C,15,1,4,20261,,,
+69903652,PAUD YPB AS SYIFA,KB,private,16.04.21,16.04.21.2002,Tanjung Periuk,Desa Tanjung Periuk Kec. Gumay Talang,C,13,1,3,20261,,,
+10647003,TK AISYIAH,TK,private,16.04.21,16.04.21.2003,Tanjung Karangan,Jl. Lintas Sumatera Desa Tanjung Karangan Kec. Gumay Talang,C,28,2,5,20261,,,
+69903623,PAUD YPB DEWANTI,KB,private,16.04.21,16.04.21.2003,Tanjung Karangan,Desa Tanjung Karangan Kec. Gumay Talang,C,28,2,4,20261,,,
+10601793,SDN 1 GUMAY TALANG,SD,public,16.04.21,16.04.21.2004,Muara Tandi,JL. LINTAS SUMATERA KM 14,B,363,17,22,20261,-3.76210,103.45140,village
+69910506,PAUD TERPADU MELATI,TK,private,16.04.21,16.04.21.2004,Muara Tandi,Desa Muara Tandi Kec. Gumay Talang,C,11,2,3,20261,-3.80896,103.46614,district
+69902531,PAUD AQEELA,KB,private,16.04.21,16.04.21.2005,Darmo,Desa Darmo Kec. Gumay Talang,C,16,1,2,20261,-3.76294,103.45445,village
+69811060,PAUD YPB TANJUNG BARU,KB,private,16.04.21,16.04.21.2007,Tanjung Baru,Desa Tanjung Baru Kec. Gumay Talang,C,22,2,4,20261,,,
+69906663,PAUD PKK MANDI ANGIN,KB,private,16.04.21,16.04.21.2008,Mandi Angin,Desa Mandi Angin Kec. Gumay Talang,C,10,1,5,20261,-3.76435,103.44738,district
+69903535,PAUD YPB ALTA,KB,private,16.04.21,16.04.21.2009,Ngalam Baru,Desa Ngalam Baru Kec. Gumay Talang,C,24,2,3,20261,-3.76406,103.46698,district
+10644247,SMAN 1 GUMAY TALANG,SMA,public,16.04.21,16.04.21.2010,Sukarami,JLN. LINTAS SUMATERA KM.14 DESA SUKARAMI,A,369,12,26,20261,-3.76110,103.46690,district
+69908314,PAUD TERPADU AL BADY,TK,private,16.04.21,16.04.21.2010,Sukarami,Desa Sukarami Kec. Gumay Talang,B,14,2,2,20261,-3.76446,103.47207,district
+P9926395,PKBM NUSANTARA,PKBM,private,16.04.21,16.04.21.2010,Sukarami,Jl. Lintas Sumatera Desa Sukarami Kec. Gumay Talang,,33,3,,20261,-3.72292,103.47267,village
+10601693,SDN 2 GUMAY TALANG,SD,public,16.04.21,16.04.21.2011,Tanjung Dalam,Jl.lintas Sumatera Km 14,C,150,6,13,20261,-3.76220,103.46320,district
+10647819,TK SYAILENDRA,TK,private,16.04.21,16.04.21.2011,Tanjung Dalam,Desa Tanjung Dalam Kec. Gumay Talang,C,,,1,20261,,,
+69903532,PAUD YPB TANAH PILIH,KB,private,16.04.21,16.04.21.2012,Tanah Pilih,Desa Tanah Pilih Kec. Gumay Talang,C,19,2,4,20261,,,
+10601158,SDN 4 GUMAY TALANG,SD,public,16.04.21,16.04.21.2013,Tanjung Beringin,Desa Tanjung Beringin,B,230,12,18,20261,-3.76940,103.45890,district
+69903533,PAUD YPB TANJUNG BERINGIN,KB,private,16.04.21,16.04.21.2013,Tanjung Beringin,Desa Tanjung Beringin Kec. Gumay Talang,C,11,2,4,20261,,,
+10601165,SDN 5 GUMAY TALANG,SD,public,16.04.21,16.04.21.2014,Batay,JL. LINTAS SUMATERA KM 10,C,116,6,11,20261,-3.76560,103.49190,village
+10644195,SMPN 1 GUMAY TALANG,SMP,public,16.04.21,16.04.21.2014,Batay,Jl. Lintas Sumatera Desa Batay,B,385,14,31,20261,-3.76760,103.46050,district
+10647002,TK ALL RAUDHAH GUMAY,TK,private,16.04.21,16.04.21.2014,Batay,Jl. Lintas Sumatera Desa Batay Kec. Gumay Talang,C,17,2,3,20261,,,
+10647004,TK MENTARI,TK,private,16.04.21,16.04.21.2014,Batay,Jl. Lintas Sumatera Km.10 Desa Batay Kec. Gumay Talang,C,17,2,3,20261,,,
+10601078,SDN 6 GUMAY TALANG,SD,public,16.04.21,16.04.21.2015,Suka Makmur,Desa Suka Makmur,B,155,8,10,20261,,,
+60727870,MTSS AL - HIKMAH,MTs,private,16.04.21,16.04.21.2015,Suka Makmur,Jl. Lintas Trans Palembaja Km. 14,B,,,,20261,,,
+69788158,MAS AL - HIKMAH,MA,private,16.04.21,16.04.21.2015,Suka Makmur,JL. LINTAS TRANS PALEMBAJA KM 14 DESA SUKA MAKMUR,B,,,,20261,,,
+69883979,RA. Al - Hikmah,RA,private,16.04.21,16.04.21.2015,Suka Makmur,Jalan Lintas Trans Palembaja KM. 14 Desa Sukamakmur,B,,,,20261,,,
+70048644,TK NUR IKHLAS,TK,private,16.04.21,16.04.21.2015,Suka Makmur,Desa Suka Makmur Kec. Gumay Talang,C,23,2,2,20261,,,
+10601128,SDN 9 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2001,Kedaton,Jln. Raya Lahat-pagar Alam,B,66,6,10,20261,-3.92470,103.50620,village
+10601470,SDN 15 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2001,Kedaton,Jalan Lintas Lahat - Pagaralam Desa Lekung Daun.,C,39,6,12,20261,-3.93960,103.49890,village
+10647874,TK AISYIYAH BUSTANUL ATHFAL,TK,private,16.04.22,16.04.22.2001,Kedaton,Jl. Lintas Pagaralam Desa Kedaton Kec. Pagar Gunung,C,10,2,2,20261,,,
+69982438,TK MAWAR,TK,private,16.04.22,16.04.22.2001,Kedaton,Jl. Lintas Lahat Pagaralam Desa Lekung Daun Kedaton Kec. Pagar Gunung,C,8,1,1,20261,,,
+10601478,SDN 7 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2002,Tanjung Agung,Desa Tanjung Agung Kecamatan Pagar Gunung Kabupaten Lahat,C,53,6,11,20261,-3.93610,103.54670,village
+10646994,TK TUNAS BANGSA,TK,private,16.04.22,16.04.22.2002,Tanjung Agung,Desa Tanjung Agung Kec. Pagar Gunung,C,11,2,2,20261,,,
+69983224,MTSS INSAN CENDEKIA,MTs,private,16.04.22,16.04.22.2002,Tanjung Agung,DESA BANDUNG AGUNG,B,,,,20261,,,
+10601423,SDN 1 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2003,Karang Agung,Desa Karang Agung,B,42,6,16,20261,-3.93530,103.55530,village
+69908147,PAUD PKK KARANG AGUNG,KB,private,16.04.22,16.04.22.2003,Karang Agung,Jl. Lintas Karang Agung - Air Lingkar Desa Karang Agung Kec. Pagar Gunung,C,12,1,4,20261,,,
+60725106,MIN 4 LAHAT,MI,public,16.04.22,16.04.22.2004,Bandung Agung,DESA BANDUNG AGUNG KECAMATAN PAGAR GUNUNG,B,,,,20261,-3.93730,103.55380,village
+69993343,RA INSAN CENDEKIA,RA,private,16.04.22,16.04.22.2004,Bandung Agung,DESA BANDUNG AGUNG,B,,,,20261,,,
+10601131,SDN 5 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2005,Lesung Batu,Desa Lesung Batu,C,114,6,15,20261,-3.93260,103.55660,district
+10645040,SMPN 2 PAGAR GUNUNG,SMP,public,16.04.22,16.04.22.2005,Lesung Batu,Jl.Raya Desa Karang Agung - Lesung Batu Kecamatan Pagar Gunung,C,153,6,13,20261,-3.92620,103.56800,village
+10647699,PAUD KASIH IBU,KB,private,16.04.22,16.04.22.2005,Lesung Batu,Desa Lesung Batu Kec. Pagar Gunung,B,16,2,3,20261,,,
+10601130,SDN 8 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2006,Air Lingkar,Jl. Lintas Pagar Gunung Desa Air Lingkar,B,87,6,12,20261,-3.92190,103.57750,district
+69790534,TK PELANGI,TK,private,16.04.22,16.04.22.2006,Air Lingkar,Desa Air Lingkar Kec. Pagar Gunung,C,28,2,3,20261,-3.92328,103.57799,village
+69906187,PAUD PKK BATU RUSA,KB,private,16.04.22,16.04.22.2007,Batu Rusa,Desa Batu Rusa Kec. Pagar Gunung,C,12,1,1,20261,,,
+69905065,PAUD PKK KUPANG,KB,private,16.04.22,16.04.22.2008,Kupang,Desa Kupang Kec. Pagar Gunung,C,10,1,3,20261,-3.94300,103.61600,district
+10643863,SDN 4 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2009,Sawah Darat,Jl. Karang Agung - Desa Sawah Darat,B,89,6,13,20261,-3.94560,103.57540,village
+69811055,TK ANGKASA,TK,private,16.04.22,16.04.22.2009,Sawah Darat,Desa Sawah Darat Kec. Pagar Gunung,B,9,2,3,20261,-3.94576,103.57511,village
+69903735,TK INSANI DANAU,TK,private,16.04.22,16.04.22.2010,Danau,Jl. Raya Karang Agung Desa Danau Kec. Pagar Gunung,C,14,2,2,20261,-3.94487,103.57757,district
+10601484,SDN 12 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2011,Siring Agung,Desa Siring Agung,C,22,6,14,20261,-3.91980,103.58120,district
+10644268,SMAN 1 PAGAR GUNUNG,SMA,public,16.04.22,16.04.22.2011,Siring Agung,Jl Lintas Pagun-Mulak Ulu Ds. Siring Agung Kec. Pagar Gunung Kab. Lahat,A,332,11,29,20261,-3.91810,103.58250,district
+69905062,PAUD PKK SIRING AGUNG,KB,private,16.04.22,16.04.22.2011,Siring Agung,Jl. Pagun Mulak Desa Siring Agung Kec. Pagar Gunung,C,15,1,2,20261,,,
+10601409,SDN 2 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2013,Rimba Sujud,Ds Rimba Sujud,B,45,6,12,20261,-3.94950,103.56510,village
+10645039,SMPN 1 PAGAR GUNUNG,SMP,public,16.04.22,16.04.22.2013,Rimba Sujud,Desa Rimba Sujud,B,301,11,31,20261,-3.95200,103.56420,village
+69905067,PAUD PKK RIMBA SUJUD,KB,private,16.04.22,16.04.22.2013,Rimba Sujud,Desa Rimba Sujud Kec. Pagar Gunung,C,9,2,2,20261,,,
+10601184,SDN 6 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2014,Germidar Ilir,Desa Germidar Ilir,B,39,6,13,20261,-3.95330,103.61600,district
+10601185,SDN 13 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2016,Germidar Ulu,Desa Germidar Ulu,C,24,6,14,20261,-3.96530,103.57020,village
+69905069,PAUD PKK GERMIDAR ULU,KB,private,16.04.22,16.04.22.2016,Germidar Ulu,Desa Germidar Ulu Kec. Pagar Gunung,C,2,1,4,20261,-3.96609,103.56951,village
+78141518,TK HARAPAN BUNDA LINDA,TK,private,16.04.22,16.04.22.2016,Germidar Ulu,Desa Germidar Ulu,,,,,20261,-3.97179,103.59642,village
+10643869,SDN 10 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2017,Padang Pagun,Desa Padang,B,110,6,10,20261,-3.95530,103.57490,village
+69790533,TK BINA ANANDA,TK,private,16.04.22,16.04.22.2017,Padang Pagun,Jl. Wisata Air Kemuhak Desa Padang Kec. Pagar Gunung,C,20,2,2,20261,-3.95873,103.61270,district
+10601101,SDN 11 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2018,Muara Dua,Muara Dua,C,19,6,15,20261,-3.96130,103.55740,village
+69905071,PAUD PKK MUARA DUA,KB,private,16.04.22,16.04.22.2018,Muara Dua,Jl. Lintas Mulak Ulu Muara Dua Desa Muara Dua Kec. Pagar Gunung,B,12,1,2,20261,,,
+10601091,SDN 14 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2019,Penantian,Desa Penantian,C,48,6,9,20261,-3.97500,103.55660,village
+69892053,PAUD EKA CINTA RIYADI (ECR),TK,private,16.04.22,16.04.22.2019,Penantian,Jl. Raya Pagun - Mulak Sebingkai Desa Penantian Kec. Pagar Gunung,B,20,2,3,20261,,,
+10643861,SDN 3 PAGAR GUNUNG,SD,public,16.04.22,16.04.22.2020,Merindu,Desa Merindu,C,31,6,12,20261,-3.96590,103.57020,district
+69905068,PAUD PKK MERINDU,KB,private,16.04.22,16.04.22.2020,Merindu,Desa Merindu Kec. Pagar Gunung,C,20,2,1,20261,,,
+10643871,SDN 16 MERAPI TIMUR,SD,public,16.04.23,16.04.23.1014,Lebuay Bandung,Jalan Suka Damai,C,63,6,11,20261,-3.66640,103.75320,village
+69896915,SMKN 1 MERAPI TIMUR,SMK,public,16.04.23,16.04.23.1014,Lebuay Bandung,Lebuay Bandung Merapi Timur,B,820,25,40,20261,,,
+69907830,PAUD RIZKY 2,KB,private,16.04.23,16.04.23.1014,Lebuay Bandung,Desa Lebuay Bandung Kec. Merapi Timur,C,17,1,2,20261,-3.66920,103.75780,village
+10601799,SDN 10 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2001,Sirah Pulau,"Jl. Lintas Sumatera Km. 21, Sirah Pulau",C,121,6,11,20261,-3.72640,103.68410,village
+10644269,SMAN 1 MERAPI TIMUR,SMA,public,16.04.23,16.04.23.2001,Sirah Pulau,JL. LINTAS SUMATERA KM. 20 DS. SIRAH PULAU KEC. MERAPI TIMUR KAB. LAHAT,A,239,8,26,20261,-3.73520,103.67940,village
+10601569,SDN 7 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2002,Gunung Kembang,Desa Gunung Kembang,B,221,8,9,20261,-3.62270,103.59830,village
+10601680,SDN 12 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2002,Gunung Kembang,Desa Gunung Kembang Merapi Timur,B,190,7,11,20261,-3.71140,103.68030,village
+10647703,TK AL IKHLASIAH,TK,private,16.04.23,16.04.23.2002,Gunung Kembang,Desa Gunung Kembang Kec. Merapi Timur,B,60,4,7,20261,-3.71129,103.68004,village
+10601781,SDN 11 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2003,Prabu Menang,Desa Prabu Menang,C,183,8,12,20261,-3.70320,103.68770,village
+69790547,TK TARBIYAH DINIYAH,TK,private,16.04.23,16.04.23.2003,Prabu Menang,Desa Prabu Menang Kec. Merapi Timur,B,28,3,7,20261,-3.65750,103.71420,district
+10601818,SDN 2 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2004,Banjar Sari,Jl. Lintas Sumatera Km. 27 Desa Banjar Sari Kec. Merapi Timur Kab. Lahat,C,207,9,14,20261,-3.69130,103.69010,village
+60727238,MIS WATHONIYAH,MI,private,16.04.23,16.04.23.2004,Banjar Sari,DESA TELATANG JL. LINTAS SUMATERA KM 19,C,,,,20261,-3.69145,103.63844,district
+69790566,PAUD HARAPAN BANGSA,KB,private,16.04.23,16.04.23.2004,Banjar Sari,Desa Banjar Sari Kec. Merapi Timur,C,18,1,4,20261,-3.69208,103.71191,village
+10601676,SDN 13 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2005,Arahan,DESA ARAHAN,B,210,11,14,20261,-3.67750,103.69230,district
+10643855,SDN 1 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2005,Arahan,Jl. Lintas Sumatera Km 31,A,302,12,17,20261,-3.67990,103.69640,district
+10646933,TK NEGERI PEMBINA MERAPI TIMUR,TK,public,16.04.23,16.04.23.2005,Arahan,Desa Arahan Kec. Merapi Timur,B,109,5,,20261,-3.67757,103.69787,district
+60725200,MAN 2 Lahat,MA,public,16.04.23,16.04.23.2005,Arahan,JLN. LINTAS SUMATERA DESA ARAHAN,B,,,,20261,-3.67059,103.69826,district
+69790554,PAUD NAPAZ,KB,private,16.04.23,16.04.23.2005,Arahan,Desa Arahan Kec. Merapi Timur,C,32,2,5,20261,-3.67820,103.69272,district
+69853333,Ash-Shomadiyah,MTs,private,16.04.23,16.04.23.2005,Arahan,Lintas Sumatera Desa Arahan KM.27,C,,,,20261,-3.66306,103.74372,district
+70051451,TK DAVIRA BUNDA MANDIRI,TK,private,16.04.23,16.04.23.2005,Arahan,Jl. Lintas Sumatera,C,7,1,6,20261,,,
+69907826,PAUD PKK NANJUNGAN,KB,private,16.04.23,16.04.23.2006,Nanjungan,Desa Nanjungan Kec. Merapi Timur,C,16,1,2,20261,,,
+10601749,SDN 9 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2007,Sengkuang,Desa Sengkuang,B,112,6,7,20261,-3.67800,103.72120,district
+69790577,TK AL BAKRIE,TK,private,16.04.23,16.04.23.2007,Sengkuang,Desa Sengkuang Kec. Merapi Timur,C,18,2,2,20261,-3.66708,103.69599,district
+69907828,PAUD PKK KASIH BUNDA,KB,private,16.04.23,16.04.23.2007,Sengkuang,Desa Sengkuang Kec. Merapi Timur,C,17,2,4,20261,-3.63599,103.70631,district
+10601522,SDN 4 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2008,Tanjung Lontar,Tanjung Lontar,C,122,7,9,20261,-3.64320,103.69980,village
+10647193,TK HARAPAN BUNDA,TK,private,16.04.23,16.04.23.2008,Tanjung Lontar,Desa Tanjung Lontar Kec. Merapi Timur,C,14,1,3,20261,-3.64296,103.69959,village
+69907829,PAUD ANAK BANGSA,KB,private,16.04.23,16.04.23.2008,Tanjung Lontar,Desa Tanjung Lontar Kec. Merapi Timur,C,11,1,2,20261,-3.63920,103.70190,village
+10601525,SDN 3 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2009,Gedung Agung,"Jl. Lintas Sumatera Km. 32, Desa Gedung Agung",C,159,8,10,20261,-3.64850,103.70100,village
+10601760,SDN 8 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2009,Gedung Agung,Jl. Lintas Sumatera Km. 32,B,97,6,7,20261,-3.64530,103.71180,village
+69892048,PAUD BINA KARYA,KB,private,16.04.23,16.04.23.2009,Gedung Agung,Desa Gedung Agung Kec. Merapi Timur,C,22,2,6,20261,-3.65710,103.69730,village
+10601145,SDN 6 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2010,Muara Lawai,Jln Lintas Sumatera Km 38,B,123,6,13,20261,-3.65490,103.73930,village
+69908286,PAUD PKK MUARA LAWAI,KB,private,16.04.23,16.04.23.2010,Muara Lawai,Desa Muara Lawai Kec. Merapi Timur,B,15,1,2,20261,,,
+10601141,SDN 5 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2011,Tanjung Jambu,Jln. Lintas Sumatera Km. 36 Desa Tanjung Jambu,B,176,8,10,20261,-3.64850,103.72400,village
+10601395,SMPN 1 MERAPI TIMUR,SMP,public,16.04.23,16.04.23.2011,Tanjung Jambu,Jl. Lintas Sumatera Km.32,A,415,14,24,20261,-3.64650,103.71800,district
+10646931,TK PELITA BANGSA,TK,private,16.04.23,16.04.23.2011,Tanjung Jambu,Desa Tanjung Jambu Kec. Merapi Timur,B,26,2,4,20261,-3.66698,103.75607,district
+10601664,SDN 14 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2012,Cempaka Wangi,Desa Cempaka Wangi,C,124,6,9,20261,-3.60100,103.71690,district
+10647843,TK NUSANTARA,TK,private,16.04.23,16.04.23.2012,Cempaka Wangi,Desa Cempaka Wangi Kec. Merapi Timur,C,9,1,1,20261,-3.59980,103.72290,district
+10601670,SDN 15 MERAPI TIMUR,SD,public,16.04.23,16.04.23.2013,Lematang Jaya,Desa Lematang Jaya,B,188,8,10,20261,-3.60470,103.67900,district
+10645038,SMPN 2 MERAPI TIMUR,SMP,public,16.04.23,16.04.23.2013,Lematang Jaya,Jalan HTI Lematang Jaya Kec.Merapi Timur Kab.Lahat,C,91,3,11,20261,-3.59990,103.69930,district
+10646932,TK MUTIARA,TK,private,16.04.23,16.04.23.2013,Lematang Jaya,Desa Lematang Jaya Kec. Merapi Timur,B,13,1,2,20261,-3.60480,103.67900,district
+69892051,PAUD TUNAS JAYA,KB,private,16.04.23,16.04.23.2013,Lematang Jaya,Desa Lematang Jaya Kec. Merapi Timur,C,36,2,4,20261,-3.59230,103.72310,village
+10601500,SDN 6 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2001,Pulau Panas,Desa Pulau Panas,B,52,6,11,20261,-4.09840,103.12430,village
+69905447,PAUD CINTA DAMAI,KB,private,16.04.24,16.04.24.2001,Pulau Panas,Desa Pulau Panas Kec. Tanjung Sakti Pumi,C,15,2,2,20261,,,
+10601554,SDN 7 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2002,Sindang Panjang,Sindang Panjang,B,45,6,12,20261,-4.12730,103.08040,village
+10601629,SDN 11 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2002,Sindang Panjang,Jambat Genting,C,58,6,8,20261,-4.04150,103.10150,village
+10643926,SD MUHAMMADIYAH SINDANG PANJANG TANJUNG SAKTI PUMI,SD,private,16.04.24,16.04.24.2002,Sindang Panjang,Desa Sindang Panjang,B,54,6,8,20261,-4.13860,103.07280,district
+10644969,SMPN 3 TANJUNG SAKTI PUMI,SMP,public,16.04.24,16.04.24.2002,Sindang Panjang,Jambat Genting,B,18,3,11,20261,,,
+10646109,SMPN 2 TANJUNG SAKTI PUMI,SMP,public,16.04.24,16.04.24.2002,Sindang Panjang,Desa Sindang Panjang,C,31,3,14,20261,-4.12740,103.08050,village
+10601630,SDN 10 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2003,Gunung Kembang,Desa Gunung Kembang,B,33,6,9,20261,-4.14770,103.07640,village
+69907114,PAUD ANGGREK,KB,private,16.04.24,16.04.24.2003,Gunung Kembang,Desa Gunung Kembang Kec. Tanjung Sakti Pumi,C,22,2,3,20261,,,
+69905443,PAUD AL MUTAQIN,KB,private,16.04.24,16.04.24.2005,Benteng,Desa Benteng Kec. Tanjung Sakti Pumi,C,12,1,3,20261,-4.14710,103.06430,village
+10601511,SDN 8 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2006,Ulak Lebar,Desa Ulak Lebar,B,77,6,8,20261,-4.14890,103.06470,village
+69905452,PAUD PKK ULAK LEBAR,KB,private,16.04.24,16.04.24.2006,Ulak Lebar,Desa Ulak Lebar Kec. Tanjung Sakti Pumi,C,7,1,4,20261,-4.13473,103.11768,district
+69790555,PAUD AN-NUR,KB,private,16.04.24,16.04.24.2007,Gunung Agung,Desa Gunung Agung Kec. Tanjung Sakti Pumi,C,9,1,3,20261,,,
+10601353,SMPN 1 TANJUNG SAKTI PUMI,SMP,public,16.04.24,16.04.24.2008,Masam Bulau,Jl. Letnan Abdul Karim 2 Desa Masam Bulau,A,352,13,30,20261,,,
+10601518,SDN 4 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2008,Masam Bulau,Desa Masam Bulau,B,142,8,14,20261,-4.16100,103.07430,village
+60727873,MTSS AL IKHLAS,MTs,private,16.04.24,16.04.24.2008,Masam Bulau,MASAM BULAU,B,,,,20261,-4.16230,103.07130,village
+69881413,MAS AL-IKHLAS,MA,private,16.04.24,16.04.24.2008,Masam Bulau,Letnan Abdul karim No. 06 Desa Masam Bulau,B,,,,20261,-4.16233,103.07128,village
+69908311,PAUD TUNAS MUDA,KB,private,16.04.24,16.04.24.2008,Masam Bulau,Desa Masam Bulau Kec. Tanjung Sakti Pumi,B,13,2,3,20261,,,
+10643927,SD XAVERIUS TANJUNG SAKTI,SD,private,16.04.24,16.04.24.2009,Pajar Bulan,Jl. Abdul Karim,A,417,12,12,20261,-4.16630,103.06880,district
+10644285,SMP XAVERIUS TANJUNG SAKTI PUMI,SMP,private,16.04.24,16.04.24.2009,Pajar Bulan,Desa Pajar Bulan Kec. Tanjung Sakti PUMI Kab. Lahat Sumatera Selatan 31581,B,292,9,12,20261,-4.16640,103.06970,village
+10647197,TK XAVERIUS,TK,private,16.04.24,16.04.24.2009,Pajar Bulan,Desa Pajar Bulan Kec. Tanjung Sakti Pumi,B,83,4,3,20261,-4.16640,103.06870,district
+60727239,MIS MUHAMMADIYAH,MI,private,16.04.24,16.04.24.2009,Pajar Bulan,DESA TANJUNG ALAM,C,,,,20261,-4.13459,103.10450,district
+60727240,MIS PP AL IKHLAS,MI,private,16.04.24,16.04.24.2009,Pajar Bulan,DESA MASAM BULAU,A,,,,20261,-4.14411,103.10945,district
+69906186,PAUD CERIA,KB,private,16.04.24,16.04.24.2009,Pajar Bulan,Desa Pajar Bulan Kec. Tanjung Sakti Pumi,C,17,2,4,20261,-4.16880,103.06950,village
+10601626,SDN 12 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2010,Tanjung Bulan,Desa Tanjung Bulan,C,67,6,8,20261,-4.16890,103.07360,village
+69790575,PAUD PUTRA KIAGUNG,KB,private,16.04.24,16.04.24.2010,Tanjung Bulan,Desa Tanjung Bulan Kec. Tanjung Sakti Pumi,C,12,1,4,20261,-4.16870,103.07670,village
+10601359,SMAN 1 TANJUNG SAKTI PUMI,SMA,public,16.04.24,16.04.24.2011,Penandingan,JLN. LETDA. ABDUL KARIM NO. 02 DESA PENANDINGAN,A,614,18,38,20261,-4.17080,103.07270,village
+69790568,PAUD TUNAS BANGSA,KB,private,16.04.24,16.04.24.2011,Penandingan,Desa Penandingan Kec. Tanjung Sakti Pumi,C,23,2,3,20261,-4.17090,103.07280,village
+10601524,SDN 2 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2012,Tanjung Sakti,Desa Tanjung Sakti,C,59,6,8,20261,-4.17360,103.07210,village
+10601619,SDN 1 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2012,Tanjung Sakti,Desa Tanjung Sakti,B,66,6,9,20261,-4.17370,103.07220,village
+10601621,SDN 9 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2012,Tanjung Sakti,Dusun Pulau Timun,C,39,6,8,20261,-4.21601,103.12144,village
+10647196,TK DHARMA WANITA,TK,private,16.04.24,16.04.24.2012,Tanjung Sakti,Jl. Letnan Abdul Karim No. 1 Desa Tanjung Sakti Kec. Tanjung Sakti Pumi,B,33,2,4,20261,-4.16470,103.07050,district
+69904246,PAUD PULAU TIMUN,KB,private,16.04.24,16.04.24.2012,Tanjung Sakti,Desa Tanjung Sakti Kec. Tanjung Sakti Pumi,C,16,2,3,20261,-4.22958,103.07111,village
+10643928,SD MUHAMMADIYAH PAGAR BUNGA TANJUNG SAKTI PUMI,SD,private,16.04.24,16.04.24.2014,Pulau Panggung,Pagar Bunga,C,50,6,5,20261,-4.16590,103.06670,village
+69790539,PAUD AISYIYAH,KB,private,16.04.24,16.04.24.2014,Pulau Panggung,Desa Pulau Panggung Kec. Tanjung Sakti Pumi,C,15,2,3,20261,,,
+10643925,SDN 3 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2015,Gunung Kerto,Desa Gunung Karto,C,122,6,10,20261,-4.16012,103.06143,village
+69905440,PAUD PKK GUNUNG KERTO,KB,private,16.04.24,16.04.24.2015,Gunung Kerto,Desa Gunung Kerto Kec. Tanjung Sakti Pumi,C,19,2,4,20261,,,
+69905442,PAUD NUSA INDAH,KB,private,16.04.24,16.04.24.2016,Lubuk Tabun,Desa Lubuk Tabun Kec. Tanjung Sakti Pumi,C,23,2,3,20261,,,
+10645763,SMKN 3 LAHAT,SMK,public,16.04.24,16.04.24.2017,Pagar Jati,JLN. DESA PAGAR JATI KEC. TANJUNG SAKTI PUMI,A,388,18,40,20261,-4.14830,103.04860,village
+69811031,PAUD HARAPAN BUNDA II,KB,private,16.04.24,16.04.24.2017,Pagar Jati,Desa Pagar Jati Kec. Tanjung Sakti Pumi,C,16,2,3,20261,-4.14820,103.04936,village
+10601504,SDN 5 TANJUNG SAKTI PUMI,SD,public,16.04.24,16.04.24.2018,Lubuk Dalam,Desa Lubuk Dalam,C,118,6,11,20261,-4.14670,103.04810,district
+10646110,SMPN 4 TANJUNG SAKTI PUMI,SMP,public,16.04.24,16.04.24.2018,Lubuk Dalam,Desa Lubuk Dalam,C,45,3,8,20261,-4.14660,103.04830,district
+69883984,RA. Al-Ikhlas,RA,private,16.04.24,16.04.24.2018,Lubuk Dalam,Abdul Karim No. 06 Desa Masam Bulau Kecaamatan Tanjung Sakti PUMI,C,,,,20261,-4.16258,103.07124,district
+69907995,PAUD PKK LUBUK DALAM,KB,private,16.04.24,16.04.24.2018,Lubuk Dalam,Desa Lubuk Dalam Kec. Tanjung Sakti Pumi,C,14,1,5,20261,,,
+10601337,SMPN 1 GUMAY ULU,SMP,public,16.04.25,16.04.25.2001,Tinggi Hari,Jalan Raya Desa Tinggi Hari,B,76,3,8,20261,-3.92570,103.45580,village
+10601436,SDN 1 GUMAY ULU,SD,public,16.04.25,16.04.25.2001,Tinggi Hari,Desa Tinggi Hari,B,81,6,7,20261,-3.92030,103.45460,district
+69907836,PAUD SIGUNTANG GUMAY,KB,private,16.04.25,16.04.25.2001,Tinggi Hari,Desa Tanjung Raja Kec. Gumay Ulu,C,14,2,2,20261,,,
+69909419,PAUD AISYIYAH BUSTANUL ATHFAL,KB,private,16.04.25,16.04.25.2001,Tinggi Hari,Desa Tinggi Hari Kec. Gumay Ulu,C,16,2,2,20261,,,
+69790581,PAUD AISYIYAH BUSTANUL ATHFAL,KB,private,16.04.25,16.04.25.2004,Padang Gumay,Desa Padang Gumay Kec. Gumay Ulu,C,26,2,2,20261,-3.92984,103.43840,district
+10601086,SDN 4 GUMAY ULU,SD,public,16.04.25,16.04.25.2005,Tanjung Aur,Desa Tanjung Aur Kec.Gumay Ulu Kab.Lahat,B,106,6,9,20261,-3.92730,103.44410,village
+69905004,TK HARAPAN BANGSA,TK,private,16.04.25,16.04.25.2005,Tanjung Aur,Desa Tanjung Aur Kec. Gumay Ulu,C,21,2,1,20261,-3.92861,103.44224,village
+10644022,SDN 5 GUMAY ULU,SD,public,16.04.25,16.04.25.2006,Simpur,Desa Simpur,B,37,6,7,20261,,,
+69906660,PAUD TERPADU PELANGI,TK,private,16.04.25,16.04.25.2006,Simpur,Desa Simpur Kec. Gumay Ulu,C,1,1,2,20261,-3.91816,103.46910,village
+10601054,SDN 3 GUMAY ULU,SD,public,16.04.25,16.04.25.2007,Lubuk Selo,Desa Lubuk Selo,B,109,6,10,20261,-3.95870,103.44990,village
+69902524,PAUD CERDIK CENDIKIA,KB,private,16.04.25,16.04.25.2007,Lubuk Selo,Desa Lubuk Selo Kec. Gumay Ulu,C,25,2,1,20261,-3.95760,103.45070,village
+10601127,SDN 2 GUMAY ULU,SD,public,16.04.25,16.04.25.2008,Rindu Hati,JL. GUMAY ULU - PAGAR ALAM,B,68,6,8,20261,-3.96540,103.43140,village
+69902530,PAUD PKK RINDU HATI,KB,private,16.04.25,16.04.25.2008,Rindu Hati,Jl. Lintas Lahat Pagar Alam Desa Rindu Hati Kec. Gumay Ulu,B,15,2,3,20261,,,
+70063535,MA INSAN MADANI,MA,private,16.04.25,16.04.25.2008,Rindu Hati,Jl. Alternatif Pagar Alam -lahat Dusun Muara Dua Desa Rindu Hati,,,,,20261,,,
+10601418,SDN 6 GUMAY ULU,SD,public,16.04.25,16.04.25.2009,Sumber Karya,Desa Sumber Karya,B,147,8,11,20261,-3.92670,103.44650,district
+10645858,SMPN 2 GUMAY ULU,SMP,public,16.04.25,16.04.25.2009,Sumber Karya,Desa Sumber Karya,B,109,6,15,20261,-3.96210,103.42340,village
+10648119,SMAN 1 GUMAY ULU,SMA,public,16.04.25,16.04.25.2009,Sumber Karya,JLN. DESA SUMBER KARYA,B,154,6,21,20261,-3.93250,103.46490,district
+69892038,PAUD TUNAS BANGSA,TK,private,16.04.25,16.04.25.2009,Sumber Karya,Desa Sumber Karya Kec. Gumay Ulu,C,36,3,2,20261,-3.96120,103.42510,village
+10601495,SDN 1 MERAPI SELATAN,SD,public,16.04.26,16.04.26.2002,Tanjung Menang,Jl. Kol. H. Abdul Lani,C,199,11,18,20261,-3.84480,103.64020,district
+69912567,PAUD PKK LUBUK PEDARO,KB,private,16.04.26,16.04.26.2003,Lubuk Pedaro,Desa Lubuk Pedaro Kec. Merapi Selatan,B,31,3,4,20261,-3.81708,103.64369,district
+73004688,SMP PLUS RAUDHATUSSYAFAAT,SMP,private,16.04.26,16.04.26.2003,Lubuk Pedaro,Desa Lubuk Pedaro,,,,,20261,-3.83994,103.66018,village
+10601384,SMPN 1 MERAPI SELATAN,SMP,public,16.04.26,16.04.26.2004,Suka Merindu,Jl. Kol. H. Abdul Lani KM. 17,A,379,14,30,20261,-3.85420,103.64920,village
+10646239,SMAN 1 MERAPI SELATAN,SMA,public,16.04.26,16.04.26.2004,Suka Merindu,Jln Kol. H. Abdul Lani Perangai,B,255,9,25,20261,-3.85400,103.64910,village
+69892040,TK AKBAR,TK,private,16.04.26,16.04.26.2005,Tanjung Beringin,Desa Tanjung Beringin Kec. Merapi Selatan,B,43,3,4,20261,-3.84680,103.70920,village
+69907508,PAUD TERPADU AL IKHLAS,KB,private,16.04.26,16.04.26.2006,Talang Akar,Jl. Kol. H. Abdul Lani Desa Talang Akar Kec. Merapi Selatan,B,7,1,1,20261,-3.83941,103.65448,district
+10601501,SDN 2 MERAPI SELATAN,SD,public,16.04.26,16.04.26.2007,Lubuk Betung,Desa Lubuk Betung,B,232,12,19,20261,,,
+10601743,SDN 3 MERAPI SELATAN,SD,public,16.04.26,16.04.26.2007,Lubuk Betung,Desa Lubuk Betung,B,238,11,16,20261,-3.86800,103.66830,village
+10646877,TK NEGERI PEMBINA,TK,public,16.04.26,16.04.26.2007,Lubuk Betung,Desa Lubuk Betung Kec. Merapi Selatan,B,43,4,5,20261,-3.87030,103.67110,village
+10601811,SDN 4 MERAPI SELATAN,SD,public,16.04.26,16.04.26.2008,Perangai,Jl. Ko. H. Abdul Lani Desa Perangai Kec. Merapi Selatan,B,190,9,15,20261,-3.86950,103.66340,village
+69892052,TK MANDIRI,TK,private,16.04.26,16.04.26.2008,Perangai,Jl. H. Kol. Abdul Lani Desa Perangi Kec. Merapi selatan,C,21,2,6,20261,-3.86879,103.66406,village
+10601805,SDN 9 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2001,Pandan Arang Ilir,Desa Pandan Arang Ilir,B,51,6,8,20261,-3.97580,103.45940,district
+69903741,PAUD PKK PANDAN ARANG ILIR,KB,private,16.04.27,16.04.27.2001,Pandan Arang Ilir,Desa Pandan Arang Ilir Kec. Tanjung Tebat,B,16,1,2,20261,,,
+10601665,SDN 1 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2002,Tanjung Kurung Ulu,Desa Tanjung Kurung Ulu,B,100,6,9,20261,-4.01850,103.43110,village
+10644971,SMPN 2 TANJUNG TEBAT,SMP,public,16.04.27,16.04.27.2002,Tanjung Kurung Ulu,Desa Tanjung Kurung,C,70,4,10,20261,,,
+10601538,SDN 6 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2003,Tanjung Kurung Ilir,TANJUNG KURUNG ILIR,C,85,6,11,20261,-4.00660,103.45120,village
+69811066,PAUD PENJALANG,KB,private,16.04.27,16.04.27.2003,Tanjung Kurung Ilir,Desa Tanjung Kurung Ilir Kec. Tanjung Tebat,C,13,2,3,20261,,,
+69908756,PAUD IKHLAS,KB,private,16.04.27,16.04.27.2003,Tanjung Kurung Ilir,Desa Tanjung Kurung Ilir Kec. Tanjung Tebat,C,9,1,2,20261,,,
+69910505,PAUD PKK TANJUNG NIBUNG,KB,private,16.04.27,16.04.27.2005,Tanjung Nibung,Desa Tanjung Nibung Kec. Tanjung Tebat,B,14,1,,20261,,,
+10601740,SDN 8 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2006,Tanjung Tebat,Desa Tanjung Tebat,B,56,6,9,20261,-3.97300,103.44590,village
+69903825,PAUD PKK TANJUNG TEBAT,KB,private,16.04.27,16.04.27.2006,Tanjung Tebat,Desa Tanjung Tebat Kec. Tanjung Tebat,C,4,1,1,20261,,,
+10601312,SDN 4 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2007,Tanjung Bai,Tanjung Tebat,B,116,6,8,20261,-3.99160,103.41980,village
+10646883,TK HARAPAN BUNDA,TK,private,16.04.27,16.04.27.2007,Tanjung Bai,Desa Tanjung Bai Kec. Tanjung Tebat,C,15,1,1,20261,-3.99116,103.41933,village
+10643917,SDN 5 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2008,Tanjung Menang,Jl. Pangeran Sohar Tanjung Menang,B,80,6,12,20261,-3.97420,103.46800,district
+10643923,SDN 10 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2008,Tanjung Menang,Desa Talang Gardu,B,46,6,10,20261,,,
+69903739,PAUD HATI BUNDA,KB,private,16.04.27,16.04.27.2008,Tanjung Menang,Desa Tanjung Menang Kec. Tanjung Tebat,C,20,3,3,20261,-3.97610,103.47180,village
+69908312,PAUD PKK TANJUNG RAYA,KB,private,16.04.27,16.04.27.2009,Tanjung Raya,Desa Tanjung Raya Kec. Tanjung Tebat,B,8,1,1,20261,,,
+10601566,SDN 11 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2010,Air Dingin Lama,Desa Air Dingin Lama,B,44,6,8,20261,-3.98800,103.43610,village
+69906665,PAUD PKK AIR DINGIN LAMA,KB,private,16.04.27,16.04.27.2010,Air Dingin Lama,Desa Air Dingin Lama Kec. Tanjung Tebat,C,6,1,2,20261,-3.98556,103.43667,village
+69940035,SMA NEGERI 1 TANJUNG TEBAT,SMA,public,16.04.27,16.04.27.2010,Air Dingin Lama,Jln. Letjend. Harun Sohar Km.32,C,198,7,29,20261,-3.99320,103.43450,district
+69903820,PAUD PKK AIR DINGIN BARU,KB,private,16.04.27,16.04.27.2011,Air Dingin Baru,Desa Air Dingin Baru Kec. Tanjung Tebat,C,7,1,2,20261,-3.96453,103.46220,district
+10601400,SMPN 1 TANJUNG TEBAT,SMP,public,16.04.27,16.04.27.2012,Muara Danau,Jalan Desa Pandan Arang Ilir Desa Muara Danau,B,203,9,22,20261,-3.97180,103.45320,district
+10643860,SDN 3 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2012,Muara Danau,Jln Jend Harun Sohar Desa Muara Danau Kec. Tanjung Tebat,C,81,6,8,20261,,,
+10643858,SDN 2 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2013,Talang Jawa,Jln Letjen Harun Sohar Lintas Pagar Alam - Lahat,B,89,6,9,20261,-3.97210,103.44970,village
+69790524,TK TUNAS BANGSA,TK,private,16.04.27,16.04.27.2013,Talang Jawa,Desa Talang Jawa Kec. Tanjung Tebat,B,34,3,4,20261,-3.97820,103.44010,district
+P2965721,PKBM SEROJA,PKBM,private,16.04.27,16.04.27.2013,Talang Jawa,Jl. Letjen H. Harun Sohar Desa Talang Jawa Kec. Tanjung Tebat,C,40,5,1,20261,,,
+10601764,SDN 7 TANJUNG TEBAT,SD,public,16.04.27,16.04.27.2014,Padang Perigi,Desa Padang Perigi,B,46,6,9,20261,-4.00104,103.44242,village
+69903823,PAUD PKK PADANG PERIGI,KB,private,16.04.27,16.04.27.2014,Padang Perigi,Desa Padang Perigi Kec. Tanjung Tebat,C,14,1,1,20261,-4.00710,103.43902,village
+10601559,SDN 3 MUARA PAYANG,SD,public,16.04.28,16.04.28.2001,Muara Payang,Desa Muara Payang,B,55,6,11,20261,-3.88880,103.12520,village
+10601681,SDN 5 MUARA PAYANG,SD,public,16.04.28,16.04.28.2001,Muara Payang,Desa Muara Payang,C,60,6,10,20261,-3.89440,103.13480,village
+69969779,TK DHARMA WANITA I,TK,private,16.04.28,16.04.28.2001,Muara Payang,Jl. Lintas Sumatera Pagaralam Kepahiyang Desa Muara Payang Kec. Muara Payang,C,17,2,3,20261,,,
+69969983,TK DHARMA WANITA II,TK,private,16.04.28,16.04.28.2001,Muara Payang,Desa Muara Payang Kec. Muara Payang,B,2,1,1,20261,-3.89154,103.12972,village
+10601702,SDN 6 MUARA PAYANG,SD,public,16.04.28,16.04.28.2002,Muara Gelumpai,Desa Muara Gelumpai,A,80,6,12,20261,,,
+69973586,TK PKK KASIH BUNDA,TK,private,16.04.28,16.04.28.2002,Muara Gelumpai,Desa Muara Gelumpai Kec. Muara Payang,C,10,2,2,20261,-3.90400,103.14340,village
+10601313,SDN 1 MUARA PAYANG,SD,public,16.04.28,16.04.28.2003,Talang Tinggi,Desa Talang Tinggi,C,86,6,12,20261,-3.90540,103.14500,village
+10601684,SDN 7 MUARA PAYANG,SD,public,16.04.28,16.04.28.2003,Talang Tinggi,Jalan Tebat Jangkap,C,22,6,8,20261,,,
+69811092,PAUD AMOURA,KB,private,16.04.28,16.04.28.2003,Talang Tinggi,Desa Talang Tinggi Kec. Muara Payang,B,8,1,2,20261,,,
+10645761,SMAN 1 MUARA PAYANG,SMA,public,16.04.28,16.04.28.2004,Lawang Agung Lama,DESA LAWANG AGUNG LAMA,C,45,3,16,20261,,,
+10648553,MTSS FATHUL HUDA,MTs,private,16.04.28,16.04.28.2004,Lawang Agung Lama,JL.RAYA P.ALAM BKL,B,,,,20261,,,
+60725107,MIN 2 LAHAT,MI,public,16.04.28,16.04.28.2004,Lawang Agung Lama,"JL.AIR TERJUN, LAWANG AGUNG LAMA",B,,,,20261,-3.90974,103.15118,village
+10601539,SDN 4 MUARA PAYANG,SD,public,16.04.28,16.04.28.2006,Muara Jauh,Talang Siring Panjang,B,30,6,6,20261,,,
+69903638,PAUD TUNAS HARAPAN,KB,private,16.04.28,16.04.28.2006,Muara Jauh,Desa Muara Jauh Kec. Muara Payang,B,15,1,3,20261,,,
+10601198,SDN 2 MUARA PAYANG,SD,public,16.04.28,16.04.28.2007,Bandu Agung,Desa Bandu Agung,B,115,6,11,20261,-3.90630,103.15920,district
+10601370,SMPN 1 MUARA PAYANG,SMP,public,16.04.28,16.04.28.2007,Bandu Agung,Desa Bandu Agung,B,76,3,14,20261,,,
+10646879,TK SATU ATAP SDN 2 MUARA PAYANG,TK,private,16.04.28,16.04.28.2007,Bandu Agung,Desa Bandu Agung Kec. Muara Payang,B,3,1,2,20261,,,
+10601305,SDN 6 SUKA MERINDU,SD,public,16.04.29,16.04.29.2002,Guru Agung,Desa Guru agung Kec. Sukamerindu Kab. Lahat,B,39,6,10,20261,-3.98740,103.23080,village
+69903732,PAUD AL ZIKRILLAH,KB,private,16.04.29,16.04.29.2002,Guru Agung,Desa Guru Agung Kec. Sukamerindu,C,16,1,,20261,-3.99030,103.23240,village
+10601377,SMPN 1 SUKA MERINDU,SMP,public,16.04.29,16.04.29.2003,Karang Caya,"Jl. Lintas Pagar Alam-Kepahyang Desa Karang Caya Kec. Suka Merindu, Kab. Lahat",B,93,4,23,20261,-3.97930,103.22350,village
+69916057,PAUD CENDRAWASIH KARANG CAYA,KB,private,16.04.29,16.04.29.2003,Karang Caya,Desa Karang Caya Kec. Sukamerindu,B,13,1,3,20261,,,
+10601311,SDN 4 SUKA MERINDU,SD,public,16.04.29,16.04.29.2004,Gunung Liwat,Desa Gunung Liwat,B,96,6,13,20261,-3.97100,103.21760,village
+69904319,PAUD PKK AL QALAM,KB,private,16.04.29,16.04.29.2004,Gunung Liwat,Desa Gunung Liwat Kec. Sukamerindu,C,32,2,3,20261,,,
+10601532,SDN 2 SUKA MERINDU,SD,public,16.04.29,16.04.29.2006,Rambai Kaca,Desa Rambai kaca Kec Sukamerindu Kab Lahat,B,87,6,11,20261,-3.96790,103.21270,village
+10601786,SDN 5 SUKA MERINDU,SD,public,16.04.29,16.04.29.2006,Rambai Kaca,TALANG RENGGANG DESA RAMBAI KACA.. KECAMATAN SUKA MERINDU,C,41,6,12,20261,-3.97510,103.20880,village
+69910013,PAUD PKK HARAPAN BANGSA,KB,private,16.04.29,16.04.29.2006,Rambai Kaca,Desa Rambai Kaca Kec. Sukamerindu,C,4,1,3,20261,-3.96807,103.21295,village
+10601767,SDN 3 SUKA MERINDU,SD,public,16.04.29,16.04.29.2007,Pagar Kaya,Desa Pagar Kaya,C,50,6,8,20261,-3.95140,103.21530,village
+69904046,PAUD PKK PAGAR KAYA,KB,private,16.04.29,16.04.29.2007,Pagar Kaya,Desa Pagar Kaya Kec. Sukamerindu,C,3,1,1,20261,,,
+69907835,PAUD PKK MENTARI,KB,private,16.04.29,16.04.29.2009,Sukaraja,Desa Sukaraja Kec. Sukamerindu,C,11,1,2,20261,,,
+10601769,SDN 1 SUKA MERINDU,SD,public,16.04.29,16.04.29.2010,Tanjung Agung,"DESA TANJUNG AGUNG, KEC. SUKAMERINDU KAB. LAHAT",C,96,6,11,20261,-3.94460,103.23200,village
+69904324,PAUD PKK CENDRAWASIH AGUNG,KB,private,16.04.29,16.04.29.2010,Tanjung Agung,Desa Tanjung Agung Kec. Sukamerindu,B,18,2,1,20261,,,
+10643915,SDN 3 MULAK SEBINGKAI,SD,public,16.04.30,16.04.30.2001,Jadian Baru,Jalan Depati Senangkat,C,140,7,8,20261,-3.99930,103.50050,village
+10646993,TK NUR RASYID,TK,private,16.04.30,16.04.30.2001,Jadian Baru,Jl. Depati Senakat Desa Jadian Baru Kec. Mulak Sebingkai,C,12,1,4,20261,,,
+69904019,PAUD PKK JADIAN LAMA,KB,private,16.04.30,16.04.30.2002,Jadian Lama,Desa Jadian Lama Kec. Mulak Ulu,B,20,2,3,20261,,,
+69906181,PAUD PKK TALANG BERANGIN,KB,private,16.04.30,16.04.30.2003,Talang Berangin,Jl. Depati Senakat Desa Talang Berangin Kec. Mulak Sebingkai,B,11,1,1,20261,,,
+10601575,SD MUHAMMADIYAH MULAK ULU,SD,private,16.04.30,16.04.30.2004,Padang Bindu,Desa Padang Bindu,B,27,6,9,20261,-3.99184,103.51808,village
+69811073,PAUD AISYIYAH BUSTANUL ATHFAL,KB,private,16.04.30,16.04.30.2004,Padang Bindu,Desa Padang Bindu Kec. Mulak Sebingkai,B,14,2,6,20261,,,
+10601393,SMPN 1 MULAK SEBINGKAI,SMP,public,16.04.30,16.04.30.2005,Keban Agung,Jl.depati Senangkat Desa Keban Agung,B,143,6,12,20261,-3.97180,103.52520,village
+10643864,SDN 1 MULAK SEBINGKAI,SD,public,16.04.30,16.04.30.2005,Keban Agung,Desa Keban Agung,B,107,6,9,20261,-3.98580,103.52370,village
+10647207,TK KARTINI,TK,private,16.04.30,16.04.30.2005,Keban Agung,Jl. Depati Senakat Desa Keban Agung Kec. Mulak Sebingkai,B,7,1,3,20261,,,
+70037897,KB TUNAS MUDA,KB,private,16.04.30,16.04.30.2005,Keban Agung,Jl. Depati Senakat Desa Keban Agung Kec. Mulak Sebingkai,B,19,2,3,20261,-3.98410,103.52520,village
+69906661,PAUD PKK TALANG PADANG,KB,private,16.04.30,16.04.30.2007,Talang Padang,Jl. Depati Senakat Desa Talang Padang Kec. Mulak Sebingkai,C,17,1,3,20261,-3.97547,103.52942,village
+10643922,SDN 5 MULAK SEBINGKAI,SD,public,16.04.30,16.04.30.2008,Lubuk Dendan,Lubuk Dendan,B,91,6,8,20261,-3.98040,103.53170,village
+10646896,TK PELITA HARAPAN,TK,private,16.04.30,16.04.30.2008,Lubuk Dendan,Jl. Depati Senakat Desa Lubuk Dendan Kec. Mulak Sebingkai,B,10,1,2,20261,,,
+10643862,SDN 2 MULAK SEBINGKAI,SD,public,16.04.30,16.04.30.2009,Penandingan,Jl.Pagiran Senangkat Mulak Pagar Gunung,B,130,6,8,20261,,,
+10646895,TK MUTIARA KASIH,TK,private,16.04.30,16.04.30.2009,Penandingan,Desa Penandingan Kec. Mulak Sebingkai,C,24,2,4,20261,,,
+69980818,SMKN MULAK ULU,SMK,public,16.04.30,16.04.30.2009,Penandingan,Jl. Raya Mulak Ulu - Pagar Gunung,C,199,9,13,20261,-3.97840,103.53980,village
+69990316,KB PERMATA IMAN,KB,private,16.04.30,16.04.30.2009,Penandingan,Desa Penandingan Kec. Mulak Sebingkai,B,17,1,4,20261,,,
+10645041,SMPN 2 MULAK SEBINGKAI,SMP,public,16.04.30,16.04.30.2010,Durian Dangkal,Desa Durian Dangkal kecamatan mulak sebingkai,B,58,3,12,20261,,,
+69913136,PAUD TERPADU NUR ROHIM,KB,private,16.04.30,16.04.30.2010,Durian Dangkal,Desa Durian Dangkal Kec. Mulak Sebingkai,C,16,1,1,20261,,,
+10601739,SDN 6 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2001,Banjar Negara,Desa Banjar Negara,C,135,6,8,20261,-3.79730,103.53790,village
+10601344,SMAN 4 LAHAT,SMA,public,16.04.31,16.04.31.2002,Tanjung Payang,Jalan Raya Tanjung Payang Lahat Selatan,A,858,24,42,20261,-3.80870,103.53450,village
+10601362,SMPN 1 LAHAT SELATAN,SMP,public,16.04.31,16.04.31.2002,Tanjung Payang,Jl. Raya Desa Tanjung Payang,A,548,19,39,20261,-3.81010,103.53450,village
+10601497,SDN 1 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2002,Tanjung Payang,Tanjung Payang,B,291,11,14,20261,-3.80460,103.53380,village
+10644226,SMP ISLAM TERPADU AL-KAUTSAR LAHAT,SMP,private,16.04.31,16.04.31.2002,Tanjung Payang,Tanjung Payang,B,59,3,10,20261,-3.81110,103.53550,village
+10644252,SMAS IT AL-KAUTSAR LAHAT,SMA,private,16.04.31,16.04.31.2002,Tanjung Payang,JLN. RAYA TANJUNG PAYANG LAHAT,B,16,3,8,20261,-3.81110,103.53520,village
+10646924,TK NUSA INDAH,TK,private,16.04.31,16.04.31.2002,Tanjung Payang,Jl. Raya Desa Tanjung Payang Kec. Lahat Selatan,B,34,3,5,20261,-3.80413,103.53502,village
+69857724,SMP ISLAM TERPADU IKHLAS CENDEKIA LAHAT,SMP,private,16.04.31,16.04.31.2002,Tanjung Payang,Jalan Lintas Arta Prigel KM 1.5 Desa Tanjung Payang Lahat,B,416,15,25,20261,,,
+69943218,SD ISLAM ABU HURAIRAH,SD,private,16.04.31,16.04.31.2002,Tanjung Payang,KOMPLEK GRIYA LEMATANG ASRI F NO. 002 TANJUNG PAYANG LAHAT,B,327,12,12,20261,,,
+69967780,TK TUNAS ILMU,TK,private,16.04.31,16.04.31.2002,Tanjung Payang,Komplek Griya Lematang Asri Desa Tanjung Payang Kec. Lahat Selatan,B,60,5,3,20261,-3.80680,103.53920,village
+69984150,SMA IT IKHLAS CENDEKIA LAHAT,SMA,private,16.04.31,16.04.31.2002,Tanjung Payang,"Jl. Artha Prigel KM. 1,5",B,91,4,9,20261,-3.80280,103.54710,village
+69996108,SD IT AL KAUTSAR LAHAT,SD,private,16.04.31,16.04.31.2002,Tanjung Payang,Jl. Raya Tanjung Payang Kec. Lahat Selatan Kab. Lahat,A,164,8,9,20261,-3.81220,103.53640,village
+70033227,TK IT ABATATSA LAHAT SELATAN,TK,private,16.04.31,16.04.31.2002,Tanjung Payang,"Jl. Arta Prigel KM.1,5 Desa Tanjung Payang Kec. Lahat Selatan",B,67,4,7,20261,-3.79880,103.54750,village
+70036528,MI MADINATUL QURAN,MI,private,16.04.31,16.04.31.2002,Tanjung Payang,Dusun I Desa Tanjung Payang,,,,,20261,,,
+70064426,SD IT A BA TA TSA LAHAT SELATAN,SD,private,16.04.31,16.04.31.2002,Tanjung Payang,"Jl. Artha Prigel KM. 1,5 Desa Tanjung Payang",,,,,20261,,,
+69908830,PAUD KARANG DALAM ILIR,KB,private,16.04.31,16.04.31.2003,Tanjung Tebat,Desa Tanjung Tebat Kec. Lahat Selatan,B,13,1,1,20261,-3.79710,103.54440,district
+10601704,SDN 8 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2004,Nantal,Desa Nantal,B,90,6,10,20261,-3.79820,103.54960,village
+69892047,PAUD KARTINI,KB,private,16.04.31,16.04.31.2004,Nantal,Desa Nantal Kec. Lahat Selatan,C,23,2,2,20261,-3.79896,103.55132,village
+10601725,SDN 7 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2005,Karang Anyar,Desa Karang Anyar,B,124,6,8,20261,-3.78930,103.55650,village
+10601080,SDN 5 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2007,Kerung,Kerung,B,111,6,9,20261,-3.83640,103.56950,village
+69811041,TK SATU ATAP SDN 5 LAHAT SELATAN,TK,private,16.04.31,16.04.31.2007,Kerung,Desa Kerung Kec. Lahat Selatan,B,14,1,2,20261,-3.83650,103.56939,village
+10601757,SDN 4 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2008,Muara Cawang,Muara Cawang,B,51,6,10,20261,-3.84800,103.58110,village
+69811079,PAUD MAWAR INDAH,KB,private,16.04.31,16.04.31.2008,Muara Cawang,Desa Muara Cawang Kec. Lahat Selatan,C,4,1,2,20261,-3.84769,103.58245,village
+10643872,SDN 3 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2009,Talang Sawah,Desa Talang Sawah,C,88,6,8,20261,-3.84810,103.58120,district
+10646971,SMPN 2 LAHAT SELATAN,SMP,public,16.04.31,16.04.31.2009,Talang Sawah,Jl. Raya Tanjung Payang Desa Talang Sawah,B,112,5,14,20261,-3.83940,103.61600,district
+10648170,TK KASIH BUNDA,TK,private,16.04.31,16.04.31.2009,Talang Sawah,Desa Talang Sawah Kec. Lahat Selatan,C,15,2,2,20261,-3.84794,103.58113,district
+10601480,SDN 2 LAHAT SELATAN,SD,public,16.04.31,16.04.31.2010,Talang Sejemput,Desa Talang Sejemput,C,177,8,11,20261,-3.88410,103.56070,village
+10647884,TK KASIH IBU,TK,private,16.04.31,16.04.31.2010,Talang Sejemput,Desa Talang Sejemput Kec. Lahat Selatan,B,21,1,2,20261,,,

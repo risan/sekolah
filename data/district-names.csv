@@ -1,0 +1,173 @@
+regency_code,name,district_code
+11.02,Kec. Babul Rahmat,11.02.11
+11.02,Kec. Lueser,11.02.16
+11.03,Kec. Indra Makmur,11.03.13
+11.03,Kec. Pante Beudari,11.03.11
+11.05,Kec. Pantee Ceureumen,11.05.08
+11.06,Kec. Krung Barona Jaya,11.06.21
+11.07,Kec. Kembang Tanjung,11.07.08
+11.07,Kec. Titeu,11.07.31
+11.08,Kec. Simpang Keramat,11.08.22
+11.10,Kec. Gunung Mariah,11.10.06
+11.10,Kec. Kuta Baharu,11.10.09
+11.11,Kec. Jeunib,11.11.02
+11.13,Kec. Putri Betung,11.13.07
+11.13,Kec. Tripe Jaya,11.13.10
+11.15,Kec. Beutong Ateuh Banggalan,11.15.10
+11.16,Kec. Banda Mulya,11.16.09
+11.16,Kec. Kualasimpang,11.16.05
+12.03,Kec. Tantom Angkola,12.03.30
+12.05,Kec. Bohorok,12.05.01
+12.05,Kec. Serapit,12.05.21
+12.07,Kec. KutaIimbaru,12.07.04
+12.07,Kec. Pagar Marbau,12.07.31
+12.07,Kec. Sibiru-biru,12.07.07
+12.07,Kec. Sinembah Tnjng Muda Hulu,12.07.20
+12.07,Kec. Stm Hilir,12.07.08
+12.08,Kec. Dolok Masagal,12.08.32
+12.08,Kec. Dolok Silau,12.08.26
+12.08,Kec. Girsang Simpangan Bolon,12.08.16
+12.08,Kec. Haranggaol Horison,12.08.15
+12.08,Kec. Silau Kahean,12.08.27
+12.09,Kec. Kisaran Barat,12.09.19
+12.09,Kec. Kisaran Timur,12.09.20
+12.11,Kec. Gunung Stember,12.11.12
+12.13,Kec. Lembah Sorik Merapi,12.13.09
+12.13,Kec. Puncak Sorik Merapi,12.13.20
+12.15,Kec. Pergeteng-geteng Sengkut,12.15.05
+12.17,Kec. Sianjur Mula Mula,12.17.06
+12.18,Kec. Bandar Khalifah,12.18.06
+12.71,Kec. Medan Kota Belawan,12.71.08
+12.74,Kec. S. Tualang Raso,12.74.03
+12.77,Kec. Angkola Julu,12.77.06
+12.77,Kec. Batu Nadua,12.77.03
+12.77,Kec. Hutaimbaru,12.77.04
+13.01,Kec. Bayang Utara,13.01.12
+13.01,Kec. Koto XI Terusan,13.01.07
+13.04,Kec. Batipuh Selatan,13.04.14
+13.04,Kec. Tanjung Baru,13.04.12
+13.05,Kec. IV Koto Aur Malintang,13.05.09
+13.05,Kec. Lubuk Alung,13.05.01
+13.05,Kec. Padang Sago,13.05.12
+13.05,Kec. Patamuan,13.05.16
+13.05,Kec. Sintuk Toboh Gadang,13.05.11
+13.05,Kec. Sungai Geringging,13.05.07
+13.05,Kec. Ulakan Tapakis,13.05.10
+13.05,Kec. V Koto Kampung Dalam,13.05.06
+13.05,Kec. VI Lingkung,13.05.17
+13.05,Kec. VII Koto Sungai Sarik,13.05.05
+13.08,Kec. II Koto,13.08.12
+13.12,Kec. Sasak Ranah Pesisir,13.12.11
+13.75,Kec. Guguk Panjang,13.75.01
+14.02,Kec. Sei Lala,14.02.11
+14.07,Kec. Tanah Pth Tanjung Melawan,14.07.09
+15.08,Kec. Bathin II Babeko,15.08.10
+15.08,Kec. Muko Muko Batin VII,15.08.08
+15.08,Kec. Pasar Muara Bungo,15.08.03
+16.02,Kec. Kota Kayu Agung,16.02.05
+16.02,Kec. Pangkalan Lapam,16.02.19
+16.05,Kec. Bulan Tengah Suku Ulu,16.05.14
+16.06,Kec. Lawang Wetan,16.06.13
+16.09,Kec. BPR Ranau Tengah,16.09.12
+16.13,Kec. Rawas IIlir,16.13.04
+17.03,Kec. Arga Makmur,17.03.07
+17.03,Kec. Giri Mulia,17.03.08
+17.07,Kec. Pelabai,17.07.09
+17.07,Kec. Rimbo Pegadang,17.07.05
+17.08,Kec. Kaba Wetan,17.08.06
+18.09,Kec. Gedung Tataan,18.09.01
+18.09,Kec. Punduh Pedada,18.09.06
+32.02,Kec. Pelabuhan Ratu,32.02.01
+32.03,Kec. Bojong Picung,32.03.06
+32.03,Kec. Cibinong,32.03.20
+32.03,Kec. Pagelaran,32.03.18
+32.05,Kec. Blubur Limbangan,32.05.38
+32.09,Kec. Kapetakan,32.09.22
+32.71,Kec. Kota Bogor Barat,32.71.04
+32.71,Kec. Kota Bogor Selatan,32.71.01
+32.71,Kec. Kota Bogor Tengah,32.71.03
+32.71,Kec. Kota Bogor Timur,32.71.02
+32.71,Kec. Kota Bogor Utara,32.71.05
+33.02,Kec. Baturaden,33.02.22
+33.04,Kec. Purwareja Klampok,33.04.02
+33.16,Kec. Kota Blora,33.16.09
+33.24,Kec. Kota Kendal,33.24.15
+35.11,Kec. Ijen,35.11.19
+35.29,Kec. Giligenteng,35.29.08
+35.71,Kec. Kota Kediri,35.71.02
+36.72,Kec. Grogol,36.72.06
+52.03,Kec. Suela,52.03.16
+52.05,Kec. Manggelewa,52.05.07
+53.03,Kec. Miomafo Barat,53.03.02
+53.03,Kec. Miomafo Tengah,53.03.11
+53.03,Kec. Miomafo Timur,53.03.01
+53.04,Kec. Lamakmen,53.04.01
+53.04,Kec. Lamakmen Selatan,53.04.18
+53.06,Kec. Wotan Ulumado,53.06.09
+53.07,Kec. Magependa,53.07.12
+53.09,Kec. Riung Selatan (Wolomeze),53.09.16
+53.19,Kec. Lamba Leda Selatan (Poco Ranaka),53.19.02
+53.19,Kec. Lamba Leda Timur (Poco Ranaka Timur),53.19.08
+61.03,Kec. Beduwai,61.03.06
+61.12,Kec. Telok Pakedai,61.12.08
+62.04,Kec. Gunung Bintang Awai,62.04.05
+62.09,Kec. Mentobi Raya,62.09.05
+62.11,Kec. Banama Tingan,62.11.04
+62.13,Kec. Benua Lima,62.13.02
+64.03,Kec. Pulau Maratua,64.03.11
+65.01,Kec. Pulau Bunyu,65.01.10
+65.04,Kec. Tanah Lia,65.04.03
+71.04,Kec. Tanpa Namma,71.04.10
+71.05,Kec. Tatapan,71.05.19
+71.08,Kec. Bolaang Itang Barat,71.08.04
+71.08,Kec. Bolaang Itang Timur,71.08.03
+72.06,Kec. Sambori Kepulauan,72.06.20
+73.05,Kec. Polombangkeng Selatan,73.05.03
+73.05,Kec. Polombangkeng Utara,73.05.04
+73.06,Kec. Bontolempangan,73.06.15
+73.06,Kec. Pattallassang,73.06.13
+73.09,Kec. Mallawa,73.09.06
+73.09,Kec. Maros Utara / Bontoa,73.09.05
+73.10,Kec. Liukang Tapabbiring,73.10.03
+73.13,Kec. Sabbangparu,73.13.01
+73.13,Kec. Takkalala,73.13.03
+73.14,Kec. Maritengae,73.14.07
+73.17,Kec. Bua Ponrang (Bupon),73.17.05
+73.18,Kec. Saluputti,73.18.01
+73.71,Kec. Kep. Sangkarrang,73.71.15
+73.71,Kec. Makasar,73.71.03
+73.71,Kec. Panakukkang,73.71.09
+74.04,Kec. Siontapina,74.04.27
+74.05,Kec. Andolo,74.05.03
+75.01,Kec. Telaga Jaya,75.01.22
+75.71,Kec. Hulontalangi,75.71.09
+76.01,Kec. Bambalamutu,76.01.01
+76.02,Kec. Kep. Bala Balakang,76.02.16
+76.03,Kec. Tandukalua,76.03.09
+76.04,Kec. Alu,76.04.15
+76.04,Kec. Mapili,76.04.08
+76.04,Kec. Tubbitaramanu,76.04.05
+81.01,Kec. Masohi,81.01.17
+81.03,Kec. Yaru,81.03.06
+81.08,Kec. Babar Timur,81.08.05
+81.08,Kec. Kepulauan Romang,81.08.16
+81.08,Kec. Mdona Hiera,81.08.03
+81.08,Kec. Moa Lakor,81.08.01
+81.08,Kec. Pulau Letti,81.08.08
+81.08,Kec. Pulau-pulau Babar,81.08.04
+81.08,Kec. Pulau-pulau Terselatan,81.08.07
+81.08,Kec. Wetar,81.08.06
+82.71,Kec. Ternate Selatan,82.71.02
+82.71,Kec. Ternate Tengah,82.71.06
+82.71,Kec. Ternate Utara,82.71.03
+91.03,Kec. Ebungfau,91.03.12
+91.03,Kec. Namblong,91.03.14
+91.06,Kec. Ainando Padaido,91.06.19
+91.06,Kec. Bruyandori,91.06.16
+91.10,Kec. Apawert Hulu,91.10.09
+91.20,Kec. Mamberamo Ilir (hilir),91.20.05
+91.20,Kec. Mamberamo Ulu (hulu),91.20.02
+92.02,Kec. Tanah Rubu,92.02.17
+92.11,Kec. Nenei,92.11.03
+92.12,Kec. Menyambouw,92.12.09
+92.12,Kec. Sururay,92.12.04

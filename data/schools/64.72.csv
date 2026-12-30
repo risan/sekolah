@@ -1,0 +1,1088 @@
+npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
+30400933,SD Negeri 010 Loa Janan Ilir,SD,public,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Cipto Mangunkusumo,B,420,17,25,20261,-0.56832,117.08902,district
+30400992,SD Negeri 007 Loa Janan Ilir,SD,public,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Soekarno Hatta,A,407,17,23,20261,-0.57643,117.08672,district
+30401004,SD Negeri 009 Loa Janan Ilir,SD,public,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Barito Km 1,A,515,18,23,20261,-0.57373,117.09411,district
+30401008,SMP Negeri 15 Samarinda,SMP,public,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Soekarno Hatta Km. 1,A,1092,33,55,20261,-0.57638,117.09525,district
+30405997,TKS NURUL IMAN,TK,private,64.72.10,,Simpang Tiga (Loa Janan Ilir),JL.BARITO GG.LANGGAR BLOK B RT. 025,B,19,1,4,20261,,,
+69915060,KB NURUL IMAN,KB,private,64.72.10,,Simpang Tiga (Loa Janan Ilir),Barito,C,11,1,2,20261,-0.57426,117.10375,district
+69921259,TK DARUL FALAH 9,TK,private,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Soekarno Hatta KM 1,C,16,1,2,20261,-0.58900,117.09440,district
+K9980738,LKP ZULIAN,Kursus,private,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Cipto Mangunkusumo Rt. 10,C,,,,20261,,,
+P2961486,PKBM TAMAN SISWA KALTIM,PKBM,private,64.72.10,,Simpang Tiga (Loa Janan Ilir),Jl. Soekarno Hatta RT.19 Kelurahan Simpang Tiga Kecamatan Loa Janan Ilir,C,126,8,,20261,-0.57292,117.09460,district
+30401007,SMP Negeri 14 Samarinda,SMP,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Irigasi,A,702,21,40,20261,-0.56878,117.17116,village
+30401052,SMA Negeri 6 Samarinda,SMA,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Trikora RT. 08,A,923,25,49,20261,-0.56546,117.17038,village
+30401093,SD Negeri 001 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Kamboja RT. 12,A,353,12,16,20261,-0.56793,117.17927,village
+30401138,SD Negeri 003 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. S. Parman No. 12,A,384,17,22,20261,-0.56722,117.17914,village
+30401199,SD Negeri 015 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Jayakarta,A,84,6,9,20261,-0.58050,117.17010,village
+30401303,SD Negeri 014 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Parikesit 5 RT. 41,B,98,6,8,20261,-0.57658,117.18338,village
+30401318,SD Negeri 019 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. M. Noor RT. 16,A,496,18,25,20261,-0.56956,117.17283,village
+30401365,SD Negeri 010 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Trikora RT. 04,B,301,12,16,20261,-0.55722,117.16779,village
+30401371,SD Negeri 011 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Ampera II RT. 45 No. 29,B,106,6,8,20261,-0.57720,117.19220,village
+30402990,SD Negeri 005 Palaran,SD,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Bromo RT. 21,A,186,8,10,20261,-0.57620,117.17930,village
+30405655,SMK Negeri 19 Samarinda,SMK,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Telaga Sari RT.46 Blok F Palaran,B,720,25,45,20261,-0.58099,117.18849,village
+30406006,TKS Islam Darul Falah 5,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Cempaka RT. 38,B,40,2,2,20261,-0.57000,117.18180,village
+30406007,TKS Islam Nurul Huda,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Nurul Huda no.119,B,99,7,8,20261,-0.56460,117.17370,village
+30406009,TK Negeri 4,TK,public,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Kesehatan,B,86,4,4,20261,-0.56670,117.18060,village
+30406016,TKS IT Assalam,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,JL. Irigasi RT. 13 No. 53,B,76,5,6,20261,-0.56670,117.17220,village
+30407747,SD Islam Terpadu As Salam Samarinda,SD,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Ampera II Gg. Dahlia RT. 49,B,241,12,14,20261,-0.57453,117.19100,village
+30410103,MTSS NURUL ISLAM,MTs,private,64.72.01,64.72.01.1001,Rawa Makmur,JL. MASJID RT. 30,A,,,,20261,,,
+60723320,MIS MAARIF NU 001,MI,private,64.72.01,64.72.01.1001,Rawa Makmur,JL.AMPERA NO.38 RT.24,A,,,,20261,-0.65014,117.19793,district
+69840760,KB WIJAYA KUSUMA,KB,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl.Ampera RT.45,C,10,2,1,20261,,,
+69840762,KB BAROKAH,KB,private,64.72.01,64.72.01.1001,Rawa Makmur,Melanti RT.37 No.24,C,29,2,2,20261,,,
+69840763,KB CAHAYA ILMU,KB,private,64.72.01,64.72.01.1001,Rawa Makmur,Adi Sucipto,C,139,8,7,20261,-0.56820,117.15800,village
+69840764,KB. ALIFAH,KB,private,64.72.01,64.72.01.1001,Rawa Makmur,Anjasmoro RT.21 No.04,C,17,3,3,20261,,,
+69885938,RA. Ma`arif NU 003,RA,private,64.72.01,64.72.01.1001,Rawa Makmur,JL.Ampera RT.24,B,,,,20261,-0.57471,117.19145,village
+69933205,KB Berlian Indah,KB,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl.Jayakarta RT.18,C,14,2,2,20261,,,
+69965431,KB Yaa Bunayya,KB,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl.Gaya Baru RT.06 Gg.Masjid,C,50,4,4,20261,-0.56040,117.17150,village
+69979982,SD Integral Hijratul Muttaqin,SD,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Gaya Baru RT. 06,B,138,6,9,20261,-0.56095,117.17122,village
+69987713,TK MUSLIMAT BAITURRAHMAN,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl.Adi Sucipto Gg.Suka Rame,C,33,2,2,20261,-0.56440,117.16530,village
+69994645,MA Ma`arif NU 1 Samarinda,MA,private,64.72.01,64.72.01.1001,Rawa Makmur,JL. TRIKORA RT 07,B,,,,20261,-0.56410,117.17050,village
+70041299,SMP MAARIF NU 01 SAMARINDA,SMP,private,64.72.01,64.72.01.1001,Rawa Makmur,JL. AMPERA NO.38 RT.24,C,267,9,7,20261,-0.57230,117.17670,village
+70053063,TK Aisyiyah Bustanul Athfal 16,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Dr. Wahidin Sudirohusodo Rt. 50 No. 33,,23,2,1,20261,,,
+70059646,TKIT AT TAUHID,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Adi Sucipto Gg. Anggrek,,,,,20261,,,
+78829594,TK YAA BUNAYYA,TK,private,64.72.01,64.72.01.1001,Rawa Makmur,Jl. Gaya Baru,,,,,20261,-0.56034,117.17153,village
+K0562651,LKP Profesi Madani (LP3M),Kursus,private,64.72.01,64.72.01.1001,Rawa Makmur,JL. Trikora Rt. 05,,,,,20261,,,
+30400969,SD Negeri 024 Palaran,SD,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Padat Karya RT. 32,B,186,8,10,20261,-0.55636,117.16302,village
+30401144,SD Negeri 006 Palaran,SD,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Plamboyan RT. I,B,104,6,9,20261,-0.59000,117.16744,village
+30401191,SD Negeri 016 Palaran,SD,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Parikesit RT. 09,B,68,6,8,20261,-0.58595,117.18297,village
+30401315,SD Negeri 020 Palaran,SD,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Parikesit RT. 21,B,74,6,8,20261,-0.59675,117.17778,village
+30401325,SD Negeri 018 Palaran,SD,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Niaga RT. 20,B,353,16,23,20261,-0.57040,117.15271,village
+30401361,SD Negeri 013 Palaran,SD,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Gotong Royong RT. 17,A,412,18,26,20261,-0.54761,117.15697,village
+30403006,SMP Negeri 44 Samarinda,SMP,public,64.72.01,64.72.01.1002,Handil Bakti,Jl. Gotong Royong,B,282,9,16,20261,-0.54760,117.15690,village
+30406008,TKS Islam Permata Hati,TK,private,64.72.01,64.72.01.1002,Handil Bakti,JL. Parikesit RT. 009,B,36,3,3,20261,,,
+30406020,TKS Assa adah,TK,private,64.72.01,64.72.01.1002,Handil Bakti,JL. Gotong Royong RT. 23,C,18,2,4,20261,-0.54470,117.15990,village
+69774827,SLB TUNAS HARAPAN,SLB,private,64.72.01,64.72.01.1002,Handil Bakti,Jl. Swadaya/gg. Soponyono IV Kel. Handil Bakti Kec. Palaran,C,67,15,3,20261,-0.55320,117.15520,village
+69840732,TK DARUL FALAH 14,TK,private,64.72.01,64.72.01.1002,Handil Bakti,Jl. Padat Karya Rt. 32,C,13,1,1,20261,,,
+69944059,KB GETSEMANI,KB,private,64.72.01,64.72.01.1002,Handil Bakti,Jl.Gotong Royong RT.13 Gg.4,C,15,1,2,20261,,,
+70041450,KB KEMUNING,KB,private,64.72.01,64.72.01.1002,Handil Bakti,JL. Melati No. 1 Rt. 04,,6,1,,20261,,,
+P2963730,PKBM DANI AL-AYYUBI,PKBM,private,64.72.01,64.72.01.1002,Handil Bakti,Jln. Gotong Royong Rt. 23,B,62,7,7,20261,-0.54510,117.15910,village
+30401014,SMP Negeri 20 Samarinda,SMP,public,64.72.01,64.72.01.1003,Bukuan,Jl. Nakhoda,B,660,19,29,20261,-0.58377,117.19728,village
+30401099,SD Negeri 002 Palaran,SD,public,64.72.01,64.72.01.1003,Bukuan,Jl. Durian RT. 02,A,360,15,21,20261,-0.57501,117.19674,village
+30401135,SD Negeri 004 Palaran,SD,public,64.72.01,64.72.01.1003,Bukuan,Jl. Nahkoda RT. 14,A,252,12,16,20261,-0.57811,117.20234,village
+30401308,SD Negeri 017 Palaran,SD,public,64.72.01,64.72.01.1003,Bukuan,Jl. Salak RT. 44,B,145,7,10,20261,-0.58766,117.23224,village
+30401336,SD Negeri 009 Palaran,SD,public,64.72.01,64.72.01.1003,Bukuan,Jl. Mulawarman RT. 31,A,458,19,30,20261,-0.58070,117.21420,village
+30401355,SD Negeri 012 Palaran,SD,public,64.72.01,64.72.01.1003,Bukuan,Jl. PU. Spontan RT. 17,B,51,6,9,20261,-0.59477,117.19336,village
+30406010,TKS Satu Atap SD 002,TK,private,64.72.01,64.72.01.1003,Bukuan,JL. Durian RT. 002,C,16,1,,20261,-0.57470,117.19570,village
+30406013,TKS Tunas Harapan Bangsa,TK,private,64.72.01,64.72.01.1003,Bukuan,JL. Mulawarman RT. 32,B,19,2,1,20261,,,
+30406015,TKS Tunas Tirtama,TK,private,64.72.01,64.72.01.1003,Bukuan,JL. Kampung Nanas,C,10,1,1,20261,-0.58590,117.23198,village
+30406017,TK Negeri 3,TK,public,64.72.01,64.72.01.1003,Bukuan,JL. Nahkoda RT. 14,B,78,4,5,20261,-0.57856,117.20061,village
+60723319,MIS AD - DAUD,MI,private,64.72.01,64.72.01.1003,Bukuan,JL. KEDONDONG RT. 14 BUKUAN KEC. PALARAN.,B,,,,20261,-0.57800,117.20040,village
+69751006,RAS DARUSSALAM,RA,private,64.72.01,64.72.01.1003,Bukuan,"Jalan Manggis RT 11 No 27 Kel. Bukuan, Kec. Palaran",B,,,,20261,-0.58214,117.23967,village
+69840755,KB PELITA HATI,KB,private,64.72.01,64.72.01.1003,Bukuan,Jl.Manggis No.27 RT.11 Kel.Bukuan Kec.Palaran - Samarinda,B,10,2,2,20261,-0.57440,117.20100,village
+69840757,KB TAMAN FIRDAUS,KB,private,64.72.01,64.72.01.1003,Bukuan,PANGERAN ANTASARI,,19,2,1,20261,-0.58449,117.21652,village
+69840758,KB ULIL ALBAB,KB,private,64.72.01,64.72.01.1003,Bukuan,Jl. Salak,C,15,2,1,20261,,,
+69911753,KB DARUL IHSAN,KB,private,64.72.01,64.72.01.1003,Bukuan,Jl. Rambutan Rt. 45,C,17,2,1,20261,,,
+69933202,KB Denaffira,KB,private,64.72.01,64.72.01.1003,Bukuan,Jl.Kedondong RT.14,C,53,3,2,20261,,,
+69940603,TK NEGERI 17 SAMARINDA,TK,public,64.72.01,64.72.01.1003,Bukuan,Jl.Salak RT.44,B,10,1,,20261,,,
+69995138,MTs AD-DAUD,MTs,private,64.72.01,64.72.01.1003,Bukuan,JL. KEDONDONG,B,,,,20261,-0.57780,117.20050,village
+70000315,KB AL HIDAYAH,KB,private,64.72.01,64.72.01.1003,Bukuan,JL.AMPERA,C,14,2,1,20261,,,
+70030293,KB CAHAYA KEBAIKAN,KB,private,64.72.01,64.72.01.1003,Bukuan,Jl.Diponegoro RT. 22,C,5,1,,20261,,,
+70054017,SMP Negeri 49 Samarinda,SMP,public,64.72.01,64.72.01.1003,Bukuan,Jl. Salak Balik Buaya,,147,5,9,20261,-0.58770,117.23180,village
+P9934644,PKBM PELITA HATI,PKBM,private,64.72.01,64.72.01.1003,Bukuan,"Jl.Manggis No.27 Kel.Bukuan, Kec.Palaran",B,179,12,2,20261,-0.57460,117.20100,village
+30401039,SMP Negeri 31 Samarinda,SMP,public,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Surabaya,A,582,18,31,20261,-0.57440,117.13940,village
+30401341,SD Negeri 008 Palaran,SD,public,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Niaga I RT. 08 Simpang Pasir Palaran,B,362,13,17,20261,-0.57438,117.14165,village
+30401347,SD Negeri 007 Palaran,SD,public,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Teratai RT. 11,B,269,12,17,20261,-0.56574,117.14971,village
+30405661,SMK Negeri 11 Samarinda,SMK,public,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Solo 3 RT.19 Blok.B,B,874,26,34,20261,-0.55440,117.14980,village
+30406011,TKS Jamiatul Muttaqin,TK,private,64.72.01,64.72.01.1004,Simpang Pasir,JL. Bojonegoro RT 13 No.25,B,50,3,3,20261,-0.56410,117.14560,village
+30407659,SMP Negeri Khusus Olahragawan,SMP,public,64.72.01,64.72.01.1004,Simpang Pasir,"JL. HM. Rifaddin Komp. GOR Utama Palaran, Samarinda",A,105,4,,20261,-0.58471,117.12425,village
+30407660,SMA Negeri Khusus Olahragawan,SMA,public,64.72.01,64.72.01.1004,Simpang Pasir,JL. Stadion Utama Kaltim RT. 04 Kel. Simpang Pasir Kec. Palaran Kota Samarinda,A,179,6,18,20261,-0.58460,117.12440,village
+30407724,SMKS Jamiatul Muttaqin,SMK,private,64.72.01,64.72.01.1004,Simpang Pasir,BOJONEGORO,B,103,6,9,20261,-0.56408,117.14579,village
+30407750,SD Islam Jamiatul Muttaqin Samarinda,SD,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Bojonegoro RT. 13 No. 25,B,194,8,10,20261,-0.56436,117.14553,village
+69751002,RAS AL KAMAL 1,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,TALAN MULAWARMAN RT 15,B,,,,20261,,,
+69751003,RAS AL KAMAL 2,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,TRIKORA RT 16,C,,,,20261,,,
+69751004,RAS AL KAMAL 4,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,JL. DIPONEGORO RT. 26,C,,,,20261,,,
+69819707,MIS Al - Kamal 1,MI,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Simpang Pasir RT.29 Handil Bakti,C,,,,20261,-0.55110,117.15510,district
+69885937,RA. Al- Kamal 3,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,Jalan Melanti RT 26 Rawa Makmur Palaran,B,,,,20261,-0.58114,117.21611,district
+69898753,RA. Nurul Islam,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,Jalan Widiyagama Rt 32 Kelurahan Rawa Makmur kecamatan Palaran,C,,,,20261,-0.57354,117.18025,district
+69915084,KB INSANI CENDEKIA,KB,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl.Surabaya RT.08,C,80,4,3,20261,,,
+69953857,SMP Tahfidz Al - Izzah,SMP,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Poros RT. 18 Blok. B,C,59,3,4,20261,-0.56530,117.15150,village
+69978141,SMA TAHFIDZ AL-IZZAH,SMA,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Poros Simpang Pasir RT. 18,C,53,3,7,20261,-0.56539,117.15157,village
+69979723,SMP IT Imam Syafi`i Samarinda,SMP,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Niaga 1 RT. 09,C,82,3,8,20261,-0.57200,117.14390,village
+69988492,TK KRISTEN TUNAS KASIH,TK,private,64.72.01,64.72.01.1004,Simpang Pasir,JL. KEDIRI,B,20,2,2,20261,,,
+69993712,RA ISLAM NURUL AINUN,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,JL.RUKUN GG. MAWAR,B,,,,20261,,,
+69994386,RA AL MADANI,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,JL. P.SURYANATA GANG SAKA RT. 16 BUKIT PINANG SAMARINDA ULU,B,,,,20261,,,
+69994387,RA DARUL FALAH 15,RA,private,64.72.01,64.72.01.1004,Simpang Pasir,JALAN PANGERAN DIPONEGORO GANG SELAMAT RT 12,,,,,20261,,,
+69995057,MTs AL- WAID,MTs,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Sidomakmur RT.02,B,,,,20261,,,
+70050845,Taman Seminari Santo Stefanus Samarinda,Taman Seminari,private,64.72.01,64.72.01.1004,Simpang Pasir,Jalan Durian,,,,,20261,,,
+70058838,Sekolah Rakyat Dasar Terintegrasi 57 Samarinda,SD,public,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Stadion Utama Palaran,,84,5,1,20261,-0.58793,117.12499,village
+70060387,MA AL-WA'ID,MA,private,64.72.01,64.72.01.1004,Simpang Pasir,Jl. Sido Makmur,,,,,20261,,,
+30400963,SD Negeri 023 Palaran,SD,public,64.72.01,64.72.01.1005,Bantuas,Jl. Srikandi RT. 10,B,156,7,9,20261,-0.67394,117.17481,village
+30400973,SD Negeri 021 Palaran,SD,public,64.72.01,64.72.01.1005,Bantuas,Jl. Al - Hasnie RT. 05,B,202,10,14,20261,-0.64548,117.21034,district
+30400979,SD Negeri 022 Palaran,SD,public,64.72.01,64.72.01.1005,Bantuas,Jl. Bunga RT. 01,B,50,6,8,20261,-0.65166,117.22762,village
+30401037,SMP Negeri 33 Samarinda,SMP,public,64.72.01,64.72.01.1005,Bantuas,Jl. Al Hasani RT. 06,A,91,4,9,20261,-0.65175,117.18568,village
+30406014,TKS Cahaya Mulya,TK,private,64.72.01,64.72.01.1005,Bantuas,JL. Hasanie,B,19,2,2,20261,-0.67050,117.17500,village
+70060331,MTS Al Mujahidah Nahdlatul Wathan,MTs,private,64.72.01,64.72.01.1005,Bantuas,Jl. Al Hasnie RT. 06,,,,,20261,,,
+30400972,SD Negeri 016 Samarinda Seberang,SD,public,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Bung Tomo,A,348,13,17,20261,-0.51632,117.12498,village
+30401133,SD Negeri 003 Samarinda Seberang,SD,public,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Bung Tomo Gg. I,B,282,12,16,20261,-0.51982,117.12328,village
+30401327,SD Negeri 012 Samarinda Seberang,SD,public,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Dato Iba,A,465,18,24,20261,-0.51200,117.13030,village
+30404112,SD Muhammadiyah 3 Samarinda,SD,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Dato Iba RT. 04,A,586,16,18,20261,-0.50970,117.13010,village
+30404120,SMP Muhammadiyah 4 Samarinda,SMP,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Dato Iba RT. IV,B,161,6,3,20261,-0.50978,117.13014,village
+30404270,SMAS Setia Marga Samarinda,SMA,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Abdul Sani Gani RT.28 No.73,B,185,6,16,20261,-0.51910,117.12550,village
+30405996,TKS Kartika V 16,TK,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. APT PRANOTO RT 34 Kompi Senapana C Yonif 611,B,76,4,4,20261,-0.52413,117.12384,village
+30406002,TKS ABA 6,TK,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Dato Iba RT. 04,B,49,3,3,20261,-0.50450,117.12990,village
+30410099,MTSS ASH SHABIRIN,MTs,private,64.72.02,64.72.02.1001,Sungai Keledang,JL. H. Abdul Sani Gani RT. 28 No. 73,A,,,,20261,-0.51910,117.12550,village
+69840735,TKS Islam Ar- Rajwaa,TK,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl.Bung Tomo Gg.Reel 8 RT 25 No.60,A,77,4,4,20261,-0.51760,117.13140,village
+69840787,KB AR-RAJWAA,KB,private,64.72.02,64.72.02.1001,Sungai Keledang,JL.BUNG TOMO GG REEL 8 RT 25 No 60,A,15,1,1,20261,,,
+69840788,KB AL FURQAN,KB,private,64.72.02,64.72.02.1001,Sungai Keledang,JL.BUNG TOMO GG. ABD. HAMID RT.33,,14,1,1,20261,-0.52008,117.12335,village
+69889013,SD Islam Ar Rajwaa Samarinda,SD,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Bung Tomo Gg. Reel 8 No. 60,B,367,12,15,20261,-0.51794,117.13121,village
+69940604,KB KARTIKA CERIA II,KB,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl.Cipto Mangunkusumo Asrama Kompi Senapan A/C,,45,3,4,20261,,,
+69940605,KB BINTANG KIDS,KB,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl.Bung Tomo Gg.Assalam B RT.3 No.43-B,B,24,2,1,20261,,,
+69991227,SMP Negeri 46 Samarinda,SMP,public,64.72.02,64.72.02.1001,Sungai Keledang,Jl. APT Pranoto Perum Korpri I,C,304,10,16,20261,-0.52350,117.12640,village
+70040131,TK ISLAM AL - MANAR,TK,private,64.72.02,64.72.02.1001,Sungai Keledang,Jl. Reel 13 No. 01 Rt. 25,B,52,3,2,20261,-0.51897,117.12884,village
+70055508,Sekolah Rakyat Menengah Pertama Terintegrasi 24 Samarinda,SMP,public,64.72.02,64.72.02.1001,Sungai Keledang,"Jl. Cipto MangunKusumo No.Km 2, Kel. Sungai Keledang, Kec. Samarinda Seberang",,128,6,3,20261,-0.53360,117.12160,district
+70055509,Sekolah Rakyat Menengah Atas Terintegrasi 24 Samarinda,SMA,public,64.72.02,64.72.02.1001,Sungai Keledang,"Jl. Cipto MangunKusumo No.Km 2, Kel. Sungai Keledang, Kec. Samarinda",,45,2,12,20261,-0.53360,117.12160,district
+K9990376,LKP BIMA EDUCATION CENTER,Kursus,private,64.72.02,64.72.02.1001,Sungai Keledang,JL. BUNG TOMO NO.2,,,,,20261,,,
+30401046,SMP Negeri 3 Samarinda,SMP,public,64.72.02,64.72.02.1002,Baqa,Jl. La Madukeleng No. 92,A,953,27,44,20261,-0.51060,117.14065,village
+30401095,SD Negeri 001 Samarinda Seberang,SD,public,64.72.02,64.72.02.1002,Baqa,Jl. Hos Cokroaminoto RT 15,A,426,18,25,20261,-0.51340,117.14472,village
+30401122,SD Negeri 002 Samarinda Seberang,SD,public,64.72.02,64.72.02.1002,Baqa,Jl. Hos Cokroaminoto,B,297,12,16,20261,-0.51392,117.14491,village
+30401330,SD Negeri 005 Samarinda Seberang,SD,public,64.72.02,64.72.02.1002,Baqa,Jl. Sutra Murni RT. 017 No. 112,A,359,14,18,20261,-0.51051,117.14209,village
+30401331,SD Negeri 007 Samarinda Seberang,SD,public,64.72.02,64.72.02.1002,Baqa,Jl. Daeng Mangkona RT. 18,A,287,12,17,20261,-0.51272,117.14401,village
+30401338,SD Negeri 008 Samarinda Seberang,SD,public,64.72.02,64.72.02.1002,Baqa,Jl. Bung Tomo,A,594,24,33,20261,-0.50875,117.13935,village
+30402993,SD Setia Samarinda,SD,private,64.72.02,64.72.02.1002,Baqa,Jl. Pangeran Bendahara Gg. Karya Muharram No. 52,B,129,6,6,20261,-0.51277,117.14826,district
+30405987,TKS ABA 5,TK,private,64.72.02,64.72.02.1002,Baqa,JL. LAMADUKELENG,B,26,2,2,20261,,,
+30405988,TK Negeri 5,TK,public,64.72.02,64.72.02.1002,Baqa,JL. BUNG TOMO,B,80,5,5,20261,-0.51125,117.14713,village
+69840734,TK KEMALA BHAYANGKARI 10,TK,private,64.72.02,64.72.02.1002,Baqa,SULTAN HASANUDDIN,B,33,3,3,20261,-0.51290,117.14230,village
+69840909,KB AL - KHAIR,SPS,private,64.72.02,64.72.02.1002,Baqa,PADAELO,B,25,2,2,20261,-0.50758,117.13692,village
+69914766,KB NUR LATIFAH,KB,private,64.72.02,64.72.02.1002,Baqa,Jl.Sultan HAsanuddin Gg.Langgar Blok B RT.08,C,91,7,6,20261,-0.51282,117.13893,village
+69966286,TAAM Al-Jihad Al-Awwalu,SPS,private,64.72.02,64.72.02.1002,Baqa,Jl.Bung Tomo Gg.Karya Putra,B,11,2,2,20261,,,
+70023744,TK IT IMAM SYAFI I 02,TK,private,64.72.02,64.72.02.1002,Baqa,Jl.Bung Tomo Gg.Ihsan Kel.Baqa,B,18,2,2,20261,,,
+30401129,SD Negeri 004 Samarinda Seberang,SD,public,64.72.02,64.72.02.1003,Mesjid,Jl. Mas Penghulu RT. 09 No. 126,A,286,12,19,20261,-0.51664,117.15150,village
+30401149,SD Islam Al Hikmah Samarinda,SD,private,64.72.02,64.72.02.1003,Mesjid,Jl. Tj. Jone No. 89 RT. 23,A,386,12,16,20261,-0.52478,117.14981,village
+30401311,SD Negeri 013 Samarinda Seberang,SD,public,64.72.02,64.72.02.1003,Mesjid,Jl. Mas Penghulu No. 20 RT.001 RW.003,B,278,12,16,20261,-0.51900,117.14900,village
+30401321,SD Negeri 011 Samarinda Seberang,SD,public,64.72.02,64.72.02.1003,Mesjid,Jl. Mas Penghulu RT. 01 No. 10,B,280,12,17,20261,-0.51830,117.14900,village
+30405986,TKS AL - HIKMAH,TK,private,64.72.02,64.72.02.1003,Mesjid,Jl. Tanjung Jone No.89 RT.23,B,80,5,4,20261,-0.52450,117.15031,village
+30405998,TKS 45,TK,private,64.72.02,64.72.02.1003,Mesjid,JL. P. BENDAHARA,,13,1,2,20261,-0.51653,117.14873,village
+60723323,MIS ARRAHMAH,MI,private,64.72.02,64.72.02.1003,Mesjid,JL.SOEKARNO HATTA KM 1,B,,,,20261,,,
+60723324,MIS ASH SHOBIRIN,MI,private,64.72.02,64.72.02.1003,Mesjid,JL. BUNG TOMO RT.16/18,B,,,,20261,,,
+60723325,MIS AT-TAQWA,MI,private,64.72.02,64.72.02.1003,Mesjid,JL.KURNIA MAKMUR RT.23,A,,,,20261,,,
+60723326,MIS DDI TANI AMAN,MI,private,64.72.02,64.72.02.1003,Mesjid,JL.SOEKARNO HATTA RT. 10,B,,,,20261,,,
+60723327,MIS MAARIF NU 003,MI,private,64.72.02,64.72.02.1003,Mesjid,JL. RUKUN GG. CEMPAKA RT.24 KEL. RAPAK DALAM,A,,,,20261,,,
+69853289,MTS. DARUL MUTA`ALLIMIN,MTs,private,64.72.02,64.72.02.1003,Mesjid,Jl.Mas Penghulu,A,,,,20261,-0.51630,117.14940,village
+69885941,RA. Nurrahman,RA,private,64.72.02,64.72.02.1003,Mesjid,Mas Penghulu Gang Mandala,B,,,,20261,,,
+30401188,SD Negeri 010 Samarinda Seberang,SD,public,64.72.02,64.72.02.1009,Mangkupalas,Jl. Teluk Bayur No. 102,B,668,24,35,20261,-0.52143,117.14826,village
+30401373,SD Negeri 009 Samarinda Seberang,SD,public,64.72.02,64.72.02.1009,Mangkupalas,Jl. Pattimura No. 73,B,559,23,33,20261,-0.52778,117.14948,village
+30404304,SMA Negeri 17 Samarinda,SMA,public,64.72.02,64.72.02.1009,Mangkupalas,Jl. Dwikora,B,464,14,27,20261,-0.52768,117.14946,village
+30405984,TKS Barunawati 2,TK,private,64.72.02,64.72.02.1009,Mangkupalas,Jl. Pattimura RT. 16 No. 03,B,32,2,2,20261,,,
+69840733,TK.MORIA,TK,private,64.72.02,64.72.02.1009,Mangkupalas,JL. PATTIMURA Gg. MANUNGGAL II,B,17,2,2,20261,-0.52700,117.14730,village
+69905234,TK TUNAS ILMU,TK,private,64.72.02,64.72.02.1009,Mangkupalas,Jl.Pattimura Gang Rahmad No.36,A,85,5,5,20261,-0.51958,117.14727,village
+P2961201,PKBM BINA WARGA,PKBM,private,64.72.02,64.72.02.1009,Mangkupalas,"JL. HARUN NAFSI No, 52 Rt. 010",,60,5,1,20261,,,
+30405606,SMP PGRI 7 Samarinda,SMP,private,64.72.02,64.72.02.1010,Tenun Samarinda,"Jl.Hos Cokroaminoto, Gg 5 RT 11",B,70,3,4,20261,-0.51860,117.14690,village
+69914771,TAAM AINUL MUHAJIR,SPS,private,64.72.02,64.72.02.1010,Tenun Samarinda,Jl.HOS Cokroaminota,B,17,2,2,20261,,,
+30401049,SLB C D UNTUNG TUAH,SLB,private,64.72.02,64.72.02.1011,Gunung Panjang,Jl. Samratulangi Rt 05 Kel. Gunung Panjang,C,36,12,10,20261,-0.53560,117.12250,village
+69840784,KB ASSA DIAH 3,KB,private,64.72.02,64.72.02.1011,Gunung Panjang,Jl. Ciptomangunkusumo Perum Bukit Pinang Bahari Blok Aa7 No.01k,,13,2,2,20261,,,
+69927109,KB PALAPA,KB,private,64.72.02,64.72.02.1011,Gunung Panjang,Jl.Samratulangi Gg.Gotong Royong,C,21,2,2,20261,,,
+69955217,SD IT Insan Karim,SD,private,64.72.02,64.72.02.1011,Gunung Panjang,Jl. Syahrani Dahlan RT. 8,B,159,6,9,20261,-0.54624,117.11854,village
+30315165,MAS DARUL IHSAN,MA,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,JL. SITI AISYAH RT. 28,A,,,,20261,-0.49440,117.13500,village
+30400956,SD Muhammadiyah 2 Samarinda,SD,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Siti Aisyah,A,859,30,39,20261,-0.49721,117.13381,village
+30400971,SD Negeri 017 samarinda Ulu,SD,public,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Pangeran Antasari Gg. Nusa Indah RT. 22 No. 50,B,148,6,8,20261,-0.49620,117.13004,village
+30400994,SD Negeri 019 Samarinda Ulu,SD,public,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Siti Aisyah Gg. 15 RT. 29 No. 68,B,362,14,19,20261,-0.49317,117.13372,village
+30401087,SMKS Muhammadiyah 2 Samarinda,SMK,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Siti aisyah No. 19,B,77,11,12,20261,-0.49760,117.13364,village
+30401125,SD Negeri 003 Samarinda Ulu,SD,public,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Raudah No. 25,B,218,12,17,20261,-0.49908,117.13048,village
+30403004,SMP Muhammadiyah 3 Samarinda,SMP,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Siti Asiyiah No. 19,A,141,6,15,20261,-0.49720,117.13430,village
+30404256,SMP Ma arif Samarinda,SMP,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. RE. Martadinata Raudah III RT. 12 No. 26,C,35,3,4,20261,-0.49698,117.13225,village
+30404265,SMAS Ma arif Samarinda,SMA,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jln. Raudah III,C,74,4,6,20261,-0.49698,117.13225,village
+30405920,TKS ABA 1,TK,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,JL. SITI AISYAH,B,77,5,8,20261,-0.49790,117.13380,village
+30405928,TKS AL RAUDAH,TK,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,JL. RAUDAH,B,18,1,4,20261,,,
+30405950,TK IT INSAN HANIF,TK,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,JL. TRISARI,B,11,1,1,20261,,,
+30410104,MTSS DARUL IHSAN,MTs,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,JL. SITI AISYAH,B,,,,20261,-0.45545,117.10144,district
+69752214,MIS AR-RAUDHAH,MI,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,JL. RAUDHAH.1 RT.07 NO 120,A,,,,20261,-0.47840,117.14080,district
+69840810,KB AN-NAJAH,KB,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Siti Aisyah Gang 4B RT.15,C,7,2,3,20261,-0.49607,117.13400,village
+70044159,MAS PRANATA CENDIKIA,MA,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jalan Suwandi Blok B,,,,,20261,,,
+70064131,TPA Matavhati Islamie Daycare 1,TPA,private,64.72.03,64.72.03.1001,Teluk Lerong Ilir,Jl. Wijaya Kusuma XII No. 15,,,,,20261,,,
+30400953,SD Katolik 1 WR. Soepratman Samarinda,SD,private,64.72.03,64.72.03.1002,Jawa,Jl. Pasundan RT. 19 No. 10,B,121,6,8,20261,-0.49620,117.13632,village
+30401075,SMKS Pemuda Samarinda,SMK,private,64.72.03,64.72.03.1002,Jawa,Jl. Gunung Cermai No. 4 RT.40 RW.1 Samarinda,B,16,3,6,20261,-0.50079,117.13522,village
+30401096,SD Negeri 001 Samarinda Ulu,SD,public,64.72.03,64.72.03.1002,Jawa,Jl. Pegunungan Bukit Barisan RT. 23 No. 77,A,367,15,24,20261,-0.49597,117.13971,village
+30401141,SD Negeri 002 Samarinda Ulu,SD,public,64.72.03,64.72.03.1002,Jawa,Jl. Bukit Barisan,B,85,6,10,20261,-0.49720,117.13840,village
+30403001,SMP Katolik 1 WR. Soepratman Samarinda,SMP,private,64.72.03,64.72.03.1002,Jawa,Jl. Gunung Merbabu No. 117 RT. 4,A,233,9,14,20261,-0.49932,117.13693,village
+30405916,TKS FAJAR HARAPAN,TK,private,64.72.03,64.72.03.1002,Jawa,JL. PASUNDAN GG. BUNTU RT. 25,B,24,2,3,20261,-0.49512,117.13716,village
+30405922,TKS ABA 4,TK,private,64.72.03,64.72.03.1002,Jawa,JL. BUKIT BARISAN NO.51A,B,32,2,2,20261,-0.49554,117.13962,village
+69865464,RA Al-Mubarokah,RA,private,64.72.03,64.72.03.1002,Jawa,Jl. Perniagaan Gg. Rahmat RT.37,B,,,,20261,,,
+69885943,RA. Perwanida Al Ikhlas,RA,private,64.72.03,64.72.03.1002,Jawa,A wahab Syahranie No.12,B,,,,20261,,,
+69983067,MIS TANWIRUL ISLAM SAMARINDA,MI,private,64.72.03,64.72.03.1002,Jawa,JL. P. SURYANATA GG H. RAHIM,B,,,,20261,,,
+70024793,KB MUMTAZ KID S,KB,private,64.72.03,64.72.03.1002,Jawa,Jl.Pasundan Gg.6C,C,9,2,1,20261,-0.49290,117.13790,village
+K0562716,LKP Vanilla Learning Center,Kursus,private,64.72.03,64.72.03.1002,Jawa,Jl. Ir.H.Juanda No.221B Rt.20 Samarinda 75124,B,,,,20261,-0.48300,117.13010,district
+P9997945,PKBM AR ROHIM,PKBM,private,64.72.03,64.72.03.1002,Jawa,Jl. Pasundan Gang 6 C,B,88,10,5,20261,-0.49300,117.13800,village
+30315164,MAN 1 SAMARINDA,MA,public,64.72.03,64.72.03.1004,Air Putih,JL. PANGERAN SURYANATA,A,,,,20261,-0.47927,117.12155,village
+30400976,SD Negeri 016 Samarinda Ulu,SD,public,64.72.03,64.72.03.1004,Air Putih,Jl. Pangeran Suryanata,B,362,12,17,20261,-0.47993,117.12512,village
+30401001,SD Negeri 020 Samarinda Ulu,SD,public,64.72.03,64.72.03.1004,Air Putih,Jl. Ir. H. Juanda Komplek Batu Alam Permai,B,146,6,8,20261,-0.47648,117.13085,district
+30401032,SMP Negeri 4 Samarinda,SMP,public,64.72.03,64.72.03.1004,Air Putih,Jl. Ir. H. Juanda RT. 17 No.14,A,1059,32,52,20261,-0.48430,117.12910,village
+30401033,SMP Negeri 5 Samarinda,SMP,public,64.72.03,64.72.03.1004,Air Putih,Jl. Ir. H. Juanda No. 18,A,847,27,45,20261,-0.48538,117.12950,village
+30401051,SMA Negeri 5 Samarinda,SMA,public,64.72.03,64.72.03.1004,Air Putih,Jl.Ir. H. Juanda No. 01 RT. 17,A,1109,30,61,20261,-0.48431,117.12814,village
+30401058,SMA Negeri 3 Samarinda,SMA,public,64.72.03,64.72.03.1004,Air Putih,Jl. Ir. H. Juanda No. 20 RT. 17,A,1252,34,68,20261,-0.48560,117.12900,village
+30401130,SD Negeri 004 Samarinda Ulu,SD,public,64.72.03,64.72.03.1004,Air Putih,Jl. Pangeran Suryanata,B,434,17,23,20261,-0.48120,117.12608,village
+30401305,SD Negeri 010 Samarinda Ulu,SD,public,64.72.03,64.72.03.1004,Air Putih,Jl. Pangeran Suryanata,A,503,18,24,20261,-0.47479,117.12248,village
+30405921,TKS ABA 3,TK,private,64.72.03,64.72.03.1004,Air Putih,Jalan MT. Haryono Rawasari I RT. 12 No. 41,A,126,8,8,20261,-0.48330,117.12440,village
+30405924,TKS AL HIDAYAH 2,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. ALAM PERMAI I NO. 18,B,27,2,2,20261,-0.48320,117.12830,village
+30405929,TKS ALAM PERMAI,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. ANGGEK MERAH IV NO. 72,,5,1,1,20261,-0.47680,117.13098,district
+30405932,TK AS SADIAH 1,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. IR. H. JUANDA GG. TRIDAYA,B,32,3,4,20261,,,
+30405953,TK ISLAM AL - AZHAR,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. AW. SYAHRANI KOMP.GURU SD BLOK.AD NO.07,B,9,1,1,20261,,,
+30405958,TKS ISLAM DARUL FALAH 6,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. PANGERAN SURYANATA,C,18,1,1,20261,-0.47670,117.12360,village
+30405960,TK ISLAM SUBULUSSALAM,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. PANGERAN SURYANATA,B,29,2,3,20261,,,
+30405961,TKS ITTIHAD,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. IR. H. JUANDA KOMP WIJAYA KUSUMA V,B,23,2,2,20261,,,
+30405964,TKS KARTIKA V 11,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. PANGERAN SURYANATA,A,75,5,6,20261,-0.48360,117.12621,village
+30405967,TKS WIJAYA KUSUMA,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. WIJAYA KUSUMA IV,B,13,2,2,20261,-0.48440,117.13130,village
+30409863,TK MELATI PUTIH PLUS,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. P. SURYANATA KOMP. BATU PUTIH PERMAI,C,45,4,3,20261,-0.47420,117.12170,village
+30410102,MTSS ANTASARI,MTs,private,64.72.03,64.72.03.1004,Air Putih,JL. PANGERAN ANTASARI NO. 4,A,,,,20261,-0.48510,117.12690,village
+60723328,MIS AT-TAUFIQ,MI,private,64.72.03,64.72.03.1004,Air Putih,JL.P.SURYANATA RT.38 NO.32,B,,,,20261,-0.46198,117.13072,district
+60723329,MIS SULLAMUL HIDAYAH,MI,private,64.72.03,64.72.03.1004,Air Putih,JL.PANGERAN ANTASARI NO.04,B,,,,20261,-0.42600,117.12719,district
+69830106,SD Daarul Falihin Islamic School Samarinda,SD,private,64.72.03,64.72.03.1004,Air Putih,Jl. Anggrek Merah No. 1 RT. 25 Komp. Batu Alam Permai,C,105,6,8,20261,-0.47845,117.13063,village
+69840740,TK ABA 15,TK,private,64.72.03,64.72.03.1004,Air Putih,PANGERAN ANTASARI II,B,36,3,3,20261,-0.49213,117.12955,village
+69840741,TK DAARUL FALIHIN,TK,private,64.72.03,64.72.03.1004,Air Putih,Jl. ANGGREK MERAH NO 1,B,41,3,4,20261,,,
+69840834,KB CERDAS CERIA KIDS CLUB,KB,private,64.72.03,64.72.03.1004,Air Putih,Jl. Ir. H. Juanda 1 Perum BAP Angrek Merpati 1 No. 104 Rt.22,C,10,1,1,20261,-0.47910,117.13000,village
+69840837,KB MELATI PUTIH,KB,private,64.72.03,64.72.03.1004,Air Putih,JL. P. SURYANATA KOMP. BATU PUTIH PERMAI,B,26,2,4,20261,-0.47420,117.12170,village
+69840838,KB WIJAYA KUSUMA,KB,private,64.72.03,64.72.03.1004,Air Putih,Wijaya Kesuma IV No.1 RT. 16,C,7,1,1,20261,-0.48420,117.13190,village
+69840840,KB.ULINNUHA,KB,private,64.72.03,64.72.03.1004,Air Putih,JL.JUANDA KOMP.WIJAYA KUSUMA Va PERUM GURU SMP 5,C,11,2,1,20261,,,
+69840841,KB AS-SA DIAH,KB,private,64.72.03,64.72.03.1004,Air Putih,Jl.Tridaya no 65 rt 007,,,,,20261,-0.48519,117.12751,village
+69840842,KB AISYIYAH 3,KB,private,64.72.03,64.72.03.1004,Air Putih,Jl.MT.HARYONO RAWASARI 1 RT 12,,,,,20261,,,
+69840844,KB. WIDYA AKSARA,KB,private,64.72.03,64.72.03.1004,Air Putih,JL. WIJAYA KUSUMA VI NO. 52,,11,2,1,20261,-0.49730,117.13430,district
+69840845,KB AL HIDAYAH,KB,private,64.72.03,64.72.03.1004,Air Putih,ALAM PERMAI I,B,7,1,1,20261,-0.48346,117.12842,village
+69851110,MAS As-Sa`adiyah,MA,private,64.72.03,64.72.03.1004,Air Putih,Jln.P.Suryanata GG. Gafur PAL LIMA,A,,,,20261,-0.43570,117.11008,district
+69905176,TPA CITRA BANGSA,TPA,private,64.72.03,64.72.03.1004,Air Putih,Jl.P.Suryanata Perum Batu Putih RT.34,C,12,2,3,20261,-0.47403,117.12156,village
+69907285,KB RAUDHATUL JANNAH,KB,private,64.72.03,64.72.03.1004,Air Putih,Jl.P.Suryanata Gg.Berkah RT.30 No.165,C,20,2,2,20261,-0.47690,117.12290,village
+69933200,TK IT Salsabila,TK,private,64.72.03,64.72.03.1004,Air Putih,Jl.P.Suryanata Perum Graha Indah,C,16,1,1,20261,,,
+69966347,TK Islam Raudhatul Jannah,TK,private,64.72.03,64.72.03.1004,Air Putih,Jl.P.Suryanata Gg.Berkah RT.30,B,51,3,4,20261,-0.47656,117.12182,village
+69985854,SD IT Ar-Risalah,SD,private,64.72.03,64.72.03.1004,Air Putih,"Jl. Pangeran Suryanata, Gang Hikmah 2",B,309,12,14,20261,-0.47520,117.12160,village
+70012598,SD Alam Samarinda,SD,private,64.72.03,64.72.03.1004,Air Putih,Jalan P. Suryanata Perum Graha Indah Blok Ai No.2,B,169,7,9,20261,-0.48250,117.11820,village
+70036943,TKIT AR-RISALAH,TK,private,64.72.03,64.72.03.1004,Air Putih,JL. Pangeran Suryanata Gg. Hikmah 2 Rt. 31,B,73,6,6,20261,-0.47550,117.12181,village
+70060411,SMP ALAM SAMARINDA,SMP,private,64.72.03,64.72.03.1004,Air Putih,JL. P. SURYANATA PERUM GRAHA INDAH BLOK AI RT: 49,,23,2,1,20261,,,
+70061125,SMP Plus Salsabila Samarinda,SMP,private,64.72.03,64.72.03.1004,Air Putih,Jl. P. Suryanata Perum Graha Indah Blok AE No. 02,,95,6,11,20261,-0.48111,117.11875,village
+70063438,TK ALAM SAMARINDA,TK,private,64.72.03,64.72.03.1004,Air Putih,Jl. Pangeran Suryanata Prum Graha Indah Blok. Ai No. 2,,,,1,20261,,,
+K0562710,LKP Ghanesa,Kursus,private,64.72.03,64.72.03.1004,Air Putih,Jl . Ir. H. Juanda Rt 18,,,,,20261,,,
+K0562717,LKP Multi Sarana Informatika,Kursus,private,64.72.03,64.72.03.1004,Air Putih,Jl. KH. Siradj Salman No. 35 RT. 02 Samarinda,A,,,,20261,-0.49090,117.12720,village
+K5667386,LKP ROSALINA SALON,Kursus,private,64.72.03,64.72.03.1004,Air Putih,JL. PANGERAN ANTASARI NO. 34 RT. 62,B,,,,20261,,,
+K5667959,LKP GHANESA COLLEGE (Program 1 tahun),Kursus,private,64.72.03,64.72.03.1004,Air Putih,JL. Juanda No. 18,B,,,,20261,,,
+K5668997,LKP BINA PEREMPUAN BKOW,Kursus,private,64.72.03,64.72.03.1004,Air Putih,"Jl. M. Yamin Komp. Mall Lembusuana Rt. 03 Kota Samarinda, Kalimantan Timur",,,,,20261,,,
+K9722376,LKP Ganesha Operation,Kursus,private,64.72.03,64.72.03.1004,Air Putih,Jl. Juanda No. 223,,,,,20261,-0.48914,117.11695,village
+P2960435,PKBM CITRA BANGSA,PKBM,private,64.72.03,64.72.03.1004,Air Putih,P.Suryanata Perum Batu Putih Permai,C,87,5,5,20261,-0.47416,117.12123,village
+30400991,SD Negeri 021 Samarinda Ulu,SD,public,64.72.03,64.72.03.1005,Sidodadi,Jl. Trisari RT. 20,B,174,9,13,20261,-0.48421,117.14475,village
+30401088,SMKS Muhammadiyah 3 Samarinda,SMK,private,64.72.03,64.72.03.1005,Sidodadi,Jl. Delima Dalam RT. 53,A,423,14,13,20261,-0.47940,117.14000,village
+30401329,SD Negeri 015 Samarinda Ulu,SD,public,64.72.03,64.72.03.1005,Sidodadi,Jl. Anggur,B,262,12,16,20261,-0.47861,117.13905,village
+30401343,SD Negeri 005 Samarinda Ulu,SD,public,64.72.03,64.72.03.1005,Sidodadi,Jl. Dr Sutomo Rt.40,A,679,24,33,20261,-0.47850,117.14660,village
+30405917,TK ISLAM AL - FALAH,TK,private,64.72.03,64.72.03.1005,Sidodadi,JL. DR. SOETOMO GG. 8,B,31,2,2,20261,-0.47786,117.14897,village
+30405927,TK AL MA RUF,TK,private,64.72.03,64.72.03.1005,Sidodadi,JL. Bengkinang Vorvoo,B,30,3,4,20261,,,
+30405980,TKS TUNAS RIMBA 2,TK,private,64.72.03,64.72.03.1005,Sidodadi,JL. MANGGIS VOORFO NO. 63 SEGIRI,C,29,3,4,20261,-0.47538,117.14399,village
+30406093,TKS AL MUTTAQIN,TK,private,64.72.03,64.72.03.1005,Sidodadi,JL. TRISARI,,,,1,20261,,,
+69840817,KB ANYELIR,KB,private,64.72.03,64.72.03.1005,Sidodadi,Jl.Letjend. Suprapto No.07 RT.43,C,24,2,4,20261,-0.47390,117.14299,village
+69840818,KB BUDI RAHAYU,KB,private,64.72.03,64.72.03.1005,Sidodadi,Jl.Ontel 5b No.27b RT.18,C,3,3,2,20261,,,
+69840821,KB AS SUMAYYAH,KB,private,64.72.03,64.72.03.1005,Sidodadi,Jl. Wiraguna Gg. Damai RT. 04 No. 63,B,16,2,2,20261,-0.48787,117.13656,village
+69840823,KB MUNAJAT ILMI,KB,private,64.72.03,64.72.03.1005,Sidodadi,Jl.Wiratama Gg.Palm Baru Rt.01 No.22,B,24,2,2,20261,-0.49089,117.13580,district
+69840824,KB IT INSAN HANIF,KB,private,64.72.03,64.72.03.1005,Sidodadi,JL.TRISARI,B,17,3,1,20261,,,
+69840904,TPA RUHUI RAHAYU,TPA,private,64.72.03,64.72.03.1005,Sidodadi,Jln. Letjend Suprapto RT.43 NO. 07,,16,2,3,20261,-0.47374,117.14299,village
+69905593,KB KHALIFAH,KB,private,64.72.03,64.72.03.1005,Sidodadi,Jl.Delima No.44,C,,,2,20261,,,
+69927147,KB ISLAM AL-KAUTSAR,KB,private,64.72.03,64.72.03.1005,Sidodadi,Jl.Angklung No.5 Komp.Prevab Segiri,,9,1,1,20261,,,
+70031019,SD IT Umar Bin Khattab,SD,private,64.72.03,64.72.03.1005,Sidodadi,Jl. Anggur Perumahan Griya Anggur No. 10A RT. 54,B,228,11,13,20261,-0.48081,117.13621,village
+70031750,KB CAKRAWALA KAKI LANGIT,KB,private,64.72.03,64.72.03.1005,Sidodadi,JL.Anggur GG SD RT 55,C,47,3,3,20261,,,
+70038717,TK KHALIFAH,TK,private,64.72.03,64.72.03.1005,Sidodadi,JL. Delima No.32 Rt.49,B,12,1,1,20261,,,
+70056256,TK ISLAM MATAVHATI,TK,private,64.72.03,64.72.03.1005,Sidodadi,Jalan Ramania Nomor 89,,10,1,1,20261,-0.47575,117.14298,village
+70061720,TK BUDI RAHAYU,TK,private,64.72.03,64.72.03.1005,Sidodadi,Jl. Ontel 5B No. 27 B RT.18,,,,1,20261,,,
+70063440,TPA Matavhati Islamic Daycare 2,TPA,private,64.72.03,64.72.03.1005,Sidodadi,Jl. Ramania No. 89 Rt. 45,,,,,20261,,,
+K5669361,LKP ROBOTIKA EDUTAMA,Kursus,private,64.72.03,64.72.03.1005,Sidodadi,Jl. Cempedak No. 9 Ruko 3,,,,,20261,-0.47500,117.14260,village
+30400966,SD Negeri 018 Samarinda Ulu,SD,public,64.72.03,64.72.03.1006,Air Hitam,Jl. Juanda 8,B,467,20,26,20261,-0.47502,117.13485,village
+30401025,SMP Negeri 1 Samarinda,SMP,public,64.72.03,64.72.03.1006,Air Hitam,Jl. Drs. H. Anang Hasyim,A,1043,33,54,20261,-0.46773,117.12964,village
+30401035,SMP Negeri 7 Samarinda,SMP,public,64.72.03,64.72.03.1006,Air Hitam,Jl. H.M. Kadrie Oening,A,901,29,49,20261,-0.47227,117.13136,village
+30401066,SMA Negeri 1 Samarinda,SMA,public,64.72.03,64.72.03.1006,Air Hitam,Jl. Drs. H. Anang Hasyim,A,1268,35,64,20261,-0.46555,117.12984,village
+30401070,SMKS Istiqomah Muhammadiyah 4 Samarinda,SMK,private,64.72.03,64.72.03.1006,Air Hitam,Jl. A.W. Syahranie RT. 25,B,649,25,25,20261,-0.46492,117.13831,village
+30401081,SMK Negeri 2 Samarinda,SMK,public,64.72.03,64.72.03.1006,Air Hitam,Jl. A. Wahab Syahranie,A,1464,45,88,20261,-0.47103,117.13896,village
+30404118,SMP IT Cordova Samarinda,SMP,private,64.72.03,64.72.03.1006,Air Hitam,"Jl. Drs. H. Anang Hasyim, Komplek Perum. Kehutanan RT. 20",A,443,15,28,20261,-0.46832,117.13037,village
+30404250,SD IT Cordova Samarinda,SD,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Kadrie Oening Komplek Perumahan Kehutanan,A,755,24,35,20261,-0.46820,117.13017,village
+30405706,SMK Negeri 17 Samarinda,SMK,public,64.72.03,64.72.03.1006,Air Hitam,Jl. Kadrie Oening Rt. 17,A,622,21,41,20261,-0.47202,117.13034,village
+30405933,TKS AZ ZAHRO,TK,private,64.72.03,64.72.03.1006,Air Hitam,JL.DRS.H.ANANG HASYIM KOMPLEK KEHUTANAN BLOK D2,B,23,2,3,20261,,,
+30405941,TKS ENGGANG PUTIH,TK,private,64.72.03,64.72.03.1006,Air Hitam,JL. JUANDA 8 BELIMBING 10 RT.7,C,28,3,4,20261,-0.48150,117.13494,district
+30405957,TKS ISLAM DARUL FALAH 4,TK,private,64.72.03,64.72.03.1006,Air Hitam,JL. A. WAHAB SYAHRANI GG. 11 RT. 26 NO.12,B,41,3,4,20261,-0.46118,117.13967,village
+30405962,TK JAGOAN BANGSA,TK,private,64.72.03,64.72.03.1006,Air Hitam,JL. DRS.H.ANANG HASYIM,B,16,2,4,20261,-0.47140,117.12970,village
+69840906,TPA CERDAS CERIA KIDS CLUB,TPA,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Ir. H. Juanda 1 Perum BAP Angrek Merpati 1 No. 104 Rt.22,B,11,1,2,20261,,,
+69853292,mts Muhammadiyah 1 Samarinda,MTs,private,64.72.03,64.72.03.1006,Air Hitam,Abdul Wahab Syahranie RT.25,A,,,,20261,-0.46530,117.13840,village
+69889019,Sekolah Khusus Pelita Bunda,SLB,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Juanda 1D No.31,B,61,12,15,20261,-0.46961,117.14303,district
+69896871,KB SELYCA,KB,private,64.72.03,64.72.03.1006,Air Hitam,Jl. HM. Kadrie Oening No.143,A,27,4,9,20261,-0.47390,117.13060,village
+69896881,TK SELYCA,TK,private,64.72.03,64.72.03.1006,Air Hitam,Jl. HM. Kadrie Oening No.143,A,56,5,7,20261,-0.47370,117.13060,village
+69949248,SD Selyca,SD,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Kadrie Oening,A,122,6,11,20261,-0.47400,117.13050,village
+70002849,SD Islam Al Quds,SD,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Polder Air Hitam,A,341,14,17,20261,-0.46980,117.13910,district
+70043455,SD Tahfidz An-Najmiyatul Jannah,SD,private,64.72.03,64.72.03.1006,Air Hitam,Jln Abdul Wahab Syahranie No 101 RT. 29,,148,7,7,20261,-0.46020,117.13970,village
+70043935,SMP SELYCA ISLAMIC SCHOOL,SMP,private,64.72.03,64.72.03.1006,Air Hitam,JL. H.M. KADRIE OENING RT. 17 NO. 143,A,28,3,7,20261,,,
+70048113,TK Tahfidz RHQ,TK,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Aw. Syahranie No. 101 Rt. 29.,B,73,4,5,20261,,,
+70050885,TK TAHFIDZ AL QUDS,TK,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Aw. Syahranie Polder Air Hitam Rt. 21,B,55,3,3,20261,,,
+70051940,TK TEKNOKIDS,TK,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Juanda 8 Plaza Ruko A02,B,18,2,1,20261,,,
+70059743,MA Hayfa Islamic Boarding School,MA,private,64.72.03,64.72.03.1006,Air Hitam,Jalan Polder. RT 21,,,,,20261,,,
+70064487,KB Tahfidz RHQ,KB,private,64.72.03,64.72.03.1006,Air Hitam,"Jl. Abdul Wahab Syahrani, Prum. Garden Hills No. 16",,,,,20261,,,
+K9999776,LKP Briton English Education,Kursus,private,64.72.03,64.72.03.1006,Air Hitam,Jl. Kadrie Oening Ruko No. 6,,,,,20261,,,
+30401027,SMP Negeri 22 Samarinda,SMP,public,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Pahlawan No. 36,A,1115,33,52,20261,-0.48690,117.14800,village
+30401089,SMK Negeri 1 Samarinda,SMK,public,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Pahlawan No. 4,A,1233,36,65,20261,-0.48733,117.14732,village
+30401339,SD Negeri 006 Samarinda Ulu,SD,public,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Piano,B,295,12,18,20261,-0.48790,117.14940,village
+30401358,SD Negeri 009 Samarinda Ulu,SD,public,64.72.03,64.72.03.1007,Dadi Mulya,Jl. KS. Tubun Dalam,A,616,23,34,20261,-0.48700,117.14089,district
+30401368,SD Negeri 007 Samarinda Ulu,SD,public,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Piano,B,589,24,33,20261,-0.48860,117.14910,village
+30404271,SMKS TI Airlangga,SMK,private,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Pahlawan 2A Samarinda,B,230,12,18,20261,-0.48512,117.14831,village
+30404605,SMK Negeri 9 Samarinda,SMK,public,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Piano No. 33,B,627,23,44,20261,-0.48760,117.14970,village
+30405931,TK Negeri 15 Samarinda,TK,public,64.72.03,64.72.03.1007,Dadi Mulya,JL. KS TUBUN,B,29,2,2,20261,-0.49360,117.14280,village
+30405956,TKS ISLAM AL KAUTSAR,TK,private,64.72.03,64.72.03.1007,Dadi Mulya,JL. ANGKLUNG NO. 5,A,56,5,8,20261,-0.42651,117.10803,district
+30405979,TKS ISLAM TUNAS KARTINI,TK,private,64.72.03,64.72.03.1007,Dadi Mulya,JL. WOLTER MONGINSIDI Gg. 6 NO. 07 RT. 40,B,51,4,4,20261,-0.48720,117.14410,village
+69840814,KB AL-MUBAROKAH,KB,private,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Perniagaan Gang Rahmat RT.37,B,29,3,4,20261,-0.48449,117.15048,village
+69840910,SPS BUDI LUHUR,SPS,private,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Dr. Wahidin Sudiro Husodo No. 44 RT.10,B,22,2,4,20261,-0.49130,117.14100,village
+69885945,RA. Tarbiyatussibyan,RA,private,64.72.03,64.72.03.1007,Dadi Mulya,J.Dr.Wahidin Sudiro Husodo (Jl. Ks. Tubun Dalam Perum BHIMEX) RT. 12,B,,,,20261,,,
+69944029,TPA SANGGAR RUBINHA,TPA,private,64.72.03,64.72.03.1007,Dadi Mulya,Jl.Kulintang No.34,B,15,2,3,20261,,,
+K0562745,LKP El Rahma Education Centre,Kursus,private,64.72.03,64.72.03.1007,Dadi Mulya,"Jl. KS. Tubun Dalam, No. 18. Rt. 11",A,,,,20261,-0.49150,117.13940,village
+K9990000,LKP. Golden Gate Education,Kursus,private,64.72.03,64.72.03.1007,Dadi Mulya,Jl. Pahlawan F 5 C Samarinda,,,,,20261,,,
+K9990426,LKP ELEKTRON,Kursus,private,64.72.03,64.72.03.1007,Dadi Mulya,JL. WOLTER MONGINSIDI NO. 16 RT. 20,,,,,20261,-0.48820,117.14386,village
+30400926,SD Negeri 027 Samarinda Ulu,SD,public,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Pramuka,B,506,18,26,20261,-0.46409,117.15363,village
+30401024,SMP Kristen Immanuel Samarinda,SMP,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Limau No.50 Vorvo Samarinda,B,21,3,3,20261,-0.46908,117.14592,village
+30401062,SMA Kristen Immanuel Samarinda,SMA,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Limau No.50 Vorvo Samarinda,B,13,3,7,20261,-0.46978,117.14581,village
+30401322,SD Negeri 012 Samarinda Ulu,SD,public,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A. Wahab Syahranie,A,581,20,27,20261,-0.46171,117.14017,village
+30401364,SD Negeri 008 Samarinda Ulu,SD,public,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Kedondong Vorfo,A,708,24,35,20261,-0.47157,117.14540,village
+30404358,SMP Tunas Kelapa Samarinda,SMP,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Moch. Yamin No. 6,A,47,3,5,20261,-0.47334,117.14787,village
+30404598,SMAS Tunas Kelapa Samarinda,SMA,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. M. Yamin No.6 Samarinda,A,70,3,6,20261,-0.47320,117.14790,village
+30405837,SD Islam Fastabiqul Khairat Samarinda,SD,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A. Wahab Syahranie RT. 14,A,561,23,35,20261,-0.45520,117.14160,village
+30405914,TK Negeri 1,TK,public,64.72.03,64.72.03.1008,Gunung Kelua,JL. LAI NO. 32,A,243,16,25,20261,-0.47202,117.14528,village
+30405942,TK FASTABIQUL KHAIRAT,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,JL. AW. SYAHRANI RT. 14,A,71,6,11,20261,-0.45692,117.14062,village
+30405951,TKS IMMANUEL,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,JL. Limau N0.50 Voorvo Rt.06 Kel.Gunung Kelua Samarinda Ulu Kalimantan Timut,B,18,1,2,20261,-0.46937,117.14598,village
+30406249,SMP IT Al Firdaus Samarinda,SMP,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A.W. Syahrani Gg. Wangi Blok G No. 123 RT.14,B,65,3,11,20261,-0.46067,117.14172,village
+30409865,SD Al - Firdaus Islamic School Samarinda,SD,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A. Wahab Syahrani Gg. 8 No. 99 RT. 14,B,458,18,23,20261,-0.46090,117.14220,village
+69774828,SLB MUTIARA KASIH,SLB,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A.wahab Syahrani Gg. I,B,58,12,5,20261,-0.46890,117.14200,village
+69788222,MAS AL-USWAH,MA,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A. W. Syahranie RT. 14 Gg. 8 No. 99,B,,,,20261,-0.46080,117.14170,village
+69840826,KB PELITA BUNDA,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,Markisa No.58,B,,,2,20261,-0.46950,117.14294,village
+69840827,KB KEBUN KITA,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,Kedondong Dalam V,B,65,5,8,20261,-0.46970,117.14380,village
+69840829,KB Ceria,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,M. YAMIN NO.04 SAMARINDA,B,58,5,5,20261,-0.47530,117.14700,village
+69840830,KB TULABUL ILMI,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,Masjid Sultan Sulaiman Jl. H. Suwandi III RT. 24,B,25,2,2,20261,-0.46555,117.14684,village
+69840905,TPA CERIA,TPA,private,64.72.03,64.72.03.1008,Gunung Kelua,M. Yamin No.4,B,35,3,2,20261,-0.47420,117.14640,village
+69840911,TPA KEBUN KITA,TPA,private,64.72.03,64.72.03.1008,Gunung Kelua,JL. Kedondong Dalam V,A,48,6,9,20261,-0.46960,117.14440,village
+69899063,KB ZALFA NAQIYYA,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. A. Wahab Syahranie Gg.Kejaksaan RT.35 No.27,B,15,2,2,20261,-0.46509,117.13998,village
+69959994,TK ESA CIPTA HARAPAN,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,"Jl.M.Yamin, Komp Ruko Mall Lembuswana Blok A02-A03",B,46,3,2,20261,-0.47477,117.14648,village
+69962712,KB ESA CIPTA HARAPAN,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,"Jl.M.Yamin, Komp Ruko Mall Lembuswana Blok A02-03",C,20,2,,20261,-0.47507,117.14722,village
+69967124,SD Kristen Immanuel,SD,private,64.72.03,64.72.03.1008,Gunung Kelua,"Jln. Limau, Nomor 50 Voorvo",B,34,6,7,20261,-0.47034,117.14667,village
+69970724,SMP Fastabiqul Khairat,SMP,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Ruhui Rahayu 1,A,262,9,12,20261,-0.47184,117.15040,village
+69979407,TK QUR ANI AL FIRDAUS,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl.A.Wahab Syahranie Gg.8 RT.14 No.99,A,52,3,4,20261,-0.46086,117.14217,village
+70005050,KB NEGERI 1,KB,public,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Lai Voorvo,A,,,1,20261,,,
+70007239,SMA FASTABIQUL KHAIRAT,SMA,private,64.72.03,64.72.03.1008,Gunung Kelua,"Jl. Ruhui Rahayu 1, RT.20",A,100,4,17,20261,-0.47110,117.15090,village
+70007292,TK MAHKOTA KELIR,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. S. Parman Komp. Mall Lembuswana Blok. F 20-21,B,23,2,4,20261,-0.47516,117.14731,village
+70008497,KB MAHKOTA KELIR,KB,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. S. Parman Komp. Mall Lembuswana Blok. F 20-21,B,11,1,1,20261,,,
+70013652,TPA TUNAS PRAJA,TPA,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Lai Voorvo,C,20,2,5,20261,,,
+70052852,TK Kebun Kita,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Kedondong Dalam V No.85 Vorfo,,57,3,3,20261,,,
+70060184,TK ALIF ZALFA NAQIYYA,TK,private,64.72.03,64.72.03.1008,Gunung Kelua,JL. A. WAHAB SYAHRANI GG. KEJAKSAAN RT.35 NO.27,,11,1,,20261,,,
+K9989765,LKP Yayasan Eduka Bahasa Global,Kursus,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. S. Parman Ruko Mall Lembuswana Blok D,,,,,20261,,,
+P2961423,PKBM KEDONDONG,PKBM,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Kedondong Dalam V No. 85 Rt. 07 Vorfoo,A,824,27,28,20261,-0.46950,117.14420,village
+P9996805,SKB NEGERI 2 SAMARINDA,SKB,public,64.72.03,64.72.03.1008,Gunung Kelua,Jl. S. Parman. No. 1 A Rt. 01,B,479,34,13,20261,-0.47540,117.15040,village
+P9998741,PKBM ABDI PRAJA,PKBM,private,64.72.03,64.72.03.1008,Gunung Kelua,Jl. Lai No. 04 Komplek Vorvo Rt. 04,C,69,8,8,20261,-0.47250,117.14490,village
+30315166,MAS MIC,MA,private,64.72.03,64.72.03.1009,Bukit Pinang,JL. MANUNGGAL BUKTI DURIAN,B,,,,20261,-0.46339,117.11114,village
+30401040,SMP Negeri 24 Samarinda,SMP,public,64.72.03,64.72.03.1009,Bukit Pinang,Jl. Pangeran Suryanata,A,448,15,25,20261,-0.46350,117.11760,village
+30401312,SD Negeri 014 Samarinda Ulu,SD,public,64.72.03,64.72.03.1009,Bukit Pinang,Jl. Pangeran Suryanata,B,266,10,11,20261,-0.44738,117.10040,village
+30401328,SD Negeri 013 Samarinda Ulu,SD,public,64.72.03,64.72.03.1009,Bukit Pinang,Jl. Pangeran Suryanata,B,387,15,23,20261,-0.46458,117.11921,village
+30404258,SMP Negeri 39 Samarinda,SMP,public,64.72.03,64.72.03.1009,Bukit Pinang,Jl. Pangeran Suryanata RT. 16,B,92,4,11,20261,-0.44705,117.10064,village
+30410105,MTSS TEKNOLOGI MIC,MTs,private,64.72.03,64.72.03.1009,Bukit Pinang,JL. MANUNGGAL BUKIT PINANG,B,,,,20261,-0.43623,117.12437,district
+69840743,TK ISLAM RUHAMAA,TK,private,64.72.03,64.72.03.1009,Bukit Pinang,JLN. SURYANATA KOMP. RUHAMAA BUKIT PINANG,B,30,3,2,20261,-0.46280,117.11650,village
+69840846,KB PLUS PURI KENCANA,KB,private,64.72.03,64.72.03.1009,Bukit Pinang,P. Suryanata Perum Puspita Bukit Pinang Blok OO No.1,B,35,4,6,20261,-0.46550,117.11420,village
+69853287,MTsS As-Sa`adiyah,MTs,private,64.72.03,64.72.03.1009,Bukit Pinang,Jl. P. Suryanata Gang Julak Gafur RT. 04,B,,,,20261,-0.46110,117.12030,village
+69885944,RA. As-SaAdiyah,RA,private,64.72.03,64.72.03.1009,Bukit Pinang,Jl. P Suryanata Gang Julak Gafur RT 04 no. 32,C,,,,20261,,,
+69950015,SMA Islam Terpadu Granada,SMA,private,64.72.03,64.72.03.1009,Bukit Pinang,"Jl.H.M. Ardhans, Ringroad 3, RT.01",A,375,13,30,20261,-0.45804,117.12594,village
+30401304,SD Negeri 004 Samarinda Ilir,SD,public,64.72.04,64.72.04.1001,Selili,Jl. Lumba-lumba Gg. 1,A,468,18,25,20261,-0.50899,117.15909,village
+30401309,SD Negeri 006 Samarinda Ilir,SD,public,64.72.04,64.72.04.1001,Selili,Jl. Lumba-lumba RT. 15,B,193,7,11,20261,-0.52010,117.15850,village
+30405940,TKS Dharma Mama,TK,private,64.72.04,64.72.04.1001,Selili,Jl. Sultan Alimuddin RT.23/24 RW.08 Gg. Bakri/Darma,C,16,2,3,20261,-0.52572,117.16267,village
+60723321,MIN 2 SAMARINDA,MI,public,64.72.04,64.72.04.1001,Selili,JL.SULTAN ALIMUDDIN RT.26 SELILI,A,,,,20261,,,
+69751007,RAS AL - HUDA,RA,private,64.72.04,64.72.04.1001,Selili,JL. S. ALIMUDDIN GG. PERINTIS RT.19 KEL. SELILI,B,,,,20261,-0.52261,117.16275,village
+69911418,KB QAMARUL HUDA,KB,private,64.72.04,64.72.04.1001,Selili,Jl. Lumba lumba Rt. 05,B,10,4,4,20261,-0.50914,117.15850,village
+30401015,SMP Negeri 21 Samarinda,SMP,public,64.72.04,64.72.04.1002,Sungai Dama,Jl. Tongkol No.16 RT. 02,A,939,28,46,20261,-0.50720,117.15815,village
+30402987,SD Islam Tarbiyatul Athfal Samarinda,SD,private,64.72.04,64.72.04.1002,Sungai Dama,Jl. Otto Iskandardinata RT. 23,B,100,6,8,20261,-0.50357,117.16045,village
+69840770,KB GELATIK MUDA,KB,private,64.72.04,64.72.04.1002,Sungai Dama,"Jln. Otto Iskandardinata No. 13 RT.26, Samarinda Ilir",C,7,1,1,20261,-0.50456,117.16178,village
+70057699,TK CAHAYA MUSLIM,TK,private,64.72.04,64.72.04.1002,Sungai Dama,Jl. Otto Iskandardinata Gg. Steling Rt. 30 No. 08,,25,4,4,20261,,,
+K0562661,LKP Bina Prestasi Center,Kursus,private,64.72.04,64.72.04.1002,Sungai Dama,"Jl. Biawan Gg.2 Rt.11 No.41 Kec. Samarinda Ilir Samarinda, Kaltim 75116",,,,,20261,-0.49660,117.16340,district
+30400980,SD Negeri 008 Samarinda Ilir,SD,public,64.72.04,64.72.04.1003,Sidomulyo,Jl. Biawan Gg. 2,B,337,12,16,20261,-0.49767,117.16294,village
+30401034,SMP Negeri 6 Samarinda,SMP,public,64.72.04,64.72.04.1003,Sidomulyo,Jl. Jend. Urip Sumohardjo No.153,A,900,27,44,20261,-0.49110,117.16130,village
+30401198,SD Negeri 005 Samarinda Ilir,SD,public,64.72.04,64.72.04.1003,Sidomulyo,Jl. Urip Sumoharjo,A,717,24,33,20261,-0.49350,117.16210,village
+30401366,SD Negeri 002 Samarinda Ilir,SD,public,64.72.04,64.72.04.1003,Sidomulyo,Jl. Urip Sumoharjo,A,621,20,30,20261,-0.49189,117.16256,village
+30402997,SMP Gotong Royong Samarinda,SMP,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Marsda A. Saleh Gg. 3 RT. 22 Samarinda,B,11,3,4,20261,-0.49477,117.16092,village
+30404178,SMAS Gotong Royong Samarinda,SMA,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Marsda Aburrahman Saleh Gg. 3 RT. 22,B,30,3,8,20261,-0.49479,117.16095,village
+30405840,SD IT Subulussalam Samarinda,SD,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Subulussalam RT. 37,A,625,21,19,20261,-0.49126,117.16563,village
+30405841,SMP IT Subulussalam Samarinda,SMP,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Subulussalam RT. 37,B,147,6,10,20261,-0.49144,117.16579,village
+30405842,SMKS IT Subulussalam,SMK,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Subulussalam RT.37,C,61,6,6,20261,-0.49114,117.16579,village
+30405944,TK NEGERI 12 SAMARINDA,TK,public,64.72.04,64.72.04.1003,Sidomulyo,Jl.Urip Sumoharjo,B,100,6,7,20261,,,
+30405949,TKS Islam Subulussalam,TK,private,64.72.04,64.72.04.1003,Sidomulyo,Jl.Subulussalam RT.37,B,60,3,3,20261,-0.49120,117.16573,village
+30405982,TKS Unggul Bharata,TK,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Marsda A. Saleh No. 05 RT. 24,C,41,4,4,20261,-0.49410,117.15990,village
+69840775,KB LUQMAN HAKIM,KB,private,64.72.04,64.72.04.1003,Sidomulyo,Biawan Gg. 02 RT.16,C,24,2,2,20261,,,
+69840777,KB LESTARI KIDS,KB,private,64.72.04,64.72.04.1003,Sidomulyo,URIP SUMOHARJO NO. 147 RT.40,B,28,4,4,20261,-0.49312,117.16217,village
+69840778,KB PERMATA HATI,KB,private,64.72.04,64.72.04.1003,Sidomulyo,JALAN BIAWAN NO. 45 RT.21,C,9,3,3,20261,-0.49450,117.16230,village
+69840899,TPA PERMATA HATI,TPA,private,64.72.04,64.72.04.1003,Sidomulyo,Jl.Biawan,C,15,2,2,20261,,,
+69919730,KB AULIA,KB,private,64.72.04,64.72.04.1003,Sidomulyo,Jl.Damai RT.39,C,39,2,2,20261,,,
+69972900,KB SURYA EKA DHARMA MANGGALA,KB,private,64.72.04,64.72.04.1003,Sidomulyo,"Jl, Subulus Salam No.18 RT.30",B,9,1,1,20261,,,
+70002139,KB ARMA NURSANI,KB,private,64.72.04,64.72.04.1003,Sidomulyo,JL.RUMBIA GG.2 NO.39 RT.17,B,30,2,2,20261,,,
+70027555,TPA SURYA EKA DHARMA MANGGALA,TPA,private,64.72.04,64.72.04.1003,Sidomulyo,Jl.Subulussalam RT.29 No.18,B,9,1,1,20261,,,
+70060753,TK SURYA EKA DHARMA MANGGALA,TK,private,64.72.04,64.72.04.1003,Sidomulyo,Jl. Sebulus Salam No. 18. Rt. 29,,10,1,1,20261,,,
+70064247,TK PERMATA HATI,TK,private,64.72.04,64.72.04.1003,Sidomulyo,TK PERMATA HATI,,46,1,1,20261,,,
+P2961479,PKBM LUQMAN AL-HAKIM,PKBM,private,64.72.04,64.72.04.1003,Sidomulyo,"Jl. Bukit Rumbia II Rt. 30 No, 21",C,35,5,4,20261,-0.49699,117.16641,village
+30315160,MAN 2 SAMARINDA,MA,public,64.72.04,64.72.04.1013,Sidodamai,JL. HARMONIKA NO.98,A,,,,20261,,,
+30400993,SD Negeri 009 Samarinda Ilir,SD,public,64.72.04,64.72.04.1013,Sidodamai,Jl. Otto Iskandardinata,B,360,12,17,20261,-0.50129,117.16243,village
+30401316,SD Negeri 007 Samarinda Ilir,SD,public,64.72.04,64.72.04.1013,Sidodamai,Jl. Damai RT. 25,A,711,24,34,20261,-0.50300,117.16550,village
+30401337,SD Negeri 001 Samarinda Ilir,SD,public,64.72.04,64.72.04.1013,Sidodamai,Jl. Jelawat,A,568,24,31,20261,-0.49910,117.16020,village
+30405923,TKS ABA 9,TK,private,64.72.04,64.72.04.1013,Sidodamai,Jl. Jelawat Gg. IV,B,32,3,4,20261,-0.50151,117.16007,village
+69840772,KB AL MU MINUN,KB,private,64.72.04,64.72.04.1013,Sidodamai,Jelawat GG 07 RT.05,C,64,7,7,20261,,,
+69840773,KB CAHAYA HATI,KB,private,64.72.04,64.72.04.1013,Sidodamai,Jl.Jelawat Gg.6 RT.08 RW.03 No.75,,15,1,1,20261,-0.50053,117.16160,village
+69840774,KB ANAK BINTANG,KB,private,64.72.04,64.72.04.1013,Sidodamai,Jl. Damai Gg. 5 RT. 9,C,34,4,4,20261,,,
+30400927,SD Negeri 012 Samarinda Ilir,SD,public,64.72.04,64.72.04.1014,PELITA,Jl. KH. Usman Ibrahim,B,521,18,25,20261,-0.48600,117.15870,village
+30401020,SMP Al Jawahir Samarinda,SMP,private,64.72.04,64.72.04.1014,PELITA,Jl. Lambung Mangkurat Gg. Al Jawahir No.RT.29,B,127,6,9,20261,-0.49150,117.15770,village
+30404248,SD Islam Al Jawahir Samarinda,SD,private,64.72.04,64.72.04.1014,PELITA,Jl. Lambung Mangkurat Gg. Al Jawahir,A,474,20,26,20261,-0.49130,117.15760,village
+30406053,TKS AL USMANI,TK,private,64.72.04,64.72.04.1014,PELITA,LAMBUNG MANGKURAT,B,12,2,2,20261,-0.48880,117.15980,village
+30406063,TKS ISLAM AL JAWAHIR,TK,private,64.72.04,64.72.04.1014,PELITA,JL. LAMBUNG MANGKURAT GG. AL-JAWAHIR RT 29 NO. 56,B,75,4,4,20261,-0.49150,117.15760,village
+30406065,TKS ISLAM DARUL FALAH 7,TK,private,64.72.04,64.72.04.1014,PELITA,JL. GATOT SUBROTO III BLOK G,C,21,2,3,20261,-0.48996,117.15490,village
+30410094,MTSS SULAIMAN YASIN,MTs,private,64.72.04,64.72.04.1014,PELITA,JL. LAMBUNG MANGKURAT GG. 6 NO. 38,B,,,,20261,,,
+60723322,MIS MAARIF NU 002,MI,private,64.72.04,64.72.04.1014,PELITA,JL. PASUNDAN RT.O02,C,,,,20261,,,
+30400945,SD Negeri 024 Samarinda Utara,SD,public,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Bengkuring Raya Blok C,A,835,28,38,20261,-0.42641,117.16575,district
+30400952,SD Negeri 020 Samarinda Utara,SD,public,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Karya Baru RT. 10,B,159,7,9,20261,-0.45622,117.14853,village
+30400977,SD Negeri 012 Samarinda Utara,SD,public,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. P. M. Noor RT. 38,A,656,23,31,20261,-0.45088,117.15712,village
+30401018,SMP Negeri 11 Samarinda,SMP,public,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Perjuangan 7 RT. 01 No. 55,B,883,27,47,20261,-0.45819,117.16207,village
+30401080,SMK Negeri 3 Samarinda,SMK,public,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. KH. Wahid Hasyim No. 76,A,1136,37,69,20261,-0.45969,117.14863,village
+30402984,SD Al Azhar Syifa Budi Samarinda,SD,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. KH. Wahid Hasyim Gg. Kampus Biru RT. 08,A,292,14,16,20261,-0.46120,117.14770,village
+30402985,SD Budi Bakti Samarinda,SD,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. PM. Noor No. 09 A,B,204,11,20,20261,-0.45127,117.16171,district
+30402995,SMP Al Azhar Syifa Budi Samarinda,SMP,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. KH. Wahid Hasyim Gg. Kampus Biru RT. 08,B,100,4,3,20261,-0.46200,117.14730,village
+30404462,SMA Negeri 16 Samarinda,SMA,public,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Perjuangan,B,922,26,53,20261,-0.45993,117.15158,village
+30404604,SMKS Darussalam Samarinda,SMK,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. KH. Wahid Hasyim,B,23,3,7,20261,-0.44632,117.15554,district
+30406052,TKS ISLAM QURRATA AYUN,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,JL.PERJUANGAN,,63,6,6,20261,-0.45590,117.16010,village
+30406059,TKS ANAK BANGSA,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,JL. AHIM 9,B,46,4,4,20261,-0.44990,117.15370,district
+30406077,TKS AL AZHAR SYIFA BUDI SAMARINDA,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jalan KH. Wahid Hasyim Gang Kampus Biru RT. 08,B,46,3,3,20261,,,
+30406080,TKS ITTIHAD 3,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,JL. KH. WAHID HASYIM RT.50 NO 49,C,,,,20261,,,
+30409866,SD Integral Luqman Al Hakim Samarinda,SD,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Perjuangan RT. 001 No. 22,B,290,13,14,20261,-0.45540,117.16030,village
+30409903,TKS BINTANG BUNDA,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,JL. SAWI 2 NO. 111 RT.70,,8,2,2,20261,-0.42846,117.16198,district
+30410108,MTSS LUKMANUL HAKIM,MTs,private,64.72.05,64.72.05.1002,Sempaja Selatan,JL. PERJUANGAN RT. 01/ NO. 22,B,,,,20261,-0.38686,117.25765,district
+69840738,TK ISLAM AQILA,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl.Perjuangan 7 Pondok Sangkulirang No.36A,B,31,2,3,20261,,,
+69840746,TK ISLAM SILMI,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,KH. WAHID HASYIM,A,235,15,16,20261,,,
+69840748,TK ISLAM KREATIF SALSABILA,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,KH WAHID HASYIM GANG AHIM1,B,20,2,2,20261,,,
+69840750,TK TUNAS TRIDHARMA PLUS,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,NUGROHO NOTOSUSANTO KENYAH,B,10,1,1,20261,-0.45470,117.15290,village
+69840806,KB ANNISA 1,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,jl. Kerukunan,,13,1,1,20261,-0.46764,117.16776,village
+69840869,KB TEPIAN CEMERLANG,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. P. M. Noor Perum Tepian,C,13,1,1,20261,,,
+69840871,KB DARUL ATSAR,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,Perjuangan 7 No.45,B,7,2,3,20261,-0.45861,117.16069,village
+69840872,KB ISLAM SALSABILA,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. K.H. Wahid Hasyim Gg. Ahim I,,10,1,1,20261,,,
+69840876,KB ISLAM INSAN CITA MADANI,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,Padat Karya Perum Puspita Bengkuring Blok AA,,,,1,20261,,,
+69840877,KB ISLAM SILMI,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,KH. WAHID HASYIM,A,34,3,3,20261,,,
+69896993,TK Alifia,TK,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Pramuka 5B Rt.05 No.32,A,45,3,3,20261,,,
+69905559,TPA YAA BUNAYYA HIDAYATULLAH,TPA,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl.Perjuangan 22 RT.01,B,49,4,3,20261,,,
+69911351,KB ISLAM AQILA,KB,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl.Perjuangan 7 No.36A RT.01 Pondok Sangkulirang,B,11,1,3,20261,-0.45860,117.15990,village
+69987211,PPS Al Falah,Pondok Pesantren,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Wanyi RT 22,B,,,,20261,,,
+70007089,MAS LUQMAN AL HAKIM,MA,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Perjuangan No. 22,A,,,,20261,-0.45621,117.15967,village
+70058841,Sekolah Rakyat Dasar Terintegrasi 58 Samarinda,SD,public,64.72.05,64.72.05.1002,Sempaja Selatan,"Jl. Perjuangan, Sempaja Selatan, Kec. Samarinda Utara, Kota Samarinda, KalTim",C,30,6,2,20261,-0.45740,117.15690,village
+70058842,Sekolah Rakyat Menengah Atas Terintegrasi 58 Samarinda,SMA,public,64.72.05,64.72.05.1002,Sempaja Selatan,"Jl. Perjuangan, Sempaja Selatan, Kec. Samarinda Utara, Kota Samarinda, KalTim",,84,6,13,20261,,,
+70060017,SMP Integral Luqman Al-Hakim,SMP,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Perjuangan,,,,5,20261,-0.45527,117.16068,village
+K0562736,LKP Prestasi,Kursus,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Wahid Hasyim 36 Sempaja-Samarinda,,,,,20261,-0.45070,117.15310,village
+K1077298,LKP Indira Edukasi Kompeten,Kursus,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. PM Noor Perum Pondok Surya Indah No. 17 CA,,,,,20261,-0.45307,117.17016,district
+P2971040,PKBM MAZAYYA,PKBM,private,64.72.05,64.72.05.1002,Sempaja Selatan,Jl. Perjuangan 4 No. 66B Rt. 02,C,41,6,1,20261,,,
+30400947,SD Negeri 025 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Rejomulyo,B,88,6,10,20261,-0.38434,117.19835,village
+30400988,SD Negeri 015 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Rejomulyo RT 31,B,120,6,8,20261,-0.40737,117.19155,village
+30401002,SD Negeri 013 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. RA. Kartini Sukorejo,B,320,12,14,20261,-0.43150,117.19480,village
+30401016,SMP Negeri 13 Samarinda,SMP,public,64.72.05,64.72.05.1003,Lempake,Jl. Sukorejo No. 37,B,788,24,38,20261,-0.43570,117.19460,village
+30401055,SMA Negeri 9 Samarinda,SMA,public,64.72.05,64.72.05.1003,Lempake,Jl. Giri Rejo RT. 24,A,611,18,36,20261,-0.41527,117.18308,village
+30401136,SD Negeri 001 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Bedeng,B,398,15,19,20261,-0.43240,117.17990,village
+30401189,SD Negeri 008 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Joyomulyo No. 40,B,247,9,11,20261,-0.41765,117.19698,village
+30401306,SD Negeri 007 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Girirejo,B,232,12,16,20261,-0.40760,117.18640,village
+30401313,SD Negeri 011 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Kebun Agung,A,446,17,25,20261,-0.45191,117.19798,village
+30401351,SD Negeri 002 Samarinda Utara,SD,public,64.72.05,64.72.05.1003,Lempake,Jl. Poros Gg. Andhika,B,535,18,26,20261,-0.44170,117.19530,village
+30405704,SMK Negeri 18 Samarinda,SMK,public,64.72.05,64.72.05.1003,Lempake,"Jl. Karya Bakti, Purwodadi RT. 44, Kelurahan Lempake, Kecamatan Samarinda Utara",A,794,29,44,20261,-0.44260,117.20340,village
+30406056,TKS ISLAM DARUL FALAH 11,TK,private,64.72.05,64.72.05.1003,Lempake,JL. POROS KEBUN AGUNG RT 08 GG KOMISARI,B,27,2,2,20261,-0.44570,117.19220,village
+30406083,TKS AISYIYAH BUSTANUL ATHFAL 12,TK,private,64.72.05,64.72.05.1003,Lempake,JL. MAGELANG RT.19,B,64,5,4,20261,,,
+30406098,TKS NASIONAL,TK,private,64.72.05,64.72.05.1003,Lempake,JALAN USAHA TANI RT 24 LEMPAKE,B,29,2,2,20261,-0.41700,117.18250,village
+69752242,MTSS ITTIHAD,MTs,private,64.72.05,64.72.05.1003,Lempake,JL. Joyo Mulyo RT.37,B,,,,20261,-0.42207,117.25590,district
+69830104,SD Muhammadiyah 6 Samarinda,SD,private,64.72.05,64.72.05.1003,Lempake,Jl. Magelang RT. 19,B,202,9,11,20261,-0.42930,117.18410,village
+69840745,TK DARUL FALAH PONPES,TK,private,64.72.05,64.72.05.1003,Lempake,SUKOREJO,B,76,6,6,20261,,,
+69840850,KB BINA ILMU,KB,private,64.72.05,64.72.05.1003,Lempake,Jl.D.I. Panjaitan Kebun Agung Gg. Margo Utomo,C,19,2,1,20261,-0.45580,117.18940,village
+69840853,KB BINA ANA PRASA II,KB,private,64.72.05,64.72.05.1003,Lempake,Girirejo,B,10,1,1,20261,,,
+69840854,KB SRI REJEKI,KB,private,64.72.05,64.72.05.1003,Lempake,GIRIREJO RT 23 NO 30,C,5,2,2,20261,-0.42710,117.18090,village
+69840855,KB BUNGA TANJUNG,KB,private,64.72.05,64.72.05.1003,Lempake,JL.DEWI SARTIKA RT.13,C,71,4,3,20261,,,
+69840856,KB BINA PRIMA II,KB,private,64.72.05,64.72.05.1003,Lempake,Jl.Rejo Mulyo Dalam RT.32,C,16,2,2,20261,,,
+69840858,KB BINA ANA PRASA 1,KB,private,64.72.05,64.72.05.1003,Lempake,Poros Kebon Agung RT.13 No.95,C,15,2,1,20261,-0.44130,117.19490,village
+69840861,KB PUSPA AS-SYIFA,KB,private,64.72.05,64.72.05.1003,Lempake,JL. LEMPAKE JAYA RT.18,C,14,3,3,20261,-0.43270,117.18450,village
+69840863,KB SUPLIR,KB,private,64.72.05,64.72.05.1003,Lempake,Jl.Bedeng Lempake Jaya,C,10,2,1,20261,-0.44889,117.16790,district
+69840864,KB. DARUL HUDA,KB,private,64.72.05,64.72.05.1003,Lempake,"Jln. Kebon Agung Rt. 46, Gg. 7",C,8,2,2,20261,,,
+69840865,KB ASTER,KB,private,64.72.05,64.72.05.1003,Lempake,JL. R.A.KARTINI RT.43 SUKOREJO,C,12,2,3,20261,-0.41668,117.19718,village
+69951846,PPS Rahmatullah,Pondok Pesantren,private,64.72.05,64.72.05.1003,Lempake,Jl. Kartini No.27 Rt.39,B,,,,20261,,,
+69954364,SD Integral Rahmatullah,SD,private,64.72.05,64.72.05.1003,Lempake,Jl. Sukorejo RT. 39 No. 25,C,131,6,8,20261,-0.42363,117.19589,village
+70025351,SMP Ciputra Kasih Samarinda,SMP,private,64.72.05,64.72.05.1003,Lempake,Jl. DI. Panjaitan Perum. Citraland,A,133,6,8,20261,,,
+70027850,RA ASY-SYADZILI,RA,private,64.72.05,64.72.05.1003,Lempake,Jl.Joyo Mulyo RT.36,C,,,,20261,,,
+70047233,SMA Citra Kasih,SMA,private,64.72.05,64.72.05.1003,Lempake,Jl. DI. Panjaitan Perum Citraland Samarinda,A,119,6,13,20261,,,
+K9997185,LKP ALAM KALIMANTAN,Kursus,private,64.72.05,64.72.05.1003,Lempake,Jl. Sukorejo No.4 B Rt. 42 Gg. 1,,,,,20261,,,
+P2961484,PKBM BUNDA,PKBM,private,64.72.05,64.72.05.1003,Lempake,Jln. Belimau Rt. 24 Gg. 7,C,677,24,9,20261,-0.37639,117.19777,village
+P9948327,SKB Kota Samarinda,SKB,public,64.72.05,64.72.05.1003,Lempake,"Lempake Jaya Rt. 16, Kelurahan Lempake, Kecamatan Samarinda Utara",B,746,28,15,20261,-0.43680,117.19100,village
+30400924,SD Negeri 019 Samarinda Utara,SD,public,64.72.05,64.72.05.1004,Sungai Siring,Jl. Samarinda - Bontang Km. 32 RT. 01,B,234,11,16,20261,-0.40282,117.23971,village
+30400938,SD Negeri 018 Samarinda Utara,SD,public,64.72.05,64.72.05.1004,Sungai Siring,Jl. Hasanudin RT. 19,B,126,6,8,20261,-0.39030,117.26060,village
+30401013,SMP Negeri 19 Samarinda,SMP,public,64.72.05,64.72.05.1004,Sungai Siring,Jl. Samarinda-Bontang Km. 34,B,273,10,19,20261,-0.39510,117.25280,village
+30401060,SMA Negeri 12 Samarinda,SMA,public,64.72.05,64.72.05.1004,Sungai Siring,Jl. Raya Samarinda-Bontang Km.32,A,222,7,20,20261,-0.40607,117.24321,village
+30406055,TKS ITTIHAD 4,TK,private,64.72.05,64.72.05.1004,Sungai Siring,JL. HASY ARI RT 37,,6,1,2,20261,-0.41830,117.19640,district
+30410107,MTSS AL JAWAHIR,MTs,private,64.72.05,64.72.05.1004,Sungai Siring,JL. PURWODADI RT. 09,B,,,,20261,-0.41719,117.19349,district
+30410110,MTSS NOOR IMAN,MTs,private,64.72.05,64.72.05.1004,Sungai Siring,JL. KESEHATAN DALAM NO.120 A,B,,,,20261,-0.36280,117.17118,district
+69898757,Husnul Khotimah,RA,private,64.72.05,64.72.05.1004,Sungai Siring,Jl. Daman Huri Gang Ogok no. 3 Rt. 28 Kelurahan Lempake,C,,,,20261,,,
+69919735,KB TUNAS MEKAR,KB,private,64.72.05,64.72.05.1004,Sungai Siring,Jl.Poros Samarinda-Bontang KM 32,B,16,1,1,20261,-0.38233,117.26368,village
+69967577,SMP IT Tursina,SMP,private,64.72.05,64.72.05.1004,Sungai Siring,Jl. Poros Samarinda - Bontang,B,9,2,4,20261,-0.40213,117.24566,village
+69988493,TK RIZKY MAHA KARYA UTAMA,TK,private,64.72.05,64.72.05.1004,Sungai Siring,JL. HASANUDIN,B,8,1,1,20261,-0.39290,117.26478,village
+69991845,SMA IT TURSINA,SMA,private,64.72.05,64.72.05.1004,Sungai Siring,Jl. Poros Samarinda-Bontang Km.32,C,10,2,6,20261,-0.40190,117.24560,village
+30400935,SD Negeri 017 Samarinda Utara,SD,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Gunung Cermin (Jl.Batu Cermin),C,321,12,16,20261,-0.41804,117.13459,village
+30400941,SD Negeri 022 Samarinda Utara,SD,public,64.72.05,64.72.05.1010,Sempaja Utara,"Jl. Inpres Tembok Tengah, Berambai",B,127,6,10,20261,-0.34300,117.18300,village
+30400943,SD Negeri 023 Samarinda Utara,SD,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Solong Durian,B,358,12,18,20261,-0.43030,117.15086,village
+30400950,SD Negeri 021 Samarinda Utara,SD,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Besaung,C,88,6,8,20261,-0.40325,117.15068,village
+30401043,SMP Negeri 27 Samarinda,SMP,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Cermin RT. 04,A,479,16,30,20261,-0.43932,117.14376,village
+30401061,SLBN PEMBINA PROV KALTIM,SLB,public,64.72.05,64.72.05.1010,Sempaja Utara,"Jl. Padat Karya, Sempaja",A,278,47,48,20261,-0.42749,117.15825,village
+30401071,SMK Negeri 5 Samarinda,SMK,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. KH. Wahid Hasyim No. 75 RT. 08,B,1043,32,61,20261,-0.46040,117.14900,district
+30401072,SMK Negeri 6 Samarinda,SMK,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Cermin No.40,A,1102,35,60,20261,-0.43515,117.14326,village
+30401323,SD Negeri 010 Samarinda Utara,SD,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Mansostra I Bayur,A,558,20,27,20261,-0.39759,117.17095,village
+30401352,SD Negeri 004 Samarinda Utara,SD,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Padat Karya,A,520,19,26,20261,-0.41135,117.16409,village
+30403009,SMP Syaichona Cholil Samarinda,SMP,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Indah RT. 41 No. 08,A,278,9,14,20261,-0.38792,117.14665,village
+30403013,SMAS Syaichona Cholil Samarinda,SMA,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Indah RT. 41,B,229,7,10,20261,-0.38814,117.14694,village
+30404259,SMP Negeri 42 Samarinda,SMP,public,64.72.05,64.72.05.1010,Sempaja Utara,"Jl. Inpres Tembok Tengah, Berambai",C,73,3,11,20261,-0.34275,117.18286,village
+30404301,SD Islam Muslimat NU Darul Falah 2 Samarinda,SD,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl. KH. Wahid Hasyim RT. 39 No. 21,B,137,6,10,20261,-0.43680,117.14990,village
+30404459,SMP Negeri 47 Samarinda,SMP,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Mansostra I Bayur,B,285,9,16,20261,-0.39770,117.17100,village
+30405731,SMK Negeri Pelayaran Kalimantan Samarinda,SMK,public,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Cermin No.38,B,247,10,15,20261,-0.43650,117.14360,village
+30405836,SMKS Kesehatan Samarinda,SMK,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Perjuangan No. 2,A,481,21,46,20261,-0.46230,117.15700,district
+30406051,TKS ISLAM DARUL FALAH 10,TK,private,64.72.05,64.72.05.1010,Sempaja Utara,JL. KH.WAHID HASYIM,C,39,2,2,20261,-0.43746,117.15039,village
+30406064,TKS CAHAYA SEJATI,TK,private,64.72.05,64.72.05.1010,Sempaja Utara,JL. TELUK KEDONDONG,B,33,3,3,20261,-0.39329,117.17208,village
+30406076,TKS ISLAM BUNAYYA,TK,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Padat Karya Gg.Pelangi RT.08 Samarinda,B,55,4,5,20261,,,
+30406085,TKS RA KARTINI,TK,private,64.72.05,64.72.05.1010,Sempaja Utara,JL. BATU BESAUNG PERUM. SOLONG DURIAN BLOK. C. 10 NO. 41,C,1,1,2,20261,,,
+60723331,MIS DARUL FALAH 1,MI,private,64.72.05,64.72.05.1010,Sempaja Utara,JL. GATOT SUBROTO III BLOK G RT.45 NO.07,B,,,,20261,-0.44927,117.15583,district
+60723336,MIS SYAICHONA CHOLIL,MI,private,64.72.05,64.72.05.1010,Sempaja Utara,Jalan Batu Indah RT 41,C,,,,20261,,,
+69840879,KB BARAKALLAH,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,JL. PM NOOR PERUMAHAN BUMI SEMPAJA BLOK AA 5-7-9,B,4,1,2,20261,-0.45090,117.16600,district
+69840893,KB BINA INSAN MANDIRI,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Batu Cermin Gg.Kami No.65,C,19,4,4,20261,,,
+69840895,KB SERIBU BERLIAN,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Subulussalam RT 12 Pinang Seribu,C,15,1,1,20261,-0.41180,117.16390,village
+69840897,KB CAHAYA MUTIARA,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl. Batu Besaung Perum Solong Durian,C,15,1,1,20261,,,
+69840898,KB ANAK SHALEH,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Batu Cermin RT 06 NO 28,,16,2,1,20261,,,
+69865466,RA Ummi mariyam,RA,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Ery Suparjan No.58 Rt.012,C,,,,20261,-0.45844,117.15454,district
+69905189,KB NUR SAFA,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Batu Cermin RT.04 No.2,C,11,1,1,20261,-0.41319,117.14224,village
+69974241,KB NUR IHSAN,KB,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl.Pakis Aji 2 Komplek Perum.Bengkuring Blok.D,C,11,2,2,20261,,,
+69987791,SMP Islam Al Hafizh,SMP,private,64.72.05,64.72.05.1010,Sempaja Utara,"Jl. KH. Wahid Hasyim II, Gg. Wahyu RT. 39",C,111,5,7,20261,-0.43580,117.15240,village
+70044163,MTSS AL-GHAZALI,MTs,private,64.72.05,64.72.05.1010,Sempaja Utara,Jalan Pinang Seribu RT.40 No.89,B,,,,20261,,,
+70046350,TK Kristen Sunodia 2,TK,private,64.72.05,64.72.05.1010,Sempaja Utara,Jl. H. Mohammad Ardans,C,52,3,3,20261,,,
+70052903,PPS. Tanzilul Hakim,Pondok Pesantren,private,64.72.05,64.72.05.1010,Sempaja Utara,"Jl. Air Terjun Pinang Seribu, Rt. 13, Kel. Sempaja Utara, Kec. Samarinda Utara",,,,,20261,-0.36345,117.15257,village
+70053653,TK Amanah Berambai,TK,private,64.72.05,64.72.05.1010,Sempaja Utara,"Jl. Poros Berambaik Komp. Masjid Babulnur, RT 31",,,,1,20261,,,
+70055839,SD Kristen Sunodia 2,SD,private,64.72.05,64.72.05.1010,Sempaja Utara,Jalan H. Mo. Ardans Rt 001,,82,4,4,20261,,,
+71294918,MI AL GHAZALI,MI,private,64.72.05,64.72.05.1010,Sempaja Utara,Jalan Padat Karya Pinang Seribu RT.40,,,,,20261,-0.40994,117.16198,village
+30315167,MAS AN-NUR,MA,private,64.72.05,64.72.05.1011,Tanah Merah,JL. KEBUN RAYA NO. 018,A,,,,20261,-0.44990,117.20240,village
+30400983,SD Negeri 014 Samarinda Utara,SD,public,64.72.05,64.72.05.1011,Tanah Merah,Jl. Poros Samarinda - Bontang RT. 25,B,134,6,8,20261,-0.43070,117.22360,village
+30401017,SMP Negeri 12 Samarinda,SMP,public,64.72.05,64.72.05.1011,Tanah Merah,Jl. Raya Samarinda-Bontang No. 26,B,243,9,16,20261,-0.43940,117.22008,village
+30401195,SD Negeri 009 Samarinda Utara,SD,public,64.72.05,64.72.05.1011,Tanah Merah,Jl. Giri Mulyo RT. 15,B,152,6,9,20261,-0.43687,117.22567,village
+30401301,SD Negeri 006 Samarinda Utara,SD,public,64.72.05,64.72.05.1011,Tanah Merah,Jl. Merbabu RT 10 No. 28,B,248,12,16,20261,-0.43740,117.21610,village
+30401359,SD Negeri 005 Samarinda Utara,SD,public,64.72.05,64.72.05.1011,Tanah Merah,Jl. Meranti Talangsari,B,291,12,18,20261,,,
+30404272,SMK Negeri 10 Samarinda,SMK,public,64.72.05,64.72.05.1011,Tanah Merah,Jl. Samarinda-Bontang KM. 21 RT. 25,B,477,19,32,20261,-0.43380,117.22110,village
+30406087,TKS AISYIYAH BUSTANUL ATHFAL 13,TK,private,64.72.05,64.72.05.1011,Tanah Merah,JL. GIRI MUKTI RT.17,B,38,3,3,20261,,,
+69840882,KB KUSUMA BANGSA,KB,private,64.72.05,64.72.05.1011,Tanah Merah,Poros Samarinda-Bontang KM 24 Guntung Lai Rt. 27,,9,1,1,20261,,,
+69840883,KB BINA PRIMA I,KB,private,64.72.05,64.72.05.1011,Tanah Merah,Jl. Meranti Gg. Mesjid Talang Sari,B,17,2,3,20261,,,
+69840884,KB KUNCUP MEKAR,KB,private,64.72.05,64.72.05.1011,Tanah Merah,Giri mulyo RT 15,C,7,1,2,20261,-0.43615,117.22485,village
+69840885,KB AISYIYAH 1,KB,private,64.72.05,64.72.05.1011,Tanah Merah,Giri Mukti RT. 18,,14,2,1,20261,-0.43722,117.21030,village
+69840888,KB AISYIYAH 5,KB,private,64.72.05,64.72.05.1011,Tanah Merah,POROS SAMARINDA- BONTANG KM 25,C,20,2,2,20261,,,
+69853286,MTs An-Nur,MTs,private,64.72.05,64.72.05.1011,Tanah Merah,Jl. Kebun Raya Rimbawan RT. 008,B,,,,20261,-0.45000,117.20270,village
+69919736,TK PLUS WAHIDIYAH,TK,private,64.72.05,64.72.05.1011,Tanah Merah,Jl. Talang Sari Pondok Pesantren Kedunglo RT. 01 No. 32,B,27,2,2,20261,,,
+69968785,SMP Wahidiyah,SMP,private,64.72.05,64.72.05.1011,Tanah Merah,Jl. Talangsari RT 01 Kelurahan Tanah Merah,B,46,3,1,20261,-0.46027,117.19377,village
+69994809,MI NURUL HIDAYAH,MI,private,64.72.05,64.72.05.1011,Tanah Merah,JLN. SAMARINDA-BONTANG,B,,,,20261,-0.43550,117.21920,village
+70008203,KB NURUL ILMI,KB,private,64.72.05,64.72.05.1011,Tanah Merah,Jl. Talang Sari Gg. Wijaya Kusuma RT. 004 No. 80,,19,2,1,20261,,,
+30405717,SD Multi Talenta Samarinda,SD,private,64.72.05,64.72.05.1012,Sempaja Barat,Jl. A. Wahab Syahrani 4 Blok L,C,44,6,8,20261,-0.44833,117.14638,village
+30405934,TKS BARUNAWATI 3,TK,private,64.72.05,64.72.05.1012,Sempaja Barat,JL. A.W.SYAHRANIE NO.86 RT.27,B,58,4,4,20261,-0.44988,117.15149,village
+70051436,SMP ISLAM ASQOLAN BOARDING SCHOOL SAMARINDA,SMP,private,64.72.05,64.72.05.1012,Sempaja Barat,JL. ABDUL WAHAB SYAHRANI,B,101,5,5,20261,,,
+70060349,RA Ma'arif NU 004,RA,private,64.72.05,64.72.05.1012,Sempaja Barat,Jl. AW Syahranie IV Block J (jb) RT.01,,,,,20261,,,
+30401045,SMP Negeri 29 Samarinda,SMP,public,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Pakis Hijau 7 Blok D Perumnas Bengkuring,A,707,22,38,20261,-0.42367,117.16738,village
+30401334,SD Negeri 003 Samarinda Utara,SD,public,64.72.05,64.72.05.1013,Sempaja Timur,Jl. KH. Wahid Hasyim II RT. 20 No. 11,A,874,29,40,20261,-0.44052,117.15417,village
+30402989,SD Muhammadiyah 4 Terpadu Samarinda,SD,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. KH. Wahid Hasyim / Ahim 1 RT. 52,A,752,27,33,20261,-0.44580,117.15660,village
+30403005,SMP Muhammadiyah 5 Samarinda,SMP,private,64.72.05,64.72.05.1013,Sempaja Timur,"Jl. KH. Wahid Hasyim 2, Gg. Ahim 1",A,208,7,11,20261,-0.44580,117.15690,village
+30406060,TKS SALSABILA,TK,private,64.72.05,64.72.05.1013,Sempaja Timur,JL. BAYAM 9 RT. 88 NO. 537-538,C,58,3,3,20261,,,
+30406061,TKS ISLAM AL MUHAJIRIN,TK,private,64.72.05,64.72.05.1013,Sempaja Timur,JL. PERUMNAS BENGKURING BLOK A,B,93,7,7,20261,-0.42850,117.16200,village
+30406069,TK Negeri 6,TK,public,64.72.05,64.72.05.1013,Sempaja Timur,JL. BENGKURING RAYA,B,41,3,3,20261,-0.42559,117.16814,village
+30406108,SMK Negeri 16 Samarinda,SMK,public,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Bengkuring Raya 2 Perumnas Bengkuring Sempaja Timur,B,383,14,32,20261,-0.42570,117.16550,village
+30407424,SLB CEMARA WILIS,SLB,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Bukit Salam No 32 RT 09 Sempaja Timur,C,33,13,7,20261,-0.43784,117.15907,village
+30407652,SMK-SPP Negeri Samarinda,SMK,public,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Thoyib Hadiwijaya,A,347,15,30,20261,-0.44649,117.16012,village
+30407767,SMKS Medika Samarinda,SMK,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Padat Karya 46C Bengkuring Luar,B,1442,45,46,20261,-0.42430,117.15950,village
+69725815,MTSS DARUSSALAM,MTs,private,64.72.05,64.72.05.1013,Sempaja Timur,JLN. KH WAHID HASYIM II RT. 07 No. 09,B,,,,20261,-0.44630,117.15560,village
+69753983,SMP Budi Bakti,SMP,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. PM. Noor No. 9A,A,121,6,12,20261,-0.45146,117.16173,village
+69757342,RA TUNAS BENGKURING,RA,private,64.72.05,64.72.05.1013,Sempaja Timur,PERUM BENGKURING JL. SLADA 6 BLOK C NO 53,B,,,,20261,,,
+69840747,TK BARAKALLAH,TK,private,64.72.05,64.72.05.1013,Sempaja Timur,JL. PM NOOR PERUMAHAN BUMI SEMPAJA BLOK AA 5-7-9,B,17,2,3,20261,-0.44310,117.16560,village
+69840749,TK IT INSAN CITA MADANI,TK,private,64.72.05,64.72.05.1013,Sempaja Timur,PERUM PUSPITA BENGKURING BLOK AA RT 23 KEL. SEMPAJA TIMUR,C,60,3,3,20261,,,
+69840907,TPA DARUL AULAD,TPA,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Pakis 6 Blok.D 202,C,8,2,2,20261,,,
+69889021,SMA Budi Bakti,SMA,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. PM. Noor No. 9A,A,107,4,14,20261,-0.45094,117.16154,village
+69905201,KB AL-MUHAJIRIN,KB,private,64.72.05,64.72.05.1013,Sempaja Timur,Perumnas Bengkuring Jl.Bengkuring Raya Blok A RT.29 No.41,,11,1,1,20261,-0.42850,117.16200,village
+69983065,MIS DARUSSALAM,MI,private,64.72.05,64.72.05.1013,Sempaja Timur,JL. KH. WAHID HASYIM II,B,,,,20261,-0.44540,117.15470,district
+69983066,MIS AL-MUHAJIRIN,MI,private,64.72.05,64.72.05.1013,Sempaja Timur,JL. BENGKURING RAYA BLOK A RT. 51,B,,,,20261,,,
+69984752,SMA ISTIQAMAH MUHAMMADIYAH,SMA,private,64.72.05,64.72.05.1013,Sempaja Timur,KOMPLEK PONTREN ISTIQAMAH MUHAMMADIYAH JL. KH.WAHID HASYIM II GG AHIM 1 RT 07,A,218,7,14,20261,-0.44570,117.15710,village
+K0562733,LKP Sri Betari,Kursus,private,64.72.05,64.72.05.1013,Sempaja Timur,Jl. Wahid Hasyim. No. 54 B Rt 54/Rw 000 - 75119,C,,,,20261,-0.44270,117.15550,village
+30400931,SD Negeri 016 Samarinda Utara,SD,public,64.72.05,64.72.05.1014,Budaya Pampang,Jl. Budaya Pampang,B,176,6,10,20261,-0.39160,117.22549,village
+30401047,SMP Negeri 30 Samarinda,SMP,public,64.72.05,64.72.05.1014,Budaya Pampang,Jl. Budaya Pampang RT. 03 No. 55,B,62,3,11,20261,-0.37904,117.22864,village
+30406074,TKS KRISTEN PAMPANG TERPADU,TK,private,64.72.05,64.72.05.1014,Budaya Pampang,TAMAN BUDAYA PAMPANG,B,20,2,3,20261,-0.37940,117.22820,village
+69905180,KB AISYIYAH 6,KB,private,64.72.05,64.72.05.1014,Budaya Pampang,Jl.Budaya Pampang RT.01,B,9,1,2,20261,,,
+P2961483,PKBM NURHIDAYAH,PKBM,private,64.72.05,64.72.05.1014,Budaya Pampang,Jl.PAMPANG NO.93 Rt.01,C,156,9,,20261,-0.39140,117.22570,village
+30400962,SD Negeri 022 Sungai Kunjang,SD,public,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Gg. Swadaya RT. 21,B,718,24,39,20261,-0.52907,117.09340,village
+30400984,SD Negeri 026 Sungai Kunjang,SD,public,64.72.06,64.72.06.1001,Loa Bakung,Jl. KH. Mas Mansyur Gg. Kaganangan RT. 31,A,342,12,16,20261,-0.53567,117.08588,village
+30400989,SD Negeri 027 Sungai Kunjang,SD,public,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta,B,750,24,32,20261,-0.53275,117.09135,village
+30401009,SMP Negeri 16 Samarinda,SMP,public,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Blok AA No. 2,A,442,15,29,20261,-0.53169,117.09053,village
+30404249,SD Islam Darul Fata Samarinda,SD,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Kemuning No. 34 RT. 19,B,249,10,9,20261,-0.53232,117.09387,village
+30406023,TK Negeri 2,TK,public,64.72.06,64.72.06.1001,Loa Bakung,JL. JAKARTA BLOK. EO,A,134,8,10,20261,-0.52258,117.08882,village
+30406032,TKS ISLAM AL AZHAR,TK,private,64.72.06,64.72.06.1001,Loa Bakung,JL. JAKARTA BLOK H1/I1 PERUM KORPRI,B,33,3,4,20261,-0.52995,117.08831,village
+30406034,TKS ISLAM AL HUSNA,TK,private,64.72.06,64.72.06.1001,Loa Bakung,JL. JAKARTA BLOK. BO NO.25,B,43,2,2,20261,,,
+30406036,TK Negeri 8,TK,public,64.72.06,64.72.06.1001,Loa Bakung,JL. JAKARTA BLOK I RT. 41,A,82,5,5,20261,-0.53238,117.08978,village
+30407427,SD Muhammadiyah 5,SD,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Blok FB (Jl. KH. A. Madjid),A,1092,37,38,20261,-0.51774,117.09045,village
+60723335,MIS SULLAMUL ULUM,MI,private,64.72.06,64.72.06.1001,Loa Bakung,JL. JAKARTA BLOK D,A,,,,20261,-0.53320,117.09140,village
+69831546,SD Islam Al Azhar 47 Samarinda,SD,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Manunggal No. 21 RT. 13,A,622,23,37,20261,-0.52870,117.09460,village
+69840790,KB QUANTUM FIKRIYAH,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Jakarta GG TAMAN MINI NO 3-4,C,15,1,1,20261,-0.51335,117.09152,village
+69840792,KB Bahrul Ulum,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Manunggal,B,24,2,2,20261,,,
+69840900,TPA QUANTUM FIKRIYAH,TPA,private,64.72.06,64.72.06.1001,Loa Bakung,JL.JAKARTA GG TAMAN MINI,,3,1,,20261,,,
+69853288,Sabilal Muhtadin,MTs,private,64.72.06,64.72.06.1001,Loa Bakung,Jakarta Blok.D,B,,,,20261,-0.53310,117.09170,village
+69896880,TK QUANTUM FIQRIYAH,TK,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Gg. Taman Mini No.34 Loa Bakung Sungai Kunjang,C,4,1,,20261,,,
+69905562,KB ALYYA,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Jl.Jakarta Gg.Mandar No. 24 C Rt. 61,B,38,4,7,20261,-0.49027,117.09804,district
+69911359,TK. AISYIYAH BUSTANUL ATHFAL 14,TK,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Blok FB Komplek Perguruan Muhammadiyah,B,135,9,9,20261,-0.51789,117.09105,village
+69915023,KB ANAK KITA PRESCHOOL,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Jl.Jakarta Blok AC No.16,A,22,3,3,20261,-0.53049,117.09062,village
+69927108,KB CERIA ANANDA,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Jl.Jakarta Blok X No.1 RT.46,C,44,3,3,20261,-0.53200,117.08940,village
+69933195,TK Islam Al-Azhar 46,TK,private,64.72.06,64.72.06.1001,Loa Bakung,Jl.Manunggal No.21 RT.13,B,118,6,6,20261,-0.52870,117.09440,village
+69940602,KB UKAN ITAH,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Perum KORPRI Jl.Jakarta Blok A1 No.4,C,16,1,1,20261,,,
+69950010,TK UKAN HASUPA,TK,private,64.72.06,64.72.06.1001,Loa Bakung,Jl.Padat Karya Lobang 3 Gg.Tanjung 4,B,78,5,4,20261,-0.52998,117.08840,village
+69966674,SMP Muhammadiyah 6 Samarinda,SMP,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Blok. FB,A,422,15,13,20261,-0.51757,117.09067,village
+70004746,SMP Islam Al Azhar 48 Samarinda,SMP,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Manunggal No. 21 RT. 13,A,211,7,7,20261,-0.52900,117.09480,village
+70035734,PPS. AT TANWIR,Pondok Pesantren,private,64.72.06,64.72.06.1001,Loa Bakung,JL. SENDAWAR,C,,,,20261,,,
+70053763,KB Al Itsar,KB,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Pal Besi Perum Graha Thamrin Madani Blok C5,,,,,20261,,,
+70054018,SMP Negeri 50 Samarinda,SMP,public,64.72.06,64.72.06.1001,Loa Bakung,Jl. Lobang Tiga Jalur 2 No. 1,,474,14,20,20261,-0.52810,117.07590,village
+70054049,SD Negeri 028 Sungai Kunjang,SD,public,64.72.06,64.72.06.1001,Loa Bakung,Jalan Jakarta Blok AA No. 2,,149,6,8,20261,,,
+70061100,RA Bahrul Ulum,RA,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Manunggal No. 50,,,,,20261,,,
+71042310,TK Bahrul Ulum,TK,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Manunggal Gg. 21 No. 13,,,,,20261,-0.52401,117.09485,village
+75584567,SMA Swasta Prestasi Samarinda,SMA,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Jakarta Blok AA No. 2,,97,3,15,20261,-0.52758,117.08564,village
+78128802,RA Bahrul Ulum,RA,private,64.72.06,64.72.06.1001,Loa Bakung,Jl. Manunggal RT. 82 No. 50,,,,,20261,,,
+30315168,MAS SABILAL MUHTADIN,MA,private,64.72.06,64.72.06.1002,Loa Buah,JL. JAKARTA BLOK D,B,,,,20261,-0.52253,117.07147,district
+30401044,SMP Negeri 28 Samarinda,SMP,public,64.72.06,64.72.06.1002,Loa Buah,Jl. Ekonomi RT. 11 No. 31,B,457,14,21,20261,-0.56244,117.07823,village
+30401132,SD Negeri 005 Sungai Kunjang,SD,public,64.72.06,64.72.06.1002,Loa Buah,Jl. Melati,B,359,18,26,20261,-0.55724,117.07969,village
+30401190,SD Negeri 015 Sungai Kunjang,SD,public,64.72.06,64.72.06.1002,Loa Buah,Jl. Flamboyan Rt.09 No.001,B,398,16,21,20261,-0.55482,117.07523,village
+30403015,SMK Negeri 12 Samarinda,SMK,public,64.72.06,64.72.06.1002,Loa Buah,Jl. Ekonomi No.69 Rt.11,B,557,21,36,20261,-0.56280,117.07820,village
+30404251,SD IT Nurul Hadi Samarinda,SD,private,64.72.06,64.72.06.1002,Loa Buah,Jl. Ekonomi RT. 14,B,161,6,9,20261,-0.56378,117.07752,village
+30406028,TKS IT NURUL HADI,TK,private,64.72.06,64.72.06.1002,Loa Buah,JL. EKONOMI RT. 14,B,62,4,4,20261,,,
+30406035,TKS TUNAS KARYA,TK,private,64.72.06,64.72.06.1002,Loa Buah,JL. EKONOMI,B,30,2,2,20261,-0.55780,117.07880,village
+30410113,MTSS DARUL FATA,MTs,private,64.72.06,64.72.06.1002,Loa Buah,JL. PLAMBOYAN RT.9 LOA BUAH,B,,,,20261,-0.51385,117.06367,district
+60723334,MIS DARUL FATA,MI,private,64.72.06,64.72.06.1002,Loa Buah,JL.PLAMBOYAN RT.10 NO.70,B,,,,20261,-0.55330,117.06780,village
+69751009,RAS DARUL FATA,RA,private,64.72.06,64.72.06.1002,Loa Buah,JL. KEMUNING RT.19 NO.34,B,,,,20261,,,
+69907242,KB KASIH BUNDA,KB,private,64.72.06,64.72.06.1002,Loa Buah,Jl.Flamboyan RT.08,,4,1,,20261,-0.55278,117.06921,village
+70044160,MIS TIJANUL JAWAHIR,MI,private,64.72.06,64.72.06.1002,Loa Buah,Jalan Padat Karya Lobang 3 Gg. Tanjung 4,,,,,20261,,,
+70050508,MI PLUS NURSITTAH,MI,private,64.72.06,64.72.06.1002,Loa Buah,Jl. M. Said Gg.Taqwa RT.14,,,,,20261,,,
+30401026,SMP Negeri 10 Samarinda,SMP,public,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Untung Surapati No. 1,A,996,30,53,20261,-0.52148,117.11504,village
+30401054,SMA Negeri 8 Samarinda,SMA,public,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Untung Suropati,A,641,18,35,20261,-0.52910,117.11140,village
+30401346,SD Negeri 006 Sungai Kunjang,SD,public,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Latsitarda I,A,613,21,30,20261,-0.52585,117.11101,village
+30404261,SMP Nabil Husein Samarinda,SMP,private,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Rapak Indah No. 1 RT. 38,A,149,7,16,20261,-0.51040,117.09360,village
+30404269,SMAS Nabil Husein Samarinda,SMA,private,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Rapak Indah,A,120,4,14,20261,-0.50735,117.09284,district
+30404274,SMKS Nabil Husein Samarinda,SMK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,JL. RAPAK INDAH NO.1,B,98,6,11,20261,-0.51110,117.09400,village
+30406033,TK DARUL FALAH 13,TK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,JL. KEMANGI II GG. DARUL FALAH RT. 28 NO. 39,B,30,2,2,20261,-0.52658,117.11106,village
+30406037,TKS LESTARI 1,TK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,JL. KEMANGI PERUM GEPITA BLOK R 15,B,46,3,3,20261,-0.52520,117.11160,village
+30406042,TKS AL AZHAR 2,TK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,JL. UNTUNG SUROPATI PERUM GTL CARPOTEK,B,33,2,3,20261,,,
+30407651,SMK Kehutanan Negeri Samarinda,SMK,public,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. P. Untung Surapati,A,340,10,19,20261,-0.52978,117.10807,village
+60723333,MIS AL MUJAHIDIN,MI,private,64.72.06,64.72.06.1003,Karang Asam Ulu,JL. PANGERAN UNTUNG SUROPATI RT.5,B,,,,20261,-0.47915,117.08478,district
+69725814,MTSS AL-MUJAHIDIN,MTs,private,64.72.06,64.72.06.1003,Karang Asam Ulu,JL. P. UNTUNG SUROPATI RT. 06 SAMARINDA.,B,,,,20261,-0.51910,117.11480,village
+69840736,TK BENGKIRAI,TK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,UNTUNG SUROPATI. GG KKB,B,18,1,1,20261,-0.52120,117.11490,village
+69840795,KB DAARUT TA LIM,KB,private,64.72.06,64.72.06.1003,Karang Asam Ulu,Rapak Indah No.5 RT.36,B,25,2,5,20261,,,
+69895254,Nabil Husein,MTs,private,64.72.06,64.72.06.1003,Karang Asam Ulu,"Rapak Indah No. 1, RT. 38",B,,,,20261,,,
+70000873,TK ISLAM AL FATIH,TK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Rapak Indah Perum. Permata Hijau 2 Blok G Rt 36,C,13,2,2,20261,,,
+70008263,SD Islam Al Fatih Samarinda,SD,private,64.72.06,64.72.06.1003,Karang Asam Ulu,"Jalan Rapak Indah, Perum Griya Permata Hijau 2 Blok G RT.33",B,118,7,9,20261,-0.50810,117.09960,village
+70042050,TK CAHAYA MENTARI,TK,private,64.72.06,64.72.06.1003,Karang Asam Ulu,Jl. Teuku Umar Gang. Subur Rt. 35,,14,1,,20261,,,
+70058839,Sekolah Rakyat Menengah Pertama Terintegrasi 57 Samarinda,SMP,public,64.72.06,64.72.06.1003,Karang Asam Ulu,"Jl. Untung Suropati No.43, Kelurahan Karang Asam Ulu, Kecamatan Sungai Kunjang",,25,1,2,20261,,,
+70058840,Sekolah Rakyat Menengah Atas Terintegrasi 57 Samarinda,SMA,public,64.72.06,64.72.06.1003,Karang Asam Ulu,"Jl. Untung Suropati No.43, Kelurahan Karang Asam Ulu, Kecamatan Sungai Kunjang",,20,1,13,20261,,,
+70060356,RA JANNATUL FIRDAUS,RA,private,64.72.06,64.72.06.1003,Karang Asam Ulu,"Jl. Kemangi, Gg. Syukur 2, No.45, RT.024",,,,,20261,,,
+30400961,SD Negeri 020 Sungai Kunjang,SD,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. Pusaka RT. 16,B,347,12,15,20261,-0.49308,117.07888,village
+30401041,SMP Negeri 25 Samarinda,SMP,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. Pusaka,B,495,15,29,20261,-0.49420,117.07340,village
+30401137,SD Negeri 002 Sungai Kunjang,SD,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. Pusaka RT. 14 No. 68,B,480,18,24,20261,-0.49530,117.08920,village
+30401324,SD Negeri 017 Sungai Kunjang,SD,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. Revolusi RT. 05 No. 73,A,703,23,30,20261,-0.49731,117.10997,village
+30401360,SD Negeri 012 Sungai Kunjang,SD,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. Karang Mulya I,B,180,7,9,20261,-0.50520,117.07129,village
+30401370,SD Negeri 010 Sungai Kunjang,SD,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. M. Said RT. 27 No. 53,B,501,17,24,20261,-0.48972,117.10100,village
+30404135,SMK Negeri 15 Samarinda,SMK,public,64.72.06,64.72.06.1004,Lok Bahu,"Jl. Ir. H. Nusyirwan Ismail, M.Si",B,1363,45,74,20261,-0.49300,117.08480,village
+30404177,SMP Negeri 38 Samarinda,SMP,public,64.72.06,64.72.06.1004,Lok Bahu,Jl. Jakarta 1 RT. 15,B,444,14,23,20261,-0.50300,117.07840,village
+30406026,TK Negeri 11,TK,public,64.72.06,64.72.06.1004,Lok Bahu,JL. REVOLUSI,B,78,4,4,20261,-0.49760,117.10910,village
+30406027,TKS AMANAH,TK,private,64.72.06,64.72.06.1004,Lok Bahu,JL. REVOLUSI NO. 19 RT. 15 KARANG PACI,A,82,4,4,20261,-0.49766,117.11194,village
+30406040,TK ISLAM AL AZHAR 4,TK,private,64.72.06,64.72.06.1004,Lok Bahu,JL. M. SAID RT.12 LOK BAHU,B,117,8,7,20261,-0.49124,117.10968,village
+30406044,TKS DARUL FALAH 8,TK,private,64.72.06,64.72.06.1004,Lok Bahu,JL. TEUKU UMAR GG SENYIUR 04 RT 22,C,52,4,5,20261,-0.49987,117.10708,village
+30406107,SMKS Al Azhar Samarinda,SMK,private,64.72.06,64.72.06.1004,Lok Bahu,Jl. Muh.Said RT 12,C,57,6,13,20261,-0.49111,117.11005,village
+30409902,TKS SEROJA IMAN,TK,private,64.72.06,64.72.06.1004,Lok Bahu,JL. SENYIUR 3 RT. 23 NO. 40,B,60,3,3,20261,-0.49862,117.10472,village
+30410111,MTSS SABILARRASYAD,MTs,private,64.72.06,64.72.06.1004,Lok Bahu,JL. Pusaka RT. 17,B,,,,20261,-0.49760,117.06340,village
+30410114,MTSS AL AZHAR,MTs,private,64.72.06,64.72.06.1004,Lok Bahu,JL. M. SAID RT. 12 LOA BAHU,A,,,,20261,-0.49120,117.11000,village
+69752351,MAS SABILARRASYAD,MA,private,64.72.06,64.72.06.1004,Lok Bahu,JL. PUSAKA LOK BAHU,B,,,,20261,-0.49740,117.06300,village
+69753985,SLB WIDYA KARYA,SLB,private,64.72.06,64.72.06.1004,Lok Bahu,"JL. PERMATA 1, RT 12",C,70,23,10,20261,-0.48360,117.10950,village
+69840800,KB SEROJA IMAN,KB,private,64.72.06,64.72.06.1004,Lok Bahu,Senyiur 3 RT.23 No.40,B,3,1,,20261,,,
+69840801,KB MERAH DELIMA,KB,private,64.72.06,64.72.06.1004,Lok Bahu,Jl.M.Said Gg.6 Blok.B No.19,B,15,2,3,20261,,,
+69840803,KB ISLAM AMANAH,KB,private,64.72.06,64.72.06.1004,Lok Bahu,Revolusi RT.5 No.19 Karang Paci,B,21,2,2,20261,-0.49760,117.11189,village
+69840901,TPA SEROJA IMAN,TPA,private,64.72.06,64.72.06.1004,Lok Bahu,Senyiur 3 RT.23 No.40,B,10,1,1,20261,,,
+69854303,MIS Al-Azhar,MI,private,64.72.06,64.72.06.1004,Lok Bahu,Jl. M. Said RT. 12,A,,,,20261,-0.49200,117.10940,village
+69885949,RA. MaArif Nu Plus 001,RA,private,64.72.06,64.72.06.1004,Lok Bahu,Jl. Pusaka RT 14 RW 04,B,,,,20261,-0.49716,117.09146,village
+69898759,RA Al Firdaus,RA,private,64.72.06,64.72.06.1004,Lok Bahu,Jl. M.Said RT.27 No. 42,B,,,,20261,-0.48972,117.10043,village
+69915003,KB MAWAR PUTIH,KB,private,64.72.06,64.72.06.1004,Lok Bahu,Jl.M.Said RT.27,C,10,1,,20261,,,
+69921160,KB AL-WAHDAH,KB,private,64.72.06,64.72.06.1004,Lok Bahu,Jl.Pusaka RT.16 Gg.Muslimin,C,37,3,3,20261,-0.49270,117.07685,village
+69983943,MIS AL-HUDA,MI,private,64.72.06,64.72.06.1004,Lok Bahu,JL. PUSAKA (DESA BENDANG),B,,,,20261,-0.49770,117.06770,village
+69996236,SD Khasanah,SD,private,64.72.06,64.72.06.1004,Lok Bahu,"Jl. Pesantren, RT. 031 No 18",B,210,10,9,20261,-0.47305,117.09130,village
+70000998,KB ASY SYIFA EL FARIDI,KB,private,64.72.06,64.72.06.1004,Lok Bahu,JL. JAKARTA I KOMPLEK PERUM JAKARTA HILL CLUSTER BALTIK 1,,29,3,2,20261,,,
+70002801,TK ISLAM NURUL IMAN,TK,private,64.72.06,64.72.06.1004,Lok Bahu,JL.M.SAID GG.KASIH,B,59,4,3,20261,-0.49558,117.09654,village
+70008496,KB KHASANAH,KB,private,64.72.06,64.72.06.1004,Lok Bahu,Jl. Revolusi Gg. Pesantren RT.031,B,12,1,1,20261,,,
+70024487,TK NURSITTAH,TK,private,64.72.06,64.72.06.1004,Lok Bahu,Jl.M.Said Gg.Taqwa Blok.B,B,44,4,4,20261,-0.49892,117.09425,village
+70060234,TK KHASANAH,TK,private,64.72.06,64.72.06.1004,Lok Bahu,Jl. Pesantren Rt.31 No. 18,,38,3,3,20261,,,
+30401098,SD Negeri 001 Sungai Kunjang,SD,public,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. Cendana,A,613,24,32,20261,-0.49834,117.12301,village
+30401196,SD Negeri 016 Sungai Kunjang,SD,public,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. P. Antasari,A,668,24,33,20261,-0.49757,117.12682,village
+30401314,SD Negeri 019 Sungai Kunjang,SD,public,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. Banggeris Gg VI,B,340,13,18,20261,-0.49411,117.12420,village
+30401342,SD Negeri 007 Sungai Kunjang,SD,public,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. Slamet Riyadi Gg.8 No. 5,B,381,15,19,20261,-0.50130,117.12180,village
+30403014,SMKS Cendana DDI Samarinda,SMK,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. Banggeris,C,150,6,5,20261,-0.49343,117.12304,village
+30404303,SMP Negeri 40 Samarinda,SMP,public,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. Slamet Riyadi Gg. Manunggal 6 RT.27,A,583,17,28,20261,-0.49911,117.12328,village
+30406030,TK DARUL FALAH 2,TK,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,JL. CENDANA NO.04 RT.12,B,111,7,9,20261,-0.49820,117.12610,village
+30406038,TKS DARUL FALAH 3,TK,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,JL. PANGERAN ANTASARI,A,61,5,7,20261,-0.49420,117.12780,village
+30406041,TKS ISLAM JAMIYYATULMUTAALIMIN,TK,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,JL. SLAMET RIYADI,C,26,2,3,20261,-0.50160,117.12340,village
+30409862,TK ISLAMIC CENTER,TK,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,"JL. SLAMET RIYADI NO. 1, KOMPLEK ISLAMIC CENTER",A,136,10,11,20261,-0.50233,117.11995,village
+60723332,MIN 1 SAMARINDA,MI,public,64.72.06,64.72.06.1005,Teluk Lerong Ulu,JL.SLAMET RIYADI,A,,,,20261,-0.50160,117.12330,village
+69761839,SD Islamic Center,SD,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,"Jl. Slamet Riyadi No. 1, Komp. Islamic Center",A,541,23,28,20261,-0.50150,117.11950,village
+69831545,SD Islam Darul Falah 1 Samarinda,SD,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. P. Antasari Gg. 5 Blok C No. 10,A,86,6,7,20261,-0.49537,117.12593,village
+69840797,KB ISLAMIC CENTER,KB,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,"JL. SLAMET RIYADI NO. 1, KOMPLEK ISLAMIC CENTER",A,18,2,2,20261,-0.50147,117.11955,village
+69995062,RA AL-QALBU,RA,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,JL. P. ANTASARI Gg 5 Rt 10 No. 26,B,,,,20261,,,
+70003035,SMP Islamic Center Samarinda,SMP,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl. Slamet Riyadi No. 1 RT. 41 Komplek Masjid Baitul Muttaqien Islamic Center,B,201,9,11,20261,-0.50739,117.08966,district
+K0562740,LKP Cendana,Kursus,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl.Cendana No.7 Rt.20 Samarinda,A,,,,20261,-0.49720,117.12490,village
+K5667285,LKP NANIE,Kursus,private,64.72.06,64.72.06.1005,Teluk Lerong Ulu,Jl.Banggeris Gg I,C,,,,20261,-0.49610,117.12460,village
+30401143,SD Negeri 003 Sungai Kunjang,SD,public,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Slamet Riyadi Gg. 6 RT. 20,A,511,18,26,20261,-0.51360,117.11430,village
+30401353,SD Negeri 009 Sungai Kunjang,SD,public,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Slamet Riyadi,A,636,24,32,20261,-0.51181,117.11715,village
+30404122,SMP PGRI 5 Samarinda,SMP,private,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Slamet Riyadi,C,,,1,20261,-0.51170,117.11700,village
+30404266,SMAS Muhammadiyah 2 Samarinda,SMA,private,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Slamet Riyadi,B,42,3,5,20261,-0.51011,117.11534,village
+30404268,SMA Negeri 14 Samarinda,SMA,public,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Rapak Indah,B,739,20,39,20261,-0.50210,117.10160,village
+30404302,SMP Muhammadiyah 2 Samarinda,SMP,private,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Slamet Riyadi Gang 2 (Eks. Jl. Budiman),B,104,5,9,20261,-0.51019,117.11563,village
+30406024,TKS ABA 8,TK,private,64.72.06,64.72.06.1006,Karang Asam Ilir,JL. SLAMET RIYADI GG. PANCAR 12,B,51,3,3,20261,,,
+30406031,TKS IBNU SINA,TK,private,64.72.06,64.72.06.1006,Karang Asam Ilir,JL. ADAM MALIK KOMP. CITRA GRIYA F 14,B,16,2,3,20261,,,
+30406043,TKS NUCIFERA,TK,private,64.72.06,64.72.06.1006,Karang Asam Ilir,JL. SLAMET RIYADI GANG VI NO.01,C,30,2,2,20261,-0.51346,117.11666,village
+69752980,RA Darul Falah 1,RA,private,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Slamet Riyadi Gg. 6 Rt 33,C,,,,20261,,,
+69943995,KB IBNU SINA,KB,private,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl.Adam Malik Perum Citra Griya Blok F No.14,C,2,1,,20261,,,
+70057903,TK ANUGERAH LENTERA CINTA,TK,private,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Adam Malik Blok. B No. 45 Rt. 23,,7,1,2,20261,,,
+70061396,TK NEGERI 13 SAMARINDA,TK,public,64.72.06,64.72.06.1006,Karang Asam Ilir,Jl. Ulin Gang. Untung Raya No.24 Rt.04,,53,3,3,20261,-0.50865,117.11672,village
+30400978,SD Negeri 021 Sungai Kunjang,SD,public,64.72.06,64.72.06.1007,Karang Anyar,Jl. Meranti,A,654,23,33,20261,-0.50479,117.11966,village
+30401022,SMP Cendana DDI Samarinda,SMP,private,64.72.06,64.72.06.1007,Karang Anyar,Jl. Banggeris RT. 03 No.74,B,49,3,6,20261,-0.49295,117.12267,village
+30401127,SD Negeri 004 Sungai Kunjang,SD,public,64.72.06,64.72.06.1007,Karang Anyar,Jl. Cendana Gg. 8 No. 94,A,339,14,18,20261,-0.49760,117.12200,village
+30401335,SD Negeri 008 Sungai Kunjang,SD,public,64.72.06,64.72.06.1007,Karang Anyar,Jl. Ulin No. 32 RT. 35,B,618,23,29,20261,-0.50570,117.11560,village
+30406025,TKS ISLAM AL MUNA,TK,private,64.72.06,64.72.06.1007,Karang Anyar,JL. ULIN GG.5 RT 27,B,63,3,3,20261,-0.50691,117.11485,village
+30406029,TK TUNAS RIMBA 1,TK,private,64.72.06,64.72.06.1007,Karang Anyar,JL. ULIN RT. 14 NO. 4,B,76,5,6,20261,-0.50060,117.11870,village
+30410112,MTSS AL MUNA,MTs,private,64.72.06,64.72.06.1007,Karang Anyar,"JL. ULIN GG. 5 RT, 27",B,,,,20261,-0.50710,117.11460,village
+60723337,MIS AL-MUNA,MI,private,64.72.06,64.72.06.1007,Karang Anyar,JL.ULIN GANG 5 SAMARINDA,C,,,,20261,-0.56099,117.07147,district
+69840805,KB AL MUNA,KB,private,64.72.06,64.72.06.1007,Karang Anyar,Jl. Ulin Gg.5 RT.27,C,23,2,2,20261,-0.50640,117.11600,village
+69840807,KB MANDIRI BAKTI,KB,private,64.72.06,64.72.06.1007,Karang Anyar,Banggris Gg.7 No.5 RT.03,C,13,2,1,20261,-0.49230,117.12172,village
+69840902,TPA MANDIRI BAKTI,TPA,private,64.72.06,64.72.06.1007,Karang Anyar,Jl.Banggeris Gg.7 RT.03 No.5,,29,3,3,20261,-0.49225,117.12194,village
+72822220,TK Labschool FKIP Universitas Mulawarman,TK,private,64.72.06,64.72.06.1007,Karang Anyar,Jl. Banggeris No. 89,,,,,20261,-0.49251,117.12254,village
+78574796,TPA Labschool FKIP Universitas Mulawarman,TPA,private,64.72.06,64.72.06.1007,Karang Anyar,Jl. Banggeris No. 89,,,,,20261,-0.49251,117.12254,village
+P9954178,PKBM MANDIRI BAKTI,PKBM,private,64.72.06,64.72.06.1007,Karang Anyar,Jl. Banggeris Gg 7 Rt. 03,C,181,10,8,20261,-0.49196,117.12209,village
+30400936,SD Negeri 002 Sambutan,SD,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Sungai Kapih RT. 06,A,466,18,23,20261,-0.53440,117.16680,village
+30401010,SMP Negeri 17 Samarinda,SMP,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Tatako RT. 24,A,532,18,29,20261,-0.53257,117.17856,village
+30401310,SD Negeri 001 Sambutan,SD,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Santi Murni II Perum PKL,A,513,18,28,20261,-0.52925,117.16865,village
+30402991,SD Negeri 005 Sambutan,SD,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Sungai Kapih No. 08 RT. 03,B,463,16,22,20261,-0.53060,117.16260,village
+30402992,SD Negeri 008 Sambutan,SD,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Tatako RT. 24 No. 44,B,291,11,14,20261,-0.53688,117.17482,village
+30404180,SMK Negeri 20 Samarinda,SMK,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Tatako No.105 RT.24 Kel. Sungai Kapih,B,1087,35,59,20261,-0.53229,117.17782,village
+30405925,TKS Al - Hikmah,TK,private,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Perum PKL Blok B No. 766 RT. 13,B,61,3,3,20261,-0.53040,117.16700,village
+30406101,TK Negeri 7,TK,public,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Santi Murni Perum Pondok Karya Lestari,B,94,5,5,20261,,,
+69853291,MTs Maarif NU 1,MTs,private,64.72.07,64.72.07.1001,Sungai Kapih,PASUNDAN RT.02,C,,,,20261,-0.51032,117.20406,district
+69885939,RA. MaArif Nu 002,RA,private,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Pasundan RT 02 Kel. Sindang Sari,C,,,,20261,-0.54518,117.25292,district
+69968300,TK YA FATIH,TK,private,64.72.07,64.72.07.1001,Sungai Kapih,Jl.Sejati Gg.Kasah 3 RT.21,B,74,5,5,20261,,,
+69971198,Putri Nurul Muhibbin Al Husaini,Pondok Pesantren,private,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Rapak Mahang Rt 25 Sungai Kapih,C,,,,20261,,,
+70055128,TK ZAID BIN TSABIT,TK,private,64.72.07,64.72.07.1001,Sungai Kapih,Jl. Kapten Soedjono Gg. H. Hasyim,,40,2,1,20261,-0.52884,117.16522,village
+70064308,TK NEGERI 16 SAMARINDA,TK,public,64.72.07,64.72.07.1001,Sungai Kapih,Jln. Tatako,,,,,20261,-0.53458,117.17729,village
+P2971455,SANGGAR KEGIATAN BELAJAR (SKB) 4 SAMARINDA,SKB,public,64.72.07,64.72.07.1001,Sungai Kapih,Jln. Tatako Rt. 24,,,,,20261,,,
+P9999884,PKBM Zaid Bin Tsabit,PKBM,private,64.72.07,64.72.07.1001,Sungai Kapih,Jalan Kapten Soedjono AJ Gg. H. Hasyim Rt.04,B,56,8,1,20261,-0.52868,117.16542,village
+30400920,SD Negeri 004 Sambutan,SD,public,64.72.07,64.72.07.1002,Sambutan,Jl. Pelita 4,A,568,21,28,20261,-0.50619,117.18516,village
+30400939,SD Negeri 007 Sambutan,SD,public,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Sulaiman RT. 19,B,189,8,10,20261,-0.51765,117.19901,village
+30400946,SD Negeri 014 Sambutan,SD,public,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Sulaiman Pelita 7 Blok F RT.31,B,296,12,17,20261,-0.50940,117.20980,village
+30401048,SMP Negeri 9 Samarinda,SMP,public,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Alimuddin,A,877,27,45,20261,-0.51089,117.16598,village
+30401068,SMA Negeri 11 Samarinda,SMA,public,64.72.07,64.72.07.1002,Sambutan,Jl. Pelita IV Sambutan,A,766,21,46,20261,-0.50733,117.18389,village
+30401085,SMKS Miftahul Ulum Samarinda,SMK,private,64.72.07,64.72.07.1002,Sambutan,Jl. Penangkaran Buaya RT. 24 Makroman SMD,B,67,6,10,20261,-0.54133,117.22962,district
+30405607,SMP Negeri 41 Samarinda,SMP,public,64.72.07,64.72.07.1002,Sambutan,"Jl. Pelita 7, Perum Sambutan Idaman Permai",B,126,6,13,20261,-0.50912,117.21023,village
+30405645,SD Nasional Tiga Bahasa,SD,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Sulaiman No. 26,A,131,6,10,20261,-0.50689,117.17055,village
+30405943,TKS Gelatik,TK,private,64.72.07,64.72.07.1002,Sambutan,Jl. Pelita 4 RT.11 No.12,B,15,1,2,20261,-0.50820,117.18300,village
+30405948,TKS IT Cahaya Islam,TK,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Alimuddin,A,106,7,6,20261,,,
+30405954,TKS Islam Al - Azhar 6,TK,private,64.72.07,64.72.07.1002,Sambutan,"Perum Sambutan Idaman Permai, Blok E, No. 121, RT. 25",C,21,2,1,20261,,,
+30405959,TKS Islam Jabal Ilmi,TK,private,64.72.07,64.72.07.1002,Sambutan,JL. Pelita IV,B,64,5,5,20261,-0.50260,117.18660,village
+30405974,TKS Sambutan Permai,TK,private,64.72.07,64.72.07.1002,Sambutan,Jl. Embun Suryana Blok BN No. 06 Pondok Sambutan Permai,B,52,4,4,20261,-0.51240,117.17830,village
+30407325,SD IT Al Anshar Samarinda,SD,private,64.72.07,64.72.07.1002,Sambutan,Jl. Raya Protokol Sultan Sulaiman,B,149,6,5,20261,-0.52039,117.20341,village
+30407404,SD Terpadu Madina Samarinda,SD,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Alimudin RT. 02 No. 201,B,378,15,18,20261,-0.51424,117.16441,village
+30410096,MTSS AL MISRA,MTs,private,64.72.07,64.72.07.1002,Sambutan,JL. EMBUN SURYANA SAMBUTAN,B,,,,20261,-0.54414,117.19784,district
+69840835,KB CAHAYA MUDA,KB,private,64.72.07,64.72.07.1002,Sambutan,Jl.Pelita 4,B,21,2,1,20261,-0.50752,117.18340,village
+69853290,MTs. Nurul Islamiyah,MTs,private,64.72.07,64.72.07.1002,Sambutan,Sultan Alimuddin Gang Beringin Rt 02 No.77,B,,,,20261,-0.50168,117.20716,village
+69889039,SMP Nasional Tiga Bahasa,SMP,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Sulaiman No. 26,B,61,3,7,20261,-0.50740,117.17050,village
+69899020,KB CAHAYA ISLAM,KB,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan alimuddin No. 13 RT. 02,A,20,2,2,20261,,,
+69904948,KB PELITA,KB,private,64.72.07,64.72.07.1002,Sambutan,Jl.Pelita II No.41B,B,7,1,1,20261,-0.50942,117.16645,village
+69911399,KB FAMILY,KB,private,64.72.07,64.72.07.1002,Sambutan,jL. S. Sulaiman Prum S.I.P Blok F No. 24 Rt.031,C,41,4,4,20261,-0.51093,117.20895,village
+69921163,KB SANGGAR CENDEKIA,KB,private,64.72.07,64.72.07.1002,Sambutan,Jl.Pipit 5 Blok F No.225 rt. 35,C,38,3,3,20261,-0.50951,117.20793,village
+69967615,Sekolah Khusus Istiqomah Samarinda,SLB,private,64.72.07,64.72.07.1002,Sambutan,Jalan Sukses Blok A Nomor 6 Kelurahan Sambutan Kota Samarinda Provinsi Kalimanta,C,32,9,6,20261,,,
+69971868,TK AL FIKRI,TK,private,64.72.07,64.72.07.1002,Sambutan,Pondok Sambutan Permai Blok.AD No.11-12 RT.21,C,13,2,2,20261,,,
+69978738,TK PELITA,TK,private,64.72.07,64.72.07.1002,Sambutan,Jl.Pelita 2,C,28,2,2,20261,-0.50930,117.16650,village
+69983297,MTSS NURUL MUSTHAFA AL HUSAINI,MTs,private,64.72.07,64.72.07.1002,Sambutan,JL. TELKOM / PADAT KARYA,C,,,,20261,,,
+70044920,PPS. DARUL ULUM WADDA`WAH AL-HASANIYAH,Pondok Pesantren,private,64.72.07,64.72.07.1002,Sambutan,JL. BENDUNGAN SAMBUTAN PELITA 6. N0.75,,,,,20261,-0.49651,117.20725,village
+70050113,SD Normal Islam 2 Samarinda,SD,private,64.72.07,64.72.07.1002,Sambutan,Jln. Pelita 6 No 48A RT 18,,127,6,6,20261,,,
+70063560,TKIT AL-ANSHAR,TK,private,64.72.07,64.72.07.1002,Sambutan,JL. SULTAN SULAIMAN,,,,1,20261,-0.52023,117.20340,village
+75031369,TK Baitul Jannah,TK,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Sulaiman Gg. Amaliah II,,,,1,20261,-0.50895,117.17036,village
+K9999725,LKP Semesta Himba Borneo,Kursus,private,64.72.07,64.72.07.1002,Sambutan,Jl. Sultan Alimuddin Gg. Padat Karya No. 97 Rt. 02,,,,,20261,,,
+P9948330,PKBM ISTIQOMAH,PKBM,private,64.72.07,64.72.07.1002,Sambutan,Jl. Gunung Pasir Rt.14 sukses 1 Blik A.06,C,,,3,20261,,,
+P9984861,PKBM YUKITABLAJAR,PKBM,private,64.72.07,64.72.07.1002,Sambutan,Jl. Nasi Kuning No. 199 Rt. 36 Blok. E,C,306,10,6,20261,-0.51215,117.20539,village
+30400942,SD Negeri 012 Sambutan,SD,public,64.72.07,64.72.07.1003,Makroman,Jl. Masjid RT. 01,B,201,9,12,20261,-0.55710,117.22320,village
+30400949,SD Negeri 011 Sambutan,SD,public,64.72.07,64.72.07.1003,Makroman,Jl. Kalan Luas RT. 13,B,305,12,17,20261,-0.52125,117.23120,village
+30400951,SD Negeri 010 Sambutan,SD,public,64.72.07,64.72.07.1003,Makroman,Jl. Propinsi RT. 06,C,343,12,17,20261,-0.53865,117.22778,village
+30400958,SD Negeri 009 Sambutan,SD,public,64.72.07,64.72.07.1003,Makroman,Jl. Sekolahan,B,228,11,15,20261,-0.55837,117.22353,village
+30401028,SMP Negeri 23 Samarinda,SMP,public,64.72.07,64.72.07.1003,Makroman,Jl. Pembangunan RT. 18 No. 54,A,357,13,20,20261,-0.53673,117.24145,village
+30404551,SMA Negeri 15 Samarinda,SMA,public,64.72.07,64.72.07.1003,Makroman,Jl. Kalan Luas Makroman,B,276,9,19,20261,-0.52191,117.23106,village
+30406094,TKS Ar Rahman,TK,private,64.72.07,64.72.07.1003,Makroman,JL. Propinsi,B,45,4,4,20261,-0.55330,117.22770,village
+69830684,SMK Integral Hidayatullah,SMK,private,64.72.07,64.72.07.1003,Makroman,JL. Pembangunan RT.018 Kel. Makroman Kel Sambutan,C,30,3,6,20261,-0.53480,117.24100,village
+69915002,KB TUNAS HARAPAN,KB,private,64.72.07,64.72.07.1003,Makroman,Jl.Provinsi RT.06,B,33,3,3,20261,-0.55580,117.21850,district
+70029037,MI INTEGRAL AN NAHL,MI,private,64.72.07,64.72.07.1003,Makroman,Jalan Pembangunan RT 18,,,,,20261,,,
+70029587,KB NUR AINI,KB,private,64.72.07,64.72.07.1003,Makroman,Jalan Sidorejo RT.26 No.73,B,32,2,2,20261,,,
+30400944,SD Negeri 013 Sambutan,SD,public,64.72.07,64.72.07.1004,Sindang Sari,Jl. Masaji,B,315,12,17,20261,-0.55975,117.23213,village
+30405937,TKS Dahlia,TK,private,64.72.07,64.72.07.1004,Sindang Sari,Jl. Karya Bhakti,B,106,6,6,20261,-0.56060,117.23090,village
+30400925,SD Negeri 006 Sambutan,SD,public,64.72.07,64.72.07.1005,Pulau Atas,Jl. Olah Bebaya RT. 02 No. 33,B,215,10,13,20261,-0.56170,117.21990,village
+30400929,SD Negeri 003 Sambutan,SD,public,64.72.07,64.72.07.1005,Pulau Atas,Jl. Telkom RT. 04 Pangkalan,B,143,7,9,20261,-0.55040,117.19070,village
+30401038,SMP Negeri 32 Samarinda,SMP,public,64.72.07,64.72.07.1005,Pulau Atas,Jl. Olah Bebaya,B,395,12,22,20261,-0.55621,117.21841,village
+69911423,KB BINA ANA PRASA IV,KB,private,64.72.07,64.72.07.1005,Pulau Atas,Jl. Kenangan Rt. 07,B,45,4,3,20261,,,
+70028980,KB AL HIDAYAH,KB,private,64.72.07,64.72.07.1005,Pulau Atas,jalan telkom (olah bebaya) pangkalan RT.04,C,28,3,3,20261,,,
+70048656,KB PUSPA,KB,private,64.72.07,64.72.07.1005,Pulau Atas,JL. Olah Bebaya Gg. Terpadu Rt. 002,,14,2,3,20261,,,
+70060470,RA PUSPA,RA,private,64.72.07,64.72.07.1005,Pulau Atas,Jl. Olah Bebaya No. 043 RT. 002 Gg. Terpadu PDAM,,,,,20261,,,
+30400995,SD Negeri 012 Sungai Pinang,SD,public,64.72.08,64.72.08.1001,Temindung Permai,Jl. Sejahtera IV,B,488,19,27,20261,-0.46931,117.16956,village
+30401363,SD Negeri 007 Sungai Pinang,SD,public,64.72.08,64.72.08.1001,Temindung Permai,Jl. Jend. Ahmad Yani,A,722,24,37,20261,-0.47436,117.16243,village
+30403002,SMP Katolik Santo Fransiskus Assisi Samarinda,SMP,private,64.72.08,64.72.08.1001,Temindung Permai,Jalan Belatuk 23 RT.18,A,489,15,21,20261,-0.47600,117.15500,village
+30403011,SMA Katolik Santo Fransiskus Assisi,SMA,private,64.72.08,64.72.08.1001,Temindung Permai,Jalan Belatuk No. 23 RT. 18,A,514,15,26,20261,-0.47600,117.15458,village
+30404175,SD Katolik 2 WR. Soepratman Samarinda,SD,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. Jend. A. Yani No.10,A,135,6,8,20261,-0.47706,117.15708,village
+30404252,SD Katolik Santo Fransiskus Assisi Samarinda,SD,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. Belatuk No. 23 RT. 18,A,575,22,26,20261,-0.47598,117.15457,village
+30405978,TK SEVILLA AL JAZEERA,TK,private,64.72.08,64.72.08.1001,Temindung Permai,JL. Hasan Basri Gg. 4 Kompleks Masjid At-Taubah Samarinda,B,58,4,4,20261,-0.47900,117.15140,village
+30406058,TKS AISYIYAH BUSTANUL ATHFAL 2,TK,private,64.72.08,64.72.08.1001,Temindung Permai,JL. PEMUDA II RT.10,B,58,3,5,20261,-0.47213,117.16532,village
+30406084,TKS SANTO FRANSISKUS ASSISI,TK,private,64.72.08,64.72.08.1001,Temindung Permai,JL. TEKUKUR NO.09 RT.19,A,143,6,6,20261,-0.47951,117.15265,village
+60723330,MIS SABILUL RASYAD,MI,private,64.72.08,64.72.08.1001,Temindung Permai,"JL.S.PARMAN GANG 3 RT.30 NO.077 KELURAHAN TEMINDUNG PERMAI, KECAMATAN SAMARINDA",B,,,,20261,-0.44988,117.17552,district
+69885946,RA. Mentari,RA,private,64.72.08,64.72.08.1001,Temindung Permai,perjuangan,B,,,,20261,,,
+69885947,RA. Maarif Nu 005,RA,private,64.72.08,64.72.08.1001,Temindung Permai,JLN MERDEKA 3 RT 92 kel.sungai pinang dalam,B,,,,20261,,,
+69905167,KB SEVILLA AL-JAZEERA,KB,private,64.72.08,64.72.08.1001,Temindung Permai,Jl.Hasan Hasan Gg.4 (Komplek Masjid At-Taubah),A,16,1,1,20261,-0.47880,117.15150,village
+69905565,KB RAHMADHANI,KB,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. Pemuda II,C,22,2,2,20261,-0.48020,117.16460,district
+69911431,TK NURUL IMAN,TK,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. Hasan Basri No.09,B,16,1,1,20261,-0.48089,117.15155,village
+69911469,KB KUNCUP MELATI,KB,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. PEMUDA II KOMP. PENDAWA BLOK I C Rt. 54,,8,2,1,20261,-0.47085,117.16412,village
+69924237,KB SANTO FRANSISKUS ASSISI,KB,private,64.72.08,64.72.08.1001,Temindung Permai,Jl.Tekukur No.09 RT.19,A,24,2,2,20261,-0.47850,117.15270,village
+69993795,RA AL- FATH MUHAJIRIN,RA,private,64.72.08,64.72.08.1001,Temindung Permai,JL. DAMANHURI PERUM BORNEO SKM BLOK C RT. 42 KEL. MUGIREJO KEC. SUNGAI PIN,B,,,,20261,,,
+70044158,RA ISHLAHUL UMMAH,RA,private,64.72.08,64.72.08.1001,Temindung Permai,Jalan Kemakmuran Komplek Pelita 1A No.04 RT.041,C,,,,20261,,,
+70046195,PPS. ANNASHRU WAL FUTUUH,Pondok Pesantren,private,64.72.08,64.72.08.1001,Temindung Permai,JL. Damanhuri Perumahaan Bukit Temindung Indah ( BTI ) Blok. AF. No. 02. Rt. 21.,C,,,,20261,,,
+70058507,TK LENTERA BORNEO,TK,private,64.72.08,64.72.08.1001,Temindung Permai,"Jl. Mayjend D.I. Penjaitan, No. 27",,,,2,20261,,,
+70064100,SD IT BUDI LUHUR,SD,private,64.72.08,64.72.08.1001,Temindung Permai,Jl D.I Panjaitan Gg Bugis Ponpes Al-Aziziyah,,65,3,,20261,,,
+70064242,TK MAHAKAM CERIA,TK,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. Lempake Jaya Rt. 02 Prum Gtha Mandiri 2 Blok D No. 02,,,,,20261,,,
+K9998352,LKP PRINCETON,Kursus,private,64.72.08,64.72.08.1001,Temindung Permai,Jl. Damanhuri No 1( Samping Prum Arthas),,,,,20261,,,
+30400957,SD Negeri 016 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Proklamasi II,B,555,19,26,20261,-0.48245,117.17069,village
+30400959,SD Negeri 017 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Merdeka I,B,278,11,17,20261,-0.48775,117.16665,village
+30401006,SMP 17 Agustus 1945 Samarinda,SMP,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Kemakmuran ( Komplek Pelita ) I B No.4,B,29,3,5,20261,-0.48016,117.16449,village
+30401059,SMA Negeri 2 Samarinda,SMA,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Kemakmuran No. 27 Samarinda,A,1097,30,60,20261,-0.48000,117.16290,village
+30401073,SMKS Nuri Samarinda,SMK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Ahmad Yani Gg.Masyarakat No.2 (Gedung Eks.Akademi Kebidanan Permata Husada),C,28,4,4,20261,-0.49200,117.17630,village
+30401078,SMKS PGRI 5 SAMARINDA,SMK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jalan Ahmad Yani Gang Masyarakat no.2,C,8,2,3,20261,-0.47682,117.16109,village
+30401090,SMKS YPS Samarinda,SMK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Merdeka No.42 RT.95,B,75,3,9,20261,-0.48708,117.16603,village
+30401091,SD Negeri 009 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Sentosa Dalam I,A,382,15,19,20261,-0.47858,117.16967,village
+30401126,SD Negeri 003 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Pelita,A,506,18,26,20261,-0.48410,117.16470,village
+30401131,SD Negeri 004 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Proklamasi II RT. 54,B,577,20,25,20261,-0.48260,117.17040,village
+30401142,SD Negeri 002 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Pelita,A,462,18,25,20261,-0.48427,117.16449,village
+30401369,SD Negeri 006 Sungai Pinang,SD,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jalan Merdeka 1 60 A,C,318,12,17,20261,-0.48770,117.16660,village
+30403008,SMP Nuri Samarinda,SMP,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Bukit Raya No.02 RT.112,B,6,1,1,20261,-0.49195,117.17636,village
+30404125,SMP YPS Samarinda,SMP,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Merdeka RT. 95 No.42,A,71,3,6,20261,-0.48721,117.16608,village
+30405644,SLB UNTUNG TUAH,SLB,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jln. Pelita No.15 Samarinda,C,86,13,16,20261,-0.48440,117.16390,village
+30405759,SMKS 17 Agustus 1945,SMK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Kemakmuran (Komplek Pelita) I,C,,,,20261,-0.48018,117.16479,village
+30406054,TKS BUNGA BANGSA,TK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL. KH. SAMANHUDI GG.BUNGA BANGSA RT.3 NO.64,B,20,1,1,20261,-0.48422,117.16160,village
+30406062,TK Negeri 10,TK,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL. ADE IRMA SURYANI NO.05,B,119,7,7,20261,-0.48350,117.16310,village
+30406070,TK IHYA ULUMUDDIN,TK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL. SENTOSA DALAM VIII RT.83,B,21,1,2,20261,-0.47746,117.17146,village
+30406078,TKS ISLAM AL AZHAR 5,TK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL.KEMAKMURAN KOMP.PELITA 2 NO.1 RT.41,B,26,2,2,20261,-0.48176,117.16397,village
+30406086,TKS AL IJTIHAD,TK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL. GERILYA,B,64,5,6,20261,,,
+30406109,SMKS TI Pratama PGRI Samarinda,SMK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Kemakmuran Komplek Pelita,B,19,5,8,20261,-0.48055,117.16484,village
+30410109,MTSS IHYA ULUMUDDIN,MTs,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL. SENTOSA DALAM VIII,B,,,,20261,-0.47895,117.16987,village
+69905564,KB AL-MARDHIYYAH,KB,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl.Merdeka 2 (Tengah) No.24,B,41,3,4,20261,,,
+69911427,KB INDAH CERIA,KB,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Kemakmuran Gg. KNPI,B,12,2,4,20261,-0.47893,117.16309,village
+69911763,KB AL-QOLAM,KB,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. A. Yani I Rt.9 No. 49,C,151,10,9,20261,,,
+69947996,SLB Bhakti Pertiwi Kaltim,SLB,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Proklamasi 4 No. 24,C,25,11,3,20261,-0.48220,117.16963,village
+69991228,SMP Negeri 48 Samarinda,SMP,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Proklamasi II. RT. 055,C,401,12,23,20261,-0.48260,117.17090,village
+70010498,SLB NEGERI SAMARINDA,SLB,public,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jalan Pelita No. 16,C,174,37,30,20261,-0.48400,117.16440,village
+70014094,PRATAMA WIDYALAYA MULAWARMAN,Pratama Widyalaya,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Sentosa Nomor 22 Samarinda,C,,,,20261,,,
+70029974,TK NUR HIKMAH,TK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Perjuangan Gang Sedikit RT. 103 N0.68,B,21,2,3,20261,-0.48634,117.17618,village
+70059371,MA Ihya Ulumuddin,MA,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,"Jl. Sentosa Dalam VIII, RT. 083",,,,,20261,,,
+70060538,KB AR - RAHMAN,KB,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Rajawali Dalam 3 Gang. Bugis Rt. 10,,,,1,20261,-0.47932,117.15895,village
+70064099,SD IT IMAM SYAFI I,SD,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jalan Gerilya Gang Keluarga RT. 102,,,,7,20261,,,
+75998868,TK AL MARDHIYYAH,TK,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. Merdeka 2 No. 24,,,,,20261,-0.48901,117.16524,village
+79027546,PRATAMA WIDYALAYA MULAWARMAN,Pratama Widyalaya,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,JL.MERDEKA V,,,,,20261,-0.48845,117.16812,village
+K0562667,LKP Dian Family,Kursus,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,"Jl. Ade Irma Suryani No.29 Rt.7, Kota Samarinda, Kaltim",B,,,,20261,-0.47180,117.16790,village
+K0562748,LKP Novan,Kursus,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,"Jl. Gerilya No.69Rt.95 Samarinda, Kaltim 75117",A,,,,20261,-0.48620,117.16580,village
+K5669418,LKP BORNEO SMART GENERATION,Kursus,private,64.72.08,64.72.08.1002,Sungai Pinang Dalam,Jl. A. Yani Gg. Masyarakat Blok C No.50,,,,,20261,,,
+30400954,SD Negeri 015 Sungai Pinang,SD,public,64.72.08,64.72.08.1003,Gunung Lingai,Jl. Gunung Lingai RT. 04,B,338,14,19,20261,-0.44940,117.17540,village
+30401344,SD Negeri 005 Sungai Pinang,SD,public,64.72.08,64.72.08.1003,Gunung Lingai,Jl. DI. Panjaitan,A,650,22,31,20261,-0.46140,117.17500,village
+30404267,SMA Negeri 13 Samarinda,SMA,public,64.72.08,64.72.08.1003,Gunung Lingai,"Jl. H. Achmad Amins No 1, Gn. Lingai, Kec. Sungai Pinang, Kota Samarinda",A,834,24,48,20261,-0.45950,117.17860,village
+30406079,TKS AISYIYAH BUSTANUL ATHFAL 10,TK,private,64.72.08,64.72.08.1003,Gunung Lingai,JL. DI. PANJAITAN NO.13 RT.16 BLOK.B,B,64,3,3,20261,,,
+69840860,KB BINA ANA PRASA III,KB,private,64.72.08,64.72.08.1003,Gunung Lingai,Lempake Tepian,B,11,1,1,20261,,,
+69840890,KB AZ-ZUKHRUF,KB,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl. P.M. Noor Perum Griya Mukti Sejahtera Blok.J No.99,C,41,3,1,20261,,,
+69840896,KB BUNGA KASIH BANGSA,KB,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl.Gunung Lingai,B,24,2,1,20261,-0.44980,117.17598,village
+69907289,KB CITRA KASIH,KB,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl.DI.Panjaitan Komp.I-Walk CP 05-06,,26,2,,20261,,,
+69925187,SD Ciputra Kasih Samarinda,SD,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl. DI. Panjaitan Komp. Ruko I-Walk CP 05-06,B,348,13,12,20261,-0.44655,117.18738,village
+69965628,TK Bina Ana Prasa III,TK,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl. Lempake Tepian RT.01,B,32,4,4,20261,-0.43610,117.17580,village
+69979724,SD IT Az Zukhruf,SD,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl. PM. Noor Perum Griya Mukti Sejahtera Blok G No. 5 RT. 7,B,128,6,5,20261,-0.45197,117.17166,village
+70052467,KB Mahakam Ceria,KB,private,64.72.08,64.72.08.1003,Gunung Lingai,Jl. Lempake Jaya Rt.02 Perum Grha Mandiri 2 Blok D2 No.2 RT.02,C,55,4,3,20261,,,
+K5667957,LKP MENJAHIT RACHMA,Kursus,private,64.72.08,64.72.08.1003,Gunung Lingai,JL. Gunung Lingai Rt. 10,C,,,,20261,-0.45890,117.17430,village
+30400922,SD Negeri 014 Sungai Pinang,SD,public,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo,B,339,12,16,20261,-0.48012,117.17541,district
+30400967,SD Negeri 011 Sungai Pinang,SD,public,64.72.08,64.72.08.1004,Mugirejo,Jl. Gerilya Solong RT. 34,B,392,15,18,20261,-0.48323,117.17975,village
+30401042,SMP Negeri 26 Samarinda,SMP,public,64.72.08,64.72.08.1004,Mugirejo,Jl. Lubuk Sawa,B,458,15,27,20261,-0.47373,117.20160,village
+30401320,SD Negeri 008 Sungai Pinang,SD,public,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo RT. 08 Gg. Sekolah,B,393,15,21,20261,-0.46660,117.19070,village
+30402986,SD Islam Bunga Bangsa Samarinda,SD,private,64.72.08,64.72.08.1004,Mugirejo,Jl. DI Panjaitan No. 51,A,611,24,34,20261,-0.45725,117.19094,village
+30402998,SMP IT Madina Samarinda,SMP,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo Gg. Mukhlis RT. 10 No. 01,A,278,10,18,20261,-0.46696,117.19488,village
+30405715,SD Islam Alam Al-Fatah Samarinda,SD,private,64.72.08,64.72.08.1004,Mugirejo,Jalan Sukses Gang Pesantren No. 37 RT 38,C,128,6,8,20261,-0.49130,117.18751,village
+30406067,TKS NURUL KAMILAH,TK,private,64.72.08,64.72.08.1004,Mugirejo,JL. LUBUK SAWA RT.15 NO.28 B,B,14,1,1,20261,-0.48044,117.20877,village
+30406068,TK ISLAM BUNGA BANGSA,TK,private,64.72.08,64.72.08.1004,Mugirejo,JL. D.I PANJAITAN NO 51,A,93,6,7,20261,,,
+30406075,TKS ASY SYADIED MUGIREJO,TK,private,64.72.08,64.72.08.1004,Mugirejo,MUGIREJO NO 53 RT 05,C,39,3,5,20261,-0.46419,117.18986,village
+30406110,SMKS Terpadu Madina Samarinda,SMK,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo Rt.18 No.37 Lubuk Sawah,B,49,3,10,20261,-0.47515,117.20683,village
+30407405,SMP Islam Bunga Bangsa Samarinda,SMP,private,64.72.08,64.72.08.1004,Mugirejo,Jl. DI. Panjaitan No. 51,A,266,9,18,20261,-0.45758,117.19134,village
+69753984,SD IT Al Kahfi Samarinda,SD,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Lubuk Sawa RT. 15 No .28 B,B,262,12,15,20261,-0.47453,117.20311,village
+69761840,SMAS Islam Bunga Bangsa,SMA,private,64.72.08,64.72.08.1004,Mugirejo,Jl. D.I Panjaitan No.51,A,156,6,15,20261,-0.46105,117.19160,village
+69840859,KB BUAH HATI,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo Rt.18 Lubuk Sawa,C,36,3,3,20261,,,
+69905287,KB NUANSA BINTANG KEJORA,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl.Solong Bandang Raya RT.31 No.86,C,5,1,2,20261,,,
+69905567,SPS BOUGENVILLE,SPS,private,64.72.08,64.72.08.1004,Mugirejo,Jl.Bugis Mugirejo RT.02 No.75C,C,1,1,,20261,-0.46554,117.18653,village
+69905572,KB TUNAS BERIMAN,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl.Bugis Mugirejo RT. 02 No. 75,B,32,2,3,20261,-0.46554,117.18652,village
+69905578,KB CERIA PELANGI,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl.Perintis Gang Cempedak RT.32,,3,2,2,20261,,,
+69907287,TK CITRA KASIH,TK,private,64.72.08,64.72.08.1004,Mugirejo,Jl. DI Panjaitan Komplek Perumahan Citraland City Samarinda,A,58,4,1,20261,-0.44650,117.18750,district
+69911373,KB ANDALUSIA,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo,C,10,2,2,20261,,,
+69911378,KB AL-HIDAYAH TAUHID,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo Rt. 03,C,13,2,2,20261,,,
+69911426,KB AL-AZIZIYAH,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl. D.I. Panjaitan Gg. Bugis,B,22,2,1,20261,-0.46541,117.18541,village
+69915015,KB ISLAM BUNGA BANGSA,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl.DI.Panjaitan No.51,B,20,2,3,20261,-0.45780,117.19070,village
+69915041,KB ALAM AL-FATAH,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl.Sukses (Perjuangan Dalam) No.37 RT.38,A,18,2,3,20261,-0.49248,117.18562,village
+69921165,KB FLAMBOYAN MEKAR,KB,private,64.72.08,64.72.08.1004,Mugirejo,Jl.Damanhuri RT.64 Perum Borneo Mukti I,B,16,1,3,20261,,,
+69948015,SMA Madina Citra Insani,SMA,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Mugirejo Gang Assaadah,B,64,3,13,20261,-0.46617,117.19531,village
+69948500,SMA Budi Luhur,SMA,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Bugis RT. 2 Kelurahan Mugirejo Kecamatan Sungai Pinang,A,253,8,13,20261,-0.46641,117.18600,village
+69965559,SMP Budi Luhur Samarinda,SMP,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Bugis RT. 02,A,155,6,9,20261,-0.46670,117.18510,village
+69979725,SD Mahkota Kelir,SD,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Gerilya,A,67,6,10,20261,-0.48161,117.17892,village
+70010945,MTS AL-KAHFI,MTs,private,64.72.08,64.72.08.1004,Mugirejo,JL. LUBUK SAWA RT.15,B,,,,20261,,,
+70011665,TK ISLAM ANAK SHOLEH,TK,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Gerilya Gg.Famili Blok.C2 No.9,C,43,3,3,20261,,,
+70023856,SMP Islam Al-Fatah Samarinda,SMP,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Sukses Gg. Pesantren No. 37 RT. 38,B,51,3,5,20261,-0.49493,117.18466,village
+70048568,SMP MAHKOTA KELIR,SMP,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Gerilya - Solong RT. 31 Kota Samarinda Provinsi Kalimantan Timur Kode Pos 75,B,34,3,8,20261,-0.48150,117.17630,district
+70049191,TK Islam Al - Kahfi Samarinda,TK,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Lubuksawah Rt. 15 Gang. Puri,B,42,3,3,20261,,,
+70055838,SD Madina 2 Samarinda,SD,private,64.72.08,64.72.08.1004,Mugirejo,"Jalan Mugirejo, RT. 15, No. 46",,93,4,4,20261,,,
+70059448,TK TUNAS BERIMAN,TK,private,64.72.08,64.72.08.1004,Mugirejo,"Jl. D.I. Penjaitan, Gg. Bugis Rt.002",,,,,20261,,,
+70059629,TK BUDI LUHUR,TK,private,64.72.08,64.72.08.1004,Mugirejo,Jl. Bugis Mugirejo Rt.02,,,,2,20261,,,
+77948191,TK ISLAM BUAH HATI,TK,private,64.72.08,64.72.08.1004,Mugirejo,"Jl. Assa""adah",,,,,20261,-0.47503,117.20689,village
+P2961478,PKBM BANGUN REJO,PKBM,private,64.72.08,64.72.08.1004,Mugirejo,LUBUK SAWAH NO.28 B RT. 16,C,135,9,5,20261,-0.47530,117.20220,village
+P2961481,PKBM AN-NUR,PKBM,private,64.72.08,64.72.08.1004,Mugirejo,JL. Damanhuri II BLOK F-93,C,114,9,7,20261,,,
+P2961963,PKBM TIARA DEZZY,PKBM,private,64.72.08,64.72.08.1004,Mugirejo,JL. BUGIS RT.02 NO.75 KEC.SUNGAI PINANG KOTA SAMARINDA,B,221,10,6,20261,-0.46570,117.18650,village
+P9926332,PKBM NUANSA BINTANG KEJORA,PKBM,private,64.72.08,64.72.08.1004,Mugirejo,"JL. SOLONG BANDANG RAYA RT 31 NO. 86, KEL. MUGIREJO, KEC. SAMARINDA UTARA, KOTA",C,84,8,2,20261,-0.48189,117.18634,village
+30400919,SD Negeri 013 Sungai Pinang,SD,public,64.72.08,64.72.08.1005,Bandara,Jl. Gatot Subroto Gg.13,A,323,12,16,20261,-0.48467,117.15427,village
+30401097,SD Negeri 001 Sungai Pinang,SD,public,64.72.08,64.72.08.1005,Bandara,Jl. Gatot Subroto Gg.13,A,331,12,17,20261,-0.48457,117.15422,village
+30406066,TK AISYIYAH BUSTANUL ATHFAL 7,TK,private,64.72.08,64.72.08.1005,Bandara,JL. GATOT SUBROTO II NO 72 RT 25,A,79,4,8,20261,-0.48155,117.15493,village
+69991345,KB NIDO MONTESSORI SCHOOL,KB,private,64.72.08,64.72.08.1005,Bandara,JL. PIPIT NO.415,B,103,5,5,20261,,,
+70009550,TK NIDO MONTESSORI SCHOOL,TK,private,64.72.08,64.72.08.1005,Bandara,Jl. Pipit No.415 RT.23,B,57,3,3,20261,-0.48103,117.15537,village
+30401094,SD Negeri 005 Samarinda Kota,SD,public,64.72.09,64.72.09.1001,Karang Mumus,Jl. Aminah Syukur,B,434,18,23,20261,-0.50082,117.15610,village
+30401100,SD Negeri 006 Samarinda Kota,SD,public,64.72.09,64.72.09.1001,Karang Mumus,Jl. Aminah Syukur,A,441,17,26,20261,-0.50065,117.15603,village
+30404458,SD Katolik 3 WR. Soepratman Samarinda,SD,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. P. Hidayatullah No. 21,A,151,6,10,20261,-0.50257,117.15742,village
+30405935,TKS Budi Bhakti,TK,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. Mulawarman Gg. I No. 58,A,56,4,4,20261,-0.49950,117.14250,district
+30405947,TKS Hidayah,TK,private,64.72.09,64.72.09.1001,Karang Mumus,JL. Mulawarman,B,33,2,2,20261,-0.50581,117.15652,village
+30405955,TK ISLAM AL-FALAH,TK,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. Muso Salim Gg. Hijrah II No. 72,B,16,1,1,20261,,,
+30405969,TKS Kristen Sunodia,TK,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. Mulawarman No. 20,A,58,6,6,20261,-0.50532,117.15548,village
+30405975,TKS Santo Yoseph,TK,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. Pulau Samosir 18,B,8,2,2,20261,-0.50373,117.15641,village
+69911368,KB BUDI BAKTI,KB,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. Mulawarman gg.1 no. 58,A,21,2,4,20261,,,
+69927107,KB KRISTEN SUNODIA,KB,private,64.72.09,64.72.09.1001,Karang Mumus,Jl.Mulawarman N0.20 RT. 7,A,67,3,2,20261,-0.50532,117.15547,village
+69965299,SD Esa Cipta Harapan,SD,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. Hidayatullah No. 39 RT.04,A,116,7,5,20261,-0.50245,117.15744,village
+70024055,SMP Esa Cipta Harapan Samarinda,SMP,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. P. Hidayatullah No. 39 RT. 04,B,63,3,4,20261,-0.50250,117.15730,village
+70038469,KB CEMERLANG,KB,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. P.Hidayatullah GG. Amal Blok C RT. 22 ( gedung TPA Al-Jariyyah),,19,2,1,20261,,,
+75162457,SMA Esa Cipta Harapan,SMA,private,64.72.09,64.72.09.1001,Karang Mumus,Jl. P. Hidayatullah No. 39,,,,,20261,-0.50302,117.15659,village
+30401069,SMKS Cokroaminoto Samarinda,SMK,private,64.72.09,64.72.09.1002,Pelabuhan,Jl. Panglima Batur No.117,C,7,3,5,20261,-0.50190,117.15150,village
+30401187,SD Negeri 010 Samarinda Kota,SD,public,64.72.09,64.72.09.1002,Pelabuhan,Jl. Imam Bonjol No. 21,A,281,12,17,20261,-0.50073,117.15250,village
+30401362,SD Negeri 012 Samarinda Kota,SD,public,64.72.09,64.72.09.1002,Pelabuhan,Jl. Berantas No. 84,A,192,10,14,20261,-0.49920,117.15201,village
+30402988,SD Muhammadiyah 1 Samarinda,SD,private,64.72.09,64.72.09.1002,Pelabuhan,Jl. Berantas No. 47,A,1213,39,51,20261,-0.49770,117.15300,village
+30403003,SMP Muhammadiyah 1 Samarinda,SMP,private,64.72.09,64.72.09.1002,Pelabuhan,Jl. Pangeran Hidayatullah Gg. Bakti No. 06,A,75,4,5,20261,-0.50111,117.15444,village
+30404359,SMKS Farmasi Samarinda,SMK,private,64.72.09,64.72.09.1002,Pelabuhan,Jl. P. Hidayatullah Gg. Bhakti No.16,A,160,9,18,20261,,,
+30405971,TKS Rahayu,TK,private,64.72.09,64.72.09.1002,Pelabuhan,JL.Sei Kapuas No. 75,C,8,1,2,20261,-0.49826,117.14999,village
+30406102,TKS Nasional Tiga Bahasa,TK,private,64.72.09,64.72.09.1002,Pelabuhan,Jl. P. Hidayatullah No. 8,A,34,3,4,20261,,,
+69919745,KB TIGA BAHASA,KB,private,64.72.09,64.72.09.1002,Pelabuhan,Jl.P.Hidayatullah No.8,A,13,1,3,20261,,,
+69968543,KB QURRATA AYUN,KB,private,64.72.09,64.72.09.1002,Pelabuhan,Jl.Imam Bonjol Gg.79 No.17 RT.V RW.X,C,8,1,2,20261,-0.49930,117.15400,village
+70060185,TK QURRATA AYUN,TK,private,64.72.09,64.72.09.1002,Pelabuhan,JL. IMAM BONJOL GG.79 NO.18,,15,1,1,20261,,,
+30401021,SMP Al Khairiyah Samarinda,SMP,private,64.72.09,64.72.09.1003,Pasar Pagi,Jl. KH. Abul Hasan No. 17,B,28,3,7,20261,-0.49610,117.14883,village
+30401056,SMKS Al Khairiyah Samarinda,SMK,private,64.72.09,64.72.09.1003,Pasar Pagi,Jl. KH. Abul Hasan No.77,B,54,9,11,20261,-0.49626,117.14885,village
+30401134,SD Negeri 008 Samarinda Kota,SD,public,64.72.09,64.72.09.1003,Pasar Pagi,Jl. Awang Long No. 02,A,637,24,34,20261,-0.50170,117.14360,village
+30401197,SD Negeri 004 Samarinda Kota,SD,public,64.72.09,64.72.09.1003,Pasar Pagi,Jl. Pirus,B,91,6,8,20261,-0.49871,117.14587,district
+30404105,SD Islam Al Khairiyah Samarinda,SD,private,64.72.09,64.72.09.1003,Pasar Pagi,Jl. KH. Abul Hasan Gg. 1 No. 77,B,169,8,7,20261,-0.49633,117.14893,village
+30404264,SMAS Al - Khairiyah Samarinda,SMA,private,64.72.09,64.72.09.1003,Pasar Pagi,Jl. KH. Abul Hasan,B,107,3,12,20261,-0.49590,117.14979,village
+30405926,TKS Islam Al Khairiyah,TK,private,64.72.09,64.72.09.1003,Pasar Pagi,Jl. KH. Abul Hasan,B,29,3,3,20261,-0.49481,117.15039,district
+30405939,TKS Dharma Bahagia,TK,private,64.72.09,64.72.09.1003,Pasar Pagi,Jl. Jambrud No. 33,A,48,3,2,20261,,,
+30401030,SMP Negeri 35 Samarinda,SMP,public,64.72.09,64.72.09.1004,Bugis,"Jalan Pirus, Awang Long",A,552,18,30,20261,-0.49876,117.14555,village
+30401063,SMA Katolik W.R. Soepratman No. 020,SMA,private,64.72.09,64.72.09.1004,Bugis,Jl. WR. Supratman No.03,A,341,11,22,20261,-0.49960,117.14230,village
+30401124,SD Negeri 001 Samarinda Kota,SD,public,64.72.09,64.72.09.1004,Bugis,Jl. Tirta Kencana No. 14,B,263,12,16,20261,,,
+30401350,SD Negeri 002 Samarinda Kota,SD,public,64.72.09,64.72.09.1004,Bugis,Jl. Bhayangkara No. 51,A,522,18,26,20261,-0.49386,117.14477,village
+30404129,SMKS Katolik 2 WR. Soepratman,SMK,private,64.72.09,64.72.09.1004,Bugis,Jl. WR. Soepratman No.3 RT.07,B,65,11,12,20261,-0.49940,117.14240,village
+30405963,TKS KARTIKA V 12,TK,private,64.72.09,64.72.09.1004,Bugis,JL. AWANG LONG NO. 5,B,65,4,4,20261,-0.49820,117.14384,village
+30405965,TKS KASIH BUNDA,TK,private,64.72.09,64.72.09.1004,Bugis,JL. WR. SOEPRATMAN NO. 10,B,10,1,1,20261,,,
+K0562665,LKP Marmora,Kursus,private,64.72.09,64.72.09.1004,Bugis,Jl. Pulau Sulawesi No 11 - Samarinda,,,,,20261,-0.50080,117.14920,district
+30401019,SMP Advent Samarinda,SMP,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Danau Jempang No. 49,C,36,3,5,20261,-0.49387,117.15247,village
+30401029,SMP Negeri 34 Samarinda,SMP,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Aminah Syukur,A,611,20,35,20261,-0.49860,117.15690,village
+30401079,SMK Negeri 4 Samarinda,SMK,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Kyai Haji Ahmad Dahlan No.04,A,929,27,57,20261,-0.49500,117.15500,village
+30401086,SMKS Muhammadiyah 1 Samarinda,SMK,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. KH. Abdul Mutalib No. 8 RT. 10,A,118,9,12,20261,-0.49247,117.15616,village
+30401139,SD Negeri 007 Samarinda Kota,SD,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Aminah Syukur No. 49,B,217,11,16,20261,-0.49870,117.15690,village
+30401326,SD Negeri 013 Samarinda Kota,SD,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Dewi Sartika No. 30,B,162,6,10,20261,-0.49600,117.15700,village
+30401372,SD Negeri 011 Samarinda Kota,SD,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Danau Maninjau No. 04,B,462,19,25,20261,-0.49320,117.15300,village
+30402996,SMP Aminah Syukur Samarinda,SMP,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. KH. Ahmad Dahlan No. 02,A,261,9,13,20261,-0.49588,117.15450,village
+30403007,SMP Negeri 2 Samarinda,SMP,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. KH. Ahmad Dahlan No. 1,A,1071,33,57,20261,-0.49617,117.15425,village
+30403017,SMK NEGERI 7 SAMARINDA,SMK,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Aminah Syukur No. 82,A,805,24,52,20261,-0.49803,117.15643,village
+30404109,SD Kristen Sunodia Samarinda,SD,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Kartini No. 112 A,A,470,18,19,20261,-0.49330,117.15760,village
+30404114,SD Normal Islam Samarinda,SD,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. KH. Ahmad Dahlan No. 17,A,614,21,25,20261,-0.49437,117.15506,village
+30404179,SMA Kristen Sunodia,SMA,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Kartini No.112A,A,274,9,20,20261,-0.49330,117.15760,village
+30404255,SMP Kristen Sunodia Samarinda,SMP,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Kartini No. 112 A,A,268,10,16,20261,-0.49350,117.15760,village
+30404257,SMP Negeri 37 Samarinda,SMP,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. KH. Ahmad Dahlan Gg. 2,A,433,14,24,20261,-0.49270,117.15470,village
+30404461,SMA Islam Samarinda,SMA,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. K.H. Achmad Dahlan No. 2,A,255,9,18,20261,-0.49586,117.15481,village
+30404550,SD Advent Samarinda,SD,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Danau Jempang No. 49,B,63,6,6,20261,-0.49380,117.15300,village
+30405615,SMP Negeri 45 Samarinda,SMP,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Dewi Sartika No. 30 RT. 29,C,152,5,10,20261,-0.50000,117.14180,district
+30405936,TK Negeri 9,TK,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,JL. BIOLA KOMPLEK PREFAB SEGIRI,A,78,5,6,20261,,,
+30405973,TKS Ruhui Rahayu,TK,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Danau Towuti No. 01 RT. 26,B,38,3,3,20261,-0.49530,117.15410,village
+30410093,MTSN SAMARINDA,MTs,public,64.72.09,64.72.09.1005,Sungai Pinang Luar,JL. HARMONIKA NO. 100,A,,,,20261,-0.49010,117.15010,village
+30410095,MTSS NORMAL ISLAM,MTs,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,JL. KH. AHMAD DAHLAN NO. 02,B,,,,20261,-0.49580,117.15470,village
+69896999,TK Islam Al Azhar 1,TK,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. KH. Agus Salim Gg. II No. 86 A Rt.17,C,30,2,3,20261,,,
+69915037,KB AR-RIDHO,KB,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl.KH.Abdul Muthalib Gg.Sederhana RT.38 No.42,C,20,2,3,20261,-0.49570,117.15760,village
+69940608,TK APPLE TREE PRESCHOOL,TK,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl.Aminah Syukur No.44,A,117,7,14,20261,-0.49698,117.15635,village
+69967509,SD Kristen Cita Hati,SD,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Aminah Syukur No.32,A,332,16,18,20261,-0.49720,117.15630,village
+69995960,SMP Kristen Cita Hati,SMP,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,"Jl. Aminah Syukur, No. 32 Samarinda",A,171,7,12,20261,-0.49740,117.15630,village
+70028531,SMA KRISTEN CITA HATI,SMA,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jln. Aminah Syukur No. 44 RT.03,A,100,5,11,20261,-0.49760,117.15630,village
+K5668990,LKP PLATINUM ENGLISH CENTER,Kursus,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,JL. Pulau Samosir No. 28,,,,,20261,,,
+K9989948,LKP AUTO89 THESYNERGY,Kursus,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. K.H. Ahmad Dahlan No.111,,2,3,,20261,-0.49280,117.15320,village
+P2961480,PKBM MAHAKAM JAYA,PKBM,private,64.72.09,64.72.09.1005,Sungai Pinang Luar,Jl. Aminah Syukur / SMP N 34,C,853,32,9,20261,-0.49918,117.15356,district
+30315162,MAS DDI TANI AMAN,MA,private,64.72.10,64.72.10.1002,Tani Aman,"JALAN SOEKARNO HATTA RT.10 KM2 TANI AMAN,KECAMATAN LOA JANAN ILIR,KOTA SAMARINDA",B,,,,20261,-0.58420,117.09820,village
+30401053,SMA Negeri 7 Samarinda,SMA,public,64.72.10,64.72.10.1002,Tani Aman,Jl. Soekarno Hatta Km.1,A,776,22,44,20261,-0.57652,117.09694,district
+30404273,SMK Negeri 14 Samarinda,SMK,public,64.72.10,64.72.10.1002,Tani Aman,Jl. H.A.M. M. Rifaddin,B,900,27,56,20261,-0.58693,117.11670,village
+30405994,TKS Sehati,TK,private,64.72.10,64.72.10.1002,Tani Aman,Jl. Soekarno-Hatta,B,78,5,7,20261,-0.57530,117.09900,village
+69725816,MTSS DDI TANI AMAN,MTs,private,64.72.10,64.72.10.1002,Tani Aman,Jl. SOEKARNO HATTA KM. 2. RT. 10 Kel. Tani Aman,A,,,,20261,,,
+69911981,KB DDI TANI AMAN,KB,private,64.72.10,64.72.10.1002,Tani Aman,Jl. Soekarno Hatta Rt. 10 Km. 2,B,49,3,2,20261,-0.58490,117.09750,village
+69926127,TK KEMALA BHAYANGKARI 2,TK,private,64.72.10,64.72.10.1002,Tani Aman,Jl.Soekarno Hatta,B,36,3,3,20261,,,
+69943116,KB BINTANG FAJAR CERIA,KB,private,64.72.10,64.72.10.1002,Tani Aman,Jl.Cipto Mangunkusumo RT.27,C,15,2,2,20261,,,
+70053424,TK Aisyiyah Bustanul Athfal 17 Samarinda,TK,private,64.72.10,64.72.10.1002,Tani Aman,"Jl. Tani Subur Gang Melati Rt, 20 No. 34",,18,1,1,20261,-0.58710,117.10270,village
+P2970841,SPNF SKB NEGERI 3 KOTA SAMARINDA,SKB,public,64.72.10,64.72.10.1002,Tani Aman,JL. H.A.M.M. RIFADDIN,,136,8,5,20261,,,
+30400986,SD Negeri 008 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1003,Sengkotek,Jl. Cipto Mangunkusumo,B,365,17,27,20261,-0.55492,117.08714,village
+69933198,KB Al-Hassanah,KB,private,64.72.10,64.72.10.1003,Sengkotek,Jl.Soekarno-Hatta RT.12 No.18,C,,,1,20261,,,
+30315163,MAS AL ARSYADI,MA,private,64.72.10,64.72.10.1004,Harapan Baru,JL. KURNIA MAKMUR,B,,,,20261,-0.54980,117.10640,village
+30400998,SD Negeri 006 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Cipto Mangun Kusumo,B,493,18,26,20261,-0.54316,117.10637,village
+30401011,SMP Negeri 18 Samarinda,SMP,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Cipto Mangunkusumo Gg. 2 Loa Janan Ilir Samarinda,A,432,14,22,20261,-0.54510,117.10790,village
+30401067,SMA Negeri 10 Samarinda,SMA,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. H. A.M.M. Rifaddin RT.25,A,1107,32,53,20261,-0.55270,117.12100,village
+30401193,SD Negeri 004 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Kurnia Makmur RT. 24,B,247,12,17,20261,-0.55976,117.10571,village
+30401367,SD Negeri 002 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Cipto Mangunkusumo,B,507,18,26,20261,-0.54053,117.10583,village
+30404138,SMK Negeri 8 Samarinda,SMK,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Syahranie Dahlan RT. 35,B,1047,33,61,20261,-0.54889,117.11727,village
+30404260,SMP Negeri 43 Samarinda,SMP,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Kurnia Makmur RT. 24,B,98,4,9,20261,-0.55990,117.10590,village
+30404262,SMP Plus Melati Samarinda,SMP,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. HAMM. Rifaddin RT. 25,A,47,3,11,20261,-0.55280,117.12090,village
+30405709,SMKS Plus Melati Samarinda,SMK,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. H.A.M. M. Rifaddin,B,55,6,13,20261,-0.55390,117.12190,village
+30405985,TKS KELEDANG,TK,private,64.72.10,64.72.10.1004,Harapan Baru,JL. KURNIA MAKMUR GG.LANGGAR,B,89,6,9,20261,,,
+30405990,TK Negeri 14 Samarinda,TK,public,64.72.10,64.72.10.1004,Harapan Baru,Jl. Cipto Mangunkusumo,B,106,7,7,20261,-0.54075,117.10574,village
+30410098,MTSS AL ARSYADI,MTs,private,64.72.10,64.72.10.1004,Harapan Baru,JL. KURNIA MAKMUR H. BARU,B,,,,20261,-0.54970,117.10650,village
+30410100,MTsS At Taqwa,MTs,private,64.72.10,64.72.10.1004,Harapan Baru,JL. KURNIA MAKMUR HARAPAN BARU RT. 23 NO.12,B,,,,20261,-0.54440,117.10550,village
+69752979,RAS AL ISLAMIYAH AL KHALIDIYAH,RA,private,64.72.10,64.72.10.1004,Harapan Baru,JL. CIPTOMANGUNKUSUMO GG. KUBUR KEC. LOA JANAN ILIR,C,,,,20261,,,
+69774826,SMAS Plus Melati,SMA,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. HAMM. Rifaddin,A,60,3,12,20261,-0.55410,117.12210,village
+69885942,RA. Al Jihad,RA,private,64.72.10,64.72.10.1004,Harapan Baru,Rukun Gg. H Djafar Latief,B,,,,20261,-0.52098,117.14112,district
+69898755,RA Darrun Nafis,RA,private,64.72.10,64.72.10.1004,Harapan Baru,H.A.M.M. Rifaddin Area Festival,,,,,20261,,,
+69905335,TK MELATI,TK,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.H.A.M.M.Rifaddin,B,36,3,3,20261,-0.55143,117.11874,village
+69905338,KB MELATI,KB,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.H.A.M.M.Rifaddin,B,14,1,1,20261,,,
+69915068,KB CIKAL HARAPAN,KB,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.Kurnia Makmur Gg.Langgar RT.20 No.32,B,22,4,4,20261,,,
+69919755,KB RINDANG LUHUR,KB,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.H.A.M.Rifaddin Perum Bumi Rindang Luhur Blok B No.7,C,14,2,2,20261,,,
+69921955,KB CITA CITA BUNDA,KB,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.HM. RIFADDIN PERUM Grand Taman Sari Blok A1 No.09,B,16,2,1,20261,,,
+69940599,KB AL-MALIK,KB,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.Cipto Mangunkusumo Gg.Jasa RT.08,B,9,2,3,20261,-0.54283,117.10688,village
+69948010,SD Plus Melati,SD,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. H.A.M.M Rifaddin,B,149,9,12,20261,-0.55328,117.12235,village
+69951847,PPS Nurul Amin,Pondok Pesantren,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. Kurnia Makmur Rt 23,C,,,,20261,,,
+69951848,PPS Al-Husna,Pondok Pesantren,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. KH.Harun Nafsi Rt.21 Kel. Rapak Dalam,C,,,,20261,,,
+70000991,PAUD AL IKHLAS,KB,private,64.72.10,64.72.10.1004,Harapan Baru,Jl.Kurnia Makmur (Manunggal 2) Gg.Nangka RT.17,C,16,2,2,20261,-0.54270,117.10560,village
+70006272,MAS DARUSSALAM BOARDING SCHOOL,MA,private,64.72.10,64.72.10.1004,Harapan Baru,JL. H.A.M RIFADDIN,B,,,,20261,-0.59370,117.09880,district
+70006926,MTSS DARUSSALAM BOARDING SCHOOL,MTs,private,64.72.10,64.72.10.1004,Harapan Baru,JL. H. A.M RIFADDIN,B,,,,20261,,,
+70044176,RA AL-MALIK,RA,private,64.72.10,64.72.10.1004,Harapan Baru,Jalan Cipto Mangunkusumo Gg.2 Gg. Jasa No.47,B,,,,20261,,,
+70051780,TK FATKHUL ULUM,TK,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. Kurnia Makmur No. 02 Rt. 24,C,12,2,1,20261,,,
+70060442,TK WAFA HUMAIRA UINSI SAMARINDA,TK,private,64.72.10,64.72.10.1004,Harapan Baru,Jl. H.A.M.Rifaddin (Kampus II UINS),,14,2,2,20261,,,
+30315161,MAS AL MUJAHIDIN,MA,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. KH. HARUN NAFSI,A,,,,20261,-0.54053,117.13089,village
+30400982,SD Negeri 005 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH. Harun Nafsi,B,351,12,17,20261,-0.54286,117.12398,village
+30401031,SMP Negeri 36 Samarinda,SMP,public,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH. Harun Nafsi,B,475,16,25,20261,-0.54392,117.12613,village
+30401036,SMP Negeri 8 Samarinda,SMP,public,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Patimura No. 29,A,1190,35,57,20261,-0.52200,117.14660,village
+30401050,SMA Negeri 4 Samarinda,SMA,public,64.72.10,64.72.10.1005,Rapak Dalam,Jl. K.H. Harun Nafsi No. 40,A,1226,33,53,20261,-0.51980,117.14220,village
+30401140,SD Negeri 001 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH. Harun Nafsi RT. 16,B,375,12,15,20261,-0.53220,117.13500,village
+30401357,SD Negeri 003 Loa Janan Ilir,SD,public,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH. Harun Nafsi Gg. Hadiah,B,415,14,18,20261,-0.51753,117.14382,village
+30405722,SMKS TI Labbaika,SMK,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH.Harun Nafsi,A,508,15,22,20261,-0.51588,117.14251,village
+30405983,TKS IT Bunga Harapan,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Rukun Gg. Anggrek 3 RT. 5 No. 185,B,87,6,7,20261,-0.52193,117.14627,village
+30405993,TKS LABBAIKA,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. KH. HARUN NAFSI GG. TUGUL RT.8,B,77,5,6,20261,-0.51575,117.14238,village
+30406001,TKS BAITUNNUR,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. SMP 8 Gg.Mulia No.56,B,60,3,3,20261,,,
+30406003,TKS KHATOLIK HATI KUDUS,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. SMPN 8,B,74,4,4,20261,-0.52667,117.14405,village
+30406095,TKS GEMILANG,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. HARUN NAFSI PERUM GEMILANG I BLOK LA. 57,C,1,1,1,20261,,,
+30409910,SD Katolik Hati Kudus Samarinda,SD,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. SMPN 8 RT. 07,A,326,12,14,20261,-0.53199,117.14306,village
+30410097,MTSS LABBAIKA,MTs,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. KH. HARUN NAFSI NO. 171,A,,,,20261,,,
+69788467,MTsS AL-MUJAHIDIN 2,MTs,private,64.72.10,64.72.10.1005,Rapak Dalam,JL. KH. HARUN NAFSI GG. DARMA,B,,,,20261,,,
+69840780,KB RASYIQAH,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,jl Mukaddimah,C,22,2,2,20261,-0.52706,117.14381,village
+69905327,KB NURUL AINUN,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl.Rukun RT.05,C,22,2,2,20261,-0.52104,117.14178,village
+69905587,TK DAARUL HIJRAH,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl.Rukun RT.13,B,127,8,9,20261,-0.52060,117.14140,village
+69911420,KB LABBAIKA,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH. Harun Nafsi Gg. Tugul Rt. 8,B,17,1,1,20261,-0.51579,117.14237,village
+69911969,SPS TAAM AL-JIHAD,SPS,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Rukun Gg. H. Djafar Latief,,11,1,1,20261,-0.52117,117.14172,village
+69921167,KB AL-GHINAYAH,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl.KH.Harun Nafsi RT.25 No.35,,,,,20261,-0.54234,117.12425,village
+69921935,KB BUKIT HERMON CERIA,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl.Setiakawan RT.07,B,27,2,4,20261,-0.52990,117.14320,village
+69921947,KB SAKURA JEALLOY,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,"Jl.Padat Karya No,60 RT.025",C,3,1,2,20261,,,
+69971029,KB LANGIT BIRU,KB,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Mu alim RT.27,C,35,2,1,20261,,,
+69975047,TK PELITA BANGSA,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl.KH.Harun Nafsi RT.18,B,24,2,2,20261,-0.53760,117.13140,village
+69989770,SD Daarul Hijrah Al-Amin Samarinda,SD,private,64.72.10,64.72.10.1005,Rapak Dalam,"Jl. Rukun, RT. 013",A,400,18,19,20261,-0.55461,117.09799,district
+70029034,MI DARUL MUTTAQIN,MI,private,64.72.10,64.72.10.1005,Rapak Dalam,Jalan SMP 8 Gg. Banjar Indah RT 29,,,,,20261,,,
+70038173,TK ISLAM TERPADU AR RAUF,TK,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Kh. Harun Nafsi Rt. 16,,26,2,2,20261,,,
+70043379,SDIT Al Hidayah,SD,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH. Harun Nafsi RT 17,,125,6,9,20261,,,
+K0562649,LKP Nova Salon,Kursus,private,64.72.10,64.72.10.1005,Rapak Dalam,"Jl.KH.Harun Nafsi Rt.09 No.07 Rapak Dalam Samarinda, Kalimantan Timur 75132",B,,,,20261,-0.51600,117.14350,village
+P2961485,PKBM BAHRUL ILMI,PKBM,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. KH.HARUN NAFSI No. 31 Rt. 15,C,455,19,17,20261,-0.52410,117.13770,village
+P2961490,PKBM NURUL AINUN,PKBM,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Rukun No. 103 Rt.05,C,69,9,9,20261,-0.52084,117.14627,village
+P9948495,PKBM KHOIRU UMMAH,PKBM,private,64.72.10,64.72.10.1005,Rapak Dalam,Jl. Teluk Merindu Rt. 25 Loa Janan Ilir,C,101,8,7,20261,-0.54112,117.12372,village

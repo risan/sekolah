@@ -1,0 +1,299 @@
+regency_code,npsn,name,type,column,value,reason
+11.10,10111420,TK PAUD DELIMA SINTUBAN MAKMUR,TK,teachers,1,more than 100 students per teacher
+11.74,70059023,TK IQRA EDUCATION SCHOOL,TK,teachers,1,more than 100 students per teacher
+12.03,69981571,SMP IT AL-HIJRAH BINTUJU,SMP,teachers,1,more than 100 students per teacher
+12.07,10213825,SMP PERGURUAN NASIONAL AMIR HAMZAH,SMP,teachers,1,more than 100 students per teacher
+12.07,10214077,SMKS BANDUNG 2 TI PS TUAN DELI SERDANG,SMK,teachers,1,more than 100 students per teacher
+12.14,78713272,TK Jannes,TK,students,273,more than 60 students per class
+12.14,78713272,TK Jannes,TK,classes,3,more than 60 students per class
+12.18,70046688,TK PELITA,TK,students,70,more than 60 students per class
+12.18,70046688,TK PELITA,TK,classes,1,more than 60 students per class
+12.71,10211268,SMK SWASTA RAHMAT ISLAMIYAH,SMK,teachers,3,more than 100 students per teacher
+12.71,10210346,SD SWASTA AL WASHLIYAH,SD,teachers,1,more than 100 students per teacher
+12.71,69963066,KB PICKET FENCE PRE SCHOOL,KB,teachers,1,more than 100 students per teacher
+15.04,70005010,SMP ISLAM TERPADU DARUTTAQWA,SMP,teachers,1,more than 100 students per teacher
+16.04,70038269,SD EL RASYAD ISLAMIC SCHOOL,SD,teachers,1,more than 100 students per teacher
+16.04,10646933,TK NEGERI PEMBINA MERAPI TIMUR,TK,teachers,1,more than 100 students per teacher
+16.07,10646367,SMAS ISLAM DARUL MUTTAQIN,SMA,teachers,1,more than 100 students per teacher
+16.07,10645829,SMA AL IHSAN,SMA,teachers,1,more than 100 students per teacher
+16.07,60724686,SMA DEWITA,SMA,teachers,1,more than 100 students per teacher
+21.71,70053619,SMA ADHI NUSANTARA,SMA,teachers,1,more than 100 students per teacher
+31.71,70063158,SD AL-WILDAN ISLAMIC SCHOOL 5 JAKARTA PUSAT,SD,teachers,1,more than 100 students per teacher
+31.72,20105091,SDS Remaja,SD,teachers,2,more than 100 students per teacher
+31.72,69856890,SD NORTH JAKARTA INTERCULTURAL SCHOOL,SPK SD,teachers,1,more than 100 students per teacher
+31.73,20107272,SMKS ISLAM FATAHILLAH JAKARTA,SMK,teachers,1,more than 100 students per teacher
+31.73,70063105,SEKOLAH MENENGAH PERTAMA NEGERI 297,SMP,teachers,2,more than 100 students per teacher
+31.74,69883249,Sekolah Menengah Pertama Raffles Christian School Pondok Indah,SPK SMP,teachers,1,more than 100 students per teacher
+31.75,20109363,SD SINGAPORE SCHOOL,SPK SD,teachers,4,more than 100 students per teacher
+32.01,70047274,SMA OMNISCHOOL,SMA,teachers,1,more than 100 students per teacher
+32.01,70054704,SMP NEGERI 4 CITEUREUP,SMP,teachers,3,more than 100 students per teacher
+32.01,69992943,PAUD SANDAAWA,KB,teachers,1,more than 100 students per teacher
+32.01,20270490,SMKS ISLAM MADANI AL HUSAINIYAH,SMK,teachers,1,more than 100 students per teacher
+32.01,70054444,SDIT AR RIZQI,SD,teachers,1,more than 100 students per teacher
+32.01,69880768,SMK NURLIDA PAMIJAHAN,SMK,teachers,1,more than 100 students per teacher
+32.01,20200712,SMPS PGRI JASINGA,SMP,teachers,2,more than 100 students per teacher
+32.01,20201721,SD NEGERI CIPARAY,SD,teachers,2,more than 100 students per teacher
+32.01,20253550,SMPS MODEL ISLAMI,SMP,teachers,2,more than 100 students per teacher
+32.01,69726938,SMP HUMANIKA,SMP,teachers,4,more than 100 students per teacher
+32.01,70027865,SMK TRI PATRIA BOGOR,SMK,teachers,1,more than 100 students per teacher
+32.01,70062857,SEKOLAH MENENGAH ATAS NEGERI 2 TAJURHALANG,SMA,teachers,1,more than 100 students per teacher
+32.01,69759855,SMP PESONA DYWANTARA,SMP,teachers,1,more than 100 students per teacher
+32.01,69893980,SMP BHAKTI NUGRAHA,SMP,teachers,1,more than 100 students per teacher
+32.02,70049842,SMP MANDIRI BUANA JAYA,SMP,teachers,1,more than 100 students per teacher
+32.02,70055747,SEKOLAH MENENGAH ATAS NEGERI 1 CIBITUNG,SMA,teachers,1,more than 100 students per teacher
+32.02,70051531,SMA PGRI WANGUNJAYA,SMA,teachers,1,more than 100 students per teacher
+32.03,20203554,SD NEGERI KARYASARI,SD,teachers,2,more than 100 students per teacher
+32.03,69856657,SMK IT NURUL ITTIHAD,SMK,teachers,2,more than 100 students per teacher
+32.04,69952316,SMKS Taruna Madya Cempaka Mulya,SMK,teachers,1,more than 100 students per teacher
+32.04,70052986,SDN RANCAMANYAR 07,SD,teachers,1,more than 100 students per teacher
+32.05,20225998,SDN 3 Dano,SD,teachers,4,more than 100 students per teacher
+32.05,69867952,SD IT AL-MUSTOFA,SD,teachers,1,more than 100 students per teacher
+32.08,70024216,TAAM AS SYIFAIYAH 2,SPS,teachers,1,more than 100 students per teacher
+32.08,P2971512,PKBM CAHAYA SEJAHTERA,PKBM,students,97,more than 60 students per class
+32.08,P2971512,PKBM CAHAYA SEJAHTERA,PKBM,classes,1,more than 60 students per class
+32.11,70055466,Sekolah Rakyat Dasar Terintegrasi 4 Sumedang,SD,teachers,1,more than 100 students per teacher
+32.12,20215723,UPTD SDN 3 SUKRA,SD,teachers,1,more than 100 students per teacher
+32.13,20233076,SD NEGERI PAMANUKAN 1,SD,students,375,more than 60 students per class
+32.13,20233076,SD NEGERI PAMANUKAN 1,SD,classes,6,more than 60 students per class
+32.15,70059601,KB SYAIRA GLOBAL SCHOOL,KB,teachers,1,more than 100 students per teacher
+32.16,70061086,SMP IBNU SINA WORLD ISLAMIC SCHOOL,SMP,teachers,1,more than 100 students per teacher
+32.16,70037264,SDIT AN NAJIH,SD,teachers,2,more than 100 students per teacher
+32.16,69882372,SMK INFORMATIKA BISNIS,SMK,teachers,1,more than 100 students per teacher
+32.16,70056208,SDN WANAJAYA 06,SD,teachers,3,more than 100 students per teacher
+32.16,70036029,SMP ISLAM TERPADU SULTAN FATAH,SMP,teachers,1,more than 100 students per teacher
+32.16,78458249,SEKOLAH MENENGAH ATAS NEGERI 2 KARANG BAHAGIA,SMA,students,72,more than 60 students per class
+32.16,78458249,SEKOLAH MENENGAH ATAS NEGERI 2 KARANG BAHAGIA,SMA,classes,1,more than 60 students per class
+32.16,70032308,SD NEGERI SUKADAMI 05,SD,teachers,5,more than 100 students per teacher
+32.16,70051218,TK IT DARUNNAJAH ALKASANI,TK,teachers,1,more than 100 students per teacher
+32.16,70011523,TKIT DARUL ULUM AL-QOMARIYAH,TK,teachers,1,more than 100 students per teacher
+32.71,20269368,SMKS CITRA PARIWISATA,SMK,teachers,14,more than 100 students per teacher
+32.71,70045812,SEKOLAH DASAR NEGERI KENCANA 04,SD,teachers,2,more than 100 students per teacher
+32.73,20219884,SD TRIKARSA,SD,teachers,1,more than 100 students per teacher
+32.76,70052643,SDIT BINA MANDIRI,SD,teachers,3,more than 100 students per teacher
+33.01,70007414,KB KHOIRU UMMAH,KB,teachers,1,more than 100 students per teacher
+33.02,K9981393,LKP MULTI TALENTA KOMPUTER,Kursus,students,239,more than 60 students per class
+33.02,K9981393,LKP MULTI TALENTA KOMPUTER,Kursus,classes,2,more than 60 students per class
+33.04,70028669,SDIT AL-FATAH GUMELEM KULON,SD,teachers,1,more than 100 students per teacher
+33.07,70054109,SMA NEGERI 1 GARUNG,SMA,teachers,1,more than 100 students per teacher
+33.08,70056179,TK AN NAHDLIYYAH GRABAG,TK,teachers,1,more than 100 students per teacher
+33.16,69830619,SMK WALI SONGO NGAWEN,SMK,teachers,1,more than 100 students per teacher
+33.21,70037545,SDS I UNGGULAN HUBBUL WATHAN,SD,teachers,3,more than 100 students per teacher
+33.25,70041723,TK Satria,TK,teachers,1,more than 100 students per teacher
+33.26,70047339,TK MUSLIMAT NU KESESI,TK,teachers,1,more than 100 students per teacher
+33.74,70053040,TK TAUD AL MUFID,TK,teachers,1,more than 100 students per teacher
+33.76,70054237,SMA NEGERI 6 TEGAL,SMA,teachers,2,more than 100 students per teacher
+35.07,70032189,KB SUNAN AMPEL,KB,teachers,1,more than 100 students per teacher
+35.07,70026557,SD ISLAM RAHMAANIYAH,SD,teachers,1,more than 100 students per teacher
+35.09,69949907,TK SYIFAUL QULUB,TK,teachers,1,more than 100 students per teacher
+35.14,K5667951,LKP SMART ENGLISH COURSE,Kursus,students,221,more than 60 students per class
+35.14,K5667951,LKP SMART ENGLISH COURSE,Kursus,classes,3,more than 60 students per class
+35.22,20568322,TK AL-MUHAJIRIN,TK,teachers,1,more than 100 students per teacher
+35.26,69975334,SMK DARUSSALAM,SMK,teachers,1,more than 100 students per teacher
+35.73,K9989769,LKP KUMON TANGKUBAN PERAHU,Kursus,students,113,more than 60 students per class
+35.73,K9989769,LKP KUMON TANGKUBAN PERAHU,Kursus,classes,1,more than 60 students per class
+35.77,70062811,SMP AL MUTTAQIN,SMP,teachers,1,more than 100 students per teacher
+35.78,20584016,SMKS ARIF RAHMAN HAKIM,SMK,teachers,1,more than 100 students per teacher
+36.01,70039854,KB.KARTIKA CIBITUNG,KB,teachers,1,more than 100 students per teacher
+36.03,20613827,SMPS ISLAM AL MUBAROK,SMP,teachers,9,more than 100 students per teacher
+36.03,20603561,SMP PEMBANGUNAN 2 JAMBE,SMP,teachers,2,more than 100 students per teacher
+36.03,69945663,SMPS KIRANA TALENTA,SMP,teachers,2,more than 100 students per teacher
+36.03,69831517,SMP BHAKTI ANANDA,SMP,teachers,1,more than 100 students per teacher
+36.03,20616162,SMP ADITYA KARYA,SMP,teachers,1,more than 100 students per teacher
+36.03,70043450,SMP NEGERI 3 PANONGAN,SMP,teachers,4,more than 100 students per teacher
+36.03,70042692,SMP NEGERI 3 LEGOK,SMP,teachers,3,more than 100 students per teacher
+36.03,20603205,SMP PGRI 338 SINDANGSONO,SMP,teachers,2,more than 100 students per teacher
+36.03,20614270,SMP ISLAM AL MILLAH,SMP,teachers,1,more than 100 students per teacher
+36.04,20614076,SMP NURUL ISLAH,SMP,teachers,1,more than 100 students per teacher
+36.04,20605061,SMP ALWAHDAH,SMP,teachers,1,more than 100 students per teacher
+36.71,20606837,SMAS PUSPITA,SMA,teachers,1,more than 100 students per teacher
+36.74,69896631,Sekolah Menengah Pertama British School Jakarta,SPK SMP,teachers,2,more than 100 students per teacher
+36.74,69896654,Sekolah Menengah Atas British School Jakarta,SPK SMA,teachers,3,more than 100 students per teacher
+51.02,50103403,SD BINTANG PERSADA,SD,teachers,2,more than 100 students per teacher
+51.04,50102023,SMKS PGRI 1 GIANYAR,SMK,teachers,7,more than 100 students per teacher
+52.02,69942662,SMK Al Ghafuriyah Subaikah Muncan,SMK,teachers,1,more than 100 students per teacher
+52.03,70048351,SMK AL-QURAN ZAINAB AN NASIR,SMK,students,425,more than 60 students per class
+52.03,70048351,SMK AL-QURAN ZAINAB AN NASIR,SMK,classes,5,more than 60 students per class
+52.06,70002104,KB MUTIARA PELANGI,KB,teachers,1,more than 100 students per teacher
+52.06,69783856,KB LA-PEKE,KB,teachers,1,more than 100 students per teacher
+53.02,50300773,SD GMIT NEFOMEU,SD,teachers,1,more than 100 students per teacher
+53.02,50300699,SD GMIT OEHANI,SD,teachers,1,more than 100 students per teacher
+61.03,70041128,SMAN 1 MUKOK,SMA,teachers,1,more than 100 students per teacher
+61.03,30107628,SMAS WIDYA BHAKTI JANGKANG,SMA,teachers,1,more than 100 students per teacher
+61.04,30103759,SDS USABA RANDAU SANDAI,SD,teachers,2,more than 100 students per teacher
+61.09,30106097,SMP PGRI 2 TAPANG SEMADAK,SMP,teachers,1,more than 100 students per teacher
+61.12,30107942,SMKS AWALUDDIN BATU AMPAR,SMK,teachers,3,more than 100 students per teacher
+62.03,69734422,SD SWASTA PELANGI NUSANTARA,SD,teachers,1,more than 100 students per teacher
+64.02,70054130,SMKN 3 SEBULU,SMK,teachers,1,more than 100 students per teacher
+64.02,30405331,SMA MARTADIPURA MUARA KAMAN,SMA,teachers,1,more than 100 students per teacher
+64.02,30405308,SMA ISLAM SANIPAH SAMBOJA,SMA,teachers,1,more than 100 students per teacher
+64.71,70049130,SMP NEGERI 26 BALIKPAPAN,SMP,teachers,2,more than 100 students per teacher
+64.71,70054142,SMP Negeri 27 Balikpapan,SMP,teachers,2,more than 100 students per teacher
+71.72,40104901,SD GMIM MAHANAIM,SD,teachers,1,more than 100 students per teacher
+73.04,69728637,TKS DW KALUMPANG,TK,teachers,1,more than 100 students per teacher
+73.08,40316563,TK PATTOLA PALALLO,TK,students,200,more than 60 students per class
+73.08,40316563,TK PATTOLA PALALLO,TK,classes,2,more than 60 students per class
+74.07,40402295,SD NEGERI LAMANGGAU,SD,students,634,more than 60 students per class
+74.07,40402295,SD NEGERI LAMANGGAU,SD,classes,10,more than 60 students per class
+81.07,69954812,PAUD KB PERINMONA,KB,teachers,2,more than 100 students per teacher
+91.20,70012134,SMP ADVENT BURMESO,SMP,teachers,1,more than 100 students per teacher
+91.20,P9962699,PKBM KAIZINOV,PKBM,students,68,more than 60 students per class
+91.20,P9962699,PKBM KAIZINOV,PKBM,classes,1,more than 60 students per class
+92.08,60401597,SD YPK LAKAHIA,SD,teachers,1,more than 100 students per teacher
+93.02,69946406,SD NEGERI KABUAGE,SD,teachers,1,more than 100 students per teacher
+93.02,70051742,SD INPRES DANOWAGE 1,SD,teachers,1,more than 100 students per teacher
+93.03,60303210,SD YPPK ST PETRUS WAIRU,SD,teachers,1,more than 100 students per teacher
+93.03,60303199,SD YPPK ST.YOSEPH MONANA,SD,teachers,1,more than 100 students per teacher
+93.03,69899153,SD YPPK ST.YOSEPH SENGGO,SD,teachers,1,more than 100 students per teacher
+93.03,60303126,SD INPRES KAIBUSENE,SD,teachers,1,more than 100 students per teacher
+93.03,60303197,SD YPPK ST AGUSTINUS KIKI,SD,teachers,1,more than 100 students per teacher
+93.03,60303195,SD YPPK ST MATHEUS ISAGE,SD,teachers,1,more than 100 students per teacher
+93.03,60303150,SD INPRES SEPOH,SD,teachers,1,more than 100 students per teacher
+93.03,60303144,SD INPRES MUYASIEN,SD,teachers,1,more than 100 students per teacher
+93.03,60304534,SD NEGERI VYER,SD,teachers,1,more than 100 students per teacher
+93.04,78880521,KB TERPADU NEGERI 1 KAYE,KB,students,67,more than 60 students per class
+93.04,78880521,KB TERPADU NEGERI 1 KAYE,KB,classes,1,more than 60 students per class
+93.04,60303650,SD INPRES PIRIEN,SD,teachers,1,more than 100 students per teacher
+93.04,60304107,SD YPPGI KAMUR,SD,teachers,1,more than 100 students per teacher
+93.04,60304091,SD INPRES AIRO,SD,teachers,1,more than 100 students per teacher
+94.02,60301918,SD INPRES AMBERNYAMBUT,SD,teachers,1,more than 100 students per teacher
+94.02,60301989,SMP Negeri Fawi,SMP,teachers,2,more than 100 students per teacher
+94.02,60301976,SD Negeri Yamo,SD,teachers,2,more than 100 students per teacher
+94.02,60303959,SD INPRES JIGONIKME,SD,teachers,1,more than 100 students per teacher
+94.02,60301960,SD INPRES TINGGINAMBUT,SD,teachers,3,more than 100 students per teacher
+94.02,70032810,SD NEGERI GURAGE,SD,teachers,1,more than 100 students per teacher
+94.02,70031675,SD NEGERI DAGAI,SD,teachers,1,more than 100 students per teacher
+94.03,60302418,SD YPPK TIGIMUYA,SD,students,1270,more than 60 students per class
+94.03,60302418,SD YPPK TIGIMUYA,SD,classes,15,more than 60 students per class
+94.03,60302424,SD YPPK WAITAPA,SD,teachers,3,more than 100 students per teacher
+94.03,60302389,SD YPPGI WEGEMA,SD,teachers,5,more than 100 students per teacher
+94.03,70011992,TK PAUD KASIH UWAIYE,TK,teachers,2,more than 100 students per teacher
+94.03,60303988,SD YPPGI KADIYAI,SD,teachers,4,more than 100 students per teacher
+94.03,60303553,SD YPPGI PEKEGE,SD,teachers,3,more than 100 students per teacher
+94.03,70015693,TK PAUD AMAKABI,TK,teachers,2,more than 100 students per teacher
+94.03,60303554,SD YPPGI PENIEL PUGAIDA,SD,teachers,4,more than 100 students per teacher
+94.03,69918919,SD NEGERI BAYABIRU,SD,teachers,4,more than 100 students per teacher
+94.03,70002206,SD NEGERI DOGOMO,SD,teachers,1,more than 100 students per teacher
+94.03,70011757,TK NEGERI BOGODIDE,TK,teachers,1,more than 100 students per teacher
+94.04,69948148,SMKS YPPGI : Teknologi Dan Rekayasa Mimika,SMK,teachers,1,more than 100 students per teacher
+94.06,60301835,SD YPPGI MAGODE,SD,teachers,10,more than 100 students per teacher
+94.06,60301774,SD INPRES YEGEIYEPA,SD,teachers,2,more than 100 students per teacher
+94.06,60301807,SD INPRES IDEDUA,SD,teachers,2,more than 100 students per teacher
+94.06,60303616,SD NEGERI TIBAUGI,SD,teachers,2,more than 100 students per teacher
+94.06,60303603,SD YPPK BIDAU,SD,teachers,2,more than 100 students per teacher
+94.06,60301836,SD YPPGI MATADI,SD,teachers,1,more than 100 students per teacher
+94.06,60301863,SD YPPK SANTO FRANSISKUS YOTAPUGA,SD,teachers,2,more than 100 students per teacher
+94.06,70043783,SD NEGERI WANEUWO,SD,teachers,1,more than 100 students per teacher
+94.06,60301828,SD YPPGI MARANATHA APAGOUGI,SD,teachers,5,more than 100 students per teacher
+94.07,60302404,SD YPPK Jalai,SD,teachers,1,more than 100 students per teacher
+94.07,60304709,SD NEGERI INPRES KULAPA,SD,teachers,1,more than 100 students per teacher
+94.07,69981595,SD NEGERI PUGISIGA,SD,teachers,1,more than 100 students per teacher
+94.08,69881995,SPS GEREJA KATOLIK KIGOU,SPS,teachers,1,more than 100 students per teacher
+94.08,60302426,SD YPPK Yaba,SD,teachers,5,more than 100 students per teacher
+94.08,69939905,KB Kigou,KB,teachers,3,more than 100 students per teacher
+94.08,70027155,TK PAUD Negeri Mamukai,TK,teachers,1,more than 100 students per teacher
+94.08,69787842,SD YPPGI Ikiyauwo,SD,teachers,2,more than 100 students per teacher
+94.08,60302294,SD INPRES Dakebo,SD,teachers,2,more than 100 students per teacher
+94.08,60302428,SD YPPK Yagu,SD,teachers,4,more than 100 students per teacher
+94.08,69963997,KB EDOUTOU,KB,teachers,1,more than 100 students per teacher
+94.08,60302411,SD YPPK Maatadi,SD,teachers,4,more than 100 students per teacher
+94.08,60302423,SD YPPK Wagomani,SD,teachers,4,more than 100 students per teacher
+94.08,60302407,SD YPPK Kogemani,SD,teachers,7,more than 100 students per teacher
+94.08,60302392,SD YPPK Ayatei,SD,teachers,6,more than 100 students per teacher
+94.08,69939885,KB Ayatei,KB,teachers,1,more than 100 students per teacher
+94.08,60302430,SMP Katolik Diyai,SMP,teachers,3,more than 100 students per teacher
+94.08,60302350,SD INPRES PUDU,SD,teachers,5,more than 100 students per teacher
+94.08,60302367,SD YPPGI Idego,SD,teachers,1,more than 100 students per teacher
+94.08,70005304,SD Inpres Mogodagi,SD,teachers,2,more than 100 students per teacher
+95.01,70042064,SD YPPP LANI IMANUEL GUNAMBUR,SD,teachers,1,more than 100 students per teacher
+95.01,P2971451,PKBM PILIMO,PKBM,students,627,more than 60 students per class
+95.01,P2971451,PKBM PILIMO,PKBM,classes,5,more than 60 students per class
+95.01,P2971473,PKBM YIBATNAM,PKBM,students,437,more than 60 students per class
+95.01,P2971473,PKBM YIBATNAM,PKBM,classes,7,more than 60 students per class
+95.01,P2971474,PKBM YEHNINOM,PKBM,students,363,more than 60 students per class
+95.01,P2971474,PKBM YEHNINOM,PKBM,classes,6,more than 60 students per class
+95.02,70037838,KB IMANUEL OMBAN,KB,teachers,1,more than 100 students per teacher
+95.02,70047270,KB IMDE KOLGIR,KB,teachers,1,more than 100 students per teacher
+95.02,60302164,SD INPRES MIMIN,SD,teachers,2,more than 100 students per teacher
+95.02,70056743,SD NEGERI BENAYA IMDE,SD,teachers,1,more than 100 students per teacher
+95.02,70038462,SD YPPGI MULUN,SD,teachers,1,more than 100 students per teacher
+95.03,60302974,SD YPPGI WULIK,SD,teachers,1,more than 100 students per teacher
+95.03,60302972,SD YPK IBEROMA,SD,teachers,2,more than 100 students per teacher
+95.03,60302973,SD YPK WANEM,SD,teachers,2,more than 100 students per teacher
+95.03,60303278,SD INPRES NINIA,SD,teachers,3,more than 100 students per teacher
+95.03,70042127,SMP NEGERI YALISOMUN,SMP,teachers,1,more than 100 students per teacher
+95.03,60303269,SD INPRES BABET,SD,teachers,2,more than 100 students per teacher
+95.03,60303706,SDN TOLIKAPURA,SD,teachers,2,more than 100 students per teacher
+95.03,69831595,SDN HEMER HELENGA,SD,teachers,1,more than 100 students per teacher
+95.03,69924473,SMPN SAMENAGE YAHUKIMO,SMP,teachers,2,more than 100 students per teacher
+95.03,60303328,SMP NALCA,SMP,teachers,2,more than 100 students per teacher
+95.03,70035577,SMP NEGERI 3 DEKAI,SMP,teachers,2,more than 100 students per teacher
+95.03,60303298,SD YPPGI OBIO,SD,teachers,1,more than 100 students per teacher
+95.03,60303387,SD NEGERI WUSAK,SD,teachers,3,more than 100 students per teacher
+95.03,60303539,SDN WUSAMU,SD,teachers,1,more than 100 students per teacher
+95.03,60303372,SD INPRES AMUNGMA,SD,teachers,2,more than 100 students per teacher
+95.03,69831574,SD NEGERI OHULUGA AMUMA,SD,teachers,3,more than 100 students per teacher
+95.03,60303383,SD INPRES YERIKO,SD,teachers,2,more than 100 students per teacher
+95.03,70052489,SD YPPGI HELIK LEINOKO,SD,teachers,2,more than 100 students per teacher
+95.03,60303376,SD INPRES PAIMA,SD,teachers,2,more than 100 students per teacher
+95.03,69831579,SD NEGERI PAIMA 2,SD,teachers,2,more than 100 students per teacher
+95.03,69831565,SD NEGERI SIKIWA,SD,teachers,2,more than 100 students per teacher
+95.03,69831584,SD NEGERI HUALO,SD,teachers,3,more than 100 students per teacher
+95.03,60303299,SD YPPGI TANGMA,SD,teachers,3,more than 100 students per teacher
+95.03,69796685,SMPS YPPGI TANGMA,SMP,teachers,3,more than 100 students per teacher
+95.03,60303314,SD INPRES WAMEREK,SD,teachers,3,more than 100 students per teacher
+95.03,60303313,SD INPRES UWEIMA,SD,teachers,3,more than 100 students per teacher
+95.03,69831587,SD NEGERI AMISANGI,SD,teachers,2,more than 100 students per teacher
+95.03,60303291,SD YPK PANGGEMA,SD,teachers,3,more than 100 students per teacher
+95.03,60303538,SDN HUTKIM,SD,teachers,2,more than 100 students per teacher
+95.03,69726479,SMPN KOSAREK,SMP,teachers,1,more than 100 students per teacher
+95.03,69831608,SD YAPESLI MINE,SD,teachers,3,more than 100 students per teacher
+95.03,70040495,SD Negeri Lumna,SD,teachers,3,more than 100 students per teacher
+95.03,60303305,SD INPRES NIPSAN,SD,teachers,2,more than 100 students per teacher
+95.03,60303378,SD INPRES PINIPINTOK,SD,teachers,4,more than 100 students per teacher
+95.03,69831609,SD YAPESLI URUNGE,SD,teachers,1,more than 100 students per teacher
+95.03,60303295,SD YPK WALLEY,SD,teachers,1,more than 100 students per teacher
+95.03,60303268,SD YPK PRONGGOLI,SD,teachers,6,more than 100 students per teacher
+95.03,60303296,SDS YPK WANIOK,SD,teachers,1,more than 100 students per teacher
+95.03,60303284,SD INPRES LELAMBO,SD,teachers,3,more than 100 students per teacher
+95.03,60303389,SMPN HOLUWON,SMP,teachers,1,more than 100 students per teacher
+95.03,60303270,SDN INPRES DINGGILA,SD,teachers,4,more than 100 students per teacher
+95.03,60303543,SMPN LOLAT,SMP,teachers,2,more than 100 students per teacher
+95.03,60304970,SDN BANGA,SD,teachers,1,more than 100 students per teacher
+95.03,60303318,SD INPRES SELA,SD,teachers,3,more than 100 students per teacher
+95.03,60303534,SDN MEGOM,SD,teachers,2,more than 100 students per teacher
+95.03,60303537,SDN DAGI,SD,teachers,3,more than 100 students per teacher
+95.03,69725959,SMPN KORUPUN,SMP,teachers,3,more than 100 students per teacher
+95.03,69831586,SD NEGERI BATKUK,SD,teachers,3,more than 100 students per teacher
+95.03,60303267,SD YPK LANGDA,SD,teachers,2,more than 100 students per teacher
+95.03,60302971,SD YPK BOMELA,SD,teachers,3,more than 100 students per teacher
+95.03,69831607,SD YAKPESMI KEISJANSE KUBIYALAR,SD,teachers,1,more than 100 students per teacher
+95.03,69924478,SDN BOMELA YAHUKIMO,SD,teachers,1,more than 100 students per teacher
+95.03,60303293,SDS YPK SAMBOGA,SD,teachers,1,more than 100 students per teacher
+95.03,60303535,SDN TOKUN,SD,teachers,1,more than 100 students per teacher
+95.03,69831622,SMP YAKPESMI KEEIS JANSE SAMBOGA,SMP,teachers,2,more than 100 students per teacher
+95.03,69924470,SMPN BETELA YAHUKIMO,SMP,teachers,3,more than 100 students per teacher
+95.03,69924479,SDN SENAYUM YAHUKIMO,SD,teachers,4,more than 100 students per teacher
+95.03,69924481,SD NEGERI KEMLIGIN,SD,teachers,1,more than 100 students per teacher
+95.03,60303384,SDN YOGOSEM,SD,teachers,3,more than 100 students per teacher
+95.03,60303542,SDN SYAIKAMA,SD,teachers,3,more than 100 students per teacher
+95.03,60303660,SD NEGERI MOLAMA,SD,teachers,3,more than 100 students per teacher
+95.03,69831621,SMP NEGERI SUMOHAI,SMP,teachers,1,more than 100 students per teacher
+95.04,60302739,SD NEGERI KONEGA,SD,teachers,2,more than 100 students per teacher
+95.04,60302253,SD NEGERI KUBU,SD,teachers,2,more than 100 students per teacher
+95.04,60302217,SD INPRES NOKOBUMBU,SD,teachers,4,more than 100 students per teacher
+95.04,70037521,SD NEGERI BELEP,SD,teachers,4,more than 100 students per teacher
+95.04,70054451,SMP NEGERI BOGONUK,SMP,teachers,1,more than 100 students per teacher
+95.06,60303934,SD NEGERI BENAWA,SD,teachers,2,more than 100 students per teacher
+95.06,69988623,SD NEGERI DIGOBO,SD,teachers,1,more than 100 students per teacher
+95.06,60325036,SD NEGERI LAWE,SD,teachers,3,more than 100 students per teacher
+95.06,70040054,SMA NEGERI PONTENIKMA,SMA,teachers,1,more than 100 students per teacher
+95.07,60303492,SD YPPGI NAMBUME,SD,teachers,1,more than 100 students per teacher
+95.07,60303519,SD NEGERI KULUGOME,SD,teachers,5,more than 100 students per teacher
+95.07,70040317,KB CAHAYA LANNY,KB,teachers,1,more than 100 students per teacher
+95.07,70041329,SMP Negeri 2 Tiomneri,SMP,teachers,1,more than 100 students per teacher
+95.07,70064354,SD NEGERI 1 GONDURA,SD,teachers,1,more than 100 students per teacher
+95.07,70062605,SMA NEGERI 1 BEAM,SMA,students,196,more than 60 students per class
+95.07,70062605,SMA NEGERI 1 BEAM,SMA,classes,3,more than 60 students per class
+95.07,69725988,SD INPRES WONOME,SD,teachers,2,more than 100 students per teacher
+95.08,60301537,SD YPPGI Mapnduma,SD,teachers,2,more than 100 students per teacher
+95.08,70002937,SD NEGERI KORA,SD,teachers,1,more than 100 students per teacher
