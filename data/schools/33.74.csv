@@ -1392,7 +1392,8 @@ K5667934,LKP WIDYA,Kursus,private,33.74.09,33.74.09.1008,Bendungan,Jl. Kintelan 
 70009065,MIS AL BIDAYAH,MI,private,33.74.10,33.74.10.1002,Rowosari,KEBUNTAMAN RT.03/09,A,,,,20261,,,
 70025258,POS PAUD TAMAN CERIA,SPS,private,33.74.10,33.74.10.1002,Rowosari,Kebun Taman RT. 03 RW. 09,B,23,2,3,20261,,,
 70032942,TK ISLAM TAMAN CERIA,TK,private,33.74.10,33.74.10.1002,Rowosari,Dk. Kebuntaman RT 03 RW 09,B,67,4,3,20261,,,
-70058814,Sekolah Rakyat Menengah Atas Terintegrasi 45 Semarang,SMA,public,33.74.10,33.74.10.1002,Rowosari,"Jl. Brigjen Sudiarto No.118, Palebon, Kec.Pedurungan, Kota Semarang, Jawa Tengah",C,122,6,16,20261,,,
+70058814,Sekolah Rakyat Menengah Atas Terintegrasi 45 Semarang,SMA,public,33.74.10,33.74.10.1002,Rowosari,,C,122,6,16,20261,,,
+74280244,Sekolah Rakyat Menengah Pertama Kota Semarang,Sekolah Rakyat,public,33.74.10,33.74.10.1002,Rowosari,"Jl. Pengkol Raya No.22, Rowosari, Kec. Tembalang, Kota Semarang, Jawa Tengah",,,,,20261,-7.07194,110.46872,village
 20328833,SMP NEGERI 33 SEMARANG,SMP,public,33.74.10,33.74.10.1003,Mangunharjo,Jl. Kompol R. Soekanto,A,853,27,42,20261,-7.04590,110.46390,village
 20329281,SD NEGERI MANGUNHARJO,SD,public,33.74.10,33.74.10.1003,Mangunharjo,Jl Mangunharjo II / 8,A,165,6,8,20261,-7.03260,110.46340,district
 20331944,SLB C DHARMA MULIA,SLB,private,33.74.10,33.74.10.1003,Mangunharjo,Jl. Elangsari Barat Rt 02 Rw 05,C,23,10,4,20261,-7.03630,110.45880,district

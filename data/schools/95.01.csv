@@ -42,7 +42,7 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 69947145,PAUD PELANGI BALIEM,KB,private,95.01.01,95.01.01.1001,Wamena Kota,Jln. Yos Sudarso,C,40,3,2,20261,,,
 69947190,PAUD KINAONAK,KB,private,95.01.01,95.01.01.1001,Wamena Kota,"Jln. Jenderal Sudirman Desa Wamena Kota, Distrik Wamena",C,80,5,3,20261,,,
 69949480,TK KOINONIA,TK,private,95.01.01,95.01.01.1001,Wamena Kota,Jln. Jenderal Sudirman - Potikelek,B,100,5,7,20261,-4.08700,138.93600,district
-69963362,Ar - Rahman,RA,private,95.01.01,95.01.01.1001,Wamena Kota,-,A,,,,20261,,,
+69963362,Ar - Rahman,RA,private,95.01.01,95.01.01.1001,Wamena Kota,,A,,,,20261,,,
 69963437,Ar-Rahman,MI,private,95.01.01,95.01.01.1001,Wamena Kota,Jln. Yos Sudarso Wamena Kab. Jayawijaya,B,,,,20261,,,
 69966214,TAMAN KANAK-KANAK KARTIKA VI-8,TK,private,95.01.01,95.01.01.1001,Wamena Kota,Jln. Yos Sudarso Wamena,B,20,2,,20261,-4.10070,138.93890,village
 69980270,SMP YAPESLI WAMENA,SMP,private,95.01.01,95.01.01.1001,Wamena Kota,Jln. Irian,C,292,9,13,20261,-4.09769,138.91077,district

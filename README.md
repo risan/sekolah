@@ -1,6 +1,6 @@
 # Sekolah
 
-Every open school in Indonesia, from preschool to senior high school and courses: 557,610 schools in 514 regencies, with their students and teachers. Collected on 30 and 31 December 2026. There is no website yet.
+Every open school in Indonesia, from preschool to senior high school and courses: 557,880 schools in 514 regencies, with their students and teachers. Collected on 30 and 31 December 2026. There is no website yet.
 
 ## Data
 
@@ -11,6 +11,7 @@ Every open school in Indonesia, from preschool to senior high school and courses
 | `npsn` | The national number of the school |
 | `type` | `SD`, `SMP`, `MI` and so on, as the ministry writes it |
 | `status` | `public` or `private` |
+| `address` | Empty when the two sources name different districts |
 | `district_code`, `village_code` | The codes of [Wilayah ID](https://wilayah.datatins.com). Empty when the name fits no official one, or when it is only close to one and the points of its schools do not prove it |
 | `village` | The village as the register writes it |
 | `accreditation` | `A`, `B`, `C`, or empty |
@@ -45,7 +46,7 @@ The download skips the regencies that are already in `raw/`, so it can go on aft
 ## Sources
 
 - [Sekolah Kita](https://sekolah.data.kemendikdasmen.go.id), Ministry of Primary and Secondary Education: the schools and their numbers. Its page says "all rights reserved"; no terms about reuse were found.
-- [Data Referensi](https://referensi.data.kemendikdasmen.go.id), the register of the same ministry: the village of each school, and which ones are open. A school that is only in Sekolah Kita was closed or merged, and is left out.
+- [Data Referensi](https://referensi.data.kemendikdasmen.go.id), the register of the same ministry: the village of each school, and which ones are open. Its district pages leave out some open schools, such as all with the type `Sekolah Rakyat`. So each school of the list that is not on the district pages of its regency is looked up on its own page. It stays out unless that page says that it is active and not merged. When the two put a school in different regencies, the register decides.
 - [Satu Data Kemenag](https://satudata.kemenag.go.id/sebaran), Ministry of Religious Affairs: the totals of the madrasah.
 
 ## What the Data Cannot Tell
@@ -63,10 +64,10 @@ The ministry publishes [national totals](https://data.kemendikdasmen.go.id) for 
 
 | Type | Our schools | Official | Our students | Official | Difference in students |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| SD | 149,898 | 149,152 | 23,969,695 | 24,003,498 | -0.1% |
-| SMP | 44,695 | 43,648 | 10,144,832 | 10,168,806 | -0.2% |
-| SMA | 15,424 | 14,822 | 5,467,287 | 5,438,500 | +0.5% |
-| SMK | 14,400 | 14,186 | 5,131,913 | 5,079,468 | +1.0% |
+| SD | 149,912 | 149,152 | 23,972,108 | 24,003,498 | -0.1% |
+| SMP | 44,697 | 43,648 | 10,145,134 | 10,168,806 | -0.2% |
+| SMA | 15,427 | 14,822 | 5,467,498 | 5,438,500 | +0.5% |
+| SMK | 14,403 | 14,186 | 5,132,083 | 5,079,468 | +1.0% |
 
 These totals come from the same ministry and from another year, so they only show that ours are plausible. They do not prove the number of any school.
 
@@ -74,14 +75,16 @@ The Ministry of Religious Affairs counts its schools itself:
 
 | Type | Ours | Theirs |
 | --- | ---: | ---: |
-| RA | 31,577 | 31,336 |
-| MI | 27,217 | 26,844 |
-| MTs | 19,885 | 19,518 |
-| MA | 10,516 | 10,185 |
+| RA | 31,589 | 31,336 |
+| MI | 27,224 | 26,844 |
+| MTs | 19,891 | 19,518 |
+| MA | 10,520 | 10,185 |
 
-- **Nothing is missing:** the data has every district of the register, and each district page has as many schools as it says. The overview pages of the register count 1,534 schools more. They still count some closed schools and double entries, and in every regency the closed schools that we left out explain the difference.
+- **Missing schools:** the data has every district of the register, and each district page has as many schools as it says. For 4,326 schools of the list that were not on the district pages of their regency, their own page was read too. Of these, 279 are open: 270 were missing, and 9 were already there in another regency. A school that neither source lists would still be missing.
+- **Merged schools:** the register calls 4,047 schools merged, and they are left out. 655 of them still report students this semester, 39,353 together. Many are primary schools in Jakarta with more than 300 students, so some may still teach under their old name.
+- **Overview pages:** the register counts 559,144 schools there, 1,264 more than we have. In a sample of 31 regencies, merged schools explained nearly all of the difference.
 - **Accreditation:** the number of schools with A, B or C differs from the accreditation body by 1.7% in the middle regency, and by 18% in the worst one.
 - **Villages:** 98.4% of the schools have an official village code. One school has no district code.
 - **Double numbers:** none. The download found a few schools that the ministry lists twice, and keeps each one once.
-- **Hidden numbers:** 298, with more than 60 students per class or more than 100 students per teacher.
+- **Hidden numbers:** 300, with more than 60 students per class or more than 100 students per teacher.
 - **Kota Cimahi** was also compared with the population book of the city, which does not come from schools. SD students are 83% of the children of that age, SMP 78%, and SMA with SMK 106%. The first two leave room for the MI and MTs without numbers.

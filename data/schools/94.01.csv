@@ -1,203 +1,203 @@
 npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
-60301787,SD Negeri Inpres Bumiwonorejo,SD,public,94.01.01,94.01.01.1001,Wonorejo,Jln. Perintis,B,511,19,26,20261,-3.38793,135.49817,village
-60301866,SMP Al-Madina 1 Nabire,SMP,private,94.01.01,94.01.01.1001,Wonorejo,Jln. Perintis RT 10 RW 02,A,140,5,12,20261,-3.39180,135.48310,village
-60301876,SMP Negeri 2 Nabire,SMP,public,94.01.01,94.01.01.1001,Wonorejo,Jl. Perintis Wonorejo,B,523,18,38,20261,-3.38880,135.49900,village
-60301891,SMA Al-Madina,SMA,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Perintis,A,60,3,9,20261,-3.39180,135.48310,village
-60301893,SMA Muhammadiyah Nabire,SMA,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Panti Asuhan,B,35,3,8,20261,-3.38487,135.49107,village
-60301901,SMA YPKB IPA`IYE NABIRE,SMA,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Ipa` iye,B,233,7,12,20261,-3.38266,135.49141,village
-60301905,SMK Negeri 2 Teknologi Dan Rekayasa Nabire,SMK,public,94.01.01,94.01.01.1001,Wonorejo,JL. Poros Wadio-Nabire,B,1080,32,59,20261,-3.39880,135.48040,village
-60303598,SD Negeri Jayanti,SD,public,94.01.01,94.01.01.1001,Wonorejo,Perum Pemda Jayanti,B,485,18,20,20261,-3.39763,135.47912,village
-60303920,TK Nurul Huda,TK,private,94.01.01,94.01.01.1001,Wonorejo,Jl.Melati,C,118,7,8,20261,-3.38849,135.48934,village
-69725354,MI Nurul Ilmi,MI,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Melati Gang Kedondong,B,,,,20261,,,
-69786244,SMP Muhamadiyah Nabire,SMP,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Panti Asuhan,B,54,3,4,20261,-3.38460,135.49140,village
-69794531,TK. Satu Atap Jayanti,TK,public,94.01.01,94.01.01.1001,Wonorejo,PERUM PEMDA JAYANTI WADIO,A,26,2,1,20261,-3.39717,135.48693,village
-69921559,TK. YPPK St. Antonius,TK,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Bumiworejo,C,25,2,4,20261,,,
-69922450,KB. YPPK St. Antonius,KB,private,94.01.01,94.01.01.1001,Wonorejo,Jl.,B,10,2,1,20261,,,
-69979107,SMTK PELITA HARAPAN HIDUP,SMTK,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Amano Wonorejo,C,,,,20261,,,
-70031310,SMP ANIGOU NABIRE,SMP,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Mandala No.9,C,137,6,8,20261,-3.38118,135.48104,village
-77815704,SD SEKOLAH ANAK PAPUA,SD,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Tiwa,,,,,20261,-3.38404,135.49511,village
+60301787,SD Negeri Inpres Bumiwonorejo,SD,public,94.01.01,94.01.01.1001,Wonorejo,,B,511,19,26,20261,-3.38793,135.49817,village
+60301866,SMP Al-Madina 1 Nabire,SMP,private,94.01.01,94.01.01.1001,Wonorejo,,A,140,5,12,20261,-3.39180,135.48310,village
+60301876,SMP Negeri 2 Nabire,SMP,public,94.01.01,94.01.01.1001,Wonorejo,,B,523,18,38,20261,-3.38880,135.49900,village
+60301891,SMA Al-Madina,SMA,private,94.01.01,94.01.01.1001,Wonorejo,,A,60,3,9,20261,-3.39180,135.48310,village
+60301893,SMA Muhammadiyah Nabire,SMA,private,94.01.01,94.01.01.1001,Wonorejo,,B,35,3,8,20261,-3.38487,135.49107,village
+60301901,SMA YPKB IPA`IYE NABIRE,SMA,private,94.01.01,94.01.01.1001,Wonorejo,,B,233,7,12,20261,-3.38266,135.49141,village
+60301905,SMK Negeri 2 Teknologi Dan Rekayasa Nabire,SMK,public,94.01.01,94.01.01.1001,Wonorejo,,B,1080,32,59,20261,-3.39880,135.48040,village
+60303598,SD Negeri Jayanti,SD,public,94.01.01,94.01.01.1001,Wonorejo,,B,485,18,20,20261,-3.39763,135.47912,village
+60303920,TK Nurul Huda,TK,private,94.01.01,94.01.01.1001,Wonorejo,,C,118,7,8,20261,-3.38849,135.48934,village
+69725354,MI Nurul Ilmi,MI,private,94.01.01,94.01.01.1001,Wonorejo,,B,,,,20261,,,
+69786244,SMP Muhamadiyah Nabire,SMP,private,94.01.01,94.01.01.1001,Wonorejo,,B,54,3,4,20261,-3.38460,135.49140,village
+69794531,TK. Satu Atap Jayanti,TK,public,94.01.01,94.01.01.1001,Wonorejo,,A,26,2,1,20261,-3.39717,135.48693,village
+69921559,TK. YPPK St. Antonius,TK,private,94.01.01,94.01.01.1001,Wonorejo,,C,25,2,4,20261,,,
+69922450,KB. YPPK St. Antonius,KB,private,94.01.01,94.01.01.1001,Wonorejo,,B,10,2,1,20261,,,
+69979107,SMTK PELITA HARAPAN HIDUP,SMTK,private,94.01.01,94.01.01.1001,Wonorejo,,C,,,,20261,,,
+70031310,SMP ANIGOU NABIRE,SMP,private,94.01.01,94.01.01.1001,Wonorejo,,C,137,6,8,20261,-3.38118,135.48104,village
+77815704,SD SEKOLAH ANAK PAPUA,SD,private,94.01.01,94.01.01.1001,Wonorejo,,,,,,20261,-3.38404,135.49511,village
 P2971010,PKBM YUPII,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,Jln. Poros Jayanti,,216,12,4,20261,,,
-P2971172,PKBM ENAIMO,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,Jln. Lintas Wadio Nabire,,309,13,4,20261,,,
-P2971312,PKBM PELITA HARAPAN,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Jayanti Bumi Wonorejo,,,,1,20261,,,
-P2971365,PKBM TOUGI LIGHY STUDY,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,Jln.Melati Bumi Wonorejo,,,,,20261,,,
-P9947965,PKBM APIKOPA,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,JL. PERINTIS Bumiwonorejo,C,134,8,5,20261,,,
-P9997898,PKBM FERY,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,Jl. Rindu.No.1/RT/TW/010/001,B,177,12,5,20261,-3.39180,135.49960,village
-60300802,SMP Kristen Anak Panah Nabire,SMP,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Christina Martha Tiahahu,A,397,15,22,20261,-3.37322,135.47837,village
-60300824,SD Kristen Agape Terpadu,SD,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Christina Martha Tiahahu,A,534,18,22,20261,-3.37280,135.47820,village
+P2971172,PKBM ENAIMO,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,,,309,13,4,20261,,,
+P2971312,PKBM PELITA HARAPAN,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,,,,,1,20261,,,
+P2971365,PKBM TOUGI LIGHY STUDY,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,,,,,,20261,,,
+P9947965,PKBM APIKOPA,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,,C,134,8,5,20261,,,
+P9997898,PKBM FERY,PKBM,private,94.01.01,94.01.01.1001,Wonorejo,,B,177,12,5,20261,-3.39180,135.49960,village
+60300802,SMP Kristen Anak Panah Nabire,SMP,private,94.01.01,94.01.01.1002,Kali Bobo,,A,397,15,22,20261,-3.37322,135.47837,village
+60300824,SD Kristen Agape Terpadu,SD,private,94.01.01,94.01.01.1002,Kali Bobo,,A,534,18,22,20261,-3.37280,135.47820,village
 60301892,SMA Kristen Anak Panah Nabire,SMA,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Christina Martha Tiahahu,A,356,12,22,20261,-3.37322,135.47837,village
-60301912,SMKS Yashaki Kemaritiman Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,JL. Mandala,C,86,6,11,20261,,,
-60302757,SD Negeri Inpres Kalibobo,SD,public,94.01.01,94.01.01.1002,Kali Bobo,Kalibobo Rt 06 Rw 02,B,542,21,27,20261,-3.37193,135.47960,village
-60302966,SD YPK IS. Kijne Wadio,SD,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Wadio Waroki,B,461,16,22,20261,-3.38226,135.46497,village
-60303916,TK Kristen Agape Terpadu,TK,private,94.01.01,94.01.01.1002,Kali Bobo,JL.CH.MARTHA TIAHAHU,B,82,4,8,20261,,,
-60304701,SMKS Anigou Kesehatan Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Mandala,B,213,12,18,20261,-3.38132,135.48138,district
-69845480,"SMKS Kristen Anak Panah Teknologi, Informasi, Dan Komunikasi Nabire",SMK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Christina Marta Tiahahu,B,136,5,8,20261,-3.37210,135.47670,village
-69877303,SMKS MACIDA Kesehatan Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Martha Ch. Tiahahu,B,128,15,18,20261,-3.37532,135.46857,village
-69899867,SMP NEGERI 7 NABIRE,SMP,public,94.01.01,94.01.01.1002,Kali Bobo,"Jl. Wambarek Kalibobo, Distrik Nabire, Kabupaten Nabire",B,253,9,20,20261,-3.38200,135.46620,village
-69915459,TK. Hosana,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Mandala Kalibobo Nabire,C,19,2,1,20261,-3.37928,135.48221,district
-69945771,SMKS YPK DR. Nomensen St Mambraku Energi Dan Pertambangan Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Wambarek Putaran II,B,89,8,15,20261,-3.38463,135.46397,village
-70007426,PAUD MEMORIAL,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Centrico Kalibobo Nabire-Papua,C,8,2,3,20261,,,
-70008395,TK KRISTEN TUNAS HARAPAN NABIRE,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Kalibobo Putaran Ke II Nabire,C,23,2,1,20261,,,
-70014921,TK SILOAM NABIRE,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Jayanti Putaran I Kalibobo,B,19,2,1,20261,-3.37876,135.47295,village
-70031306,SD ANIGOU NABIRE,SD,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Mandala No.9,,133,10,9,20261,-3.38101,135.48120,district
-70031952,TK SILO KALIBOBO,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Christina Martha Tihahahu,C,61,4,2,20261,-3.37109,135.47702,village
-70031953,KB SILO KALIBOBO,KB,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Christina Martha Tihahahu,C,35,2,,20261,,,
-70040846,SD KRISTEN SILOAM NABIRE,SD,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Jayanti Putaran 1,,108,5,5,20261,,,
-70043723,TK INKLUSI MATAHARI,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Perumahan Graha Kelapa Dua Blok G5,B,62,4,,20261,-3.37180,135.48570,village
-70047566,SD INKLUSI MATAHARI,SD,private,94.01.01,94.01.01.1002,Kali Bobo,Perumahan Graha Kelapa Dua Blok F16,,66,6,2,20261,,,
-70057682,SLB Matahari Nabire,SLB,private,94.01.01,94.01.01.1002,Kali Bobo,Perumahan Graha Kelapa 2 G2 Kalibobo Regency Nabire,,113,10,6,20261,,,
-70058576,TK PAUD KARTINI,TK,private,94.01.01,94.01.01.1002,Kali Bobo,JL. Poros Bambu Kuning,,,,,20261,,,
-70059758,TK PAUD ENAKIDATO,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Manobi,,16,1,,20261,,,
-70059821,TK PAUD TOKOGOMA,TK,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Poros Central Putaran II Kalibobo,,,,,20261,,,
-P2970640,PKBM BINTANG TIMUR,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jl. Kalibobo Putran 1,C,273,13,1,20261,,,
-P2970782,PKBM DONONA,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Manobi Kelurahan Kalibobo Nabire,,543,17,9,20261,-3.37664,135.47646,village
-P2970793,PKBM PAPUA SUPER GLOWING,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jln.Manobi Kalibobo,,161,12,2,20261,,,
-P2970844,PKBM IYAPU PAPA,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Poros Putaran II Kalibobo Nabire,C,52,8,2,20261,,,
-P2971017,PKBM MATEO,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Centriko,C,149,12,6,20261,,,
-P2971362,PKBM AUGA PUDU,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Mandala Kalibobo Nabire,,,,,20261,,,
-P9997982,PKBM MUDAMUDI PAPUA HEBAT,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,GRAHA KELAPA DUA BLOK G6 KALIBOBO NABIRE PAPUA TENGAH,B,139,12,1,20261,,,
-P9999744,PKBM DOBIYO YOKA,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,Jln. Mandala Kalibobo,C,96,6,5,20261,,,
-60301778,SD Negeri 01 Nabire,SD,public,94.01.01,94.01.01.1003,Morgo,Jl. Pattimura,B,545,18,25,20261,-3.36456,135.49264,village
-60301780,SD Negeri 03 Nabire,SD,public,94.01.01,94.01.01.1003,Morgo,Jalan Pattimura Kota Lama,A,496,18,27,20261,-3.36440,135.49230,village
-60303908,TK Bustanul Athfal Yapis,TK,private,94.01.01,94.01.01.1003,Morgo,Jl.Trikora,A,84,4,5,20261,-3.36900,135.49520,village
-60303915,TK Kemala Bhayangkari 16 Nabire,TK,private,94.01.01,94.01.01.1003,Morgo,JL.SILIWANGI,B,58,4,3,20261,-3.36512,135.49272,village
-60303931,TK IMANUEL,TK,private,94.01.01,94.01.01.1003,Morgo,JL. ZENDING KOTA LAMA,B,18,2,2,20261,-3.36288,135.49206,village
-70026458,KB SANTA MARIA,KB,private,94.01.01,94.01.01.1003,Morgo,Jl. Jendral Sudirman,C,1,1,1,20261,,,
-70026459,TK SANTA MARIA,TK,private,94.01.01,94.01.01.1003,Morgo,Jl. Jendral Sudirman,C,17,2,2,20261,-3.36982,135.49926,village
-70029284,TK St. STEPANUS,TK,private,94.01.01,94.01.01.1003,Morgo,Jl. Imam Bonjol Kamp Bow,,10,2,,20261,,,
-70038503,SLB Kristus Sahabat Kita,SLB,private,94.01.01,94.01.01.1003,Morgo,Jl. Jenderal Sudirman RT. 012/RW. 004,,6,3,,20261,,,
-70041550,TK YPPGI IMANUEL,TK,private,94.01.01,94.01.01.1003,Morgo,Jln. Iman Bonjol Kampung Bouw,,4,2,2,20261,,,
-70041554,KB YPPGI IMANUEL,KB,private,94.01.01,94.01.01.1003,Morgo,Jln. Iman Bonjol Kampung Bouw,,,,2,20261,,,
-70044393,TK ADHYAKSA XLIII NABIRE,TK,private,94.01.01,94.01.01.1003,Morgo,JL. BHAYANGKARA,B,63,4,2,20261,,,
-K9997866,LKP KRISTUS SAHABAT KITA,Kursus,private,94.01.01,94.01.01.1003,Morgo,Jl. Jendral Sudirman,,,,,20261,,,
-P9998026,PKBM KRISTUS SAHABAT KITA,PKBM,private,94.01.01,94.01.01.1003,Morgo,Jl. Jendral Sudirman,C,166,9,6,20261,,,
-P9999856,PKBM SATU NUSA NABIRE,PKBM,private,94.01.01,94.01.01.1003,Morgo,Jl. Pattimura Kota Lama Nabire,C,65,9,2,20261,,,
-60301788,SD Negeri Inpres 01 Girimulyo,SD,public,94.01.01,94.01.01.1004,Girimulyo,Jl. Patriot,B,175,7,12,20261,-3.38901,135.50719,village
-60301790,SD Negeri Inpres 02 Girimulyo,SD,public,94.01.01,94.01.01.1004,Girimulyo,Jln. Drs A. Gobai,B,303,12,16,20261,-3.38063,135.50779,village
-60301809,SD Plus Al-Madina,SD,private,94.01.01,94.01.01.1004,Girimulyo,Jalan Ksatrian,A,442,17,26,20261,-3.38570,135.50730,village
-60303912,TK KARTIKA IX - 57,TK,private,94.01.01,94.01.01.1004,Girimulyo,Jl. Patriot As-Yon 753,A,35,3,4,20261,,,
-60303921,TK Nurul Iman,TK,private,94.01.01,94.01.01.1004,Girimulyo,JL. Kelurahan,B,155,8,7,20261,,,
-69897197,SMKS Al-Madina Berbasis Pesantren Teknologi Informasi dan Komunikasi Nabire,SMK,private,94.01.01,94.01.01.1004,Girimulyo,Jl. KSATRIAN - GIRIMULYO,B,24,3,6,20261,-3.38553,135.50766,village
-69899037,SMP ALMADINA BERBASIS PESANTREN,SMP,private,94.01.01,94.01.01.1004,Girimulyo,JL. KSATRIAN - GIRIMULYO,B,48,3,8,20261,-3.38565,135.50740,village
-69918015,KB Nurul Iman,KB,private,94.01.01,94.01.01.1004,Girimulyo,Jl. Kelurahan,A,9,1,1,20261,,,
-69981790,KB KARTIKA IX - 57,KB,private,94.01.01,94.01.01.1004,Girimulyo,Jl. Batalyon,C,12,2,1,20261,,,
-70034389,TK HALWA NABIRE,TK,private,94.01.01,94.01.01.1004,Girimulyo,Jalan. Mapia Girimulyo Nabire-Papua,B,26,2,2,20261,-3.38692,135.50793,village
-P2970469,PKBM PELITA KASIH,PKBM,private,94.01.01,94.01.01.1004,Girimulyo,Jl. Melati,,63,8,3,20261,,,
-60301779,SD Negeri 02 Nabire,SD,public,94.01.01,94.01.01.1005,Karang Tumaritis,Jalan Jenderal Sudirman,B,482,18,29,20261,-3.38018,135.50483,village
-60303929,TK YPPK NURIMANIS,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,JL. AHMAD YANI,B,73,7,6,20261,-3.37303,135.50806,district
-69787872,SD YPPK Santo Petrus,SD,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jln. Ampera Gang III No. 73,B,540,23,27,20261,-3.37710,135.50960,district
-69794530,TK. Sion Kampung Harapan,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,JENDRAL SUDIRMAN,C,9,2,1,20261,-3.37581,135.50364,district
-69794537,TK YPPGI MARANATHA,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,JL MARANATHA,C,26,2,1,20261,-3.35118,135.51067,district
-69847245,SD YPPGI Maranatha,SD,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jl. Maranatha,B,242,8,11,20261,-3.37885,135.50269,village
-70028917,TK TUNAS DAUD,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,"Jl. Adibay, Kampung Harapan Karang Tumaritis Nabire",B,24,3,4,20261,-3.37652,135.49958,village
-70028918,KB TUNAS DAUD,KB,private,94.01.01,94.01.01.1005,Karang Tumaritis,"Jl. Adibay, Kampung Harapan Karang Tumaritis Nabire",B,,,,20261,,,
-70046741,SD KRISTEN TUNAS DAUD,SD,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jl. PDAM,,38,4,1,20261,,,
-70049021,TK YPPGI BETEL NABIRE,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jl. Baduda Auri Nabire,,42,2,2,20261,,,
-K5667265,LKP PELANGI PAPUA,Kursus,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jl. Jenderal Sudirman,,,,,20261,,,
-P2970997,PKBM SINAR JAYA,PKBM,private,94.01.01,94.01.01.1005,Karang Tumaritis,JL. Poros Karang Barat RT. 017,,305,8,4,20261,,,
-P9934919,PKBM Koinonia,PKBM,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jl. Jendral Sudirman. Karang Tumaritis,C,83,14,10,20261,,,
-P9954344,PKBM Anigou Yoni,PKBM,private,94.01.01,94.01.01.1005,Karang Tumaritis,Jl. Jenderal Sudirman,C,330,13,5,20261,-3.37710,135.51450,district
-60301885,SMP YPK Immanuel Nabire,SMP,private,94.01.01,94.01.01.1006,Oyehe,Nabire,A,291,10,14,20261,-3.36033,135.50286,village
-60301902,SMA YPK Tabernakel,SMA,private,94.01.01,94.01.01.1006,Oyehe,JL. KUSUMA BANGSA,A,538,16,33,20261,-3.35889,135.50472,village
-60302767,SD Negeri Inpres Oyehe,SD,public,94.01.01,94.01.01.1006,Oyehe,Jl. Kusuma Bangsa,B,472,16,25,20261,-3.35691,135.50902,village
-69944392,TK. GKI Tabernakel,TK,private,94.01.01,94.01.01.1006,Oyehe,Jl. Kusuma Bangsa,B,22,2,2,20261,-3.35956,135.50401,village
-69944393,KB. GKI Tabernakel,KB,private,94.01.01,94.01.01.1006,Oyehe,Jl. Kusuma Bangsa,B,11,1,1,20261,-3.35956,135.50401,village
-69950984,Paud Terpadu Sejahtera,KB,private,94.01.01,94.01.01.1006,Oyehe,Jl. Yos Sudarso No. 1,B,31,2,,20261,-3.36093,135.49688,village
-70029282,TK SEJAHTERA,TK,private,94.01.01,94.01.01.1006,Oyehe,Jl. Yos Sudarso No.I,B,27,2,1,20261,-3.36114,135.49706,village
-60300797,SMA YPPK Adhi Luhur,SMA,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Merdeka,A,310,10,22,20261,-3.37194,135.50806,village
-60300803,SMP PGRI Nabire,SMP,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Surabaya,C,104,4,10,20261,-3.36616,135.50967,village
+60301912,SMKS Yashaki Kemaritiman Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,,C,86,6,11,20261,,,
+60302757,SD Negeri Inpres Kalibobo,SD,public,94.01.01,94.01.01.1002,Kali Bobo,,B,542,21,27,20261,-3.37193,135.47960,village
+60302966,SD YPK IS. Kijne Wadio,SD,private,94.01.01,94.01.01.1002,Kali Bobo,,B,461,16,22,20261,-3.38226,135.46497,village
+60303916,TK Kristen Agape Terpadu,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,82,4,8,20261,,,
+60304701,SMKS Anigou Kesehatan Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,213,12,18,20261,-3.38132,135.48138,district
+69845480,"SMKS Kristen Anak Panah Teknologi, Informasi, Dan Komunikasi Nabire",SMK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,136,5,8,20261,-3.37210,135.47670,village
+69877303,SMKS MACIDA Kesehatan Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,128,15,18,20261,-3.37532,135.46857,village
+69899867,SMP NEGERI 7 NABIRE,SMP,public,94.01.01,94.01.01.1002,Kali Bobo,,B,253,9,20,20261,-3.38200,135.46620,village
+69915459,TK. Hosana,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,C,19,2,1,20261,-3.37928,135.48221,district
+69945771,SMKS YPK DR. Nomensen St Mambraku Energi Dan Pertambangan Nabire,SMK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,89,8,15,20261,-3.38463,135.46397,village
+70007426,PAUD MEMORIAL,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,C,8,2,3,20261,,,
+70008395,TK KRISTEN TUNAS HARAPAN NABIRE,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,C,23,2,1,20261,,,
+70014921,TK SILOAM NABIRE,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,19,2,1,20261,-3.37876,135.47295,village
+70031306,SD ANIGOU NABIRE,SD,private,94.01.01,94.01.01.1002,Kali Bobo,,,133,10,9,20261,-3.38101,135.48120,district
+70031952,TK SILO KALIBOBO,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,C,61,4,2,20261,-3.37109,135.47702,village
+70031953,KB SILO KALIBOBO,KB,private,94.01.01,94.01.01.1002,Kali Bobo,,C,35,2,,20261,,,
+70040846,SD KRISTEN SILOAM NABIRE,SD,private,94.01.01,94.01.01.1002,Kali Bobo,,,108,5,5,20261,,,
+70043723,TK INKLUSI MATAHARI,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,B,62,4,,20261,-3.37180,135.48570,village
+70047566,SD INKLUSI MATAHARI,SD,private,94.01.01,94.01.01.1002,Kali Bobo,,,66,6,2,20261,,,
+70057682,SLB Matahari Nabire,SLB,private,94.01.01,94.01.01.1002,Kali Bobo,,,113,10,6,20261,,,
+70058576,TK PAUD KARTINI,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,,,,,20261,,,
+70059758,TK PAUD ENAKIDATO,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,,16,1,,20261,,,
+70059821,TK PAUD TOKOGOMA,TK,private,94.01.01,94.01.01.1002,Kali Bobo,,,,,,20261,,,
+P2970640,PKBM BINTANG TIMUR,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,C,273,13,1,20261,,,
+P2970782,PKBM DONONA,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,,543,17,9,20261,-3.37664,135.47646,village
+P2970793,PKBM PAPUA SUPER GLOWING,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,,161,12,2,20261,,,
+P2970844,PKBM IYAPU PAPA,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,C,52,8,2,20261,,,
+P2971017,PKBM MATEO,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,C,149,12,6,20261,,,
+P2971362,PKBM AUGA PUDU,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,,,,,20261,,,
+P9997982,PKBM MUDAMUDI PAPUA HEBAT,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,B,139,12,1,20261,,,
+P9999744,PKBM DOBIYO YOKA,PKBM,private,94.01.01,94.01.01.1002,Kali Bobo,,C,96,6,5,20261,,,
+60301778,SD Negeri 01 Nabire,SD,public,94.01.01,94.01.01.1003,Morgo,,B,545,18,25,20261,-3.36456,135.49264,village
+60301780,SD Negeri 03 Nabire,SD,public,94.01.01,94.01.01.1003,Morgo,,A,496,18,27,20261,-3.36440,135.49230,village
+60303908,TK Bustanul Athfal Yapis,TK,private,94.01.01,94.01.01.1003,Morgo,,A,84,4,5,20261,-3.36900,135.49520,village
+60303915,TK Kemala Bhayangkari 16 Nabire,TK,private,94.01.01,94.01.01.1003,Morgo,,B,58,4,3,20261,-3.36512,135.49272,village
+60303931,TK IMANUEL,TK,private,94.01.01,94.01.01.1003,Morgo,,B,18,2,2,20261,-3.36288,135.49206,village
+70026458,KB SANTA MARIA,KB,private,94.01.01,94.01.01.1003,Morgo,,C,1,1,1,20261,,,
+70026459,TK SANTA MARIA,TK,private,94.01.01,94.01.01.1003,Morgo,,C,17,2,2,20261,-3.36982,135.49926,village
+70029284,TK St. STEPANUS,TK,private,94.01.01,94.01.01.1003,Morgo,,,10,2,,20261,,,
+70038503,SLB Kristus Sahabat Kita,SLB,private,94.01.01,94.01.01.1003,Morgo,,,6,3,,20261,,,
+70041550,TK YPPGI IMANUEL,TK,private,94.01.01,94.01.01.1003,Morgo,,,4,2,2,20261,,,
+70041554,KB YPPGI IMANUEL,KB,private,94.01.01,94.01.01.1003,Morgo,,,,,2,20261,,,
+70044393,TK ADHYAKSA XLIII NABIRE,TK,private,94.01.01,94.01.01.1003,Morgo,,B,63,4,2,20261,,,
+K9997866,LKP KRISTUS SAHABAT KITA,Kursus,private,94.01.01,94.01.01.1003,Morgo,,,,,,20261,,,
+P9998026,PKBM KRISTUS SAHABAT KITA,PKBM,private,94.01.01,94.01.01.1003,Morgo,,C,166,9,6,20261,,,
+P9999856,PKBM SATU NUSA NABIRE,PKBM,private,94.01.01,94.01.01.1003,Morgo,,C,65,9,2,20261,,,
+60301788,SD Negeri Inpres 01 Girimulyo,SD,public,94.01.01,94.01.01.1004,Girimulyo,,B,175,7,12,20261,-3.38901,135.50719,village
+60301790,SD Negeri Inpres 02 Girimulyo,SD,public,94.01.01,94.01.01.1004,Girimulyo,,B,303,12,16,20261,-3.38063,135.50779,village
+60301809,SD Plus Al-Madina,SD,private,94.01.01,94.01.01.1004,Girimulyo,,A,442,17,26,20261,-3.38570,135.50730,village
+60303912,TK KARTIKA IX - 57,TK,private,94.01.01,94.01.01.1004,Girimulyo,,A,35,3,4,20261,,,
+60303921,TK Nurul Iman,TK,private,94.01.01,94.01.01.1004,Girimulyo,,B,155,8,7,20261,,,
+69897197,SMKS Al-Madina Berbasis Pesantren Teknologi Informasi dan Komunikasi Nabire,SMK,private,94.01.01,94.01.01.1004,Girimulyo,,B,24,3,6,20261,-3.38553,135.50766,village
+69899037,SMP ALMADINA BERBASIS PESANTREN,SMP,private,94.01.01,94.01.01.1004,Girimulyo,,B,48,3,8,20261,-3.38565,135.50740,village
+69918015,KB Nurul Iman,KB,private,94.01.01,94.01.01.1004,Girimulyo,,A,9,1,1,20261,,,
+69981790,KB KARTIKA IX - 57,KB,private,94.01.01,94.01.01.1004,Girimulyo,,C,12,2,1,20261,,,
+70034389,TK HALWA NABIRE,TK,private,94.01.01,94.01.01.1004,Girimulyo,,B,26,2,2,20261,-3.38692,135.50793,village
+P2970469,PKBM PELITA KASIH,PKBM,private,94.01.01,94.01.01.1004,Girimulyo,,,63,8,3,20261,,,
+60301779,SD Negeri 02 Nabire,SD,public,94.01.01,94.01.01.1005,Karang Tumaritis,,B,482,18,29,20261,-3.38018,135.50483,village
+60303929,TK YPPK NURIMANIS,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,,B,73,7,6,20261,-3.37303,135.50806,district
+69787872,SD YPPK Santo Petrus,SD,private,94.01.01,94.01.01.1005,Karang Tumaritis,,B,540,23,27,20261,-3.37710,135.50960,district
+69794530,TK. Sion Kampung Harapan,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,,C,9,2,1,20261,-3.37581,135.50364,district
+69794537,TK YPPGI MARANATHA,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,,C,26,2,1,20261,-3.35118,135.51067,district
+69847245,SD YPPGI Maranatha,SD,private,94.01.01,94.01.01.1005,Karang Tumaritis,,B,242,8,11,20261,-3.37885,135.50269,village
+70028917,TK TUNAS DAUD,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,,B,24,3,4,20261,-3.37652,135.49958,village
+70028918,KB TUNAS DAUD,KB,private,94.01.01,94.01.01.1005,Karang Tumaritis,,B,,,,20261,,,
+70046741,SD KRISTEN TUNAS DAUD,SD,private,94.01.01,94.01.01.1005,Karang Tumaritis,,,38,4,1,20261,,,
+70049021,TK YPPGI BETEL NABIRE,TK,private,94.01.01,94.01.01.1005,Karang Tumaritis,,,42,2,2,20261,,,
+K5667265,LKP PELANGI PAPUA,Kursus,private,94.01.01,94.01.01.1005,Karang Tumaritis,,,,,,20261,,,
+P2970997,PKBM SINAR JAYA,PKBM,private,94.01.01,94.01.01.1005,Karang Tumaritis,,,305,8,4,20261,,,
+P9934919,PKBM Koinonia,PKBM,private,94.01.01,94.01.01.1005,Karang Tumaritis,,C,83,14,10,20261,,,
+P9954344,PKBM Anigou Yoni,PKBM,private,94.01.01,94.01.01.1005,Karang Tumaritis,,C,330,13,5,20261,-3.37710,135.51450,district
+60301885,SMP YPK Immanuel Nabire,SMP,private,94.01.01,94.01.01.1006,Oyehe,,A,291,10,14,20261,-3.36033,135.50286,village
+60301902,SMA YPK Tabernakel,SMA,private,94.01.01,94.01.01.1006,Oyehe,,A,538,16,33,20261,-3.35889,135.50472,village
+60302767,SD Negeri Inpres Oyehe,SD,public,94.01.01,94.01.01.1006,Oyehe,,B,472,16,25,20261,-3.35691,135.50902,village
+69944392,TK. GKI Tabernakel,TK,private,94.01.01,94.01.01.1006,Oyehe,,B,22,2,2,20261,-3.35956,135.50401,village
+69944393,KB. GKI Tabernakel,KB,private,94.01.01,94.01.01.1006,Oyehe,,B,11,1,1,20261,-3.35956,135.50401,village
+69950984,Paud Terpadu Sejahtera,KB,private,94.01.01,94.01.01.1006,Oyehe,,B,31,2,,20261,-3.36093,135.49688,village
+70029282,TK SEJAHTERA,TK,private,94.01.01,94.01.01.1006,Oyehe,,B,27,2,1,20261,-3.36114,135.49706,village
+60300797,SMA YPPK Adhi Luhur,SMA,private,94.01.01,94.01.01.1007,Karang Mulia,,A,310,10,22,20261,-3.37194,135.50806,village
+60300803,SMP PGRI Nabire,SMP,private,94.01.01,94.01.01.1007,Karang Mulia,,C,104,4,10,20261,-3.36616,135.50967,village
 60301722,SD Al-Hikmah Yapis Nabire,SD,private,94.01.01,94.01.01.1007,Karang Mulia,Jalan Surabaya,A,364,12,16,20261,-3.36825,135.50824,village
-60301792,SD Negeri Inpres Karang Mulia,SD,public,94.01.01,94.01.01.1007,Karang Mulia,Jln. Ujung Pandang 45,B,271,12,19,20261,-3.36460,135.51114,village
-60301879,SMP Negeri 4 Nabire,SMP,public,94.01.01,94.01.01.1007,Karang Mulia,Jln.Pepera Nomor 21,A,852,23,41,20261,-3.36580,135.49950,village
-60301886,SMP YPPGI R. Y TETELEPTA NABIRE,SMP,private,94.01.01,94.01.01.1007,Karang Mulia,Jln. Soerojo Tanojo,B,81,4,10,20261,-3.36540,135.50770,village
-60301887,SMP St. Antonius Nabire,SMP,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Jend. A. Yani No. 1 Nabire,A,503,17,22,20261,-3.37357,135.50919,village
-60301899,SMA Yapis Nabire,SMA,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Ampera No 12,A,72,3,11,20261,-3.37439,135.51123,district
-60301903,SMAS YPPGI NABIRE,SMA,private,94.01.01,94.01.01.1007,Karang Mulia,"Jl. Soerojo Tanodjo, SH",B,154,5,17,20261,-3.36620,135.50770,village
-60302761,SD Negeri Inpres Kotabaru,SD,public,94.01.01,94.01.01.1007,Karang Mulia,Jln. Bd. Danomira,B,352,14,26,20261,-3.36613,135.50203,village
-60303897,TK Aisyiyah Bustanul Athfal I ( ABA I ),TK,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Bandung,B,122,7,8,20261,-3.36753,135.50752,village
-60303922,TK PERTIWI VIII,TK,private,94.01.01,94.01.01.1007,Karang Mulia,JL.PEPERA,B,81,5,4,20261,-3.36590,135.50172,village
-60303923,TK YPPGI RAJAWALI,TK,private,94.01.01,94.01.01.1007,Karang Mulia,Drs. Soerodjo Tanojo SH,A,36,3,3,20261,-3.36498,135.50777,village
-69916241,TK Islam Insan Mandiri,TK,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Surabaya Karang Mulia Nabire,A,80,5,6,20261,-3.36670,135.51036,village
-69918014,KB Islam Insan Mandiri,KB,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Surabaya Karang Mulia Nabire,B,19,2,2,20261,-3.36770,135.50770,village
+60301792,SD Negeri Inpres Karang Mulia,SD,public,94.01.01,94.01.01.1007,Karang Mulia,,B,271,12,19,20261,-3.36460,135.51114,village
+60301879,SMP Negeri 4 Nabire,SMP,public,94.01.01,94.01.01.1007,Karang Mulia,,A,852,23,41,20261,-3.36580,135.49950,village
+60301886,SMP YPPGI R. Y TETELEPTA NABIRE,SMP,private,94.01.01,94.01.01.1007,Karang Mulia,,B,81,4,10,20261,-3.36540,135.50770,village
+60301887,SMP St. Antonius Nabire,SMP,private,94.01.01,94.01.01.1007,Karang Mulia,,A,503,17,22,20261,-3.37357,135.50919,village
+60301899,SMA Yapis Nabire,SMA,private,94.01.01,94.01.01.1007,Karang Mulia,,A,72,3,11,20261,-3.37439,135.51123,district
+60301903,SMAS YPPGI NABIRE,SMA,private,94.01.01,94.01.01.1007,Karang Mulia,,B,154,5,17,20261,-3.36620,135.50770,village
+60302761,SD Negeri Inpres Kotabaru,SD,public,94.01.01,94.01.01.1007,Karang Mulia,,B,352,14,26,20261,-3.36613,135.50203,village
+60303897,TK Aisyiyah Bustanul Athfal I ( ABA I ),TK,private,94.01.01,94.01.01.1007,Karang Mulia,,B,122,7,8,20261,-3.36753,135.50752,village
+60303922,TK PERTIWI VIII,TK,private,94.01.01,94.01.01.1007,Karang Mulia,,B,81,5,4,20261,-3.36590,135.50172,village
+60303923,TK YPPGI RAJAWALI,TK,private,94.01.01,94.01.01.1007,Karang Mulia,,A,36,3,3,20261,-3.36498,135.50777,village
+69916241,TK Islam Insan Mandiri,TK,private,94.01.01,94.01.01.1007,Karang Mulia,,A,80,5,6,20261,-3.36670,135.51036,village
+69918014,KB Islam Insan Mandiri,KB,private,94.01.01,94.01.01.1007,Karang Mulia,,B,19,2,2,20261,-3.36770,135.50770,village
 69918953,TK. Harvest,TK,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Ujung Pandang,B,26,2,2,20261,-3.36282,135.51118,village
-69922536,KB. Istiqomah,KB,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Bandung,C,12,1,2,20261,,,
-69984592,KB Rajawali,KB,private,94.01.01,94.01.01.1007,Karang Mulia,"Jl. Drs. Soerodjo Tanojo, SH",C,7,1,,20261,,,
-69987342,SD YPPGI Karang Mulia-Nabire,SD,private,94.01.01,94.01.01.1007,Karang Mulia,"Jl. Soerodjotanojo, SH",C,86,6,2,20261,-3.36530,135.50740,village
-70003151,SD Muhammadiyah Nabire,SD,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Bandung,B,150,6,7,20261,-3.33525,135.55311,district
-70032709,SMKS YPPGI Seni dan Industri Kreatif Nabire,SMK,private,94.01.01,94.01.01.1007,Karang Mulia,"JLN. Surodjo, Tanojo, Karang Mulia",,2,2,2,20261,,,
-P2970613,PKBM EFATA NABIRE,PKBM,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Medan Karang Mulia,C,351,15,2,20261,,,
-P9947964,PKBM ELL SHADDAI PAPUA,PKBM,private,94.01.01,94.01.01.1007,Karang Mulia,JL. BD. DANOMIRA,C,71,3,,20261,,,
-P9998972,PKBM AWEPAI,PKBM,private,94.01.01,94.01.01.1007,Karang Mulia,Jl. Karang Mulia Tanah Merah,B,363,10,5,20261,,,
-60300796,SMA Negeri 1 Nabire,SMA,public,94.01.01,94.01.01.1008,Nabarua,Jl. RE Martadinata,A,1465,35,60,20261,-3.35278,135.51000,village
-60301721,SD Advent 01 Nabire,SD,private,94.01.01,94.01.01.1008,Nabarua,Jalan Kusuma Bangsa,B,119,6,10,20261,-3.35530,135.51070,village
-60301865,SMP Advent Nabire,SMP,private,94.01.01,94.01.01.1008,Nabarua,Jl. Kusuma Bangsa,A,80,3,3,20261,-3.35530,135.51080,village
-60301871,SMP Negeri 1 Nabire,SMP,public,94.01.01,94.01.01.1008,Nabarua,Jln.RE. Martadinata,A,1039,30,54,20261,-3.35220,135.51080,village
-60301889,SMA Advent Nabire,SMA,private,94.01.01,94.01.01.1008,Nabarua,Jl. Kusuma bangsa,B,103,5,8,20261,-3.35555,135.51082,village
-60302764,SD Negeri Inpres Malompo,SD,public,94.01.01,94.01.01.1008,Nabarua,Jl. R. E. Marthadinata,B,447,16,26,20261,-3.34989,135.51671,village
-60302778,SD Negeri Inpres Nabarua,SD,public,94.01.01,94.01.01.1008,Nabarua,Jl. Frans Kaisiepo,A,533,22,37,20261,-3.35147,135.50952,village
-60303903,TK Al Muhajirin,TK,private,94.01.01,94.01.01.1008,Nabarua,Jl.RE.Martadinata,B,51,3,1,20261,-3.35148,135.51220,village
-60303924,TK Raudhatul Athfal Smoker,TK,private,94.01.01,94.01.01.1008,Nabarua,"Jl.Frans Kaisepo, RT.001 RW.001 NABARUA",B,117,6,6,20261,-3.34570,135.51510,district
-60304354,TK YPK MARANATHA,TK,private,94.01.01,94.01.01.1008,Nabarua,JL.DS. SAWO,C,50,4,4,20261,-3.35191,135.51190,village
-69912107,TK Bhakti Mandala Nabire,TK,private,94.01.01,94.01.01.1008,Nabarua,Jl. Gagak,C,16,2,1,20261,-3.34823,135.52563,district
-70026225,MTs Darud Dakwah Wal Irsyad Bukit Cenderawasih Nabire,MTs,private,94.01.01,94.01.01.1008,Nabarua,Jl. Pongtiku,B,,,,20261,,,
-70026923,TK ANAK TERANG NABIRE,TK,private,94.01.01,94.01.01.1008,Nabarua,Jl. Pongtiku,A,13,2,3,20261,-3.34901,135.51023,village
-70055007,SD KARTIKA VI-3 NABIRE,SD,private,94.01.01,94.01.01.1008,Nabarua,Jl. Pongtiku,,127,4,4,20261,,,
-K5669270,LKP NIDYA KOMPUTER,Kursus,private,94.01.01,94.01.01.1008,Nabarua,Jl. R.E. Martadinata,C,,,,20261,,,
-P9999775,PKBM ROCK NABIRE,PKBM,private,94.01.01,94.01.01.1008,Nabarua,Jln. Pipit Rt 21 Nabarua,B,92,4,1,20261,-3.35270,135.52730,village
-60300800,SMP Bhakti Mandala,SMP,private,94.01.01,94.01.01.1009,Siriwini,Jl. Gagak,A,122,6,8,20261,-3.34803,135.52647,village
-60300808,SMA Bhakti Mandala Nabire,SMA,private,94.01.01,94.01.01.1009,Siriwini,Jl. Gagak,A,151,6,15,20261,-3.34772,135.52652,village
-60300818,SD Bhakti Mandala Nabire,SD,private,94.01.01,94.01.01.1009,Siriwini,Jalan Gagak,A,348,12,16,20261,-3.34763,135.52627,village
-60301881,SMP Negeri 5 Nabire,SMP,public,94.01.01,94.01.01.1009,Siriwini,Jln. Re. Martadinata,A,661,21,38,20261,-3.34628,135.52304,village
-60301910,SMKS Petra Bisnis Dan Manajemen Nabire,SMK,private,94.01.01,94.01.01.1009,Siriwini,JL. DS Yan Mamoribo,B,159,9,13,20261,-3.34062,135.52244,village
-60301911,SMKS Pongtiku Teknologi Dan Rekayasa Nabire,SMK,private,94.01.01,94.01.01.1009,Siriwini,Jl. Gagak,A,116,9,13,20261,-3.34746,135.52646,village
-60302770,SD Negeri Inpres 02 Sanoba,SD,public,94.01.01,94.01.01.1009,Siriwini,Jalan Wisata Sanoba,B,313,12,16,20261,-3.31990,135.54670,district
-60302965,SD Negeri Inpres 01 Sanoba,SD,public,94.01.01,94.01.01.1009,Siriwini,Jl. Teluk Kimi,B,344,14,20,20261,-3.33900,135.53460,village
-60302995,SD Negeri Inpres Siriwini,SD,public,94.01.01,94.01.01.1009,Siriwini,Jl.DS. Yan Mamoribo,B,665,20,32,20261,-3.33675,135.52481,village
-60303618,SMP Negeri 3 Nabire,SMP,public,94.01.01,94.01.01.1009,Siriwini,Nabire,A,518,18,33,20261,-3.33978,135.52887,village
-60303812,SLB PETRA NABIRE,SLB,private,94.01.01,94.01.01.1009,Siriwini,Jl. Petra Kelurahan Siriwini Nabire 98818,B,206,26,13,20261,-3.33940,135.52240,village
-60303907,TK As-Syafiiyah,TK,private,94.01.01,94.01.01.1009,Siriwini,Jl.Ds.Yan Mamoribo,B,17,2,1,20261,-3.33892,135.52849,village
-60303911,TK Kartika VI-12,TK,private,94.01.01,94.01.01.1009,Siriwini,JL. Asdim Siriwini Nabire,B,45,3,2,20261,-3.33707,135.53090,village
-60304353,TK St. Theresia Kecil,TK,private,94.01.01,94.01.01.1009,Siriwini,JL. RE Martadinata,C,33,3,4,20261,-3.34479,135.52489,village
-60304660,TK Sion Bhetania,TK,private,94.01.01,94.01.01.1009,Siriwini,JL. Suci Siriwini,C,3,2,1,20261,,,
-69725355,MI Al-Khairaat Smoker,MI,private,94.01.01,94.01.01.1009,Siriwini,Jl. DS Yan Mamoribo,A,,,,20261,-3.34280,135.51640,village
-69794540,TK FILADELFIA,TK,private,94.01.01,94.01.01.1009,Siriwini,JL. GAGAK,B,57,4,4,20261,-3.34420,135.52980,village
-69915025,TK PAK Ichtus Siriwini,TK,private,94.01.01,94.01.01.1009,Siriwini,Jl. DS Yan Mamoribo,C,20,2,2,20261,-3.33815,135.52207,village
-69924849,SPS Hermon,SPS,private,94.01.01,94.01.01.1009,Siriwini,Jl. Mamberamo,C,19,3,2,20261,,,
-69944394,KB. Pak Lahai-Roi Siriwini,KB,private,94.01.01,94.01.01.1009,Siriwini,Jl. DS. Yan Mamoribo,C,,,,20261,,,
-69957301,SD Kristen Filadelfia,SD,private,94.01.01,94.01.01.1009,Siriwini,Jl. Gagak,C,189,6,8,20261,-3.34423,135.52971,village
-69974125,TK GPdi PAK LAHAI - ROI,TK,private,94.01.01,94.01.01.1009,Siriwini,Jl. SMK Petra,C,6,2,1,20261,,,
-70000106,TK YPPGI EDOUTOU,TK,private,94.01.01,94.01.01.1009,Siriwini,Jln. Gagak.KPR Siriwini,C,4,2,2,20261,,,
-70055784,SPS GKI ICHTUS SIRIWINI,SPS,private,94.01.01,94.01.01.1009,Siriwini,Jln. DS. Yan Mamoribo,,,,1,20261,,,
-K9990199,LKP. EL SHADAI NABIRE,Kursus,private,94.01.01,94.01.01.1009,Siriwini,Jln. Gagak Siriwini Nabire,,,,,20261,,,
-P2970978,PKBM EMAWA TERANG KASIH,PKBM,private,94.01.01,94.01.01.1009,Siriwini,Jl. Belibis Kel. Siriwini Nabire,,156,11,4,20261,,,
-P9934813,PKBM Mekar Sari,PKBM,private,94.01.01,94.01.01.1009,Siriwini,Jl. DS. YAN MAMORIBO,B,243,8,5,20261,,,
-P9934918,PKBM EL SHADAI NABIRE,PKBM,private,94.01.01,94.01.01.1009,Siriwini,Jl. Gagak,C,437,15,6,20261,-3.34570,135.52990,village
-60301822,SD YPK Sion Nabire,SD,private,94.01.01,94.01.01.2010,Kalisusu,Jln. Kusuma Bangsa,B,463,18,21,20261,-3.36099,135.50319,village
-60303927,TK Kristen Shekina Glory Terpadu,TK,private,94.01.01,94.01.01.2010,Kalisusu,JL.KUSUMA BANGSA,A,177,10,10,20261,-3.35600,135.51220,village
-70032032,TK YPPGI BUKIT ZAITUN,TK,private,94.01.01,94.01.01.2010,Kalisusu,JL. Jkarta Kalisusu,,,,1,20261,-3.35869,135.51273,village
-P9968063,PKBM CARITA,PKBM,private,94.01.01,94.01.01.2010,Kalisusu,Jalan Kendari,C,37,9,1,20261,-3.41248,135.54394,district
-60300794,SMK Negeri 1 Agribisnis Dan Agroteknologi Nabire,SMK,public,94.01.01,94.01.01.2011,Kali Harapan,JL. Ampera,A,817,34,71,20261,-3.37329,135.51692,village
-60301791,SD Negeri Inpres Kaliharapan,SD,public,94.01.01,94.01.01.2011,Kali Harapan,Jalan Tembagapura Kaliharapan,C,267,11,12,20261,-3.37460,135.52200,village
-60301884,SMP Yapis Nabire,SMP,private,94.01.01,94.01.01.2011,Kali Harapan,Jl. Yapis,A,105,5,10,20261,-3.37439,135.51083,district
-60730019,MAS ASY-SYAFI`IYAH,MA,private,94.01.01,94.01.01.2011,Kali Harapan,JALAN PIPIT,B,,,,20261,-3.35750,135.52530,district
-69725454,MTSS ASY-SYAFI`IYAH,MTs,private,94.01.01,94.01.01.2011,Kali Harapan,JALAN PADAT KARYA,B,,,,20261,,,
-69857773,SD Plus Asy-Syafiiyah,SD,private,94.01.01,94.01.01.2011,Kali Harapan,Jl. Pipit,C,123,6,9,20261,-3.35740,135.52560,district
-69918086,TK. Satu Atap Tunas Harapan,TK,public,94.01.01,94.01.01.2011,Kali Harapan,Jl. Pipit Kaliharapan,C,90,3,3,20261,-3.38957,135.55179,village
-69929958,SD Cenderawasih Yapis,SD,private,94.01.01,94.01.01.2011,Kali Harapan,Jl. Ampera,A,129,6,8,20261,-3.37420,135.51170,village
-69996075,TK YPPGI KASIH,TK,private,94.01.01,94.01.01.2011,Kali Harapan,Jln. Ipa Kampung Baru,,16,2,2,20261,,,
-70031859,TK PERMATA KASIH,TK,private,94.01.01,94.01.01.2011,Kali Harapan,Jln. Pipit Kaliharapan,C,9,1,,20261,-3.36522,135.52139,village
-P2970435,PKBM C I D,PKBM,private,94.01.01,94.01.01.2011,Kali Harapan,Jln.SMKN 1 RT/RW 08/03 Kaliahrapan Nabire,,266,8,5,20261,,,
-P2970716,PKBM MEEWOPAPA,PKBM,private,94.01.01,94.01.01.2011,Kali Harapan,Jln. Pipit Kaliharapan Nabire,C,278,14,11,20261,,,
-60301819,SD YPK Paulus Sanoba,SD,private,94.01.01,94.01.01.2012,Sanoba,Jln. Padat Karya Sanoba,B,231,10,14,20261,-3.32493,135.53944,village
-60301883,SMP NEGERI 6 NABIRE,SMP,public,94.01.01,94.01.01.2012,Sanoba,Jln. Wisata,B,161,6,12,20261,-3.32001,135.54620,village
-60301896,SMA Negeri 2 Nabire,SMA,public,94.01.01,94.01.01.2012,Sanoba,Jl Padat Karya Sanoba,A,1125,30,55,20261,-3.33278,135.53125,village
-60303930,TK YPK Effata,TK,private,94.01.01,94.01.01.2012,Sanoba,JL. PARIWISATA,C,,,,20261,,,
-60729596,MI Al-Azhar,MI,private,94.01.01,94.01.01.2012,Sanoba,Jl. Pelabuhan Samabusa,C,,,,20261,,,
-69929950,SD Islam Terpadu Insan Mandiri,SD,private,94.01.01,94.01.01.2012,Sanoba,Jl. Poros Nabire-Samabusa,A,281,12,25,20261,-3.33725,135.53638,district
-69958274,SMP YPK Paulus Sanoba Nabire,SMP,private,94.01.01,94.01.01.2012,Sanoba,Jl. Padat Karya Sanoba,C,52,3,7,20261,-3.32486,135.53926,village
-69962608,TK YPK Dance Paulus Sanoba Nabire,TK,private,94.01.01,94.01.01.2012,Sanoba,Jln. Padat Karya Kampung Sanoba Nabire,B,17,2,1,20261,-3.32432,135.53868,village
-69965826,TK GKI SILOAM,TK,private,94.01.01,94.01.01.2012,Sanoba,Jl. Biak,C,17,2,3,20261,,,
-69989702,SPS Efata,SPS,private,94.01.01,94.01.01.2012,Sanoba,Jl. Wisata Sanoba,C,94,5,4,20261,-3.32010,135.54580,village
-P9934896,PKBM Tunas Baru,PKBM,private,94.01.01,94.01.01.2012,Sanoba,Jl. Wisata,C,54,3,2,20261,,,
+69922536,KB. Istiqomah,KB,private,94.01.01,94.01.01.1007,Karang Mulia,,C,12,1,2,20261,,,
+69984592,KB Rajawali,KB,private,94.01.01,94.01.01.1007,Karang Mulia,,C,7,1,,20261,,,
+69987342,SD YPPGI Karang Mulia-Nabire,SD,private,94.01.01,94.01.01.1007,Karang Mulia,,C,86,6,2,20261,-3.36530,135.50740,village
+70003151,SD Muhammadiyah Nabire,SD,private,94.01.01,94.01.01.1007,Karang Mulia,,B,150,6,7,20261,-3.33525,135.55311,district
+70032709,SMKS YPPGI Seni dan Industri Kreatif Nabire,SMK,private,94.01.01,94.01.01.1007,Karang Mulia,,,2,2,2,20261,,,
+P2970613,PKBM EFATA NABIRE,PKBM,private,94.01.01,94.01.01.1007,Karang Mulia,,C,351,15,2,20261,,,
+P9947964,PKBM ELL SHADDAI PAPUA,PKBM,private,94.01.01,94.01.01.1007,Karang Mulia,,C,71,3,,20261,,,
+P9998972,PKBM AWEPAI,PKBM,private,94.01.01,94.01.01.1007,Karang Mulia,,B,363,10,5,20261,,,
+60300796,SMA Negeri 1 Nabire,SMA,public,94.01.01,94.01.01.1008,Nabarua,,A,1465,35,60,20261,-3.35278,135.51000,village
+60301721,SD Advent 01 Nabire,SD,private,94.01.01,94.01.01.1008,Nabarua,,B,119,6,10,20261,-3.35530,135.51070,village
+60301865,SMP Advent Nabire,SMP,private,94.01.01,94.01.01.1008,Nabarua,,A,80,3,3,20261,-3.35530,135.51080,village
+60301871,SMP Negeri 1 Nabire,SMP,public,94.01.01,94.01.01.1008,Nabarua,,A,1039,30,54,20261,-3.35220,135.51080,village
+60301889,SMA Advent Nabire,SMA,private,94.01.01,94.01.01.1008,Nabarua,,B,103,5,8,20261,-3.35555,135.51082,village
+60302764,SD Negeri Inpres Malompo,SD,public,94.01.01,94.01.01.1008,Nabarua,,B,447,16,26,20261,-3.34989,135.51671,village
+60302778,SD Negeri Inpres Nabarua,SD,public,94.01.01,94.01.01.1008,Nabarua,,A,533,22,37,20261,-3.35147,135.50952,village
+60303903,TK Al Muhajirin,TK,private,94.01.01,94.01.01.1008,Nabarua,,B,51,3,1,20261,-3.35148,135.51220,village
+60303924,TK Raudhatul Athfal Smoker,TK,private,94.01.01,94.01.01.1008,Nabarua,,B,117,6,6,20261,-3.34570,135.51510,district
+60304354,TK YPK MARANATHA,TK,private,94.01.01,94.01.01.1008,Nabarua,,C,50,4,4,20261,-3.35191,135.51190,village
+69912107,TK Bhakti Mandala Nabire,TK,private,94.01.01,94.01.01.1008,Nabarua,,C,16,2,1,20261,-3.34823,135.52563,district
+70026225,MTs Darud Dakwah Wal Irsyad Bukit Cenderawasih Nabire,MTs,private,94.01.01,94.01.01.1008,Nabarua,,B,,,,20261,,,
+70026923,TK ANAK TERANG NABIRE,TK,private,94.01.01,94.01.01.1008,Nabarua,,A,13,2,3,20261,-3.34901,135.51023,village
+70055007,SD KARTIKA VI-3 NABIRE,SD,private,94.01.01,94.01.01.1008,Nabarua,,,127,4,4,20261,,,
+K5669270,LKP NIDYA KOMPUTER,Kursus,private,94.01.01,94.01.01.1008,Nabarua,,C,,,,20261,,,
+P9999775,PKBM ROCK NABIRE,PKBM,private,94.01.01,94.01.01.1008,Nabarua,,B,92,4,1,20261,-3.35270,135.52730,village
+60300800,SMP Bhakti Mandala,SMP,private,94.01.01,94.01.01.1009,Siriwini,,A,122,6,8,20261,-3.34803,135.52647,village
+60300808,SMA Bhakti Mandala Nabire,SMA,private,94.01.01,94.01.01.1009,Siriwini,,A,151,6,15,20261,-3.34772,135.52652,village
+60300818,SD Bhakti Mandala Nabire,SD,private,94.01.01,94.01.01.1009,Siriwini,,A,348,12,16,20261,-3.34763,135.52627,village
+60301881,SMP Negeri 5 Nabire,SMP,public,94.01.01,94.01.01.1009,Siriwini,,A,661,21,38,20261,-3.34628,135.52304,village
+60301910,SMKS Petra Bisnis Dan Manajemen Nabire,SMK,private,94.01.01,94.01.01.1009,Siriwini,,B,159,9,13,20261,-3.34062,135.52244,village
+60301911,SMKS Pongtiku Teknologi Dan Rekayasa Nabire,SMK,private,94.01.01,94.01.01.1009,Siriwini,,A,116,9,13,20261,-3.34746,135.52646,village
+60302770,SD Negeri Inpres 02 Sanoba,SD,public,94.01.01,94.01.01.1009,Siriwini,,B,313,12,16,20261,-3.31990,135.54670,district
+60302965,SD Negeri Inpres 01 Sanoba,SD,public,94.01.01,94.01.01.1009,Siriwini,,B,344,14,20,20261,-3.33900,135.53460,village
+60302995,SD Negeri Inpres Siriwini,SD,public,94.01.01,94.01.01.1009,Siriwini,,B,665,20,32,20261,-3.33675,135.52481,village
+60303618,SMP Negeri 3 Nabire,SMP,public,94.01.01,94.01.01.1009,Siriwini,,A,518,18,33,20261,-3.33978,135.52887,village
+60303812,SLB PETRA NABIRE,SLB,private,94.01.01,94.01.01.1009,Siriwini,,B,206,26,13,20261,-3.33940,135.52240,village
+60303907,TK As-Syafiiyah,TK,private,94.01.01,94.01.01.1009,Siriwini,,B,17,2,1,20261,-3.33892,135.52849,village
+60303911,TK Kartika VI-12,TK,private,94.01.01,94.01.01.1009,Siriwini,,B,45,3,2,20261,-3.33707,135.53090,village
+60304353,TK St. Theresia Kecil,TK,private,94.01.01,94.01.01.1009,Siriwini,,C,33,3,4,20261,-3.34479,135.52489,village
+60304660,TK Sion Bhetania,TK,private,94.01.01,94.01.01.1009,Siriwini,,C,3,2,1,20261,,,
+69725355,MI Al-Khairaat Smoker,MI,private,94.01.01,94.01.01.1009,Siriwini,,A,,,,20261,-3.34280,135.51640,village
+69794540,TK FILADELFIA,TK,private,94.01.01,94.01.01.1009,Siriwini,,B,57,4,4,20261,-3.34420,135.52980,village
+69915025,TK PAK Ichtus Siriwini,TK,private,94.01.01,94.01.01.1009,Siriwini,,C,20,2,2,20261,-3.33815,135.52207,village
+69924849,SPS Hermon,SPS,private,94.01.01,94.01.01.1009,Siriwini,,C,19,3,2,20261,,,
+69944394,KB. Pak Lahai-Roi Siriwini,KB,private,94.01.01,94.01.01.1009,Siriwini,,C,,,,20261,,,
+69957301,SD Kristen Filadelfia,SD,private,94.01.01,94.01.01.1009,Siriwini,,C,189,6,8,20261,-3.34423,135.52971,village
+69974125,TK GPdi PAK LAHAI - ROI,TK,private,94.01.01,94.01.01.1009,Siriwini,,C,6,2,1,20261,,,
+70000106,TK YPPGI EDOUTOU,TK,private,94.01.01,94.01.01.1009,Siriwini,,C,4,2,2,20261,,,
+70055784,SPS GKI ICHTUS SIRIWINI,SPS,private,94.01.01,94.01.01.1009,Siriwini,,,,,1,20261,,,
+K9990199,LKP. EL SHADAI NABIRE,Kursus,private,94.01.01,94.01.01.1009,Siriwini,,,,,,20261,,,
+P2970978,PKBM EMAWA TERANG KASIH,PKBM,private,94.01.01,94.01.01.1009,Siriwini,,,156,11,4,20261,,,
+P9934813,PKBM Mekar Sari,PKBM,private,94.01.01,94.01.01.1009,Siriwini,,B,243,8,5,20261,,,
+P9934918,PKBM EL SHADAI NABIRE,PKBM,private,94.01.01,94.01.01.1009,Siriwini,,C,437,15,6,20261,-3.34570,135.52990,village
+60301822,SD YPK Sion Nabire,SD,private,94.01.01,94.01.01.2010,Kalisusu,,B,463,18,21,20261,-3.36099,135.50319,village
+60303927,TK Kristen Shekina Glory Terpadu,TK,private,94.01.01,94.01.01.2010,Kalisusu,,A,177,10,10,20261,-3.35600,135.51220,village
+70032032,TK YPPGI BUKIT ZAITUN,TK,private,94.01.01,94.01.01.2010,Kalisusu,,,,,1,20261,-3.35869,135.51273,village
+P9968063,PKBM CARITA,PKBM,private,94.01.01,94.01.01.2010,Kalisusu,,C,37,9,1,20261,-3.41248,135.54394,district
+60300794,SMK Negeri 1 Agribisnis Dan Agroteknologi Nabire,SMK,public,94.01.01,94.01.01.2011,Kali Harapan,,A,817,34,71,20261,-3.37329,135.51692,village
+60301791,SD Negeri Inpres Kaliharapan,SD,public,94.01.01,94.01.01.2011,Kali Harapan,,C,267,11,12,20261,-3.37460,135.52200,village
+60301884,SMP Yapis Nabire,SMP,private,94.01.01,94.01.01.2011,Kali Harapan,,A,105,5,10,20261,-3.37439,135.51083,district
+60730019,MAS ASY-SYAFI`IYAH,MA,private,94.01.01,94.01.01.2011,Kali Harapan,,B,,,,20261,-3.35750,135.52530,district
+69725454,MTSS ASY-SYAFI`IYAH,MTs,private,94.01.01,94.01.01.2011,Kali Harapan,,B,,,,20261,,,
+69857773,SD Plus Asy-Syafiiyah,SD,private,94.01.01,94.01.01.2011,Kali Harapan,,C,123,6,9,20261,-3.35740,135.52560,district
+69918086,TK. Satu Atap Tunas Harapan,TK,public,94.01.01,94.01.01.2011,Kali Harapan,,C,90,3,3,20261,-3.38957,135.55179,village
+69929958,SD Cenderawasih Yapis,SD,private,94.01.01,94.01.01.2011,Kali Harapan,,A,129,6,8,20261,-3.37420,135.51170,village
+69996075,TK YPPGI KASIH,TK,private,94.01.01,94.01.01.2011,Kali Harapan,,,16,2,2,20261,,,
+70031859,TK PERMATA KASIH,TK,private,94.01.01,94.01.01.2011,Kali Harapan,,C,9,1,,20261,-3.36522,135.52139,village
+P2970435,PKBM C I D,PKBM,private,94.01.01,94.01.01.2011,Kali Harapan,,,266,8,5,20261,,,
+P2970716,PKBM MEEWOPAPA,PKBM,private,94.01.01,94.01.01.2011,Kali Harapan,,C,278,14,11,20261,,,
+60301819,SD YPK Paulus Sanoba,SD,private,94.01.01,94.01.01.2012,Sanoba,,B,231,10,14,20261,-3.32493,135.53944,village
+60301883,SMP NEGERI 6 NABIRE,SMP,public,94.01.01,94.01.01.2012,Sanoba,,B,161,6,12,20261,-3.32001,135.54620,village
+60301896,SMA Negeri 2 Nabire,SMA,public,94.01.01,94.01.01.2012,Sanoba,,A,1125,30,55,20261,-3.33278,135.53125,village
+60303930,TK YPK Effata,TK,private,94.01.01,94.01.01.2012,Sanoba,,C,,,,20261,,,
+60729596,MI Al-Azhar,MI,private,94.01.01,94.01.01.2012,Sanoba,,C,,,,20261,,,
+69929950,SD Islam Terpadu Insan Mandiri,SD,private,94.01.01,94.01.01.2012,Sanoba,,A,281,12,25,20261,-3.33725,135.53638,district
+69958274,SMP YPK Paulus Sanoba Nabire,SMP,private,94.01.01,94.01.01.2012,Sanoba,,C,52,3,7,20261,-3.32486,135.53926,village
+69962608,TK YPK Dance Paulus Sanoba Nabire,TK,private,94.01.01,94.01.01.2012,Sanoba,,B,17,2,1,20261,-3.32432,135.53868,village
+69965826,TK GKI SILOAM,TK,private,94.01.01,94.01.01.2012,Sanoba,,C,17,2,3,20261,,,
+69989702,SPS Efata,SPS,private,94.01.01,94.01.01.2012,Sanoba,,C,94,5,4,20261,-3.32010,135.54580,village
+P9934896,PKBM Tunas Baru,PKBM,private,94.01.01,94.01.01.2012,Sanoba,,C,54,3,2,20261,,,
 60300823,SD YPK Elim Berakha Napan,SD,private,94.01.02,94.01.02.2001,Napan,Jl. Inpres Napan,C,49,6,6,20261,-3.07790,135.83510,village
 60301796,SD Negeri Inpres Mosan,SD,public,94.01.02,94.01.02.2001,Napan,Kamp Mosan,C,50,6,8,20261,-3.05140,135.76010,village
 60301872,SMP Negeri 1 Napan,SMP,public,94.01.02,94.01.02.2001,Napan,Jl. Inpres Napan,B,95,3,6,20261,-3.05720,135.74710,village

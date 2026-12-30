@@ -366,6 +366,9 @@ P2966102,PKBM TUNAS UNGGUL,PKBM,private,52.08.03,52.08.03.2004,Sesait,LOKOK ARA,
 70013786,MI Al Baladun Amin NW Boyotan,MI,private,52.08.03,52.08.03.2005,Gumantar,"Jl. Jurusan Boyotan - Melepah, Boyotan Asli",C,,,,20261,-8.27140,116.28570,village
 70043149,MTSS Sunanul Huda,MTs,private,52.08.03,52.08.03.2005,Gumantar,Dusun Melepah,C,,,,20261,,,
 70056958,SMA ISLAM SUNANUL HUDA NW MELEPAH,SMA,private,52.08.03,52.08.03.2005,Gumantar,Jl. Raya Dusun Melepah,,31,3,8,20261,,,
+71561873,Sekolah Rakyat Menengah Atas Kabupaten Lombok Utara,Sekolah Rakyat,public,52.08.03,52.08.03.2005,Gumantar,,,,,,20261,-8.24323,116.27758,village
+72184314,Sekolah Rakyat Menengah Pertama Kabupaten Lombok Utara,Sekolah Rakyat,public,52.08.03,52.08.03.2005,Gumantar,"Dusun Amor-Amor, Desa Gumantar, Nusa Tenggara Barat",,,,,20261,-8.24323,116.27758,village
+74705656,Sekolah Rakyat Dasar Kabupaten Lombok Utara,Sekolah Rakyat,public,52.08.03,52.08.03.2005,Gumantar,,,,,,20261,-8.24323,116.27758,village
 79224799,KB AMANAH,KB,private,52.08.03,52.08.03.2005,Gumantar,Dusun Amor-Amor Desa Gumantar Kecamatan Kayangan,,,,,20261,,,
 P9959805,SANGGAR KEGIATAN BELAJAR KLU,SKB,public,52.08.03,52.08.03.2005,Gumantar,AMOR-AMOR,C,103,8,6,20261,-8.24530,116.27950,village
 50200808,SD NEGERI 1 Salut,SD,public,52.08.03,52.08.03.2006,Salut,Tunjang Besi,C,141,6,8,20261,-8.26365,116.31997,village
@@ -567,6 +570,7 @@ P9984579,PKBM SEDULUR KAYUN,PKBM,private,52.08.04,52.08.04.2009,Karang Bajo,BAYA
 69988946,PAUD AN - NUR,TK,private,52.08.05,52.08.05.2001,Pemenang Timur,Terengan Tanak Ampar,C,18,2,5,20261,-8.40902,116.11584,village
 69992624,PP Mu`adz Bin Jabal,Pondok Pesantren,private,52.08.05,52.08.05.2001,Pemenang Timur,Terengan Tanak Ampar,C,,,,20261,-8.40470,116.11180,village
 70012786,TK IT HARAPAN BUNDA,TK,private,52.08.05,52.08.05.2001,Pemenang Timur,"Dusun Putat, Pemenang Timur",B,163,9,8,20261,-8.39143,116.10910,village
+70014584,MTs Mu`allimat Darul Iman NWDI Bentek,MTs,private,52.08.05,52.08.05.2001,Pemenang Timur,"Jl. Lumendung Sari, Dusun Bentek",C,,,,20261,,,
 70014585,MA Mu`allimat Darul Iman NWDI Bentek,MA,private,52.08.05,52.08.05.2001,Pemenang Timur,"Jl. Lumendung Sari, Dusun Bentek",A,,,,20261,,,
 70028594,SDIT HARAPAN BUNDA HIROO,SD,private,52.08.05,52.08.05.2001,Pemenang Timur,Muara Putat,C,258,10,11,20261,-8.41350,116.11220,village
 70054347,Sekolah Menengah Pertama Islam Tahfizhul Quran Muadz Bin Jabal,SMP,private,52.08.05,52.08.05.2001,Pemenang Timur,Terengan Tanak Ampar,,111,6,6,20261,-8.40470,116.11170,village
@@ -602,6 +606,7 @@ K9996724,LKP BROTHER ENGLISH COURSE,Kursus,private,52.08.05,52.08.05.2001,Pemena
 69971646,KB PAUD BANU MANAF,KB,private,52.08.05,52.08.05.2002,Pemenang Barat,Kerujuk,C,33,2,4,20261,,,
 70024956,RA Yaa Bunayya Pemenang,RA,private,52.08.05,52.08.05.2002,Pemenang Barat,Dusun Bentek,B,,,,20261,,,
 70024976,MA Mu`allimin Darul Iman NWDI Bentek,MA,private,52.08.05,52.08.05.2002,Pemenang Barat,"Jl. Lumendung Sari, Dusun Bentek",C,,,,20261,,,
+70024977,MTs Mu`allimin Darul Iman NWDI Bentek,MTs,private,52.08.05,52.08.05.2002,Pemenang Barat,"Jl. Lumendung Sari, Dusun Bentek",C,,,,20261,,,
 70033064,MI Al-Hikmah,MI,private,52.08.05,52.08.05.2002,Pemenang Barat,"Jalan Raya Pemenang-Tanjung, Karang Desa",B,,,,20261,-8.40360,116.10270,district
 70037534,SPM WUSTHA PONDOK PESANTREN AL-HIKMAH PEMENANG,SPM Wustha,private,52.08.05,52.08.05.2002,Pemenang Barat,JALAN RAYA PEMENANG-SENGGIGI,,,,,20261,,,
 70037574,SPM ULYA PONDOK PESANTREN AL-HIKMAH PEMENANG,SPM Ulya,private,52.08.05,52.08.05.2002,Pemenang Barat,JALAN RAYA PEMENANG-SENGGIGI,,,,,20261,,,

@@ -4,7 +4,16 @@ import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { writeWhole } from './files.js';
 import { mapInTurn } from './pool.js';
-import { byNumber, chooseListed, parseDistricts, parseRegister, pickDetail, pickListed, readCsv } from './schools.js';
+import {
+  byNumber,
+  chooseListed,
+  parseDistricts,
+  parseRegister,
+  parseSchoolPage,
+  pickDetail,
+  pickListed,
+  readCsv,
+} from './schools.js';
 
 const SEKOLAH_KITA = 'https://sekolah.data.kemendikdasmen.go.id/v1/sekolah-service/sekolah';
 const REGISTER = 'https://referensi.data.kemendikdasmen.go.id/satpen';
@@ -71,10 +80,13 @@ async function listSchools(regency) {
     throw new Error(`the list says ${first.total} schools, but has ${found}`);
   }
 
-  return schools.filter((school) => school.kabupaten === regency.name).map(pickListed);
+  // The list also has a few colleges, without a school number.
+  return schools
+    .filter((school) => school.kabupaten === regency.name && school.bentuk_pendidikan !== 'Akademi Komunitas')
+    .map(pickListed);
 }
 
-/** The register leaves out schools that closed or merged, and it knows the village of each school. */
+/** The schools on the district pages of the register, which know the village of each school. */
 async function readRegister(regency) {
   const districts = new Map();
 
@@ -93,9 +105,20 @@ async function readRegister(regency) {
   return byNumber(schools.flat(), JSON.stringify);
 }
 
-async function download(regency) {
+/** Every school of the regency. `closed` is true when the register was asked about the school, and it is not open. */
+export async function collect(regency) {
   const schoolsInList = await listSchools(regency);
   const register = await readRegister(regency);
+  const unknown = [...new Set(schoolsInList.map(({ npsn }) => npsn))].filter((npsn) => !register.has(npsn));
+
+  await mapInTurn(unknown, REQUESTS_AT_ONCE, async (npsn) => {
+    const school = await request(`${REGISTER}/detail/${npsn}`, undefined, (html) => parseSchoolPage(html, npsn));
+
+    if (school) {
+      register.set(npsn, school);
+    }
+  });
+
   const listed = chooseListed(schoolsInList, register);
   const numbers = [...new Set([...register.keys(), ...listed.keys()])].sort();
   const lost = schoolsInList.find(({ npsn }) => !listed.has(npsn));
@@ -104,9 +127,9 @@ async function download(regency) {
     throw new Error(`${lost.npsn} is in the list twice, and the register has another name`);
   }
 
-  const schools = await mapInTurn(numbers, REQUESTS_AT_ONCE, async (npsn) => {
-    const registered = register.get(npsn) ?? null;
+  return mapInTurn(numbers, REQUESTS_AT_ONCE, async (npsn) => {
     const school = listed.get(npsn) ?? null;
+    const registered = register.get(npsn) ?? null;
     const detail =
       registered && school
         ? await request(`${SEKOLAH_KITA}/full-detail/${school.sekolah_id}`, undefined, (text) =>
@@ -114,8 +137,12 @@ async function download(regency) {
           )
         : null;
 
-    return { npsn, registered, listed: school, detail };
+    return { npsn, registered, closed: !registered, listed: school, detail };
   });
+}
+
+async function download(regency) {
+  const schools = await collect(regency);
 
   writeWhole(
     `raw/${regency.code}.ndjson.gz`,
@@ -125,34 +152,40 @@ async function download(regency) {
   return schools;
 }
 
-const wanted = process.argv.slice(2);
-const regencies = readCsv(readFileSync('data/regencies.csv', 'utf8')).filter(
-  ({ code }) => (!wanted.length || wanted.includes(code)) && !existsSync(`raw/${code}.ndjson.gz`),
-);
-const failed = [];
-let failuresInARow = 0;
+async function downloadAll() {
+  const wanted = process.argv.slice(2);
+  const regencies = readCsv(readFileSync('data/regencies.csv', 'utf8')).filter(
+    ({ code }) => (!wanted.length || wanted.includes(code)) && !existsSync(`raw/${code}.ndjson.gz`),
+  );
+  const failed = [];
+  let failuresInARow = 0;
 
-mkdirSync('raw', { recursive: true });
+  mkdirSync('raw', { recursive: true });
 
-for (const [index, regency] of regencies.entries()) {
-  const start = Date.now();
-  const say = (text) => console.log(`${index + 1}/${regencies.length} ${regency.code} ${regency.name}: ${text}`);
+  for (const [index, regency] of regencies.entries()) {
+    const start = Date.now();
+    const say = (text) => console.log(`${index + 1}/${regencies.length} ${regency.code} ${regency.name}: ${text}`);
 
-  try {
-    const schools = await download(regency);
-    say(`${schools.length} schools in ${Math.round((Date.now() - start) / 1000)} s`);
-    failuresInARow = 0;
-  } catch (error) {
-    say(`FAILED: ${error.message}`);
-    failed.push(regency.code);
-    failuresInARow += 1;
+    try {
+      const schools = await download(regency);
+      say(`${schools.length} schools in ${Math.round((Date.now() - start) / 1000)} s`);
+      failuresInARow = 0;
+    } catch (error) {
+      say(`FAILED: ${error.message}`);
+      failed.push(regency.code);
+      failuresInARow += 1;
+    }
+
+    if (failuresInARow === FAILURES_IN_A_ROW) {
+      throw new Error(`${FAILURES_IN_A_ROW} regencies failed in a row, so a source is down or refuses us`);
+    }
   }
 
-  if (failuresInARow === FAILURES_IN_A_ROW) {
-    throw new Error(`${FAILURES_IN_A_ROW} regencies failed in a row, so a source is down or refuses us`);
+  if (failed.length) {
+    throw new Error(`Run again for ${failed.join(' ')}`);
   }
 }
 
-if (failed.length) {
-  throw new Error(`Run again for ${failed.join(' ')}`);
+if (import.meta.main) {
+  await downloadAll();
 }

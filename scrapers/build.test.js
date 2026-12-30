@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildDistrict, checkOnce, summarize } from './build.js';
+import { buildDistrict, checkOnce, moveSchools, onlyOpen, summarize } from './build.js';
 
 const box = (code, west, east) => ({
   properties: { c: code },
@@ -26,7 +26,7 @@ const villages = [
 const borders = [box('D.1', 0, 1), box('D.2', 1, 2), box('D.3', 2, 3)];
 const school = (npsn, village, lng, lat = 0.5) => ({
   npsn,
-  registered: { name: npsn, type: 'SD', status: 'NEGERI', village },
+  registered: { name: npsn, type: 'SD', status: 'NEGERI', village, district: 'D' },
   listed: null,
   detail: { lat, lng },
 });
@@ -86,4 +86,26 @@ test('refuses a school that is in two regencies', () => {
 
   checkOnce(['1', '2'], seen);
   assert.throws(() => checkOnce(['3', '2'], seen), /2 is there twice/);
+});
+
+test('moves a school to the regency of the register, with its numbers', () => {
+  const kota = { name: 'Kota Kupang' };
+  const kab = { name: 'Kab. Kupang' };
+  const page = { village: 'Manusak', regency: 'Kab. Kupang' };
+  const inList = { npsn: '1', registered: page, listed: { nama: 'SNT' }, detail: { students: 197 } };
+  const inRegister = { npsn: '1', registered: { village: 'Manusak' }, listed: null, detail: null };
+  const other = { npsn: '2', registered: { village: 'Oebobo', regency: 'Kota Kupang' } };
+
+  assert.deepEqual(moveSchools([inList, other], kota, [inList]), [other]);
+  assert.deepEqual(moveSchools([], kab, [inList]), [inList]);
+  assert.deepEqual(moveSchools([inRegister], kab, [inList]), [{ ...inList, registered: inRegister.registered }]);
+  assert.throws(() => moveSchools([], kab, [inList, inList]), /1 is two schools/);
+  assert.throws(() => moveSchools([{ ...inRegister, registered: { name: 'B' } }], kab, [inList]), /1 is two schools/);
+});
+
+test('refuses a download that does not know which schools are closed', () => {
+  const open = { registered: { name: 'A' }, closed: false };
+
+  assert.deepEqual(onlyOpen([open, { registered: null, closed: true }], '11.01'), [open]);
+  assert.throws(() => onlyOpen([open, { registered: null }], '11.01'), /11.01.ndjson.gz is from an old version/);
 });

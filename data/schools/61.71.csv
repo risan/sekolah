@@ -448,6 +448,7 @@ P9999179,PKBM SAMHAN BINA BANGSA,PKBM,private,61.71.04,61.71.04.1001,Siantan Hul
 69770429,KB PAUD ROSELLA,KB,private,61.71.04,61.71.04.1002,Siantan Tengah,JL.GUSTI SITUT MAHMUD GANG SELAT SUMBA 1 KELURAHAN SIANTAN TENGAH KEC.PONTIANAK,B,54,4,3,20261,-0.01395,109.34910,village
 69853532,SD ISLAM AL-ASYARIYYAH,SD,private,61.71.04,61.71.04.1002,Siantan Tengah,Jl. Khatulistiwa Gg. Parwasal,B,91,6,5,20261,-0.01560,109.34360,village
 69916162,KB ELZATTA,KB,private,61.71.04,61.71.04.1002,Siantan Tengah,JL. PARIT MAKMUR NO. 496,,30,2,2,20261,-0.01122,109.34301,village
+69943609,KB PKK SIANTAN TENGAH II,KB,private,61.71.04,61.71.04.1002,Siantan Tengah,JL. PARIT MAKMUR,C,19,2,1,20261,,,
 69943645,KB PKK SIANTAN TENGAH I,KB,private,61.71.04,61.71.04.1002,Siantan Tengah,JL. SELAT SUMBA,C,21,2,1,20261,-0.01756,109.34816,village
 69955348,PAUD KHOLILULLAH,KB,private,61.71.04,61.71.04.1002,Siantan Tengah,"Jl. Gusti Situt Mahmud, Gg Bersama 3, RT/RW 004/018",B,38,3,4,20261,-0.01802,109.34926,village
 69977460,SMA ISLAM AL-AZIZ,SMA,private,61.71.04,61.71.04.1002,Siantan Tengah,Jl. Selat Sumba Dalam GG. Flora,C,115,4,11,20261,-0.00540,109.35206,village
@@ -536,7 +537,10 @@ P2967038,PKBM AL-FIKRI,PKBM,private,61.71.04,61.71.04.1003,Siantan Hilir,JL KHAT
 70029533,RA Alkhairat Darussalam,RA,private,61.71.04,61.71.04.1004,Batu Layang,Jl. Khatulistiwa Gg. Beringin 2,C,,,,20261,,,
 70034395,MI As Sajdah Makkiyah,MI,private,61.71.04,61.71.04.1004,Batu Layang,Jl. Kebangkitan Nasional Gg. H. Said No. 8,,,,,20261,,,
 70045408,SMA AL-KHAIRAT DARUSSALAM,SMA,private,61.71.04,61.71.04.1004,Batu Layang,Jl. Khatulistiwa Gg. Beringin 2,C,58,3,6,20261,0.01410,109.31720,village
+75599374,Sekolah Rakyat Menengah Atas Kota Pontianak,Sekolah Rakyat,public,61.71.04,61.71.04.1004,Batu Layang,Jl. Flora,,,,,20261,0.01050,109.30094,village
 75686190,SMP Islam Terpadu Ma'arif As Sajdah Makkiyah,SMP,private,61.71.04,61.71.04.1004,Batu Layang,"Jl. Kebangkitan Nasional, Gg. H. Said No.08",,,,,20261,0.00826,109.32039,village
+78510937,Sekolah Rakyat Menengah Pertama Kota Pontianak,Sekolah Rakyat,public,61.71.04,61.71.04.1004,Batu Layang,Jl. Flora,,,,,20261,0.01050,109.30094,village
+79229749,Sekolah Rakyat Dasar Kota Pontianak,Sekolah Rakyat,public,61.71.04,61.71.04.1004,Batu Layang,Jl. Flora,,,,,20261,0.01050,109.30094,village
 10816425,MAS MATHLAUL ANWAR,MA,private,61.71.05,61.71.05.1001,Sungai Bangkong,JL. PAK BENCENG,A,,,,20261,-0.05450,109.31140,village
 10816426,MAS WALISONGO,MA,private,61.71.05,61.71.05.1001,Sungai Bangkong,JL. AMPERA KOTA BARU,B,,,,20261,-0.05960,109.30540,village
 30101065,SD KARTIKA XVII-1,SD,private,61.71.05,61.71.05.1001,Sungai Bangkong,Jl. Gusti Hamzah No. 13,B,174,6,7,20261,-0.03140,109.32220,village

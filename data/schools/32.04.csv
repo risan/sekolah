@@ -221,7 +221,7 @@ K9981381,LKP YANI 55,Kursus,private,32.04.05,32.04.05.2003,Cimekar,Perum Manglay
 69978501,KB BAITUL MANSHURIN,KB,private,32.04.05,32.04.05.2004,Cinunuk,Kp. Pandanwangi Rt. 03 / 14,B,13,2,2,20261,-6.93470,107.72630,district
 69986908,TK TAMAN FIRDAUS,TK,private,32.04.05,32.04.05.2004,Cinunuk,Komp. Permata Biru Blok AX No. 13,B,16,2,4,20261,-6.92297,107.74078,village
 69988238,SD SEDUNIA,SD,private,32.04.05,32.04.05.2004,Cinunuk,Jl. Ciguruwik Sukamulya,A,239,10,14,20261,-6.93220,107.73010,village
-69995058,RA Nur Hidayah,RA,private,32.04.05,32.04.05.2004,Cinunuk,Ciguruwik,B,,,,20261,,,
+69995058,RA Nur Hidayah,RA,private,32.04.05,32.04.05.2004,Cinunuk,,B,,,,20261,,,
 70023975,PAUDQ. MIFTAHUSSURUR,PAUDQ,private,32.04.05,32.04.05.2004,Cinunuk,KP SUKA SANTRI,,,,,20261,,,
 70023986,PAUDQ. AT TAAWUN,PAUDQ,private,32.04.05,32.04.05.2004,Cinunuk,KP.CIPADATI,,,,,20261,,,
 70024677,PAUDQ. DARUL MUTTAQIN,PAUDQ,private,32.04.05,32.04.05.2004,Cinunuk,KP. CIPONDOH GIRANG RT.02 RW.12 DESA CINUNUK,,,,,20261,,,
@@ -3880,7 +3880,7 @@ P2970562,PKBM AL FATIH,PKBM,private,32.04.31,32.04.31.2004,Tarumajaya,Kp. Pejate
 69734817,RA/BA/TA NURTAUHID,RA,private,32.04.31,32.04.31.2006,Cihawuk,Kp. Pinggirsari Rt 01/13,B,,,,20261,-7.20589,107.69329,district
 69734820,RA/BA/TA NURUL IRSYAD,RA,private,32.04.31,32.04.31.2006,Cihawuk,Kp. Cihawuk Rt 05/03,C,,,,20261,-7.20538,107.68703,district
 69872579,KB IBADURRAHMAN,KB,private,32.04.31,32.04.31.2006,Cihawuk,Kp. Puncakmulya,C,38,3,,20261,-7.18780,107.70140,village
-69884247,RA. Miftahul Huda,RA,private,32.04.31,32.04.31.2006,Cihawuk,-,C,,,,20261,-7.20555,107.71501,village
+69884247,RA. Miftahul Huda,RA,private,32.04.31,32.04.31.2006,Cihawuk,,C,,,,20261,-7.20555,107.71501,village
 69941657,MAS Daarul Hasan,MA,private,32.04.31,32.04.31.2006,Cihawuk,Kp. Puncakmulya Rt. 02 Rw. 11,B,,,,20261,-7.18820,107.70060,village
 69979353,POS PAUD AS - SYIFA,SPS,private,32.04.31,32.04.31.2006,Cihawuk,Kp. Ciakar Rt.02 / 05,B,47,3,2,20261,-7.18158,107.67614,district
 69983277,MTSS NURTAUHID,MTs,private,32.04.31,32.04.31.2006,Cihawuk,KP. PINGGIRSARI RT 01/13,B,,,,20261,,,
@@ -5126,6 +5126,7 @@ P9947899,PKBM AN - NUR,PKBM,private,32.04.36,32.04.36.2006,Lampegan,Jln. Oma Ang
 70015926,TK JANNATUL MAWA,TK,private,32.04.37,32.04.37.2001,Soreang,Jl. Raya Soreang BLK No. 121 Kp. Cipanjang Rt. 02 / 02,C,31,2,2,20261,-7.02795,107.51551,village
 70023821,SDIT RAUDHATUL AULIYA,SD,private,32.04.37,32.04.37.2001,Soreang,Jl. Terusan Al-Fathu Kp. Lembur picung Rt 02/019,A,139,6,16,20261,-7.03480,107.52488,village
 70047580,SMPN 5 SOREANG,SMP,public,32.04.37,32.04.37.2001,Soreang,Kp. Cilamega RT. 003/023 Soreang,C,124,4,7,20261,-7.03730,107.51920,village
+76684590,Sekolah Rakyat Menengah Pertama Soreang,Sekolah Rakyat,public,32.04.37,32.04.37.2001,Soreang,Jl. Raya Soreang - Banjaran,,,,,20261,-7.03208,107.53278,village
 K5650336,LKP Handayani,Kursus,private,32.04.37,32.04.37.2001,Soreang,Jln. Kp. Sadakelir rt 03 rw 23 bandung Jawa Barat,,,,,20261,,,
 K5667733,LKP BAHRUL ULUM,Kursus,private,32.04.37,32.04.37.2001,Soreang,Jl. Terusan Al - Fathu Kp. Cipeundey Rt. 03 / 21,,,,,20261,,,
 K9981357,LKP YANI 45,Kursus,private,32.04.37,32.04.37.2001,Soreang,Jl. Soreang Banjaran no 348 Ciburial Timur,,,,,20261,-7.02940,107.52760,village
@@ -5196,6 +5197,7 @@ K5650240,LKP Ligar,Kursus,private,32.04.37,32.04.37.2002,Sadu,Jl.Pangidasan No.2
 70008857,RA AL-JAWAHIR,RA,private,32.04.37,32.04.37.2011,Pamekaran,KP. LEMBURTEGAL,B,,,,20261,,,
 70015844,PAUDQ. NURUL HUDA YAMADA,PAUDQ,private,32.04.37,32.04.37.2011,Pamekaran,KP. CIGEMBRENG UTARA NO. 15 RT. 01 RW. 09,,,,,20261,,,
 70062666,TK IT ABDURAHMAN BIN AUF,TK,private,32.04.37,32.04.37.2011,Pamekaran,Jl. Pangipasan No .120 Rt. 005 / 006,,36,4,4,20261,,,
+75126821,Sekolah Rakyat Dasar Soreang,Sekolah Rakyat,public,32.04.37,32.04.37.2011,Pamekaran,Jalan Soreang Banjaran No. 307,,,,,20261,-7.02238,107.52741,village
 K5650237,LKP Startika,Kursus,private,32.04.37,32.04.37.2011,Pamekaran,Kp. Pangipasan Rt.02 / 07,,,,,20261,,,
 20205422,SDN KaramatMulya 02,SD,public,32.04.37,32.04.37.2017,Karamatmulya,Kp Cebek,A,144,6,9,20261,-7.03195,107.51566,village
 20205423,SDN KARAMATMULYA 01,SD,public,32.04.37,32.04.37.2017,Karamatmulya,KP. PASIR KARAMAT,B,206,6,4,20261,-7.04168,107.50932,village

@@ -1006,6 +1006,7 @@ P9998036,PKBM BUDI LUHUR,PKBM,private,33.02.10,33.02.10.2005,Pekaja,Jl. Depok Rt
 69779526,POS PAUD DELIMA MEKAR,SPS,private,33.02.10,33.02.10.2006,Karangdadap,GRUMBUL PECEKREN RT 04 RW 02,C,13,2,2,20261,-7.48920,109.29823,district
 69884669,TA FATHIMATUZZAHRA KARANGDADAP,RA,private,33.02.10,33.02.10.2006,Karangdadap,Legok RT 05 RW III Karangdadap,B,,,,20261,,,
 69917174,KB AROYYAN,KB,private,33.02.10,33.02.10.2006,Karangdadap,JL. PAMSIMAS RT 08 RW 03 KARNGDADAP,B,22,2,2,20261,-7.48332,109.27981,district
+70063309,UPT SNT Kab Banyumas,Sekolah Nasional Terintegrasi,public,33.02.10,33.02.10.2006,Karangdadap,,,,,13,20261,,,
 20301552,Sekolah Dasar Negeri 4 Kalibagor Kecamatan Kalibagor,SD,public,33.02.10,33.02.10.2007,Kalibagor,Kalibagor,B,303,11,11,20261,-7.48382,109.29807,village
 20301889,SMP PGRI KALIBAGOR,SMP,private,33.02.10,33.02.10.2007,Kalibagor,Jl. Suwardjono 164 Kalibagor,C,32,3,4,20261,-7.47428,109.29959,village
 20301899,SMK NEGERI 1 KALIBAGOR,SMK,public,33.02.10,33.02.10.2007,Kalibagor,JLN. RAYA PURWOKERTO BANYUMAS KM 12 KALIBAGOR,A,1198,36,69,20261,-7.48780,109.29780,village
@@ -2211,6 +2212,8 @@ K0564143,LKP Puspita Ardelia,Kursus,private,33.02.20,33.02.20.2012,Dukuhwaluh,Du
 69779113,TK PERTIWI KARANGCEGAK,TK,private,33.02.21,33.02.21.2003,Karangcegak,JL. RAYA KARANGCEGAK,B,35,3,2,20261,-7.38800,109.28310,village
 69779551,KB AISIYAH BUSTANUL ATFAL KARANGCEGAK,KB,private,33.02.21,33.02.21.2003,Karangcegak,JL. RAYA KARANGCEGAK SUMBANG,B,31,2,2,20261,-7.27949,109.24683,district
 70055395,Sekolah Rakyat Menengah Pertama 13 Banyumas,SMP,public,33.02.21,33.02.21.2003,Karangcegak,"Jalan Raya Karangcegak, Dusun I, Karangcegak RT 001 RW 0002",,175,7,12,20261,-7.38773,109.27780,village
+74500025,Sekolah Rakyat Menengah Atas Kabupaten Banyumas,Sekolah Rakyat,public,33.02.21,33.02.21.2003,Karangcegak,,,,,,20261,-7.38748,109.27781,village
+75560432,Sekolah Rakyat Dasar Kabupaten Banyumas,Sekolah Rakyat,public,33.02.21,33.02.21.2003,Karangcegak,,,,,,20261,-7.38748,109.27781,village
 P2971253,PKBM SURYA MUHAMMADIYAH CABANG SUMBANG,PKBM,private,33.02.21,33.02.21.2003,Karangcegak,Jl. Raya Karangcegak - Sumbang,,,,4,20261,,,
 20301596,Sekolah Dasar Negeri 2 Sumbang Kecamatan Sumbang,SD,public,33.02.21,33.02.21.2004,Sumbang,Jl. Kyai Sarib,B,161,6,7,20261,-7.38110,109.28260,village
 20301998,Sekolah Menengah Pertama Negeri 1 Sumbang,SMP,public,33.02.21,33.02.21.2004,Sumbang,Jl. Raya Sumbang,A,662,21,27,20261,-7.38350,109.27760,village
@@ -2282,7 +2285,7 @@ P2961676,PKBM NGUDI KAWRUH,PKBM,private,33.02.21,33.02.21.2013,Ciberem,Jl Raya D
 20302856,Sekolah Dasar Negeri 1 Sikapat Kecamatan Sumbang,SD,public,33.02.21,33.02.21.2015,Sikapat,SIKAPAT,B,118,6,7,20261,-7.32350,109.26950,village
 20354864,TK AL IRSYAD SIKAPAT,TK,private,33.02.21,33.02.21.2015,Sikapat,KOM. MASJID JAMI SIKAPAT,B,62,3,4,20261,-7.34078,109.27785,village
 70033863,RA MUSLIMAT NU DIPONEGORO SIKAPAT,RA,private,33.02.21,33.02.21.2015,Sikapat,"Jl. Lingkar Sidomas, Desa Sikapat RT 01 RW 03, Kec. Sumbang",B,,,,20261,,,
-P9996206,PKBM LESTARI,PKBM,private,33.02.21,33.02.21.2015,Sikapat,-,B,133,10,5,20261,-7.34151,109.27478,village
+P9996206,PKBM LESTARI,PKBM,private,33.02.21,33.02.21.2015,Sikapat,,B,133,10,5,20261,-7.34151,109.27478,village
 20301547,Sekolah Dasar Negeri 3 Gandatapa Kecamatan Sumbang,SD,public,33.02.21,33.02.21.2016,Gandatapa,Desa Gandatapa,B,83,6,5,20261,-7.31590,109.26200,village
 20301837,Sekolah Dasar Negeri 2 Gandatapa Kecamatan Sumbang,SD,public,33.02.21,33.02.21.2016,Gandatapa,Jl. Raya Gandatapa,A,194,6,7,20261,-7.34859,109.26483,village
 20302360,Sekolah Dasar Negeri 1 Gandatapa Kecamatan Sumbang,SD,public,33.02.21,33.02.21.2016,Gandatapa,RT 1 RW I,A,280,12,14,20261,-7.34218,109.26775,village

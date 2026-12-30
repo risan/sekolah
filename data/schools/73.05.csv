@@ -100,7 +100,7 @@ P9996984,PKBM AMANAH SALAM,PKBM,private,73.05.03,73.05.03.1002,Pattene,Pangkarod
 40316024,TK MUBARAQA,TK,private,73.05.03,73.05.03.1003,Bontokadatto,Lingkungan Bantinoto,B,4,2,3,20261,-5.45533,119.47726,village
 69896135,TK AN NUUR,TK,private,73.05.03,73.05.03.1003,Bontokadatto,Lingkungan Barugaya,C,31,3,5,20261,-5.48112,119.49378,district
 69896138,TK LESTARI,TK,private,73.05.03,73.05.03.1003,Bontokadatto,Lingkungan Baba,C,15,1,,20261,-5.47030,119.48340,village
-69993413,RA NURUL FAHMI,RA,private,73.05.03,73.05.03.1003,Bontokadatto,BALANG,C,,,,20261,,,
+69993413,RA NURUL FAHMI,RA,private,73.05.03,73.05.03.1003,Bontokadatto,,C,,,,20261,,,
 40301527,UPT SD NEGERI 18 BONTOKADATTO,SD,public,73.05.03,73.05.03.1004,Canrego,Canrego,B,68,6,10,20261,-5.45800,119.44950,village
 40301535,UPT SD NEGERI 20 TANA-TANA,SD,public,73.05.03,73.05.03.1004,Canrego,Tana-tana,C,112,6,8,20261,-5.47400,119.45940,village
 40301737,UPT SDN 153 INPRES BONTONOMPO,SD,public,73.05.03,73.05.03.1004,Canrego,Bontonompo,C,63,6,9,20261,-5.45690,119.45620,village
@@ -230,6 +230,7 @@ P9997238,PKBM TIKA UTAMA,PKBM,private,73.05.04,73.05.04.1004,Palleko,Jl. Mannyam
 70055413,Sekolah Rakyat Menengah Pertama 31 Takalar,SMP,public,73.05.04,73.05.04.2009,Parappunganta,"Jl. Poros Pabrik Gula, Kec.Polongbangkeng Utara, Takalar, Sulawesi Selatan",,170,9,9,20261,-5.35627,119.47035,village
 70055441,Sekolah Rakyat Menengah Atas 27 Takalar,SMA,public,73.05.04,73.05.04.2009,Parappunganta,"Desa Parappunganta, Kec. Polombangkeng Utara Kab. Takalar, Sulawesi Selatan",,171,7,15,20261,-5.35419,119.47182,village
 70059020,TK NUR APRILIAH,TK,private,73.05.04,73.05.04.2009,Parappunganta,Jalan Poros Pabrik Gula Bontosunggu,,11,2,4,20261,,,
+74791442,Sekolah Rakyat Dasar Kabupaten Takalar,Sekolah Rakyat,public,73.05.04,73.05.04.2009,Parappunganta,Jl. Poros Pabrik Gula Takalar,,,,,20261,-5.35554,119.47122,village
 P2970751,PKBM LIMA PUTRI,PKBM,private,73.05.04,73.05.04.2009,Parappunganta,BONTOSUNGGU,,88,5,2,20261,,,
 40301495,UPT SDN 56 LASSANG II,SD,public,73.05.04,73.05.04.2010,Towata,Towata,B,115,6,7,20261,,,
 40301631,UPT SD NEGERI 172 INPRES HOME BASE,SD,public,73.05.04,73.05.04.2010,Towata,Jenetallasa,B,91,6,9,20261,-5.31340,119.57070,village

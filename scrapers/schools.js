@@ -34,6 +34,46 @@ export function parseRegister(html) {
   return schools;
 }
 
+/**
+ * The page of one school in the register. The district pages leave out some schools that this page calls active, so it
+ * decides about every school that is only in the list. Returns null when the school closed or merged.
+ */
+export function parseSchoolPage(html, npsn) {
+  const fields = new Map(
+    [...html.matchAll(/<div class="detail-label">([^<]*)<\/div><div class="detail-value">([\s\S]*?)<\/div>/g)].map(
+      ([, label, value]) => [label, plainText(value)],
+    ),
+  );
+  const status = fields.get('Status Satuan Pendidikan ODS');
+  const activity = fields.get('Indikator Keaktifan ODS');
+  const isKnown = ['Aktif', 'Merger'].includes(status) && ['Aktif', 'Tidak Aktif'].includes(activity);
+
+  if (fields.get('NPSN')?.split(' ')[0] !== npsn || !isKnown) {
+    throw new Error(`The register page of ${npsn} does not say if the school is active`);
+  }
+
+  // Some merged schools are still marked as active, but they have no students.
+  if (status !== 'Aktif' || activity !== 'Aktif') {
+    return null;
+  }
+
+  const school = {
+    npsn,
+    name: fields.get('Nama'),
+    type: fields.get('Bentuk Pendidikan'),
+    status: fields.get('Status Sekolah'),
+    village: fields.get('Desa/Kelurahan'),
+    district: fields.get('Kecamatan'),
+    regency: fields.get('Kabupaten/Kota'),
+  };
+
+  if (Object.values(school).some((value) => !value) || !['NEGERI', 'SWASTA'].includes(school.status)) {
+    throw new Error(`The register page of ${npsn} is not complete`);
+  }
+
+  return { ...school, name: withoutContacts(school.name), village: withoutContacts(school.village) };
+}
+
 /** The districts on the register page of a regency. The page tells how many there must be. */
 export function parseDistricts(html) {
   const announced = plainText(html).match(/Total wilayah ?(\d+)/);
@@ -80,7 +120,14 @@ export function chooseListed(listed, register) {
 
 /** What we keep from the list: nothing that can hold a phone number or email address, except a cleaned address. */
 export function pickListed({ npsn, sekolah_id, nama, kecamatan, akreditasi, alamat_jalan }) {
-  return { npsn, sekolah_id, nama, kecamatan, akreditasi, alamat_jalan: cleanAddress(alamat_jalan) };
+  return {
+    npsn,
+    sekolah_id,
+    nama: withoutContacts(nama),
+    kecamatan,
+    akreditasi,
+    alamat_jalan: cleanAddress(alamat_jalan),
+  };
 }
 
 /** What we keep from the page of a school. */
@@ -114,6 +161,7 @@ export function readCsv(text) {
 }
 
 const PHONE_LABEL = /\b(?:te?le?po?n?|telephone|tlhp|tlpn?|phone|fax|faks?|faximile|hp|wa|whatsapp)\b/;
+const MOBILE = /(?:\+?\b62|\b0)[\s.-]?8\d{1,2}[\s.-]?\d{3,4}[\s.-]?\d{3,5}\b/g;
 const CONTACTS = [
   /\bhttps?:\/\/\S+/gi,
   /(?:\be-?mail\b[\s.:]*)?[\w.+-]*@\s*[\w.-]*/gi,
@@ -124,8 +172,14 @@ const CONTACTS = [
   // An area code and a number, or a mobile number
   /\(0\d{2,3}\)[\s-]*\d(?:[\s-]?\d){4,}(?:\s*\/\s*\d{5,})?/g,
   /\b0[2-9]\d{1,2}[\s-]\d{5,}\b/g,
+  MOBILE,
   /(?:\+62|\b0)[\d-]{8,}/g,
 ];
+
+/** A name without a mobile number or email address. Unlike in an address, "LKP @NALIS" or "TK 0231" is a name. */
+function withoutContacts(name) {
+  return plainText(name.replace(MOBILE, ' ').replace(/[\w.+-]+@[\w-]+(?:\.\w+)+/g, ' '));
+}
 
 /** An address, without the phone number or email address that some schools write in it. */
 export function cleanAddress(address) {
@@ -240,6 +294,15 @@ export function mostCommon(codes) {
   return counts[0]?.length > (counts[1]?.length ?? 0) ? counts[0][0] : undefined;
 }
 
+function readAddress(listed, registered) {
+  const address = cleanAddress(listed?.alamat_jalan);
+  // When the two sources name another district, the address can be of the other place.
+  const isHere = nameKey(listed?.kecamatan ?? '') === nameKey(registered.district);
+  const isPlaceholder = !/[a-z]/i.test(address) || /operator sekolah/i.test(address);
+
+  return isHere && !isPlaceholder ? address : '';
+}
+
 /**
  * One line of the CSV. An empty number means that the ministry has none: the schools of the Ministry of Religious
  * Affairs, such as MI and MTs, never have students or teachers here. Without students, the classes mean nothing.
@@ -253,7 +316,7 @@ export function toRow({ npsn, registered, listed, detail }, { district, village,
     district_code: district?.code ?? '',
     village_code: village?.code ?? '',
     village: registered.village,
-    address: cleanAddress(listed?.alamat_jalan),
+    address: readAddress(listed, registered),
     accreditation: /^[ABC]$/.test(listed?.akreditasi ?? '') ? listed.akreditasi : '',
     students: detail?.students || '',
     classes: (detail?.students && detail.classes) || '',

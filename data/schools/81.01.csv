@@ -33,8 +33,9 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 70030116,MTs Tahfizul Quran Hidayatullah KM 12,MTs,private,81.01.01,81.01.01.1009,Hollo,Jalan Trans Seram KM 12,B,,,,20261,,,
 70042737,MTSS MAMBAUS SHOLIHIN,MTs,private,81.01.01,81.01.01.1009,Hollo,"JL. KM.12, Trans Sirisori Islam",C,,,,20261,,,
 70058696,MA Mambaus Sholihin Maluku Tengah,MA,private,81.01.01,81.01.01.1009,Hollo,KM.12 Trans Siri Sori Islam RT.02,,,,,20261,,,
-70058874,Sekolah Rakyat Dasar Terintegrasi 73 Maluku Tengah,SD,public,81.01.01,81.01.01.1009,Hollo,"Jl. Sultan Hassanudin, Kel. Letwaru, Kec. Kota Masohi, Kabupaten Maluku Tengah",,,,,20261,,,
+70058874,Sekolah Rakyat Dasar Terintegrasi 73 Maluku Tengah,SD,public,81.01.01,81.01.01.1009,Hollo,,,,,,20261,,,
 70058875,Sekolah Rakyat Menengah Pertama Terintegrasi 73 Maluku Tengah,SMP,public,81.01.01,81.01.01.1009,Hollo,"Jalan Trans Seram, KM 12, Kel. Hollo, Kec. Amahai, Kabupaten Maluku Tengah",,75,4,9,20261,-3.24959,129.08653,village
+79238409,Sekolah Rakyat Menengah Atas Kabupaten Maluku Tengah,Sekolah Rakyat,public,81.01.01,81.01.01.1009,Hollo,,,,,,20261,-3.24901,129.08778,village
 60100100,SD NEGERI 1 MALUKU TENGAH,SD,public,81.01.01,81.01.01.2001,Tamilouw,Ampera,B,191,8,10,20261,-3.39690,129.22324,village
 60100157,SMA Negeri 2 Maluku Tengah,SMA,public,81.01.01,81.01.01.2001,Tamilouw,JLN.LATA INDAH,B,297,10,30,20261,-3.38090,129.18670,district
 60100282,SMP NEGERI 35 MALUKU TENGAH,SMP,public,81.01.01,81.01.01.2001,Tamilouw,Tamilouw,B,113,5,18,20261,-3.37956,129.18645,district

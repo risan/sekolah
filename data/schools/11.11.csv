@@ -380,7 +380,7 @@ P9945831,PKBM TUNAS JEUMPA,PKBM,private,11.11.04,11.11.04.2054,Cot Bada,DUSUN JE
 10106961,UPTD SD Negeri 7 Jeumpa,SD,public,11.11.04,11.11.04.2056,Teupok Tunong,Jln.Banda Aceh Medan Desa Teupok Tunong,B,215,11,16,20261,5.20060,96.64530,village
 10107029,UPTD SMP NEGERI 1 JEUMPA,SMP,public,11.11.04,11.11.04.2056,Teupok Tunong,Jl. B.aceh - Medan Km. 211 - 212,B,337,12,37,20261,,,
 10107109,SMK NEGERI 1 JEUMPA,SMK,public,11.11.04,11.11.04.2056,Teupok Tunong,BANDA ACEH-MEDAN KM 211,B,299,12,34,20261,,,
-60703295,MIN 21 BIREUEN,MI,public,11.11.04,11.11.04.2056,Teupok Tunong,JLN. MEDAN-BANDA ACEH DESA TEUPOK TUNONG KEC. JEUMPA KAB. BIREUEN,B,,,,20261,5.20347,96.64779,village
+60703295,MIN 21 BIREUEN,MI,public,11.11.04,11.11.04.2056,Teupok Tunong,,B,,,,20261,5.20347,96.64779,village
 10106927,UPTD SD NEGERI 5 JEUMPA,SD,public,11.11.04,11.11.04.2058,Abeuk Usong,Abeuk Usong,B,172,7,10,20261,,,
 69983696,TK HAFIZATUL QALBI,TK,private,11.11.04,11.11.04.2058,Abeuk Usong,Jl. Abeuk Usong Mon Mane,C,42,2,1,20261,,,
 10106805,UPTD SD NEGERI 11 JEUMPA,SD,public,11.11.04,11.11.04.2060,Abeuk Tingkeum,Abeuk Tingkeum,B,77,6,12,20261,,,
@@ -666,6 +666,7 @@ K9996615,LKP SULTHAN EDUCATION,Kursus,private,11.11.08,11.11.08.2008,Gampong Bla
 70058350,TK AR RASYID,TK,private,11.11.09,11.11.09.2016,Bunyot,"Jalan Bireuen - Takengon Km. 10,7",,11,1,1,20261,,,
 70058770,Sekolah Rakyat Dasar Terintegrasi 25 Bireuen,SD,public,11.11.09,11.11.09.2016,Bunyot,"Jl. Bireuen-Takengon Km.10, Desa Beunyot, Kec. Juli, Kab. Bireuen, Aceh 24250",,69,8,2,20261,5.12140,96.71280,village
 70058771,Sekolah Rakyat Menengah Atas Terintegrasi 25 Bireuen,SMA,public,11.11.09,11.11.09.2016,Bunyot,"Jl. Bireuen-Takengon Km.10, Desa Beunyot, Kec. Juli, Kab. Bireuen, Aceh 24250",,46,3,16,20261,,,
+71614358,Sekolah Rakyat Menengah Pertama Kabupaten Bireuen,Sekolah Rakyat,public,11.11.09,11.11.09.2016,Bunyot,,,,,,20261,5.12043,96.70623,village
 10106826,UPTD SD NEGERI 13 JULI,SD,public,11.11.09,11.11.09.2017,Paya Cut,Jl Dusun Carak,C,170,6,13,20261,,,
 10106832,UPTD SD NEGERI 14 JULI,SD,public,11.11.09,11.11.09.2018,Teupin Manee,Jalan Utama Simpang Jaya,C,75,6,10,20261,5.11520,96.68180,village
 60703297,MIS COT KEUTAPANG,MI,private,11.11.09,11.11.09.2018,Teupin Manee,DESA ALUE LIMENG,B,,,,20261,,,

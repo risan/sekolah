@@ -1466,6 +1466,7 @@ P2966636,PKBM Darussalam,PKBM,private,31.74.06,31.74.06.1003,Pondok Labu,Jl. H. 
 69831155,BKB PAUD 156,SPS,private,31.74.06,31.74.06.1004,Gandaria Selatan,JL. MANGGA,B,20,2,3,20261,-6.27100,106.79310,village
 69956593,PAUD AHLAKUL KARIMAH,SPS,private,31.74.06,31.74.06.1004,Gandaria Selatan,"Jl. Madrasah 1 No. 26, RT. 010 - RW. 01",B,28,3,3,20261,-6.26835,106.79337,village
 70055424,Sekolah Rakyat Menengah Atas 10 Jakarta Selatan,SMA,public,31.74.06,31.74.06.1004,Gandaria Selatan,"Jl. Margaguna Raya No.1, RT.11/ RW.1, Kel. Gandaria Selatan, Kec. Cilandak",,177,9,16,20261,,,
+72157555,Sekolah Rakyat Dasar Margaguna,Sekolah Rakyat,public,31.74.06,31.74.06.1004,Gandaria Selatan,Jl Margaguna Raya No 1,,,,,20261,-6.26463,106.78759,village
 90101136,Kelompok Bermain HighScope Indonesia TB Simatupang,SPK KB,private,31.74.06,31.74.06.1004,Gandaria Selatan,"JL. TB Simatupang No. 8 Cilandak, Jakarta Selatan",A,42,3,1,20261,,,
 K5663072,PENDIDIKAN CHONGNO JAKARTA,Kursus,private,31.74.06,31.74.06.1004,Gandaria Selatan,"Komplek Golden Fatmawati, Jl. RS. Fatmawati No. 15",,,,,20261,,,
 K9999944,LKP YAYASAN KONSERVATORIUM MUSIK JAKARTA,Kursus,private,31.74.06,31.74.06.1004,Gandaria Selatan,"Ruko Golden Plaza Blok E18, Jl. RS. Fatmawati No.15, RT. 008, RW. 006",,,,,20261,,,
@@ -1503,6 +1504,7 @@ K9999944,LKP YAYASAN KONSERVATORIUM MUSIK JAKARTA,Kursus,private,31.74.06,31.74.
 70062694,TK ALAM ATELIER ANTASARI,TK,private,31.74.06,31.74.06.1005,Cipete Selatan,"Jl. Pangeran Antasari No. 19, RT. 002, RW. 001",,,,2,20261,,,
 K5663067,LKP AZZAMA PENDIDIKAN UTAMA,Kursus,private,31.74.06,31.74.06.1005,Cipete Selatan,Jl. Cipete III Blok B-C RT 006/004,A,,,,20261,,,
 K9997519,LKP ESMOD JAKARTA,Kursus,private,31.74.06,31.74.06.1005,Cipete Selatan,Jl. Asem Dua No. 3-5,,,,,20261,,,
+K9999201,LKP ECCELLSEE ACADEMY,Kursus,private,31.74.06,31.74.06.1005,Cipete Selatan,"Jl. RS. Fatmawati No. 33 A-B, RT. 002, RW. 004",,,,,20252,,,
 K9999923,LKP YACERA BUGITO INDONESIA,Kursus,private,31.74.06,31.74.06.1005,Cipete Selatan,"Jl. Puri Mutiara I No.241, RT. 07, RW. 01",,,,,20261,,,
 NP481564,Sekolah Dasar Lycee Francais De Jakarta,SPK SD,private,31.74.06,31.74.06.1005,Cipete Selatan,Jl. Cipete Dalam No.32,A,166,6,9,20261,-6.27515,106.80067,village
 NP751295,Sekolah Menengah Atas Lycee Francais De Jakarta,SPK SMA,private,31.74.06,31.74.06.1005,Cipete Selatan,Jl. Cipete Dalam No.32,A,66,3,11,20261,-6.27512,106.80067,village
@@ -2078,6 +2080,7 @@ K9999922,LKP KUMON MOH. KAHFI 2 SRENGSENG SAWAH,Kursus,private,31.74.09,31.74.09
 20103151,SDN Ciganjur 01 Pg.,SD,public,31.74.09,31.74.09.1003,Ciganjur,Jl. Damai II Rt.006/02,A,668,21,25,20261,-6.33540,106.80920,village
 20105828,SDN Ciganjur 04 Pg.,SD,public,31.74.09,31.74.09.1003,Ciganjur,Jl. H. Montong Rt.005/02 No.53,A,700,22,27,20261,-6.33660,106.81170,village
 20106953,SMP EL-SYIFA,SMP,private,31.74.09,31.74.09.1003,Ciganjur,Jl. Rm. Kahfi I,B,430,13,20,20261,-6.33460,106.80690,village
+20109422,SMP CITRA ALAM,SMP,private,31.74.09,31.74.09.1003,Ciganjur,JL.DAMAI II NO 54 CIGANJUR JAGAKARSA JAK-SEL,A,37,3,10,20261,-6.34070,106.80240,village
 20109423,SD CITRA ALAM,SD,private,31.74.09,31.74.09.1003,Ciganjur,Jl. Damai II No.54 Rt. 08/02,A,213,12,20,20261,-6.33330,106.80950,village
 20112473,SMKS YASPIA,SMK,private,31.74.09,31.74.09.1003,Ciganjur,Jl. Benda Dalam Gg. H. Saenan II/12,A,805,23,37,20261,-6.33090,106.80570,village
 20177934,MAS AL MAWADDAH,MA,private,31.74.09,31.74.09.1003,Ciganjur,Jl. Sadar Raya No. 34 RT. 003/004,B,,,,20261,-6.32860,106.81310,village

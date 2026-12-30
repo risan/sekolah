@@ -302,7 +302,9 @@ P2971049,PKBM CAHAYA OBOR NUSANTARA,PKBM,private,35.07.03,35.07.03.2003,Bantur,D
 69979910,TK PGRI 08,TK,private,35.07.03,35.07.03.2005,Srigonco,DUSUN SUMBER JAMBE RT 32 RW 05,B,25,2,2,20261,-8.34790,112.54880,village
 69995582,RA DAARUL MUTTAQIIN 03,RA,private,35.07.03,35.07.03.2005,Srigonco,DUSUN WATUSIGAR RT 17 RW 02,B,,,,20261,-8.34875,112.56245,village
 70058817,Sekolah Rakyat Dasar Terintegrasi 47 Malang,SD,public,35.07.03,35.07.03.2005,Srigonco,"Jl. Balekambang, Desa Srigonco, Kec. Bantur, Kabupaten Malang",C,45,6,2,20261,-8.36238,112.55939,village
-70058818,Sekolah Rakyat Menengah Atas Terintegrasi 47 Malang,SMA,public,35.07.03,35.07.03.2005,Srigonco,"Jl. Raya Singosari No.1, Song Song, Ardimulyo, Kec.Singosari,Kabupaten Malang",,142,5,17,20261,,,
+70058818,Sekolah Rakyat Menengah Atas Terintegrasi 47 Malang,SMA,public,35.07.03,35.07.03.2005,Srigonco,,,142,5,17,20261,,,
+71754096,Sekolah Rakyat Menengah Pertama Kebupaten Malang,Sekolah Rakyat,public,35.07.03,35.07.03.2005,Srigonco,Jl. Balekambang,,,,,20261,-8.36288,112.55986,village
+78815577,Sekolah Rakyat Menengah Pertama Kabupaten Malang,Sekolah Rakyat,public,35.07.03,35.07.03.2005,Srigonco,Jl. lengkapi Ops,,,,,20261,-8.36288,112.55986,village
 20517021,SD NEGERI 3 SUMBERBENING,SD,public,35.07.03,35.07.03.2006,Sumberbening,JL. RAYA SUMBERBENING RT. 14 RW. 3,C,107,6,7,20261,-8.38530,112.54080,district
 20517023,SD NEGERI 5 SUMBERBENING,SD,public,35.07.03,35.07.03.2006,Sumberbening,JL. KONDANG MERAK RT. 34 RW. 6 DUSUN BANJARJO,C,36,6,5,20261,,,
 20517034,SD NEGERI 2 SUMBERBENING,SD,public,35.07.03,35.07.03.2006,Sumberbening,JL. RAYA PURBOYO RT. 5 RW. 1 DUSUN SUMBERWATES,B,101,6,7,20261,-8.31830,112.53980,village
@@ -4715,6 +4717,7 @@ P2971062,PKBM ROUDHOTUL ILMI,PKBM,private,35.07.33,35.07.33.2005,Kanigoro,Jl. Tr
 69884981,RA. Shoddrul Ulum Al-Cholil,RA,private,35.07.33,35.07.33.2006,Brongkal,Jl. A. Yani Rt. 10 Rw. 03,B,,,,20261,-8.17678,112.59435,village
 69937451,KB AZHARUL ULUM 1,KB,private,35.07.33,35.07.33.2006,Brongkal,JL. KH BACHROWI,B,26,2,2,20261,-8.18200,112.59180,village
 69954915,KB AISYIYAH 21,KB,private,35.07.33,35.07.33.2006,Brongkal,JL. KH ABDUL GHANI RT. 04 RW. 01,C,36,4,2,20261,-8.18030,112.58890,village
+70015397,SMK AZHARUL ULUM 01,SMK,private,35.07.33,35.07.33.2006,Brongkal,Jl. K.H. Abdul Ghoni,B,65,3,8,20261,-8.18160,112.59040,district
 70043392,KB SMARTKIDZ,KB,private,35.07.33,35.07.33.2006,Brongkal,Jl. KH Ahmad Dahlan RT. 11 RW. 03,A,79,5,1,20261,-8.17761,112.59535,village
 70043785,TK SMARTKIDZ CAHAYA ISLAM,TK,private,35.07.33,35.07.33.2006,Brongkal,Jl. KH. Ahmad Dahlan RT. 11 RW. 03,A,160,8,5,20261,-8.17760,112.59520,village
 76347145,SDI SHODRUL ULUM AL-CHOLIL,SD,private,35.07.33,35.07.33.2006,Brongkal,,,,,,,,,

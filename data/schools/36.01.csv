@@ -15,6 +15,7 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 69881939,MIS Nurul Hikmah Sumur,MI,private,36.01.01,36.01.01.2002,Kertajaya,Taman Nasional Ujung Kulon Kp. Daplangu,C,,,,20261,-6.73381,105.53218,district
 70048549,TK NURUL HIKMAH,TK,private,36.01.01,36.01.01.2002,Kertajaya,Kp. Daplangu Rt/Rw. 002/005,C,26,2,1,20261,,,
 70061368,RA WALISONGO,RA,private,36.01.01,36.01.01.2002,Kertajaya,Dusun Yasaratu RT 01/05,,,,,20261,,,
+70061370,RA ATTARBIYAH PANGANDARAN,RA,private,36.01.01,36.01.01.2002,Kertajaya,Dusun Cantilan,,,,,20261,,,
 20600302,SDN KERTAMUKTI 2,SD,public,36.01.01,36.01.01.2003,Kertamukti,Jl. Taman Nasional Ujungkulon Kertamukti,C,305,12,12,20261,-6.77640,105.50570,district
 20600303,SD N KERTAMUKTI 1,SD,public,36.01.01,36.01.01.2003,Kertamukti,Kp. Tanjungsari,B,143,6,7,20261,-6.70380,105.54640,village
 69822446,MTsS Darul Afkar,MTs,private,36.01.01,36.01.01.2003,Kertamukti,Jl. Taman Nasional Ujung Kulon Kp. Cihanggasa RT 04/03,C,,,,20261,-6.66760,105.59041,district
@@ -124,6 +125,7 @@ P9999344,PKBM INSAN MUDA MULIA CIMANGGU,PKBM,private,36.01.02,36.01.02.2006,Cibu
 20600695,SD N TANGKILSARI 2,SD,public,36.01.02,36.01.02.2010,Tangkilsari,Kp. Citangkil,B,66,6,9,20261,-6.67950,105.61000,village
 20600712,SD N TANGKILSARI 3,SD,public,36.01.02,36.01.02.2010,Tangkilsari,Kp. Cisaat,B,141,6,8,20261,,,
 20614840,SMP NEGERI 5 CIMANGGU,SMP,public,36.01.02,36.01.02.2010,Tangkilsari,Jl. Raya Sumur Km.50 Kp.Cisaat Tangkilsari,B,96,5,8,20261,-6.66400,105.66960,district
+69841962,KB IFTIKHORI,KB,private,36.01.02,36.01.02.2010,Tangkilsari,KP CITANGKIL SARI Rt. 01/01,C,93,6,5,20261,-6.68160,105.61190,village
 20600498,SD N WARINGINKURUNG 3,SD,public,36.01.02,36.01.02.2011,Waringinkurung,KP. POLOS,B,176,8,10,20261,-6.70083,105.65192,village
 20600499,SD N WARINGINKURUNG 2,SD,public,36.01.02,36.01.02.2011,Waringinkurung,Kp. Ciundil,B,67,6,8,20261,-6.71155,105.64510,district
 20600500,SD N WARINGINKURUNG 1,SD,public,36.01.02,36.01.02.2011,Waringinkurung,Kp. Patat,B,107,6,8,20261,-6.69810,105.66760,village
@@ -781,7 +783,7 @@ K5657749,LKP Ery Family,Kursus,private,36.01.10,36.01.10.2002,Cijakan,Kp. Gunung
 60721031,MIS MATHLAUL ANWAR PASIR KEMBANG,MI,private,36.01.10,36.01.10.2008,Cahayamekar,Kp. Pasir Kembang,B,,,,20261,-6.43880,106.01860,village
 69841846,TK. TUNAS KARYA,TK,private,36.01.10,36.01.10.2008,Cahayamekar,KP. BOJONG CAHAYA MEKAR,C,19,2,1,20261,,,
 69929386,KB AL-BAROKAH,KB,private,36.01.10,36.01.10.2008,Cahayamekar,Kp. Pasir Jambu,C,22,2,,20261,-6.44100,106.01016,village
-69993433,RA AL-DZAKA LAMANI,RA,private,36.01.10,36.01.10.2008,Cahayamekar,KP. PASIR KEMBANG,C,,,,20261,,,
+69993433,RA AL-DZAKA LAMANI,RA,private,36.01.10,36.01.10.2008,Cahayamekar,,C,,,,20261,,,
 70026638,PAUDQ. MUKHLIS KHAN 4,PAUDQ,private,36.01.10,36.01.10.2008,Cahayamekar,KP. PASIR JATI RT.003/001,,,,,20261,,,
 20600206,SDN PASIRSEDANG 2,SD,public,36.01.11,36.01.11.2001,Pasirsedang,Kp. Sukamaju,B,184,6,9,20261,-6.49710,105.95300,village
 20600207,SD N PASIR SEDANG 1,SD,public,36.01.11,36.01.11.2001,Pasirsedang,Kp. Cihujan,B,265,8,11,20261,-6.50730,105.98210,district
@@ -1932,6 +1934,9 @@ P2970505,PKBM NUSANTARA,PKBM,private,36.01.21,36.01.21.1009,Pandeglang,Jl. Raya 
 69864716,SMPN 2 CADASARI,SMP,public,36.01.22,36.01.22.2005,Koranji,Jalan. Baru - Cemplang Km.03 Kp. Putat Desa. Koranji Kode Pos 42251,C,271,9,14,20261,-6.24180,106.09800,village
 69885388,RA Al-Hasanah,RA,private,36.01.22,36.01.22.2005,Koranji,"Jalan Raya Cemplang Km 2,5",C,,,,20261,-6.24630,106.10420,village
 69887695,RA Mutaalimin,RA,private,36.01.22,36.01.22.2005,Koranji,Jl. Cemplang Km.03 Kp. Cigudang,C,,,,20261,-6.24280,106.09960,village
+74561845,Sekolah Rakyat Menengah Atas Kabupaten Pandeglang,Sekolah Rakyat,public,36.01.22,36.01.22.2005,Koranji,,,,,,20261,-6.24653,106.09517,village
+77424164,Sekolah Rakyat Menengah Pertama Kabupaten Pandeglang,Sekolah Rakyat,public,36.01.22,36.01.22.2005,Koranji,,,,,,20261,-6.24653,106.09517,village
+78741664,Sekolah Rakyat Dasar Kabupaten Pandeglang,Sekolah Rakyat,public,36.01.22,36.01.22.2005,Koranji,,,,,,20261,-6.24653,106.09517,village
 20600701,SD N TAPOS 03,SD,public,36.01.22,36.01.22.2006,Tapos,Kp.kadu Bokor,B,92,6,6,20261,-6.25750,106.09600,village
 20600702,SDN TAPOS 02,SD,public,36.01.22,36.01.22.2006,Tapos,Jln. Ciomas Kp. Tapos,B,149,6,6,20261,-6.24800,106.10720,village
 20600703,SD N TAPOS 1,SD,public,36.01.22,36.01.22.2006,Tapos,Kp.Nagara,B,132,6,6,20261,-6.26530,106.11820,district

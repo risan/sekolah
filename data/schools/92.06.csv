@@ -13,7 +13,7 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 60401945,SMP NEGERI 1 SUMURI,SMP,public,92.06.14,,Upt Babo Ii / Forada,Kampung Forada,A,110,5,17,20261,-2.60050,133.19480,district
 60401952,SMP YPK BETHEL IDOOR,SMP,private,92.06.07,,Wamesa II / Idoor,Jl. S. D. Kawab,C,48,3,4,20261,-2.21430,133.91460,district
 60403493,SMP NEGERI 1 KURI,SMP,public,92.06.10,,Kuri / Sarbei,Sarbe,C,62,3,5,20261,-2.58470,133.95650,district
-60403649,SD NEGERI OBO,SD,public,92.06.10,,Kuri / Sarbei,-,C,17,6,5,20261,,,
+60403649,SD NEGERI OBO,SD,public,92.06.10,,Kuri / Sarbei,,C,17,6,5,20261,,,
 60403653,SMP MUHAMMADIYAH BINTUNI,SMP,private,92.06.01,,Sp V Manimery/ Argo Sigemeray,Jl. Raya Tisay,B,108,5,14,20261,-2.10704,133.60330,district
 60403669,TK AISYIYAH BUSTANUL ATFAL,TK,private,92.06.14,,Upt Babo Ii / Forada,JALAN PENDIDIKAN FORADA SP 2,C,17,2,1,20261,-2.46200,133.20670,district
 60403670,TK AL KHAIRAT,TK,private,92.06.01,,Sp V Manimery/ Argo Sigemeray,KAMPUNG ARGOSIGEMERAI SP. 5,C,2,1,2,20261,-2.10460,133.61210,district

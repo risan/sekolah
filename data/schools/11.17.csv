@@ -16,7 +16,7 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 10112958,SMP NEGERI 6 SATU ATAP PERMATA,SMP,public,11.17.02,,Weh Tenang Tua,Kampung Wih Tenang Toa,C,37,3,12,20261,,,
 10113405,SMA TERPADU BUSTANUL ULUM,SMA,private,11.17.02,,Gelampang,JL. KKA Sp. Sepeden Buntul Kemumu,B,100,3,10,20261,4.82070,96.91730,district
 69725878,SMP NEGERI 5 SATU ATAP WIH RESAP,SMP,public,11.17.09,,Pintu Wih Resap,Wih Resap,C,27,3,11,20261,,,
-69728981,RA/BA/TA REMBUNE,RA,private,11.17.04,,Petukel Blang Jorong,-,B,,,,20261,,,
+69728981,RA/BA/TA REMBUNE,RA,private,11.17.04,,Petukel Blang Jorong,,B,,,,20261,,,
 69880232,SMP NEGERI SATAP DATARAN DIANA,SMP,public,11.17.02,,Weh Tenang Tua,Jln. Timur Jaya-Bakongen Baru,C,45,3,12,20261,4.82887,96.88741,district
 69880818,SD NEGERI WER TINGKEM,SD,public,11.17.09,,Perumpakan Benjadi,Kampung Perumpakan Ben Jadi,C,66,6,8,20261,4.77895,96.99966,district
 69894250,TK NEGERI AL-BAHIYAH,TK,public,11.17.07,,Kampung Baru,Kampung Baru,B,21,2,2,20261,4.74460,96.75330,district
@@ -478,6 +478,7 @@ P9996250,PKBM MUSARA JAYA,PKBM,private,11.17.07,11.17.07.2011,Simpang Layang,Sim
 10110765,SD NEGERI BUKIT MULIE,SD,public,11.17.07,11.17.07.2035,Bukit Mulie,Dusun 1 Balokan,C,71,6,9,20261,,,
 10112668,TK NEGERI MEKAR SARI,TK,public,11.17.07,11.17.07.2035,Bukit Mulie,"Jalan Takengon-Bireuen kp.Bukit Mulie, Kec.Timang Gajah , Kab.Bener Meriah",B,43,4,5,20261,4.76780,96.76930,village
 69878957,KB TUNAS BANGSA,KB,private,11.17.07,11.17.07.2035,Bukit Mulie,"JLN. PENDIDIKAN, BUKIT MULIE",B,31,2,1,20261,,,
+10105175,SD NEGERI BATIN BANDAR JAYA,SD,public,11.17.08,11.17.08.2001,Bandar Jaya,Wih Nempan,C,86,6,9,20261,4.77920,96.89820,village
 69894936,TKN BARU JAYA,TK,public,11.17.08,11.17.08.2001,Bandar Jaya,Desa Bandar Jaya,B,17,2,3,20261,4.77716,96.92282,district
 70045514,RA GEMASIH NINE,RA,private,11.17.08,11.17.08.2002,Jongok Meluem,JLN BATHIN BANDAR JAYA DESA NOSAR BARU,B,,,,20261,,,
 10105231,SD NEGERI BENER LUKUP II,SD,public,11.17.08,11.17.08.2004,Bener Lukup II,Bener Lukup II,C,33,6,9,20261,4.76920,96.91890,village

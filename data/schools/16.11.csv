@@ -4,7 +4,6 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 10601550,SD NEGERI 1 TALANG PADANG,SD,public,16.11.06,,Ps Talang Padang,Pasar Talang Padang,B,118,6,9,20261,-3.70010,102.92830,district
 10601656,SD NEGERI 6 SALING,SD,public,16.11.09,,Muara Saling Dalam,Jl. Sumatera Selatan Desa Muara Saling,C,82,6,9,20261,-3.43430,103.04460,district
 10601706,SD NEGERI 28 TEBING TINGGI,SD,public,16.11.04,,Pancurmas Unit Jaya,Desa Pancurmas Unit Jaya,C,58,6,8,20261,-3.62017,103.11187,district
-10601712,SD NEGERI 30 TEBING TINGGI,SD,public,16.11.04,,Lubuk Gelanggang,Lubuk Gelanggang,C,50,6,9,20261,-3.67320,103.01420,district
 10601730,SD NEGERI 25 TEBING TINGGI,SD,public,16.11.04,,Mekarti Jaya,Desa Mekarti Jaya,C,88,6,9,20261,-3.62000,103.11080,district
 10601809,SD NEGERI 4 SALING,SD,public,16.11.09,,Muara Saling Dalam,Jl. Lintas Sumatera Desa Muara Saling,B,121,6,6,20261,-3.42890,103.03920,district
 10609999,SMP NEGERI 3 PENDOPO,SMP,public,16.11.02,,Gunung Meraksabaru,Jl. Kepahiang - Pagar Alam,B,354,13,29,20261,-3.78480,102.98040,district
@@ -21,8 +20,6 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 10648120,SMP NEGERI 4 PASEMAH AIR KERUH,SMP,public,16.11.07,,Air Mayan,Merambung Jaya,B,142,6,13,20261,-3.89060,102.80450,district
 10648637,MTSS AL KHAIR,MTs,private,16.11.02,,Gunung Meraksa Lama,GUNUNG MERAKSA BARU,C,,,,20261,-3.76952,102.98920,district
 69822843,TAAM MIFTAHUL HUDA,SPS,private,16.11.04,,Mekarti Jaya,DUSUN 2,B,20,2,3,20261,,,
-69883987,RA. Fatayat Muslimat Nu,RA,private,16.11.04,,Lubuk Gelanggang,Lettu Sumaji Pensiunan,B,,,,20261,-3.60411,103.09011,district
-69883988,RA. Aisyiyah Tebing Tinggi,RA,private,16.11.04,,Lubuk Gelanggang,Lorong Talang Padang,,,,,20261,-3.52579,103.08700,district
 69902467,TAAM BAITUL HIKMAH,SPS,private,16.11.07,,Air Mayan,Desa Air Mayan,B,29,2,2,20261,,,
 69947883,SMK NEGERI 3 EMPAT LAWANG,SMK,public,16.11.07,,Air Mayan,Talang Baru Desa Air Mayan,C,212,11,31,20261,-3.83430,102.72400,district
 70001075,TK IT MUTIARA UMMAT SALING,TK,private,16.11.09,,Muara Saling Dalam,Desa Muara Saling,C,15,1,1,20261,,,
@@ -244,6 +241,10 @@ P2966828,PKBM MELATI,PKBM,private,16.11.04,16.11.04.1013,Tanjung Kupang,Poros Pe
 69822840,PAUD Cempaka,TK,private,16.11.04,16.11.04.2001,Ujung Alih,Desa Ujung ALih,C,10,1,1,20261,,,
 70010896,TK MELATI TEBING TINGGI,TK,private,16.11.04,16.11.04.2001,Ujung Alih,Desa Ujung ALih,C,,,2,20261,,,
 70055491,Sekolah Rakyat Menengah Atas Terintegrasi 15 Empat Lawang,SMA,public,16.11.04,16.11.04.2001,Ujung Alih,Jl. Noerdin Panji Desa Lubuk Gelanggang Kec. Tebing Tinggi,,99,4,12,20261,-3.70427,103.04592,village
+10601712,SD NEGERI 30 TEBING TINGGI,SD,public,16.11.04,16.11.04.2002,Lubuk Gelanggang,Lubuk Gelanggang,C,50,6,9,20261,-3.67320,103.01420,village
+69883987,RA. Fatayat Muslimat Nu,RA,private,16.11.04,16.11.04.2002,Lubuk Gelanggang,Lettu Sumaji Pensiunan,B,,,,20261,-3.60411,103.09011,district
+69883988,RA. Aisyiyah Tebing Tinggi,RA,private,16.11.04,16.11.04.2002,Lubuk Gelanggang,Lorong Talang Padang,,,,,20261,-3.52579,103.08700,district
+74612007,Sekolah Rakyat Dasar Kabupaten Empat Lawang,Sekolah Rakyat,public,16.11.04,16.11.04.2002,Lubuk Gelanggang,,,,,,20261,-3.67036,102.99673,village
 10601778,SD NEGERI 14 TEBING TINGGI,SD,public,16.11.04,16.11.04.2003,Ulak Mengkudu,Desa Ulak Mengkudu,C,96,6,10,20261,-3.67180,103.02230,village
 69992866,PAUD PERTIWI,TK,private,16.11.04,16.11.04.2003,Ulak Mengkudu,DESA ULAK MENGKUDU,,18,1,3,20261,,,
 10601363,SMP NEGERI 3 TEBING TINGGI,SMP,public,16.11.04,16.11.04.2004,Batu Pance,Jl. Raya Batu Pance Tebing Tinggi pendopo,B,294,10,23,20261,-3.66020,103.03140,village

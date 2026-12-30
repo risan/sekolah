@@ -71,6 +71,8 @@ regency_code,npsn,name,type,column,value,reason
 32.73,20219884,SD TRIKARSA,SD,teachers,1,more than 100 students per teacher
 32.76,70052643,SDIT BINA MANDIRI,SD,teachers,3,more than 100 students per teacher
 33.01,70007414,KB KHOIRU UMMAH,KB,teachers,1,more than 100 students per teacher
+33.02,70063309,UPT SNT Kab Banyumas,Sekolah Nasional Terintegrasi,students,242,more than 60 students per class
+33.02,70063309,UPT SNT Kab Banyumas,Sekolah Nasional Terintegrasi,classes,4,more than 60 students per class
 33.02,K9981393,LKP MULTI TALENTA KOMPUTER,Kursus,students,239,more than 60 students per class
 33.02,K9981393,LKP MULTI TALENTA KOMPUTER,Kursus,classes,2,more than 60 students per class
 33.04,70028669,SDIT AL-FATAH GUMELEM KULON,SD,teachers,1,more than 100 students per teacher

@@ -914,6 +914,7 @@ P2962985,PKBM HARAPAN JAYA,PKBM,private,32.71.04,32.71.04.1016,Loji,JL. SIAGA NO
 69910265,SPS BINA INSAN CENDIKIA,SPS,private,32.71.05,32.71.05.1001,Bantarjati,POSYANDU ANGGREK MERAH RT 04 RW 011,B,16,3,3,20261,-6.59365,106.82977,district
 69927684,MIS Khoiru Ummah,MI,private,32.71.05,32.71.05.1001,Bantarjati,Jl. Raden Kanan Rt 04/05 Tanah Baru,B,,,,20261,-6.58400,106.82090,district
 69936620,TPA RUMAH KITA,TPA,private,32.71.05,32.71.05.1001,Bantarjati,Jalan Kresna Raya No. 14 Indraprasta I,B,39,4,11,20261,-6.58820,106.81845,district
+69992371,RA Al Ikhlas,RA,private,32.71.05,32.71.05.1001,Bantarjati,Jl. Artzimar 3 Rt/Rw. 003/005,B,,,,20261,,,
 K0261036,LKP Elena,Kursus,private,32.71.05,32.71.05.1001,Bantarjati,"Jl. Cemped No.2 Bangbarung - Bantarjati Bogor, Jabar 16153",,,,,20261,-6.58160,106.80880,village
 K0261039,LKP Simple Percepatan Belajar,Kursus,private,32.71.05,32.71.05.1001,Bantarjati,Jl. Dewi Ambika I No. 23 Bumi Indraprasta Bogor,,,,,20261,-6.57020,106.81260,village
 K0261043,LKP Kresna,Kursus,private,32.71.05,32.71.05.1001,Bantarjati,Jl. Kresna Raya No.25 Bumi Indraprasta-Bantar Jati Bogor Jawa Barat,,,,,20261,-6.57240,106.81210,village
@@ -1127,6 +1128,7 @@ P2962321,PKBM AL JAUHAR,PKBM,private,32.71.05,32.71.05.1008,Cimahpar,Jl. Guru Mu
 69972389,SPS TAZKIA,SPS,private,32.71.06,32.71.06.1001,Tanahsareal,JL. A. YANI GANG MESJID NO. 47,C,5,1,2,20261,-6.56803,106.79624,district
 69979155,SDIT AL MUNAWWAR BOGOR,SD,private,32.71.06,32.71.06.1001,Tanahsareal,JL. PEMUDA NO. 40,A,415,16,25,20261,-6.57180,106.79780,village
 69982782,MTSS BANI KHOLAN,MTs,private,32.71.06,32.71.06.1001,Tanahsareal,KP. PABUARAN,A,,,,20261,,,
+71451089,Sekolah Rakyat 6 Kota Bogor,Sekolah Rakyat,public,32.71.06,32.71.06.1001,Tanahsareal,Jl. A. Yani No. 70,,,,,20261,-6.57115,106.80401,village
 20220061,SDN BUBULAK,SD,public,32.71.06,32.71.06.1002,Kebonpedes,Jl. Bubulak No.47,B,156,8,10,20261,-6.57920,106.79270,village
 20220305,SMKS TRI DHARMA 1 BOGOR,SMK,private,32.71.06,32.71.06.1002,Kebonpedes,JL. KEBON PEDES NO. 46 BOGOR,B,94,9,13,20261,-6.56610,106.79870,village
 20220306,SMKS TRI DHARMA 2 BOGOR,SMK,private,32.71.06,32.71.06.1002,Kebonpedes,JL RAYA KEBON PEDES NO. 25 BOGOR,A,1549,43,38,20261,-6.56820,106.79970,village
@@ -1415,5 +1417,6 @@ P9908228,PKBM MERPATI,PKBM,private,32.71.06,32.71.06.1010,Kayumanis,JL. Raflesia
 K5667867,LKP ZEN TRAINING CENTER,Kursus,private,32.71.06,32.71.06.1011,Cibadak,Ruko Taman Sari Persada Blok A-1 RT 001 RW 015,,,,,20261,,,
 K5668316,LKP PERSADA MUSIC AND ART SCHOOL,Kursus,private,32.71.06,32.71.06.1011,Cibadak,Jalan Taman Sari Persada No. 11A,,,,,20261,,,
 K9996594,LP2K Gatotkaca Smart Academy,Kursus,private,32.71.06,32.71.06.1011,Cibadak,Jl. Bukit Cimanggu Villa Ruko Bukit Cimanggu City Blok C1 No. 12 A,,,,,20261,,,
+P2964242,PKBM KARYA MEKAR,PKBM,private,32.71.06,32.71.06.1011,Cibadak,Jl. KH. Sholeh Iskandar,C,276,13,7,20261,-6.53190,106.78229,district
 P2964243,PKBM BINTANG TUNAS MULIA (BTM),PKBM,private,32.71.06,32.71.06.1011,Cibadak,"Soleh Iskandar, Kp. Pabuaran Kandang",C,183,13,12,20261,-6.54040,106.77540,village
 P9970300,PKBM ABHOME,PKBM,private,32.71.06,32.71.06.1011,Cibadak,BUKIT CIMANGGU VILLA S9 C NO. 10,C,675,24,43,20261,-6.53343,106.78297,district

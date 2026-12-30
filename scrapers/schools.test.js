@@ -12,6 +12,7 @@ import {
   nameKey,
   parseDistricts,
   parseRegister,
+  parseSchoolPage,
   pickDetail,
   pickListed,
   readCsv,
@@ -76,6 +77,8 @@ test('takes every kind of contact out of an address', () => {
     'Jl. Tuparev Telp/fax 0231 123456': 'Jl. Tuparev',
     'Desa Candi email:sdn.1-candi@mail.co.id': 'Desa Candi',
     'BOJONEGORO, EMAIL : someone@YA': 'BOJONEGORO,',
+    'Jl. Test 0812 3456 7890': 'Jl. Test',
+    'Jl. Test +62 812-3456-7890 Cimahi': 'Jl. Test Cimahi',
     // These are not contacts.
     'BRIGJEND POL IMAM BACHRI HP NO. 100': 'BRIGJEND POL IMAM BACHRI HP NO. 100',
     'Jl. Merdeka 1234 RT.001 RW.002 12345': 'Jl. Merdeka 1234 RT.001 RW.002 12345',
@@ -120,6 +123,44 @@ test('reads the districts of a register page, and refuses a page that misses one
   ]);
   assert.throws(() => parseDistricts(page(3)), /says 3 districts, but has 2/);
   assert.throws(() => parseDistricts('<h1>Try again later</h1>'), /undefined districts/);
+});
+
+test('reads from the page of a school if it is active', () => {
+  const page = (status, activity) =>
+    Object.entries({
+      Nama: 'SD NEGERI 015',
+      NPSN: '<a href="/x">30401402 ↗</a>',
+      'Bentuk Pendidikan': 'SD',
+      'Status Sekolah': 'NEGERI',
+      'Status Satuan Pendidikan ODS': status,
+      'Indikator Keaktifan ODS': activity,
+      'Desa/Kelurahan': 'Sepinggan',
+      Kecamatan: 'Kec. Balikpapan Selatan',
+      'Kabupaten/Kota': 'Kota Balikpapan',
+    })
+      .map(([label, value]) => `<div class="detail-label">${label}</div><div class="detail-value">${value}</div>`)
+      .join('');
+
+  assert.deepEqual(parseSchoolPage(page('Aktif', 'Aktif'), '30401402'), {
+    npsn: '30401402',
+    name: 'SD NEGERI 015',
+    type: 'SD',
+    status: 'NEGERI',
+    village: 'Sepinggan',
+    district: 'Kec. Balikpapan Selatan',
+    regency: 'Kota Balikpapan',
+  });
+  assert.equal(parseSchoolPage(page('Merger', 'Tidak Aktif'), '30401402'), null);
+  assert.equal(parseSchoolPage(page('Merger', 'Aktif'), '30401402'), null);
+  assert.equal(parseSchoolPage(page('Aktif', 'Tidak Aktif'), '30401402'), null);
+  assert.throws(() => parseSchoolPage(page('Aktif', 'AKTIF'), '30401402'), /does not say/);
+  assert.throws(() => parseSchoolPage(page('Aktif', 'Aktif'), '3040140'), /does not say/);
+  assert.throws(
+    () => parseSchoolPage(page('Aktif', 'Aktif').replace('Kota Balikpapan', ''), '30401402'),
+    /not complete/,
+  );
+  assert.throws(() => parseSchoolPage(page('Aktif', 'Aktif'), '99999999'), /99999999 does not say/);
+  assert.throws(() => parseSchoolPage('<h1>Try again later</h1>', '30401402'), /does not say/);
 });
 
 test('finds a place when only a number or the word for village differs', () => {
@@ -174,7 +215,7 @@ test('accepts the same school twice, but not two schools with one number', () =>
   );
 });
 
-const registered = { name: 'SD Satu', type: 'SD', status: 'NEGERI', village: 'Melong' };
+const registered = { name: 'SD Satu', type: 'SD', status: 'NEGERI', village: 'Melong', district: 'Kec. A' };
 const listed = {
   npsn: '1',
   sekolah_id: 'x',
@@ -217,6 +258,28 @@ test('chooses between two listed schools by the name in the register', () => {
   assert.equal(chooseListed([one, other], new Map()).size, 1);
   assert.equal(chooseListed([other, other], register).size, 0);
   assert.throws(() => chooseListed([one, { ...one, kecamatan: 'L' }], register), /1 is two schools/);
+});
+
+test('takes contacts out of a name, but keeps an unusual name', () => {
+  const nama = (name) => pickListed({ ...listed, nama: name }).nama;
+
+  assert.equal(nama('TK Satu 0812 3456 7890'), 'TK Satu');
+  assert.equal(nama('TK Satu someone@example.com'), 'TK Satu');
+  assert.equal(nama('SMP Islam 27@Cileungsi'), 'SMP Islam 27@Cileungsi');
+  assert.equal(nama('SD NEGERI 0812'), 'SD NEGERI 0812');
+});
+
+test('leaves out an address of another district, and a placeholder', () => {
+  const address = (alamat_jalan, kecamatan) =>
+    toRow(
+      { npsn: '1', registered: { ...registered, district: 'Kec. A' }, listed: { ...listed, alamat_jalan, kecamatan } },
+      { position: '' },
+    ).address;
+
+  assert.equal(address('Jl. Satu', 'Kec. A '), 'Jl. Satu');
+  assert.equal(address('Jl. Satu', 'Kec. B'), '');
+  assert.equal(address('-', 'Kec. A'), '');
+  assert.equal(address('Jl. diperbaiki Operator Sekolah', 'Kec. A'), '');
 });
 
 test('saves no contacts, and refuses the page of another school', () => {

@@ -65,7 +65,7 @@ npsn,name,type,status,district_code,village_code,village,address,accreditation,s
 69744103,RA/BA/TA ALHIDAYAH PANGGUL,RA,private,35.03.01,35.03.01.2008,Panggul,RT/RW 17/04 DSN MADATAN DS PANGGUL,B,,,,20261,-8.22540,111.45670,village
 69781226,KB AR RAHMAD,KB,private,35.03.01,35.03.01.2008,Panggul,RT 09 RW 02 DSN. KEBONAGUNG,B,21,2,1,20261,-8.21289,111.45177,district
 69982382,KB AL AMIN,KB,private,35.03.01,35.03.01.2008,Panggul,RT. 17 RW. 04,C,15,2,1,20261,,,
-P9926301,PKBM MARGI MANDIRI,PKBM,private,35.03.01,35.03.01.2008,Panggul,-,,36,2,7,20261,-8.23427,111.45702,village
+P9926301,PKBM MARGI MANDIRI,PKBM,private,35.03.01,35.03.01.2008,Panggul,,,36,2,7,20261,-8.23427,111.45702,village
 20541938,SD NEGERI 1 BODAG,SD,public,35.03.01,35.03.01.2009,Bodag,RT.04 RW. 01 Dusun Krajan Desa Bodag Kecamatan Panggul,B,87,6,6,20261,-8.21700,111.45870,village
 20542076,SD NEGERI 2 BODAG,SD,public,35.03.01,35.03.01.2009,Bodag,RT. 10 RW. 03 Dusun Pasur Desa Bodag Kecamatan Panggul,B,104,6,5,20261,-8.20860,111.45860,village
 20542507,SMAN 1 PANGGUL,SMA,public,35.03.01,35.03.01.2009,Bodag,JL. P.SUDIRMAN 87 PANGGUL,A,974,26,47,20261,-8.25060,111.45300,district
@@ -115,6 +115,7 @@ K9998831,LKP ALMAHYRA COMPUTER,Kursus,private,35.03.01,35.03.01.2011,Nglebeng,Du
 69744108,RA/BA/TA PERWANIDA NGRENCAK,RA,private,35.03.01,35.03.01.2013,Ngrencak,RT.03 RW.01 DSN WONOGONDO DESA NGRENCAK,C,,,,20261,-8.23490,111.46270,village
 69990360,KB TUNAS MULIA,KB,private,35.03.01,35.03.01.2013,Ngrencak,RT. 09 RW. 04 DESA. NGRENCAK,B,28,2,2,20261,,,
 70003301,TK DHARMA WANITA 3 NGRENCAK,TK,private,35.03.01,35.03.01.2013,Ngrencak,Dusun Pucung RT. 33 RW. 13,B,16,2,1,20261,-8.25060,111.50810,village
+K5669725,LKP BRILLIANT COURSE,Kursus,private,35.03.01,35.03.01.2013,Ngrencak,RT 03 RW 01 Dusun Wonogondo,,,,,20261,,,
 20541932,SD NEGERI 1 BARANG,SD,public,35.03.01,35.03.01.2014,Barang,RT. 01 RW. 01 Dusun Barang Desa Barang Kecamatan Panggul,B,85,6,8,20261,-8.21750,111.46920,village
 20542069,SD NEGERI 2 BARANG,SD,public,35.03.01,35.03.01.2014,Barang,RT. 08 RW. 03 Dusun Sembon Desa Barang Kecamatan Panggul,B,38,6,7,20261,-8.22010,111.46420,village
 20574372,TK DHARMA WANITA 1 BARANG,TK,private,35.03.01,35.03.01.2014,Barang,RT 01 RW 01 Dusun Barang,C,36,2,2,20261,-8.21800,111.46940,village
@@ -1111,6 +1112,7 @@ K5660513,LKP Teratai,Kursus,private,35.03.11,35.03.11.1002,Tamanan,Jl. Dr. Sutom
 69790197,TK PERTIWI NGANTRU,TK,private,35.03.11,35.03.11.1003,Ngantru,JL. K. Patimura Nomor 39 Trenggalek,A,44,3,2,20261,-8.04860,111.70740,village
 70058823,Sekolah Rakyat Dasar Terintegrasi 50 Trenggalek,SD,public,35.03.11,35.03.11.1003,Ngantru,"Balai Latihan Kerja Trenggalek Dusun Jonogaran, Kel. Ngantru, Kec. Trenggalek",,53,9,2,20261,,,
 70058824,Sekolah Rakyat Menengah Pertama Terintegrasi 50 Trenggalek,SMP,public,35.03.11,35.03.11.1003,Ngantru,"Balai Latihan Kerja Trenggalek Dusun Jonogaran, Kel. Ngantru, Kec. Trenggalek",,68,6,11,20261,-8.04750,111.70720,village
+73833483,Sekolah Rakyat Menengah Atas Kabupaten Trenggalek,Sekolah Rakyat,public,35.03.11,35.03.11.1003,Ngantru,Jl. Kyai Haji Ahmad Dahlan No.33b,,,,,20261,-8.05591,111.71047,village
 K1423005,PT. PENDIDIKAN GANESHA OPERATION,Kursus,private,35.03.11,35.03.11.1003,Ngantru,Jl. Panglima Sudirman No. 127,,,,,20261,-8.05719,111.70817,village
 K5660488,LKP Gazebo English Course,Kursus,private,35.03.11,35.03.11.1003,Ngantru,Jl.Mayjen sungkono no.18 Trenggalek,C,,,,20261,-8.05529,111.70236,village
 20541976,SD NEGERI 1 KELUTAN,SD,public,35.03.11,35.03.11.1005,Kelutan,Jl. Soekarno Hatta Gg. Langsep No. 02 Kelurahan Kelutan Kec. Trenggalek,B,205,8,8,20261,-8.06820,111.70580,village

@@ -86,15 +86,51 @@ export function buildDistrict(schools, district, villages, borders) {
   });
 }
 
-function buildRegency(code) {
-  const topology = JSON.parse(readFileSync(`${WILAYAH}/borders/${code}.json`, 'utf8'));
-  const borders = feature(topology, topology.objects[code]).features;
-  const schools = gunzipSync(readFileSync(`raw/${code}.ndjson.gz`))
+/** The open schools of a download. An old download does not say which schools are closed: some of those are open. */
+export function onlyOpen(schools, code) {
+  if (schools.some(({ registered, closed }) => !registered && !closed)) {
+    throw new Error(`raw/${code}.ndjson.gz is from an old version. Delete it and download it again`);
+  }
+
+  return schools.filter(({ registered }) => registered);
+}
+
+function readSchools(code) {
+  const lines = gunzipSync(readFileSync(`raw/${code}.ndjson.gz`))
     .toString()
     .trimEnd()
-    .split('\n')
-    .map((line) => JSON.parse(line))
-    .filter(({ registered }) => registered);
+    .split('\n');
+
+  return onlyOpen(
+    lines.map((line) => JSON.parse(line)),
+    code,
+  );
+}
+
+const isElsewhere = ({ registered }, regency) => registered.regency && registered.regency !== regency.name;
+
+/** The list has a few schools in another regency than the register. The register decides. */
+export function moveSchools(schools, regency, moved) {
+  const here = new Map(
+    schools.filter((school) => !isElsewhere(school, regency)).map((school) => [school.npsn, school]),
+  );
+
+  for (const school of moved.filter(({ registered }) => registered.regency === regency.name)) {
+    const known = here.get(school.npsn);
+
+    if (known?.listed || (known && known.registered.name !== school.registered.name)) {
+      throw new Error(`${school.npsn} is two schools: ${known.registered.name} and ${school.registered.name}`);
+    }
+
+    here.set(school.npsn, { ...school, registered: known?.registered ?? school.registered });
+  }
+
+  return [...here.values()];
+}
+
+function buildRegency({ code }, schools) {
+  const topology = JSON.parse(readFileSync(`${WILAYAH}/borders/${code}.json`, 'utf8'));
+  const borders = feature(topology, topology.objects[code]).features;
 
   return Object.values(Object.groupBy(schools, ({ registered }) => registered.district))
     .flatMap((inDistrict) => {
@@ -151,10 +187,19 @@ function build() {
   const summary = [];
   const hidden = [];
   const seen = new Set();
-  const counts = { schools: 0, noDistrict: 0, noVillage: 0, inVillage: 0, inDistrict: 0 };
+  const counts = { schools: 0, noDistrict: 0, noVillage: 0, inVillage: 0, inDistrict: 0, moved: 0 };
+
+  const moved = regencies.flatMap((regency) =>
+    readSchools(regency.code).filter((school) => isElsewhere(school, regency)),
+  );
+  const unknown = moved.find(({ registered }) => !regencies.some(({ name }) => name === registered.regency));
+
+  if (unknown) {
+    throw new Error(`${unknown.npsn} is in an unknown regency: ${unknown.registered.regency}`);
+  }
 
   for (const regency of regencies) {
-    const rows = buildRegency(regency.code);
+    const rows = buildRegency(regency, moveSchools(readSchools(regency.code), regency, moved));
     checkOnce(
       rows.map(({ npsn }) => npsn),
       seen,
@@ -170,6 +215,7 @@ function build() {
     counts.inDistrict += rows.filter((row) => row.position === 'district').length;
   }
 
+  counts.moved = moved.length;
   files.set('data/summary.csv', toCsv(summary));
   files.set('data/hidden.csv', toCsv(hidden, ['regency_code', 'npsn', 'name', 'type', 'column', 'value', 'reason']));
 

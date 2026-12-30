@@ -518,7 +518,7 @@ K0562935,Golden Star English Course,Kursus,private,15.71.07,15.71.07.1006,Kenali
 70044516,TK ISLAM AL-MUTA`ALI,TK,private,15.71.07,15.71.07.1011,Talang Gulo,JL. SINGGALUNG RT.05,B,20,2,3,20261,,,
 10504479,SD NEGERI 217IV JAMBI,SD,public,15.71.07,15.71.07.1012,Kenali Asam,Jln. Surya Darma,C,134,6,6,20261,-1.65720,103.59010,district
 10504487,SD NEGERI 212IV JAMBI,SD,public,15.71.07,15.71.07.1012,Kenali Asam,Jl. Sunan Gunung Jati RT. 22,C,279,11,13,20261,-1.65210,103.59480,district
-10504613,SMKN 3 KOTA JAMBI,SMK,public,15.71.07,15.71.07.1012,Kenali Asam,Jl. Lingkar Barat 1,B,1207,43,91,20261,-1.66810,103.59190,district
+10504613,SMKN 3 KOTA JAMBI,SMK,public,15.71.07,15.71.07.1012,Kenali Asam,,B,1207,43,91,20261,-1.66810,103.59190,district
 10504653,SMP NEGERI 018 JAMBI,SMP,public,15.71.07,15.71.07.1012,Kenali Asam,Jl. Palembang Km.09,A,829,26,41,20261,-1.65710,103.59880,district
 69988844,TK IT AL MUBAROK,TK,private,15.71.07,15.71.07.1012,Kenali Asam,Jl. Sunan Drajat RT. 01,C,28,3,3,20261,,,
 70010038,TK QUR`AN ALIFATMA,TK,private,15.71.07,15.71.07.1012,Kenali Asam,Jl. Sunan Gunung Jati,C,21,2,3,20261,-1.64991,103.59186,district
@@ -734,7 +734,9 @@ K9999821,LKP PURWA CARAKA MUSIC STUDIO,Kursus,private,15.71.09,15.71.09.1003,May
 70049156,SD IT Pelita Doktora Jambi,SD,private,15.71.09,15.71.09.1004,Bagan Pete,Jl. Raden Sayuti Rt. 11,,137,6,7,20261,-1.66620,103.55640,village
 70049157,SMP IT Pelita Doktora Jambi,SMP,private,15.71.09,15.71.09.1004,Bagan Pete,Jl. Raden Sayuti Rt. 11,B,43,3,6,20261,-1.66597,103.55616,village
 70049615,SD QU AR RAIHAN JAMBI,SD,private,15.71.09,15.71.09.1004,Bagan Pete,Jl. Swadaya Raya RT. 03,,50,4,3,20261,,,
-70055419,Sekolah Rakyat Menengah Atas 5 Jambi,SMA,public,15.71.09,15.71.09.1004,Bagan Pete,"Jl. Sultan Hasanudin No. 3, Kel. Talang Bakung Kec. Jambi Selatan",,97,3,15,20261,,,
+70055419,Sekolah Rakyat Menengah Atas 5 Jambi,SMA,public,15.71.09,15.71.09.1004,Bagan Pete,,,97,3,15,20261,,,
+77716001,Sekolah Rakyat Menengah Pertama Kota Jambi,Sekolah Rakyat,public,15.71.09,15.71.09.1004,Bagan Pete,jl. Mayor Mustazal,,,,,20261,-1.67999,103.56016,village
+78589749,Sekolah Rakyat Dasar Kota Jambi,Sekolah Rakyat,public,15.71.09,15.71.09.1004,Bagan Pete,Jl. Mayor Mustazal,,,,,20261,-1.64710,103.56406,village
 79983151,TK Negeri Pembina 6,TK,public,15.71.09,15.71.09.1004,Bagan Pete,Jl. Swadaya Raya,,,,,20261,-1.66506,103.55456,village
 K9998608,LKP ARATANA KIBOU,Kursus,private,15.71.09,15.71.09.1004,Bagan Pete,Jl. Sari bakti,,,,,20261,,,
 10504545,SD NEGERI 150IV JAMBI,SD,public,15.71.09,15.71.09.1005,Beliung,Jl. TP. sriwijaya RT. 09 Kel Beliung Kec. Alam Barajo Kota Jambi,A,405,14,18,20261,-1.63463,103.57328,village

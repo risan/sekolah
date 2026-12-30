@@ -4355,7 +4355,7 @@ K0560375,LKP Yuli,Kursus,private,35.78.27,35.78.27.1005,Simomulyo,Jl. Simo Kalan
 69931204,PPS. MIFTAHUL ULUM,Pondok Pesantren,private,35.78.28,35.78.28.1001,Asemrowo,Tambak Pring Utama II A/ 19,,,,,20261,-7.24920,112.70630,village
 69974915,TK ISLAM RAUDLATUL ULUM,TK,private,35.78.28,35.78.28.1001,Asemrowo,Jl. Asemrowo RT. 01 No. 20 Surabaya,B,41,3,3,20261,-7.25140,112.71440,village
 69983581,MAS BAITUR ROHMAN,MA,private,35.78.28,35.78.28.1001,Asemrowo,JL. TAMBAK MAYOR BARU III BARAT,C,,,,20261,-7.25170,112.70460,village
-69993327,RA CITRA KUSUMA,RA,private,35.78.28,35.78.28.1001,Asemrowo,JALAN SEKOLAHAN NO.15 ASEMROWO,B,,,,20261,-7.24882,112.71443,village
+69993327,RA CITRA KUSUMA,RA,private,35.78.28,35.78.28.1001,Asemrowo,,B,,,,20261,-7.24882,112.71443,village
 70010161,RA IBNU HASYIM,RA,private,35.78.28,35.78.28.1001,Asemrowo,TAMBAK PRING UTAMA IIA/19 RT. 010 RW. 006,C,,,,20261,-7.24920,112.70630,village
 70030231,MA TARBIYATUS SHIBYAN,MA,private,35.78.28,35.78.28.1001,Asemrowo,Jl. Tambak Pring Utama Gg. I No. 44,A,,,,20261,,,
 70034342,MI TARBIYATUS SHIBYAN 1,MI,private,35.78.28,35.78.28.1001,Asemrowo,JL. ASEMROWO Gg. MULYA NO. 12,,,,,20261,,,
@@ -4387,6 +4387,8 @@ K0560517,LKP Mahardini,Kursus,private,35.78.28,35.78.28.1001,Asemrowo,Jl. Tambak
 69764232,PPT BAHAGIA,SPS,private,35.78.29,35.78.29.1001,Kedung Cowek,KEDUNG COWEK VII (BALAI RW 01),B,31,4,3,20261,,,
 69855036,PPT BINTANG HARAPAN,SPS,private,35.78.29,35.78.29.1001,Kedung Cowek,JL NAMBANGAN,B,29,3,2,20261,,,
 70055435,Sekolah Rakyat Menengah Atas Kota Surabaya,SMA,public,35.78.29,35.78.29.1001,Kedung Cowek,"Jl. Kedung Cowek, Kedung Cowek, Kec. Bulak, Kota Surabaya, Jawa Timur",,98,4,16,20261,-7.21759,112.77963,village
+76664276,Sekolah Rakyat Menengah Pertama Kota Surabaya,Sekolah Rakyat,public,35.78.29,35.78.29.1001,Kedung Cowek,Jl. Kedung Cowek,,,,,20261,-7.21758,112.77964,village
+77520054,Sekolah Rakyat Dasar Kota Surabaya,Sekolah Rakyat,public,35.78.29,35.78.29.1001,Kedung Cowek,Jl. Kedung Cowek,,,,,20261,-7.21758,112.77964,village
 20531933,SD AL MUTTAQIEN,SD,private,35.78.29,35.78.29.1003,Kenjeran,Jl. Memet Sastrawirya 43-45 Komp. TNI-AL Kenjeran Surabaya,A,494,19,27,20261,-7.24350,112.79070,district
 20532235,SMAN 3 SURABAYA,SMA,public,35.78.29,35.78.29.1003,Kenjeran,"Jl. Memet Sastrowiryo Komplek TNI AL, Kenjeran",A,1242,36,53,20261,-7.24250,112.79040,district
 20532490,SMP ROMLY TAMIM,SMP,private,35.78.29,35.78.29.1003,Kenjeran,Jl. Kenjeran Pantai No. I,A,92,5,6,20261,-7.24030,112.79570,district
@@ -4643,6 +4645,7 @@ P9908905,PKBM MERCU BUANA,PKBM,private,35.78.31,35.78.31.1001,Sambikerep,"JL. DU
 90101139,KB SURABAYA TAIPEI SCHOOL,SPK KB,private,35.78.31,35.78.31.1002,Made,JL. Diamond Hill Blok DR I/15A - Citra Raya,B,8,2,,20261,,,
 K0560525,LKP Zhong Wen Shi Jie Mandarin Centre,Kursus,private,35.78.31,35.78.31.1002,Made,Jl. Taman Puspa Raya B 5-6 Rt.1/8,,,,,20261,-7.27680,112.64470,village
 K5668655,LKP YUDY BARLEAN,Kursus,private,35.78.31,35.78.31.1002,Made,Ruko Taman Puspa Raya B-12,,,,,20261,-7.27654,112.64453,village
+K9999820,LKP INNOVATIVE LEARNING CENTER,Kursus,private,35.78.31,35.78.31.1002,Made,ALAM HIJAU F-5 NO. 17,,,,,20252,,,
 20532760,SMP GIRI SURYA,SMP,private,35.78.31,35.78.31.1003,Bringin,Jl.Raya Beringin No.9,B,122,5,8,20261,-7.25990,112.64780,village
 20532954,SD NEGERI BERINGIN 477,SD,public,35.78.31,35.78.31.1003,Bringin,Jalan Beringin Sekolahan No. 1,A,413,15,19,20261,-7.26010,112.64650,village
 20533043,SD ISLAM AL AZHAR 11 SURABAYA,SD,private,35.78.31,35.78.31.1003,Bringin,"Jalan Made, 235, Bringi, Sambikerep, Surabaya",A,431,17,25,20261,-7.26710,112.63680,village
