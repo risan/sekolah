@@ -1,8 +1,9 @@
 // Makes data/schools/ and data/summary.csv from raw/. The regions come from Wilayah ID, next to this repository.
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
-import { feature } from 'topojson-client';
+import { bbox, feature } from 'topojson-client';
 import { writeWhole } from './files.js';
+import { checkMatches, matchSchools, readName, toOsmRows } from './osm.js';
 import { findPlace, guessPlace, hideDoubtful, isInside, mostCommon, readCsv, toCsv, toRow } from './schools.js';
 
 const WILAYAH = '../wilayah-id/data';
@@ -128,11 +129,11 @@ export function moveSchools(schools, regency, moved) {
   return [...here.values()];
 }
 
-function buildRegency({ code }, schools) {
+function buildRegency({ code }, schools, osmSchools) {
   const topology = JSON.parse(readFileSync(`${WILAYAH}/borders/${code}.json`, 'utf8'));
   const borders = feature(topology, topology.objects[code]).features;
 
-  return Object.values(Object.groupBy(schools, ({ registered }) => registered.district))
+  const rows = Object.values(Object.groupBy(schools, ({ registered }) => registered.district))
     .flatMap((inDistrict) => {
       const district = findDistrict(code, inDistrict[0].registered.district);
 
@@ -144,6 +145,10 @@ function buildRegency({ code }, schools) {
       );
     })
     .sort((a, b) => a.village_code.localeCompare(b.village_code) || a.npsn.localeCompare(b.npsn));
+  const [west, south, east, north] = bbox(topology);
+  const nearby = osmSchools.filter(({ lat, lng }) => lng >= west && lng <= east && lat >= south && lat <= north);
+
+  return { rows, matches: matchSchools(rows, nearby, (point) => locate(point, borders)) };
 }
 
 /** The totals of each type. A total is empty when no school has a number. */
@@ -183,6 +188,13 @@ function build() {
     throw new Error(`Not downloaded yet: ${missing.map(({ code }) => code).join(' ')}`);
   }
 
+  if (!existsSync('raw/osm.json')) {
+    throw new Error('Not downloaded yet: raw/osm.json');
+  }
+
+  const osm = JSON.parse(readFileSync('raw/osm.json', 'utf8'));
+  const osmSchools = osm.schools.map((school) => ({ ...school, read: readName(school.name) }));
+  const matches = [];
   const files = new Map();
   const summary = [];
   const hidden = [];
@@ -199,7 +211,12 @@ function build() {
   }
 
   for (const regency of regencies) {
-    const rows = buildRegency(regency, moveSchools(readSchools(regency.code), regency, moved));
+    const { rows, matches: found } = buildRegency(
+      regency,
+      moveSchools(readSchools(regency.code), regency, moved),
+      osmSchools,
+    );
+    matches.push(...found);
     checkOnce(
       rows.map(({ npsn }) => npsn),
       seen,
@@ -215,14 +232,19 @@ function build() {
     counts.inDistrict += rows.filter((row) => row.position === 'district').length;
   }
 
+  const osmCheck = checkMatches(matches);
+  const osmPositions = toOsmRows(matches);
+
   counts.moved = moved.length;
   files.set('data/summary.csv', toCsv(summary));
+  files.set('data/osm-positions.csv', toCsv(osmPositions, ['npsn', 'village_code', 'lat', 'lng', 'osm_id']));
   files.set('data/hidden.csv', toCsv(hidden, ['regency_code', 'npsn', 'name', 'type', 'column', 'value', 'reason']));
 
   // Only now that everything is right, the old files make place.
   mkdirSync('data/schools', { recursive: true });
   files.forEach((text, path) => writeWhole(path, text));
   console.log(regencies.length, 'regencies', { ...counts, hidden: hidden.length });
+  console.log(osmPositions.length, 'positions from OpenStreetMap of', osm.date, osmCheck);
 }
 
 if (import.meta.main) {

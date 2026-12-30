@@ -177,7 +177,7 @@ const CONTACTS = [
 ];
 
 /** A name without a mobile number or email address. Unlike in an address, "LKP @NALIS" or "TK 0231" is a name. */
-function withoutContacts(name) {
+export function withoutContacts(name) {
   return plainText(name.replace(MOBILE, ' ').replace(/[\w.+-]+@[\w-]+(?:\.\w+)+/g, ' '));
 }
 

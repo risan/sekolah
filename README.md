@@ -25,6 +25,7 @@ The other files:
 - `data/summary.csv` has the totals of each regency and type. `with_students` and `with_teachers` are the numbers of schools behind `students` and `teachers`: a sum covers only those. It is empty when no school has a number.
 - `data/hidden.csv` has the numbers that were taken out, and why.
 - `data/madrasah.csv` has the number of RA, MI, MTs and MA in each regency and all their students, from the Ministry of Religious Affairs. An empty cell means that the ministry has no number.
+- `data/osm-positions.csv` has better points for 1,724 schools, from OpenStreetMap: 750 schools without a point above, and 974 that only have one in their district. Each of these points is in the village of the school. Use them in place of `lat` and `lng`. This file has [its own licence](#licence), so it stays apart from the data of the ministry.
 - `data/regencies.csv` has the code of each regency in the register of the ministry.
 - `data/district-names.csv` has the districts that the register calls by another name.
 
@@ -37,6 +38,7 @@ npm ci
 npm run download             # about 2 hours, into raw/
 npm run download -- 32.77    # only this regency
 npm run download:madrasah
+npm run download:osm         # less than a minute
 npm run build                # about 1 minute
 npm test
 ```
@@ -49,10 +51,16 @@ The download skips the regencies that are already in `raw/`, so it can go on aft
 - [Data Referensi](https://referensi.data.kemendikdasmen.go.id), the register of the same ministry: the village of each school, and which ones are open. Its district pages leave out some open schools, such as all with the type `Sekolah Rakyat`. So each school of the list that is not on the district pages of its regency is looked up on its own page. It stays out unless that page says that it is active and not merged. When the two put a school in different regencies, the register decides.
 - [Satu Data Kemenag](https://satudata.kemenag.go.id/sebaran), Ministry of Religious Affairs: the totals of the madrasah.
 
+- [OpenStreetMap](https://www.openstreetmap.org/copyright): the points in `data/osm-positions.csv`, of 30 December 2026. It has about 52,400 schools with a name in Indonesia, too few to look for missing schools.
+
+## Licence
+
+`data/osm-positions.csv` comes from OpenStreetMap and is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/) (ODbL). Who shows these points must credit "© OpenStreetMap contributors", with a link to https://www.openstreetmap.org/copyright. Who publishes a changed version of the file must use the same licence.
+
 ## What the Data Cannot Tell
 
 - **Religious schools** (RA, MI, MTs, MA, PAUDQ, pesantren and others) have no students or teachers per school. They belong to the Ministry of Religious Affairs, which only has totals. Never show them as 0, and never call a sum "all students".
-- **Positions** are missing for a quarter of the schools, because the point was outside the district or not there. For SD, SMP, SMA and SMK this is one in ten.
+- **Positions** are missing for a quarter of the schools, because the point was outside the district or not there. For SD, SMP, SMA and SMK this is one in ten. OpenStreetMap fills only 750 of these 139,336 gaps.
 - **PKBM and SKB** (courses for a school diploma) often have more than 100 students per teacher. The numbers are kept, because these are not day schools, but nothing proves them.
 - **Accreditation** can be older than what [BAN-PDM and BSANP](https://akreditasi.bsanp.go.id) have now.
 - **Contact details** are left out on purpose: many are private phone numbers and email addresses.
@@ -85,6 +93,7 @@ The Ministry of Religious Affairs counts its schools itself:
 - **Overview pages:** the register counts 559,144 schools there, 1,264 more than we have. In a sample of 31 regencies, merged schools explained nearly all of the difference.
 - **Accreditation:** the number of schools with A, B or C differs from the accreditation body by 1.7% in the middle regency, and by 18% in the worst one.
 - **Villages:** 98.4% of the schools have an official village code. One school has no district code.
+- **OpenStreetMap:** a point counts only when one school in the district has that name, on both sides, and the point is in the village that the register gives. The names may not disagree about public or private. 17,687 schools also have a point of the ministry in their village: 96.9% of the two points are less than 500 m apart, and half less than 20 m. One in seven is an exact copy, so one source may have taken it from the other; without those it is 96.4%. The build stops under 95%. The new points themselves have nothing to compare with, so their own share of mistakes is not known.
 - **Double numbers:** none. The download found a few schools that the ministry lists twice, and keeps each one once.
 - **Hidden numbers:** 300, with more than 60 students per class or more than 100 students per teacher.
 - **Kota Cimahi** was also compared with the population book of the city, which does not come from schools. SD students are 83% of the children of that age, SMP 78%, and SMA with SMK 106%. The first two leave room for the MI and MTs without numbers.

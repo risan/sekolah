@@ -8,6 +8,7 @@
   "scripts": {
     "download": "node scrapers/download.js",
     "download:madrasah": "node scrapers/madrasah.js",
+    "download:osm": "node scrapers/osm.js",
     "build": "node scrapers/build.js",
     "test": "node --test 'scrapers/*.test.js'",
     "lint": "oxlint --threads=2 scrapers",
