@@ -25,11 +25,13 @@ const foundRegions = computed(() => {
         .slice(0, MOST_REGIONS)
     : [];
 });
+// Without words, such as "--", there is nothing to look for.
+const hasWords = computed(() => wordsOf(text.value).length > 0);
 const files = new Map();
 
 function load(name) {
   if (!files.has(name)) {
-    const file = fetch(`/cari/${name}.json`).then((response) => {
+    const file = fetch(`/cari/${name}.json?v=${labels.revision}`).then((response) => {
       if (!response.ok) {
         throw new Error(`Search: ${response.status}`);
       }
@@ -50,9 +52,7 @@ async function search() {
 
   failed.value = false;
 
-  if (!wordsOf(wanted).length) {
-    result.value = null;
-
+  if (!hasWords.value) {
     return;
   }
 
@@ -67,7 +67,6 @@ async function search() {
     console.warn(error);
 
     if (wanted === text.value) {
-      result.value = null;
       failed.value = true;
     }
   }
@@ -76,8 +75,11 @@ async function search() {
 let timer;
 
 watch(text, () => {
+  // The schools of the search before must not be there to click.
+  result.value = null;
+  failed.value = false;
   clearTimeout(timer);
-  timer = setTimeout(search, 180);
+  timer = setTimeout(search, 120);
 });
 
 const count = computed(() => {
@@ -104,7 +106,7 @@ const count = computed(() => {
         @focus.once="load('index').catch(() => {})"
       />
     </label>
-    <div v-if="text.trim()" class="results">
+    <div v-if="hasWords" class="results">
       <template v-if="foundRegions.length">
         <h2>{{ labels.searchRegions }}</h2>
         <ul class="food-list found">
@@ -122,9 +124,7 @@ const count = computed(() => {
         <p class="muted small" role="status">
           <template v-if="result.needsMore">{{ labels.searchMore }}</template>
           <template v-else-if="!result.schools.length">{{ labels.searchNone }}</template>
-          <template v-else
-            >{{ count }} <template v-if="result.isPartial">{{ labels.searchPartial }}</template></template
-          >
+          <template v-else>{{ count }}</template>
         </p>
         <ul v-if="result.schools.length" class="food-list found">
           <li v-for="school in result.schools.slice(0, MOST)" :key="school.npsn">

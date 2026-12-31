@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { buildIndex, findSchools, regionsFor, wordsOf } from './search.js';
+import { buildIndex, findSchools, wordsOf } from './search.js';
 
 const regions = [
   { code: '32.73', name: 'Kota Bandung' },
@@ -62,35 +62,38 @@ test('finds a school by its name, its number and its region', async () => {
   assert.equal((await find('zzz')).found, '');
 });
 
-test('asks for more when a search fits too many schools', async () => {
-  const { find, loaded } = setUp();
+test('the official name of a region does not hide its schools', async () => {
+  const { find } = setUp({ tooMany: 2 });
 
-  assert.equal((await find('sma')).needsMore, false);
-  assert.equal((await find('sd 1')).needsMore, true);
-  assert.equal((await find('')).needsMore, false);
+  for (const text of ['sman 3 kota bandung', 'kota bandung sman 3']) {
+    assert.deepEqual(await find(text), { found: '21', needsMore: false });
+  }
 
-  const rare = setUp({ tooMany: 2 });
-
-  assert.ok(rare.common.includes('negeri'));
-  assert.equal((await rare.find('negeri')).needsMore, true);
-  assert.equal((await rare.find('negeri melong')).found, '5');
-  assert.ok(loaded.length < 3);
+  assert.equal((await find('melong kota cimahi')).found, '5');
+  assert.equal((await find('tk al mumin kabupaten bandung')).found, '1');
+  assert.equal((await find('tk al mumin kota')).found, '');
 });
 
-test('splits a big file, still finds each word, and says when a longer word can find more', async () => {
+test('asks for more when a search fits too many schools', async () => {
+  const { find, loaded } = setUp({ tooMany: 2 });
+
+  assert.equal((await find('')).needsMore, false);
+
+  // "neger" is not finished: "negeri" is in no file.
+  for (const text of ['sd 1', 'negeri', 'neger', 'sd neger']) {
+    assert.deepEqual(await find(text), { found: '', needsMore: true });
+  }
+
+  assert.deepEqual(loaded, []);
+  assert.equal((await find('neger melong')).found, '5');
+});
+
+test('finds the start of a word in all files that it was split into', async () => {
   const { find, sizes } = setUp({ most: 1 });
 
   assert.ok('melo' in sizes || 'mela' in sizes);
   assert.equal((await find('melong')).found, '5');
   assert.equal((await find('melati')).found, '6');
-  assert.equal((await find('mel')).isPartial, true);
-  assert.equal((await find('melong')).isPartial, false);
-});
-
-test('takes the regions with the most words of the search', () => {
-  const codes = (text) => regionsFor(wordsOf(text), regions).map(({ region }) => region.code);
-
-  assert.deepEqual(codes('sman 3 bandung'), ['32.73', '32.04', '32.17']);
-  assert.deepEqual(codes('sman 3 bandung barat'), ['32.17']);
-  assert.deepEqual(codes('kota'), []);
+  assert.equal((await find('mel')).found, '65');
+  assert.deepEqual(await find('constructor'), { found: '', needsMore: false });
 });

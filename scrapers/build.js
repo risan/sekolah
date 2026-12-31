@@ -9,17 +9,21 @@ import { findPlace, guessPlace, hideDoubtful, isInside, mostCommon, readCsv, toC
 const WILAYAH = '../wilayah-id/data';
 
 const readRegions = (name) => readCsv(readFileSync(`${WILAYAH}/${name}.csv`, 'utf8'));
-const districtsOf = Object.groupBy(readRegions('districts'), (district) => district.regency_code);
-// The names in the register that differ too much from the official ones. The villages of the schools prove each pair.
-const otherNames = new Map(
-  readCsv(readFileSync('data/district-names.csv', 'utf8')).map((row) => [
-    `${row.regency_code} ${row.name}`,
-    row.district_code,
-  ]),
-);
-const villagesOf = Object.groupBy(readRegions('villages'), (village) => village.district_code);
 
-function findDistrict(regencyCode, name) {
+// Not on import: the tests run without Wilayah ID.
+const readPlaces = () => ({
+  districtsOf: Object.groupBy(readRegions('districts'), (district) => district.regency_code),
+  // The names in the register that differ too much from the official ones. The villages of the schools prove each pair.
+  otherNames: new Map(
+    readCsv(readFileSync('data/district-names.csv', 'utf8')).map((row) => [
+      `${row.regency_code} ${row.name}`,
+      row.district_code,
+    ]),
+  ),
+  villagesOf: Object.groupBy(readRegions('villages'), (village) => village.district_code),
+});
+
+function findDistrict({ districtsOf, otherNames }, regencyCode, name) {
   const code = otherNames.get(`${regencyCode} ${name}`);
 
   return code
@@ -129,18 +133,18 @@ export function moveSchools(schools, regency, moved) {
   return [...here.values()];
 }
 
-function buildRegency({ code }, schools, osmSchools) {
+function buildRegency({ code }, schools, osmSchools, places) {
   const topology = JSON.parse(readFileSync(`${WILAYAH}/borders/${code}.json`, 'utf8'));
   const borders = feature(topology, topology.objects[code]).features;
 
   const rows = Object.values(Object.groupBy(schools, ({ registered }) => registered.district))
     .flatMap((inDistrict) => {
-      const district = findDistrict(code, inDistrict[0].registered.district);
+      const district = findDistrict(places, code, inDistrict[0].registered.district);
 
       return buildDistrict(
         inDistrict,
         district,
-        villagesOf[district?.code] ?? [],
+        places.villagesOf[district?.code] ?? [],
         borders.filter(({ properties }) => properties.c.startsWith(`${district?.code}.`)),
       );
     })
@@ -169,6 +173,24 @@ export function summarize(regency, rows) {
     }));
 }
 
+/** The borders for the map of the site. */
+function mapBorders(regencies) {
+  const topology = JSON.parse(readFileSync(`${WILAYAH}/borders/regencies.json`, 'utf8'));
+  const shapes = topology.objects.regencies.geometries;
+
+  shapes.forEach((shape) => {
+    shape.properties = { code: shape.properties.c };
+  });
+
+  if (
+    String(shapes.map(({ properties }) => properties.code).sort()) !== String(regencies.map(({ code }) => code).sort())
+  ) {
+    throw new Error('The borders are not those of the regencies');
+  }
+
+  return JSON.stringify(topology);
+}
+
 /** Throws when a school is in two regencies, for example because it moved during the download. */
 export function checkOnce(numbers, seen) {
   for (const npsn of numbers) {
@@ -181,6 +203,7 @@ export function checkOnce(numbers, seen) {
 }
 
 function build() {
+  const places = readPlaces();
   const regencies = readCsv(readFileSync('data/regencies.csv', 'utf8'));
   const missing = regencies.filter(({ code }) => !existsSync(`raw/${code}.ndjson.gz`));
 
@@ -215,6 +238,7 @@ function build() {
       regency,
       moveSchools(readSchools(regency.code), regency, moved),
       osmSchools,
+      places,
     );
     matches.push(...found);
     checkOnce(
@@ -240,6 +264,7 @@ function build() {
   // The site has no Wilayah ID next to it.
   files.set('data/provinces.csv', toCsv(readRegions('provinces'), ['code', 'name']));
   files.set('data/districts.csv', toCsv(readRegions('districts'), ['code', 'name']));
+  files.set('data/borders/regencies.json', mapBorders(regencies));
   files.set('data/osm-positions.csv', toCsv(osmPositions, ['npsn', 'village_code', 'lat', 'lng', 'osm_id']));
   files.set('data/hidden.csv', toCsv(hidden, ['regency_code', 'npsn', 'name', 'type', 'column', 'value', 'reason']));
 

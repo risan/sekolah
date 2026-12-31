@@ -67,7 +67,7 @@ test('the search finds a region, asks for more, and says when nothing fits', asy
 });
 
 test('a search that fails can be tried again', async ({ page }) => {
-  await page.route('**/cari/index.json', (route) => route.abort(), { times: 2 });
+  await page.route('**/cari/index.json*', (route) => route.abort(), { times: 2 });
   await open(page, '/');
   await page.getByRole('searchbox').fill('melong cimahi');
   await page.getByRole('button', { name: 'Coba lagi' }).click();
@@ -110,7 +110,7 @@ test('a school says where its point comes from', async ({ page }) => {
   const none = cimahi.find(({ position, npsn }) => !position && !osm.some((point) => point.npsn === npsn));
 
   await open(page, `/daerah/kota-cimahi/?npsn=${near.npsn}`);
-  await expect(details(page)).toContainText('mungkin salah');
+  await expect(details(page)).toContainText('bisa salah');
   await open(page, `/daerah/kota-cimahi/?npsn=${none.npsn}`);
   await expect(details(page)).toContainText('Tidak ada titik yang dapat dipercaya');
   await expect(details(page).getByRole('link', { name: 'Google Maps' })).toHaveCount(0);
@@ -135,6 +135,84 @@ test('more schools come with the button, and the language keeps the choices', as
   await page.getByRole('link', { name: 'EN', exact: true }).click();
   await expect(page).toHaveURL('/en/daerah/kota-cimahi/?jenjang=paud');
   await expect(page.getByLabel('School type')).toHaveText('Preschool');
+});
+
+test('an open school stays in view in another order, and a link never shows thousands of rows', async ({ page }) => {
+  const biggest = cimahi.toSorted((a, b) => b.students - a.students)[0];
+
+  await open(page, '/daerah/kota-cimahi/');
+  await page.getByRole('button', { name: biggest.name, exact: true }).click();
+  await page.getByRole('button', { name: 'Sekolah', exact: true }).click();
+  await expect(openRow(page)).toContainText(biggest.name);
+  await expect(details(page)).toContainText(biggest.npsn);
+  await open(page, '/daerah/kab-bogor/?npsn=69947633');
+  await expect(details(page)).toContainText('69947633');
+  await expect(rowsOf(page)).toHaveCount(51);
+});
+
+test('a school with letters in its number opens from the search', async ({ page }) => {
+  await open(page, '/');
+  await page.getByRole('searchbox').fill('NP822818');
+  await page.getByRole('link', { name: 'SMK PERTANIAN KANDIS' }).click();
+  await expect(details(page)).toContainText('NP822818');
+});
+
+test('a wrong address opens the page as usual', async ({ page }) => {
+  await open(page, '/?lihat=constructor&jenjang=toString&daerah=__proto__');
+  await expect(page).toHaveURL('/');
+  await expect(page.locator('.region-list > li')).toHaveCount(514);
+  await open(page, '/daerah/kota-cimahi/?urut=__proto__&status=constructor&jenjang=valueOf');
+  await expect(page).toHaveURL('/daerah/kota-cimahi/');
+  await expect(rowsOf(page)).toHaveCount(50);
+  // SLB is the only type of its level.
+  await open(page, '/daerah/kota-cimahi/?jenjang=SLB');
+  await expect(page).toHaveURL('/daerah/kota-cimahi/?jenjang=slb');
+  await expect(page.getByLabel('Jenjang')).toHaveText('SLB');
+});
+
+test('the schools of the search before are never there to click', async ({ page }) => {
+  let answer;
+  const held = new Promise((resolve) => {
+    answer = resolve;
+  });
+
+  await open(page, '/');
+  await page.getByRole('searchbox').fill('melong cimahi');
+  await expect(page.getByRole('link', { name: /MELONG/ }).first()).toBeVisible();
+  await page.route('**/cari/*.json*', async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.getByRole('searchbox').fill('sman 3 bandung');
+  await expect(page.getByRole('link', { name: /MELONG/ })).toHaveCount(0);
+  answer();
+  await expect(page.getByRole('link', { name: 'SMAN 3 BANDUNG' })).toBeVisible();
+  await page.getByRole('searchbox').fill('---');
+  await expect(page.locator('.results')).toHaveCount(0);
+});
+
+test('the other schools at the same point can be opened too', async ({ page }) => {
+  const pointOf = ({ lat, lng }) => `${lat} ${lng}`;
+  const [one, two] = Object.values(
+    Object.groupBy(
+      cimahi.filter(({ lat }) => lat),
+      pointOf,
+    ),
+  ).find((schools) => schools.length === 2);
+
+  await open(page, `/daerah/kota-cimahi/?npsn=${one.npsn}`);
+  await details(page).getByRole('button', { name: two.name }).click();
+  await expect(openRow(page)).toContainText(two.name);
+});
+
+test('a page says how many schools are behind the number of students', async ({ page }) => {
+  const sd = cimahi.filter(({ type }) => type === 'SD');
+  const counted = sd.filter(({ students }) => students).length;
+
+  expect(counted).toBeLessThan(sd.length);
+  await open(page, '/daerah/kota-cimahi/');
+  await expect(page.locator('.compared')).toContainText(`di ${counted} sekolah`);
+  await expect(page.locator('.note')).toContainText('16 Desember 2025');
 });
 
 test('the lists of choices work without a mouse', async ({ page }) => {

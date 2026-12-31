@@ -4,6 +4,7 @@ import { parseCsv } from '../lib/csv.js';
 import { formatNumber, formatRatio } from '../lib/format.js';
 import { icon } from '../lib/icons.js';
 import { levelOf, LEVELS } from '../lib/levels.js';
+import { NPSN } from '../lib/search.js';
 import { tipSides, useMap } from '../lib/use-map.js';
 import { useUrlState } from '../lib/use-url-state.js';
 import SelectBox from './SelectBox.vue';
@@ -43,7 +44,8 @@ const { theme, noMap, flyTo } = useMap({
   labels,
   load: () => import('../lib/school-canvas.js'),
   onHover: hoverMap,
-  onPick: pick,
+  // A dot can be from the filter before.
+  onPick: (npsn) => (!npsn || byNpsn.value.has(npsn)) && pick(npsn),
 });
 
 const districtNames = new Map(districts.map((item) => [item.code, item.name]));
@@ -79,7 +81,7 @@ async function load() {
   failed.value = false;
 
   try {
-    const response = await fetch(`/csv/${code}.csv`);
+    const response = await fetch(`/csv/${code}.csv?v=${labels.revision}`);
 
     if (!response.ok) {
       throw new Error(`Schools: ${response.status}`);
@@ -91,6 +93,14 @@ async function load() {
     failed.value = true;
 
     return;
+  }
+
+  // The only type of its level has no choice of its own.
+  if (!levelOptions.value.some(({ value }) => value === level.value)) {
+    const other = levelOf(level.value);
+
+    level.value = levelOptions.value.some(({ value }) => value === other) ? other : ALL;
+    await nextTick();
   }
 
   // From a link, such as one of the search.
@@ -123,6 +133,13 @@ const rows = computed(() => {
     )
     .sort((a, b) => SORTS[sort.value](a, b) || SORTS.name(a, b));
 });
+// The first rows, and above them the open school when it is further down.
+const visible = computed(() => {
+  const first = rows.value.slice(0, shown.value);
+  const open = byNpsn.value.get(selected.value);
+
+  return open && !first.includes(open) ? [open, ...first] : first;
+});
 const dots = computed(() =>
   rows.value
     .filter(({ point }) => point)
@@ -131,6 +148,16 @@ const dots = computed(() =>
 const scene = computed(() => ({ dots: dots.value, selected: selected.value }));
 const byNpsn = computed(() => new Map(rows.value.map((school) => [school.npsn, school])));
 const target = computed(() => byNpsn.value.get(hovered.value?.npsn));
+// The other schools with the same point: only one of them can be picked on the map.
+const together = computed(() => {
+  const open = byNpsn.value.get(selected.value);
+
+  return open?.point
+    ? rows.value.filter(
+        ({ npsn, point }) => npsn !== open.npsn && point?.lat === open.point.lat && point.lng === open.point.lng,
+      )
+    : [];
+});
 const levelOptions = computed(() => {
   const here = new Set(schools.value?.map(({ type }) => type));
 
@@ -145,7 +172,7 @@ const levelOptions = computed(() => {
       ]),
   );
 });
-const isLevel = (value) => value === ALL || value in LEVELS || levelOf(value) !== undefined;
+const isLevel = (value) => value === ALL || Object.hasOwn(LEVELS, value) || levelOf(value) !== undefined;
 const isFiltered = computed(
   () => search.value !== '' || [level, status, grade, district].some(({ value }) => value !== ALL),
 );
@@ -166,6 +193,8 @@ async function select(npsn, block = 'start') {
   selected.value = npsn;
 
   if (!npsn) {
+    flyTo(null);
+
     return;
   }
 
@@ -174,14 +203,7 @@ async function select(npsn, block = 'start') {
     await nextTick();
   }
 
-  const index = rows.value.findIndex((school) => school.npsn === npsn);
-
-  shown.value = Math.max(shown.value, index + 1);
-
-  if (rows.value[index].point) {
-    flyTo(rows.value[index].point);
-  }
-
+  flyTo(byNpsn.value.get(npsn).point);
   await nextTick();
   table.value?.querySelector('.is-selected')?.scrollIntoView({ block });
 }
@@ -197,17 +219,18 @@ const toggle = (npsn) => pick(npsn === selected.value ? '' : npsn, 'nearest');
 useUrlState({
   cari: { state: search, allows: () => true, initial: () => '' },
   jenjang: { state: level, allows: isLevel, initial: () => ALL },
-  status: { state: status, allows: (value) => value in labels.statuses, initial: () => ALL },
+  status: { state: status, allows: (value) => Object.hasOwn(labels.statuses, value), initial: () => ALL },
   akreditasi: { state: grade, allows: (value) => ['A', 'B', 'C', NO_GRADE].includes(value), initial: () => ALL },
   kecamatan: { state: district, allows: (value) => districtNames.has(value), initial: () => ALL },
-  urut: { state: sort, allows: (value) => value in SORTS, initial: () => 'students' },
-  npsn: { state: selected, allows: (value) => /^[A-Z]?\d{6,8}$/.test(value), initial: () => '' },
+  urut: { state: sort, allows: (value) => Object.hasOwn(SORTS, value), initial: () => 'students' },
+  npsn: { state: selected, allows: (value) => NPSN.test(value), initial: () => '' },
 });
 watch([search, level, status, grade, district, sort], () => {
   shown.value = PAGE;
 
   if (schools.value && selected.value && !byNpsn.value.has(selected.value)) {
     selected.value = '';
+    flyTo(null);
   }
 });
 onMounted(load);
@@ -312,7 +335,7 @@ const mapHref = ({ lat, lng }) => `https://www.google.com/maps/search/?api=1&que
               </tr>
             </thead>
             <tbody>
-              <template v-for="school in rows.slice(0, shown)" :key="school.npsn">
+              <template v-for="school in visible" :key="school.npsn">
                 <tr :class="{ 'is-selected': school.npsn === selected }" @click="toggle(school.npsn)">
                   <td>
                     <button
@@ -358,6 +381,15 @@ const mapHref = ({ lat, lng }) => `https://www.google.com/maps/search/?api=1&que
                     </dl>
                     <p v-if="school.students === null" class="muted small">{{ labels.noStudents }}</p>
                     <p class="muted small">{{ labels.places[school.place || 'none'] }}</p>
+                    <p v-if="together.length" class="muted small">
+                      {{ labels.together }}
+                      <template v-for="(other, index) in together" :key="other.npsn"
+                        >{{ index ? ', ' : ''
+                        }}<button class="link" type="button" @click="pick(other.npsn)">
+                          {{ other.name }}
+                        </button></template
+                      >.
+                    </p>
                     <p class="links">
                       <a v-if="school.point" class="btn" :href="mapHref(school.point)" rel="noopener"
                         ><span v-html="icon('map-pin', { size: 15 })"></span>Google Maps</a
@@ -569,8 +601,8 @@ td small {
     grid-row: auto;
   }
 }
-/* A phone has room for the name, the students and the accreditation. The rest is in the details. */
-@media (max-width: 599px) {
+/* A phone, and a list beside the map on a small screen, has room for the name, the students and the accreditation. The rest is in the details. */
+@media (max-width: 599px), (min-width: 900px) and (max-width: 1199px) {
   .col-perClass,
   .col-perTeacher {
     display: none;

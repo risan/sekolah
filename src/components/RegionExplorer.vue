@@ -111,9 +111,9 @@ function toggle(code) {
 }
 
 useUrlState({
-  lihat: { state: measure, allows: (value) => value in MEASURES, initial: () => 'perClass' },
+  lihat: { state: measure, allows: (value) => Object.hasOwn(MEASURES, value), initial: () => 'perClass' },
   jenjang: { state: type, allows: (value) => COMPARED.includes(value), initial: () => COMPARED[0] },
-  daerah: { state: selected, allows: (value) => value in stats, initial: () => '' },
+  daerah: { state: selected, allows: (value) => Object.hasOwn(stats, value), initial: () => '' },
 });
 onMounted(loadBorders);
 </script>

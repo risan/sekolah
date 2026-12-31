@@ -18,8 +18,11 @@ const SHORT = new Map([
   ['mis', ['mi']],
   ['mtss', ['mts']],
   ['mas', ['ma']],
+  ['kabupaten', ['kab']],
 ]);
-const NUMBER = /^[a-z]?\d{6,8}$/;
+/** The national number of a school: "20219327", "P9999001" or "NP822818". */
+export const NPSN = /^[A-Z\d]{8}$/;
+const NUMBER = /^[a-z]{0,2}\d{6,8}$/;
 
 /** The words of a name, the same for "SDN 01 Melong" and "SD Negeri 1 Melong". */
 export const wordsOf = (text) =>
@@ -87,71 +90,73 @@ export function buildIndex(schools, { most = 1500, tooMany = 6000 } = {}) {
   return { files, common };
 }
 
-/** The file with a whole word, or undefined. */
-function fileOf(word, sizes) {
-  for (let length = word.length; length >= 3; length -= 1) {
-    if (word.slice(0, length) in sizes) {
-      return word.slice(0, length);
-    }
-  }
-}
-
-const isPlace = (word) => !['kab', 'kota'].includes(word);
-
 // A number or a type is a whole word: "1" is not 10, and MA is not Malang.
 const WHOLE = /^(?:\d{1,4}|sd|smp|sma|smk|mts|mi|ma|tk)$/;
 const fits = (word, other) => (WHOLE.test(word) ? other === word : other.startsWith(word));
 
-/** The regions that have the most words of the search in their name, such as three of them for "Bandung". */
-export function regionsFor(words, regions) {
-  const scored = regions.map((region) => {
-    const own = wordsOf(region.name).filter(isPlace);
+/** All files with words that start with this one. */
+function filesOf(word, sizes) {
+  const longer = Object.keys(sizes).filter((start) => start.length > word.length && start.startsWith(word));
 
-    return { region, matched: words.filter((word) => word.length >= 4 && own.some((other) => fits(word, other))) };
-  });
-  const most = Math.max(...scored.map(({ matched }) => matched.length));
+  for (let length = word.length; length >= 3; length -= 1) {
+    if (Object.hasOwn(sizes, word.slice(0, length))) {
+      return [word.slice(0, length), ...longer];
+    }
+  }
 
-  return most ? scored.filter(({ matched }) => matched.length === most) : [];
+  return longer;
 }
 
 const MOST_REGIONS = 8;
+// About the size of a region, to compare it with the other files.
+const REGION_SIZE = 1000;
+const MOST_SCHOOLS = 9000;
 
 /**
- * Looks up a school. `load` gets a file: a list of [number, name, type, region code]. Without a word that only some
- * schools have, the answer is `needsMore`. `isPartial` is true when a longer word can find more schools.
+ * Looks up a school. Each word is in the name of the school or of its region, and at least one is in its own name.
+ * `load` gets a file: a list of [number, name, type, region code]. The answer has all schools, or it is `needsMore`.
  */
 export async function findSchools(text, { sizes, common }, regions, load) {
   const words = wordsOf(text);
+  const none = { schools: [], needsMore: false };
   const names = new Map(regions.map((region) => [region.code, wordsOf(region.name)]));
-  const places = regionsFor(words, regions);
-  const placeWords = new Set(places.flatMap(({ matched }) => matched));
-  const usable = words.filter((word) => isIndexed(word) && !common.includes(word) && fileOf(word, sizes));
-  const isKnown = (word) => !isIndexed(word) || common.includes(word) || usable.includes(word) || placeWords.has(word);
+  // The files do not have the common words, and "neger" can still become one.
+  const isOpen = (word) => [...common, ...SHORT.keys()].some((known) => known.startsWith(word));
+  const choices = words
+    .filter((word) => isIndexed(word) && !isOpen(word))
+    .map((word) => {
+      const files = filesOf(word, sizes);
+      const places = regions.filter(({ code }) => names.get(code).some((other) => fits(word, other)));
 
-  if (!words.length || !words.every(isKnown)) {
-    return { schools: [], needsMore: words.length > 0 && words.at(-1).length < 3, isPartial: false };
+      return {
+        files: [...files, ...(words.length > 1 ? places.map(({ code }) => `daerah/${code}`) : [])],
+        places: places.length,
+        size: files.reduce((total, file) => total + sizes[file], 0) + places.length * REGION_SIZE,
+      };
+    });
+
+  if (!words.length || choices.some(({ files }) => !files.length)) {
+    return none;
   }
 
-  const smallest = (list) => list.sort((a, b) => sizes[fileOf(a, sizes)] - sizes[fileOf(b, sizes)])[0];
-  // Every school with a word that is in no region has it in its own name, so one file is enough.
-  const sure = smallest(usable.filter((word) => !placeWords.has(word)));
-  const word = sure ?? smallest(usable);
-  const usesPlaces = !sure && places.length > 0 && places.length <= MOST_REGIONS && words.length > placeWords.size;
+  // Every school that fits has each of the words, so the files of one word are enough.
+  const best = choices
+    .filter(({ places, size }) => places <= MOST_REGIONS && size <= MOST_SCHOOLS)
+    .sort((a, b) => a.size - b.size)[0];
 
-  if (!word && !usesPlaces) {
-    return { schools: [], needsMore: true, isPartial: false };
+  if (!best) {
+    return { schools: [], needsMore: true };
   }
 
-  const lists = await Promise.all([
-    ...(word ? [load(fileOf(word, sizes))] : []),
-    ...(usesPlaces ? places.map(({ region }) => load(`daerah/${region.code}`)) : []),
-  ]);
+  const lists = await Promise.all(best.files.map(load));
   const schools = new Map(
     lists
       .flat()
       .map(([npsn, name, type, code]) => ({ npsn, name, type, code, own: [npsn.toLowerCase(), ...wordsOf(name)] }))
-      .filter(({ own, code }) =>
-        words.every((wanted) => [...own, ...names.get(code)].some((other) => fits(wanted, other))),
+      .filter(
+        ({ own, code }) =>
+          words.every((word) => [...own, ...names.get(code)].some((other) => fits(word, other))) &&
+          words.some((word) => own.some((other) => fits(word, other))),
       )
       .map((school) => [school.npsn, school]),
   );
@@ -163,8 +168,5 @@ export async function findSchools(text, { sizes, common }, regions, load) {
       .sort((a, b) => extra(a) - extra(b) || a.name.localeCompare(b.name) || a.npsn.localeCompare(b.npsn))
       .map(({ npsn, name, type, code }) => ({ npsn, name, type, code })),
     needsMore: false,
-    // The rest of a word that is not finished can be in other files.
-    isPartial:
-      Boolean(word) && Object.keys(sizes).some((start) => start.length > word.length && start.startsWith(word)),
   };
 }

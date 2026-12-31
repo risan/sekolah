@@ -1,8 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import SchoolExplorer from '../../../components/SchoolExplorer.vue';
-import { allStats, districtsOf, madrasahOf, osmOf, regions, schoolsOf, summary } from '../../../lib/data.js';
-import { formatMeasure, formatNumber } from '../../../lib/format.js';
+import { allStats, districtsOf, madrasahOf, osmOf, regions, REVISION, schoolsOf, summary } from '../../../lib/data.js';
+import { formatDate, formatMeasure, formatNumber } from '../../../lib/format.js';
 import { anchor, localePaths, localizeHref } from '../../../lib/i18n.js';
 import { icon } from '../../../lib/icons.js';
 import { COMPARED, levelOf, LEVELS } from '../../../lib/levels.js';
@@ -17,7 +17,7 @@ const number = (value) => (value === null ? '–' : formatNumber(value, locale))
 const schools = schoolsOf(code);
 const stats = allStats().get(code);
 const country = allStats().get('all');
-const students = COMPARED.reduce((total, type) => total + (stats[type].students ?? 0), 0);
+const sumOf = (field) => COMPARED.reduce((total, type) => total + (stats[type][field] ?? 0), 0);
 const madrasah = madrasahOf(code);
 const osm = osmOf(code).map(({ npsn, lat, lng }) => ({ npsn, lat, lng }));
 const points = [...schools, ...osm].filter(({ lat }) => lat);
@@ -33,12 +33,13 @@ const levels = {
 const inLevel = (level) =>
   summary.get(code).filter(({ type }) => levelOf(type) === level).reduce((total, row) => total + Number(row.schools), 0);
 const figures = Object.keys(LEVELS).map((level) => [levels[level], inLevel(level)]).filter(([, count]) => count);
-const lede = m.region_lede({ name, province, count: number(schools.length), students: number(students) });
+const lede = m.region_lede({ name, province, count: number(schools.length), compared: number(sumOf('schools')), counted: number(sumOf('withStudents')), students: number(sumOf('students')) });
 const types = COMPARED.filter((type) => stats[type].schools);
-const names = { perClass: m.per_class(), perTeacher: m.per_teacher(), gradeA: m.grade_a(), private: m.private_share() };
+const names = { perClass: m.per_class(), perTeacher: m.per_teacher(), gradeA: m.grade_a_of(), private: m.private_share() };
 const count = '{count}';
 const labels = {
   locale,
+  revision: REVISION,
   bounds: [edge(Math.min, 'lng'), edge(Math.min, 'lat'), edge(Math.max, 'lng'), edge(Math.max, 'lat')],
   search: m.search_here(),
   level: m.type_label(),
@@ -69,6 +70,7 @@ const labels = {
   address: m.address(),
   noStudents: m.no_students(),
   places: { village: m.place_village(), district: m.place_district(), osm: m.place_osm(), none: m.place_none() },
+  together: m.same_point(),
   dotExact: m.dot_exact(),
   dotDistrict: m.dot_district(),
   ministry: m.ministry_page(),
@@ -119,7 +121,12 @@ const labels = {
         </tr>
         <tr>
           <th scope="row">{m.col_students()}</th>
-          {types.map((type) => <td class="num">{number(stats[type].students)}</td>)}
+          {types.map((type) => (
+            <td class="num">
+              {number(stats[type].students)}
+              {stats[type].withStudents < stats[type].schools && <small>{m.of_schools({ count: number(stats[type].withStudents) })}</small>}
+            </td>
+          ))}
         </tr>
         {Object.entries(MEASURES).map(([measure, { isShare }]) => (
           <tr>
@@ -136,7 +143,7 @@ const labels = {
     </table>
   </div>
   <p class="muted small note">
-    {madrasah.students && `${m.madrasah_note({ count: number(Number(madrasah.students)), name })} `}
+    {madrasah.students && `${m.madrasah_note({ count: number(Number(madrasah.students)), name, date: formatDate(madrasah.date, locale) })} `}
     <Fragment set:html={m.numbers_note({ link: anchor(localizeHref('/sources/', locale), m.sources_title()) })} />
   </p>
 

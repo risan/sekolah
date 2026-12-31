@@ -58,9 +58,13 @@ export function useMap({ canvas, scene, labels, load, onHover, onPick }) {
     map?.remove();
   });
 
+  // Without a point, a map that is still loading stays where it is.
   function flyTo(point) {
     target = point;
-    map?.flyTo(point);
+
+    if (point) {
+      map?.flyTo(point);
+    }
   }
 
   return { theme, noMap, flyTo };

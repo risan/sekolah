@@ -1,8 +1,9 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { unzipSync } from 'fflate';
-import { TOTAL } from '../src/lib/data.js';
+import { countOf, regions, schoolsOf, TOTAL } from '../src/lib/data.js';
 import { bytesOf, FILES, REGION_FILES } from '../src/lib/downloads.js';
+import { NPSN, wordsOf } from '../src/lib/search.js';
 
 // Cloudflare's free plan allows 20,000 files per deployment and 25 MiB per file.
 const MAX_FILES = 19000;
@@ -41,23 +42,59 @@ for (const name of [...FILES, ...REGION_FILES]) {
   check(inZip && bytes.equals(inZip), `${name}.csv in the zip is not the file of data/`);
 }
 
-// The search has every school, and each of its files has as many schools as the list says.
+// The search has every school as it is in `data/`: in the file of its region, and in the files of its number and its name.
+const same = (one, other) => JSON.stringify(one) === JSON.stringify(other);
+const schools = new Map(
+  regions.flatMap(({ code }) => schoolsOf(code).map(({ npsn, name, type }) => [npsn, [npsn, name, type, code]])),
+);
 const { sizes } = JSON.parse(read('cari/index.json'));
-const byName = new Set();
+const byNumber = new Set();
 
-for (const [name, size] of Object.entries(sizes)) {
-  const schools = JSON.parse(read(`cari/${name}.json`));
+for (const [start, size] of Object.entries(sizes)) {
+  const found = JSON.parse(read(`cari/${start}.json`));
 
-  schools.forEach(([npsn]) => byName.add(npsn));
-  check(schools.length === size, `cari/${name}.json has ${schools.length} schools, not ${size}`);
+  check(found.length === size, `cari/${start}.json has ${found.length} schools, not ${size}`);
+
+  for (const school of found) {
+    const words = [school[0].toLowerCase(), ...wordsOf(school[1])];
+
+    check(same(school, schools.get(school[0])), `cari/${start}.json has a wrong ${school[0]}`);
+    check(
+      words.some((word) => word.startsWith(start)),
+      `cari/${start}.json has ${school[0]} without such a word`,
+    );
+
+    if (words[0].startsWith(start)) {
+      byNumber.add(school[0]);
+    }
+  }
 }
 
-const byRegion = new Set(
-  REGION_FILES.flatMap((code) => JSON.parse(read(`cari/daerah/${code}.json`)).map(([npsn]) => npsn)),
+check(schools.size === TOTAL && byNumber.size === TOTAL, `The search finds ${byNumber.size} of ${TOTAL} schools`);
+check(
+  [...schools.keys()].every((npsn) => NPSN.test(npsn)),
+  'A link cannot open every school',
 );
 
-check(byName.size === TOTAL, `The search finds ${byName.size} of ${TOTAL} schools`);
-check(byRegion.size === TOTAL, `The search has ${byRegion.size} of ${TOTAL} schools by region`);
+for (const { code, slug } of regions) {
+  const inRegion = JSON.parse(read(`cari/daerah/${code}.json`));
+  const card = JSON.parse(read(`api/wilayah/${code}.json`));
+
+  check(
+    inRegion.length === countOf(code) &&
+      inRegion.every((school) => school[3] === code && same(school, schools.get(school[0]))),
+    `cari/daerah/${code}.json does not have the schools of ${code}`,
+  );
+  check(
+    card.code === code &&
+      card.url.id === `https://sekolah.datatins.com/daerah/${slug}/` &&
+      card.url.en === `https://sekolah.datatins.com/en/daerah/${slug}/` &&
+      existsSync(path.join(DIST_DIR, `daerah/${slug}/index.html`)) &&
+      card.figures[0].value.en === countOf(code).toLocaleString('en') &&
+      /^\d+\.\d$/.test(card.figures[1].value.en),
+    `api/wilayah/${code}.json is wrong`,
+  );
+}
 
 // Search engines get exactly the pages that have an address of their own.
 const addresses = pages.flatMap(({ html }) => html.match(/(?<=<link rel="canonical" href=")[^"]+/g) ?? []);

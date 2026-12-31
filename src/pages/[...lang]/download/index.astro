@@ -1,8 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { regions, TOTAL } from '../../../lib/data.js';
+import { MADRASAH_DATE, regions, TOTAL } from '../../../lib/data.js';
 import { allZip, bytesOf, FILES } from '../../../lib/downloads.js';
-import { formatBytes, formatNumber } from '../../../lib/format.js';
+import { formatBytes, formatDate, formatNumber } from '../../../lib/format.js';
 import { anchor, localePaths, localizeHref } from '../../../lib/i18n.js';
 import { icon } from '../../../lib/icons.js';
 import * as m from '../../../paraglide/messages.js';
@@ -14,7 +14,7 @@ const downloadIcon = icon('download', { size: 16 });
 const TEXTS = {
   summary: m.csv_summary(),
   'osm-positions': m.csv_osm(),
-  madrasah: m.csv_madrasah(),
+  madrasah: m.csv_madrasah({ date: formatDate(MADRASAH_DATE, locale) }),
   regencies: m.csv_regencies(),
   districts: m.csv_districts(),
   hidden: m.csv_hidden(),

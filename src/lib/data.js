@@ -1,4 +1,5 @@
 // The regions and their schools, at build time.
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { parseCsv } from './csv.js';
@@ -31,9 +32,19 @@ export const OSM_COUNT = [...osm.values()].flat().length;
 
 const madrasah = new Map(read('madrasah.csv').map((row) => [row.regency_code, row]));
 export const madrasahOf = (code) => madrasah.get(code);
+export const MADRASAH_DATE = [...madrasah.values()][0].date;
 
 export const summary = Map.groupBy(read('summary.csv'), (row) => row.regency_code);
 export const countOf = (code) => summary.get(code).reduce((total, { schools }) => total + Number(schools), 0);
+
+// In the addresses of the data that a page loads, so that a browser never mixes the files of two versions.
+const hash = createHash('sha256');
+
+[...regions.map(({ code }) => `schools/${code}.csv`), 'osm-positions.csv'].forEach((file) =>
+  hash.update(readFileSync(path.join(DATA_DIR, file))),
+);
+export const REVISION = hash.digest('hex').slice(0, 10);
+
 export const TOTAL = regions.reduce((total, { code }) => total + countOf(code), 0);
 
 let stats;
