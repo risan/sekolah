@@ -106,15 +106,9 @@ test('refuses an update that differs too much from the published data', () => {
   const before = readCsv(readFileSync('data/summary.csv', 'utf8'));
   const change = (isIn, values) => before.map((row) => (isIn(row) ? { ...row, ...values(row) } : row));
   const isSmallTown = ({ regency_code: code, type }) => code === '11.01' && type === 'SMK';
-  const tiny = (values) => ({ ...before[0], ...none(), regency_code: '36.03', type: 'SPK KB', schools: 4, ...values });
   const none = () => ({ with_students: 0, students: '', classes: '', with_teachers: 0, teachers: '' });
 
   checkChange(before, before);
-  // A real change of one day: a group of four schools.
-  checkChange(
-    [...before, tiny({ with_students: 1, students: 7 })],
-    [...before, tiny({ with_students: 3, students: 46 })],
-  );
   checkChange(
     before,
     change(
@@ -151,6 +145,51 @@ test('refuses an update that differs too much from the published data', () => {
   ]) {
     assert.throws(() => checkChange(before, after), problem);
   }
+});
+
+test('allows only small changes in a small group', () => {
+  const summary = (small, large = {}) => {
+    const row = { regency_code: '11.01', type: 'SD', schools: 9000, with_students: 9000, students: 1e6, classes: 1e5 };
+    const rest = { with_teachers: 9000, teachers: 1e5 };
+
+    return [
+      { ...row, ...rest, ...large },
+      { ...row, regency_code: '11.02', type: 'KB', schools: 20, with_students: 0, students: 0, classes: 0, ...small },
+    ].map((each) => ({ ...each, with_teachers: each.with_teachers ?? 0, teachers: each.teachers ?? 0 }));
+  };
+  const problemsOf = (before, after) => {
+    try {
+      checkChange(before, after);
+
+      return [];
+    } catch (error) {
+      return error.message.split('\n').slice(1, -1);
+    }
+  };
+  const students = (count) => summary({ with_students: 1, students: count });
+  const teachers = (count) => summary({ with_teachers: count ? 1 : 0, teachers: count });
+
+  // 300 students, or a fifth, or five average schools.
+  assert.deepEqual(problemsOf(students(7), students(46)), []);
+  assert.deepEqual(problemsOf(students(7), students(307)), ['KB: 7 students became 307']);
+  assert.deepEqual(problemsOf(students(7), students(308)), [
+    'KB: 7 students became 308',
+    '11.02 KB: 7 students became 308',
+  ]);
+  // The teachers count in schools with teachers, also when no school has students.
+  assert.deepEqual(problemsOf(teachers(2), teachers(0)), []);
+  assert.deepEqual(problemsOf(teachers(2), teachers(1900)), [
+    'KB: 2 teachers became 1900',
+    '11.02 KB: 2 teachers became 1900',
+  ]);
+  // 10% of a type, which is less than 2% of the country here.
+  const type = (count) => summary({ schools: 400, with_students: 400, students: count });
+
+  assert.deepEqual(problemsOf(type(10_000), type(10_900)), []);
+  assert.deepEqual(problemsOf(type(10_000), type(11_100)), ['KB: 10000 students became 11100']);
+  assert.deepEqual(problemsOf(summary({}), summary({}, { students: 1.03e6 })), [
+    'Indonesia: 1000000 students became 1030000',
+  ]);
 });
 
 test('refuses a school that is in two regencies', () => {

@@ -97,6 +97,8 @@ node scripts/images.js    # after a change of the logo or the name
 
 ## Checks, 31 December 2026
 
+Of the first collection, with 557,880 schools. The data changes each month, so its numbers now differ a little.
+
 The ministry publishes [national totals](https://data.kemendikdasmen.go.id) for 2025. Ours are newer and include the international (SPK) schools:
 
 | Type | Our schools | Official | Our students | Official | Difference in students |
