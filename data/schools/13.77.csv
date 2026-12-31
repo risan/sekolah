@@ -1,8 +1,8 @@
 npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
-10307180,SDN 02 KARAN AUR,SD,public,13.77.01,13.77.01.1001,Karan Aur,JLN. SYEKH BURHANUDDIN,A,138,6,8,20261,-0.63675,100.12527,village
-10307183,SDN 18 KARAN AUR,SD,public,13.77.01,13.77.01.1001,Karan Aur,Jl. Nasri Nasar No. 03,B,36,6,8,20261,-0.63483,100.12201,village
-10307422,SD IT NURUL ILMI,SD,private,13.77.01,13.77.01.1001,Karan Aur,Jl. Basuki Rahmat No. 3,B,172,11,12,20261,-0.63900,100.12840,village
-10308547,SMKN 4 PARIAMAN,SMK,public,13.77.01,13.77.01.1001,Karan Aur,JALAN TUANKU NAALI DESA TALUK PARIAMAN KECAMATAN PARIAMAN SELATAN KOTA PARIAMAN,B,457,25,51,20261,,,
+10307180,SDN 02 KARAN AUR,SD,public,13.77.01,13.77.01.1001,Karan Aur,JLN. SYEKH BURHANUDDIN,A,139,6,8,20261,-0.63675,100.12527,village
+10307183,SDN 18 KARAN AUR,SD,public,13.77.01,13.77.01.1001,Karan Aur,Jl. Nasri Nasar No. 03,B,37,6,8,20261,-0.63483,100.12201,village
+10307422,SD IT NURUL ILMI,SD,private,13.77.01,13.77.01.1001,Karan Aur,Jl. Basuki Rahmat No. 3,B,172,10,12,20261,-0.63900,100.12840,village
+10308547,SMKN 4 PARIAMAN,SMK,public,13.77.01,13.77.01.1001,Karan Aur,JALAN TUANKU NAALI DESA TALUK PARIAMAN KECAMATAN PARIAMAN SELATAN KOTA PARIAMAN,B,462,25,51,20261,,,
 10310442,TK SURYA,TK,private,13.77.01,13.77.01.1001,Karan Aur,JL. SYEKH BURHANUDIN NO. 83,B,6,1,1,20261,-0.64010,100.12710,village
 10310580,SMPIT NURUL ILMI,SMP,private,13.77.01,13.77.01.1001,Karan Aur,Jl. Basuki Rahmat No. 3,B,63,3,9,20261,,,
 69947907,TK IT Nurul Ilmi,TK,private,13.77.01,13.77.01.1001,Karan Aur,Jl. Basuki Rahmat No. 3,A,21,2,1,20261,-0.63849,100.12790,village
@@ -12,32 +12,32 @@ K9989756,LKP DNADA,Kursus,private,13.77.01,13.77.01.1001,Karan Aur,JL. SYEKH BUR
 10307300,SMP NEGERI 1 PARIAMAN,SMP,public,13.77.01,13.77.01.1002,Kampung Perak,Jl. M.syafei No. 1 Pariaman,A,494,16,32,20261,-0.62559,100.11830,village
 69852065,KB Aisyiyah Kota Pariaman,KB,private,13.77.01,13.77.01.1002,Kampung Perak,Jl. Bagindo Aziz Chan No. 48,B,21,2,2,20261,-0.62940,100.11920,village
 70012463,MAS TI AL JAMILIYAH,MA,private,13.77.01,13.77.01.1002,Kampung Perak,Jl. Syekh M. Jamil Komplek Mesjid Raya Kota Pariaman,B,,,,20261,-0.62840,100.11980,village
-10307198,SDN 13 LOHONG,SD,public,13.77.01,13.77.01.1003,Lohong,Lohong,C,80,6,9,20261,-0.63235,100.12352,village
-69968070,KB SAMARA,KB,private,13.77.01,13.77.01.1003,Lohong,Jl. Bagindo Aziz Chan No. 140 Lohong,B,27,2,3,20261,-0.63210,100.12180,village
+10307198,SDN 13 LOHONG,SD,public,13.77.01,13.77.01.1003,Lohong,Lohong,C,79,6,9,20261,-0.63235,100.12352,village
+69968070,KB SAMARA,KB,private,13.77.01,13.77.01.1003,Lohong,Jl. Bagindo Aziz Chan No. 140 Lohong,B,31,2,3,20261,-0.63210,100.12180,village
 K5665317,LKP Evi Salon,Kursus,private,13.77.01,13.77.01.1003,Lohong,Jl. Sam Ratulangi No. 2 Pariaman,C,,,,20261,,,
 K5667763,LKP Trivi.Com,Kursus,private,13.77.01,13.77.01.1003,Lohong,Jl. M Yamin No. 15 Lohong,C,,,,20261,,,
-P9963035,SKB KOTA PARIAMAN,SKB,public,13.77.01,13.77.01.1003,Lohong,Jl. M. Yamin No 9 Kel. Lohong Pariaman,B,472,22,22,20261,-0.63220,100.12350,village
+P9963035,SKB KOTA PARIAMAN,SKB,public,13.77.01,13.77.01.1003,Lohong,Jl. M. Yamin No 9 Kel. Lohong Pariaman,B,488,22,22,20261,-0.63220,100.12350,village
 10308530,TK AISYIYAH BUSTANUL ATHFAL PARIAMAN,TK,private,13.77.01,13.77.01.1004,Pasir,IRJAMALUDDIN RASYAD NO. 48,B,15,1,1,20261,-0.62896,100.11885,district
 10308536,TK PLUS ACE,TK,private,13.77.01,13.77.01.1004,Pasir,PASIR PAUH,B,10,2,2,20261,,,
 69852066,KB Fatimah Azzahra,KB,private,13.77.01,13.77.01.1004,Pasir,Jl. Tugu Perjuangan 45 No. 46,A,82,8,9,20261,,,
-69955021,KB Nurul Bahari,KB,private,13.77.01,13.77.01.1004,Pasir,Jl. Nasri Nasar No. 61 Kel. Pasir,C,7,2,2,20261,,,
+69955021,KB Nurul Bahari,KB,private,13.77.01,13.77.01.1004,Pasir,Jl. Nasri Nasar No. 61 Kel. Pasir,C,6,1,2,20261,,,
 69968072,KB Nuurus Salaam,KB,private,13.77.01,13.77.01.1004,Pasir,Jl. Ir. Jamaluddin Kel. Psir,B,19,2,2,20261,-0.62660,100.11620,village
 K5665296,LKP MODEVAK KARYAWATI,Kursus,private,13.77.01,13.77.01.1004,Pasir,"Jl.St.Syahrir No.115A Kel.Pasir Kec.Pariaman Tengah Kota Pariaman, 25513",B,,,,20261,-0.62681,100.11680,village
 K5665302,LKP Aziz Chan (Ace) Pariaman,Kursus,private,13.77.01,13.77.01.1004,Pasir,Komp. ACE Pasar Pariaman Kec.Pariaman Tengah Kota.Pariaman Sumatera Barat,,,,,20261,,,
-10307166,SDN 05 KAMPUNG PONDOK,SD,public,13.77.01,13.77.01.1005,Kampung Pondok,Kampung Pondok,B,109,6,7,20261,-0.62185,100.11890,village
+10307166,SDN 05 KAMPUNG PONDOK,SD,public,13.77.01,13.77.01.1005,Kampung Pondok,Kampung Pondok,B,110,6,7,20261,-0.62185,100.11890,village
 10310438,TK ALFAUZAN,TK,private,13.77.01,13.77.01.1005,Kampung Pondok,JL. DIPONEGORO NO. 53,B,21,2,1,20261,-0.62100,100.12020,village
 10311177,MTSS YDSI IC,MTs,private,13.77.01,13.77.01.1005,Kampung Pondok,JL. KI HAJAR DEWANTORO,C,,,,20261,-0.63145,100.12733,district
-10307423,SLBN 2 PARIAMAN,SLB,public,13.77.01,13.77.01.1006,Pondok Ii,Jl. A. Yani,A,67,26,22,20261,-0.62470,100.11930,village
+10307423,SLBN 2 PARIAMAN,SLB,public,13.77.01,13.77.01.1006,Pondok Ii,Jl. A. Yani,A,68,26,22,20261,-0.62470,100.11930,village
 10308522,TK NEGERI PEMBINA,TK,public,13.77.01,13.77.01.1006,Pondok Ii,SB. ALAMSYAH NO. 57,A,104,7,7,20261,,,
-69925682,KB Zam-Zam,KB,private,13.77.01,13.77.01.1006,Pondok Ii,"Jl.S.B.Alamsyah, Kec.Pariaman Tengah, Kota Pariaman",B,36,5,5,20261,-0.62660,100.12000,village
-70029464,TK ZAM-ZAM,TK,private,13.77.01,13.77.01.1006,Pondok Ii,"Jl. S.B Alamsyah, Kel. Pondok II,Kec. Pariaman Tengah Kota Pariaman",B,36,4,4,20261,-0.62640,100.12010,village
+69925682,KB Zam-Zam,KB,private,13.77.01,13.77.01.1006,Pondok Ii,"Jl.S.B.Alamsyah, Kec.Pariaman Tengah, Kota Pariaman",B,35,5,6,20261,-0.62660,100.12000,village
+70029464,TK ZAM-ZAM,TK,private,13.77.01,13.77.01.1006,Pondok Ii,"Jl. S.B Alamsyah, Kel. Pondok II,Kec. Pariaman Tengah Kota Pariaman",B,35,4,4,20261,-0.62640,100.12010,village
 K9998494,LKP PUSAT PENDIDIKAN MARDATILLAH,Kursus,private,13.77.01,13.77.01.1006,Pondok Ii,Jl.Jendral Sudirman No. 24,,,,,20261,,,
 10307158,SDN 08 KAMPUNG JAWA I,SD,public,13.77.01,13.77.01.1007,Kampung Jawa I,Jln Pahlawan no 47 Kp. Jawa I Kecamatan Pariaman Tengah,A,344,12,16,20261,-0.62363,100.12344,village
 10307189,SDN 01 KAMPUNG JAWA I,SD,public,13.77.01,13.77.01.1007,Kampung Jawa I,JL. TUGU PERJUANGAN 45 PARIAMAN,A,154,6,8,20261,-0.62425,100.11885,village
-10307438,SMKS PLUS BNM PARIAMAN,SMK,private,13.77.01,13.77.01.1007,Kampung Jawa I,PAHLAWAN NO. 52 A PARIAMAN,B,48,4,12,20261,-0.62410,100.12430,village
-10308527,TK HABIBI,TK,private,13.77.01,13.77.01.1007,Kampung Jawa I,PAHLAWAN NO. 42,B,57,4,4,20261,,,
+10307438,SMKS PLUS BNM PARIAMAN,SMK,private,13.77.01,13.77.01.1007,Kampung Jawa I,PAHLAWAN NO. 52 A PARIAMAN,B,50,4,12,20261,-0.62410,100.12430,village
+10308527,TK HABIBI,TK,private,13.77.01,13.77.01.1007,Kampung Jawa I,PAHLAWAN NO. 42,B,58,4,4,20261,,,
 70004361,SDIT Daarul Falaah,SD,private,13.77.01,13.77.01.1007,Kampung Jawa I,Jl. Pahlawan 63 Kampung Jawa 1,C,102,6,7,20261,-0.63630,100.13370,district
-10306467,SDN 07 KAMPUNG JAWA II,SD,public,13.77.01,13.77.01.1008,Kampung Jawa Ii,Kampung Jawa II,A,169,7,9,20261,-0.61260,100.13160,district
+10306467,SDN 07 KAMPUNG JAWA II,SD,public,13.77.01,13.77.01.1008,Kampung Jawa Ii,Kampung Jawa II,A,170,7,9,20261,-0.61260,100.13160,district
 10308528,TK KEMALA BHAYANGKARI,TK,private,13.77.01,13.77.01.1008,Kampung Jawa Ii,PAHLAWAN NO. 106,B,52,3,3,20261,-0.62360,100.12860,district
 69964223,KB ISTIQAMAH,KB,private,13.77.01,13.77.01.1009,Alai Gelombang,Jl. Sudirman No.219 A Alai Gelombang,C,,,2,20261,,,
 70000557,TK PLUS KEMBANG HARAPAN,TK,private,13.77.01,13.77.01.1009,Alai Gelombang,Jl. Imam Bonjol Alai Gelombang Depan Pengadilan Pariaman,B,26,2,2,20261,-0.62800,100.13500,village
@@ -45,70 +45,70 @@ K9990177,SEMPOA SIP,Kursus,private,13.77.01,13.77.01.1009,Alai Gelombang,Jl. Ima
 69958997,TK IT At-Tin,TK,private,13.77.01,13.77.01.1011,Jawi-Jawi Ii,Jl. Sudirman No. 90,B,152,8,8,20261,,,
 69730763,RA/BA/TA RAUDHATUL JANNAH,RA,private,13.77.01,13.77.01.1012,Jalan Baru,"JL. IMAM BONJOL, LAPAI CIMPARUH KECAMATAN PARIAMAN TENGAH",C,,,,20261,-0.62541,100.14580,district
 10307434,SDN 15 JALAN KERETA API,SD,public,13.77.01,13.77.01.1014,Jalan Kereta Api,Jln. Abdul Muis No. 30,B,131,6,7,20261,-0.63114,100.13396,village
-10310579,SD IT MUTIARA,SD,private,13.77.01,13.77.01.1014,Jalan Kereta Api,Jl. Abdul Muis,B,634,24,31,20261,-0.63419,100.13559,village
-10310695,SLBN 1 PARIAMAN,SLB,public,13.77.01,13.77.01.1014,Jalan Kereta Api,"Jl. H. Agus Salim, Gang Kehakiman",A,105,27,26,20261,-0.63340,100.13160,village
-69820114,SDN 21 JALAN KERETA API,SD,public,13.77.01,13.77.01.1014,Jalan Kereta Api,JL. KERETA API,C,174,7,9,20261,-0.63293,100.13139,village
+10310579,SD IT MUTIARA,SD,private,13.77.01,13.77.01.1014,Jalan Kereta Api,Jl. Abdul Muis,B,635,24,31,20261,-0.63419,100.13559,village
+10310695,SLBN 1 PARIAMAN,SLB,public,13.77.01,13.77.01.1014,Jalan Kereta Api,"Jl. H. Agus Salim, Gang Kehakiman",A,112,27,26,20261,-0.63340,100.13160,village
+69820114,SDN 21 JALAN KERETA API,SD,public,13.77.01,13.77.01.1014,Jalan Kereta Api,JL. KERETA API,C,176,7,9,20261,-0.63293,100.13139,village
 69852144,SPS Nurul Jannah Palak,SPS,private,13.77.01,13.77.01.1014,Jalan Kereta Api,Jalan Pamuncak Ahmad,B,36,3,6,20261,-0.62930,100.13480,district
 69966254,TKIT MUTIARA,TK,private,13.77.01,13.77.01.1014,Jalan Kereta Api,Jl. Abdul Muis,B,54,5,7,20261,-0.63420,100.13560,village
 K5665294,LKP PariamanS Education Center (Paramec),Kursus,private,13.77.01,13.77.01.1014,Jalan Kereta Api,Jl. Diponegoro No.37/52 Kp.Pondok Kec.Pariaman Tengah Kota.Pariaman Sumatera Ba,,,,,20261,,,
-69991334,SMA TAHFIDZUL QURAN ISLAM TERPADU SAHABAT CENDIKIA,SMA,private,13.77.01,13.77.01.1015,Ujung Batung,Jl. Lareh Muhammad Ali No. 03,B,15,3,10,20261,-0.63430,100.13720,village
+69991334,SMA TAHFIDZUL QURAN ISLAM TERPADU SAHABAT CENDIKIA,SMA,private,13.77.01,13.77.01.1015,Ujung Batung,Jl. Lareh Muhammad Ali No. 03,B,16,3,10,20261,-0.63430,100.13720,village
 70003771,SMP-TQIT Sahabat Cendikia,SMP,private,13.77.01,13.77.01.1015,Ujung Batung,Jl. Lareh Muhammad Ali No. 03 Kel. Ujung Batung Kec. Pariaman Tengah Kota Pariam,C,45,3,7,20261,-0.63400,100.13740,village
-70034711,KB MUHAMMAD AL-FATIH,KB,private,13.77.01,13.77.01.1015,Ujung Batung,Jl Abdul Murad No.40 Kel.Ujung Batung,B,14,3,3,20261,,,
+70034711,KB MUHAMMAD AL-FATIH,KB,private,13.77.01,13.77.01.1015,Ujung Batung,Jl Abdul Murad No.40 Kel.Ujung Batung,B,13,3,3,20261,,,
 70057197,TKIT Muhammad Al Fatih,TK,private,13.77.01,13.77.01.1015,Ujung Batung,Jl. Abdul Rahman Murad No. 40,,14,1,1,20261,,,
-70064539,TK Pelita Hati Pariaman,TK,private,13.77.01,13.77.01.1015,Ujung Batung,Jl. Abdul Rahman Murad No. 27,,16,1,1,20261,,,
-10307172,SDN 10 JATI HILIR,SD,public,13.77.01,13.77.01.1016,Jati Hilir,Jln. Fatahillah,B,114,6,8,20261,-0.61449,100.13702,village
-10310726,SMP IT MUTIARA,SMP,private,13.77.01,13.77.01.1016,Jati Hilir,Jl. Fatahillah Ganting Jati Hilir,B,94,5,10,20261,-0.61350,100.13240,village
+70064539,TK Pelita Hati Pariaman,TK,private,13.77.01,13.77.01.1015,Ujung Batung,Jl. Abdul Rahman Murad No. 27,,15,1,1,20261,,,
+10307172,SDN 10 JATI HILIR,SD,public,13.77.01,13.77.01.1016,Jati Hilir,Jln. Fatahillah,B,113,6,8,20261,-0.61449,100.13702,village
+10310726,SMP IT MUTIARA,SMP,private,13.77.01,13.77.01.1016,Jati Hilir,Jl. Fatahillah Ganting Jati Hilir,B,93,5,10,20261,-0.61350,100.13240,village
 69962260,SPS Bintang Kecil,SPS,private,13.77.01,13.77.01.1016,Jati Hilir,Jl. Sentot Alibasa Jati Hilir,C,25,2,2,20261,-0.61630,100.13730,village
 70012754,RA CITRA ISLAMI,RA,private,13.77.01,13.77.01.1016,Jati Hilir,Jl. Cut Nyak Dien Komplek Perumahan Jati Raya Indah,B,,,,20261,,,
 70057235,SDIT MUHAMMAD AL FATIH KOTA PARIAMAN,SD,private,13.77.01,13.77.01.1016,Jati Hilir,Jl. Sentot Ali Basa No.5 Komplek Mushalla Al Ikhlas Kelurahan Jati Hilir Pariama,,15,3,4,20261,-0.61620,100.13640,village
 10307151,SDN 03 PAUH BARAT,SD,public,13.77.01,13.77.01.2017,Pauh Barat,Jln.Tan Malaka,B,79,6,8,20261,-0.61529,100.11618,village
 10307171,SDN 09 PAUH BARAT,SD,public,13.77.01,13.77.01.2017,Pauh Barat,Jln. Tan Malaka,A,34,6,8,20261,-0.62246,100.11691,village
-10307426,SDN 11 PAUH BARAT,SD,public,13.77.01,13.77.01.2017,Pauh Barat,Jl. Tan Malaka Pauh Barat,B,68,6,8,20261,-0.61524,100.11653,village
+10307426,SDN 11 PAUH BARAT,SD,public,13.77.01,13.77.01.2017,Pauh Barat,Jl. Tan Malaka Pauh Barat,B,69,6,8,20261,-0.61524,100.11653,village
 10310445,TK TRIMURNI,TK,private,13.77.01,13.77.01.2017,Pauh Barat,JL. SYEKH ABDUL ARIEF NO. 31,C,10,2,3,20261,-0.61390,100.11620,village
 60725143,MTsN 1 Kota Pariaman,MTs,public,13.77.01,13.77.01.2017,Pauh Barat,JL. TAN MALAKA DESA PASIR PAUH,A,,,,20261,,,
 K5665315,LKP Mode Vak Asni,Kursus,private,13.77.01,13.77.01.2017,Pauh Barat,Jl. Wr. Supratman No. 45 Pariaman Tengah,C,,,,20261,-0.61154,100.11825,village
 K9996571,LKP DELTA,Kursus,private,13.77.01,13.77.01.2017,Pauh Barat,Jl. Nan Tongga No.13 Pauh Barat,,,,,20261,,,
-10307199,SDN 14 PAUH TIMUR,SD,public,13.77.01,13.77.01.2018,Pauh Timur,PAUH TIMUR,B,79,6,8,20261,-0.60676,100.12114,village
+10307199,SDN 14 PAUH TIMUR,SD,public,13.77.01,13.77.01.2018,Pauh Timur,PAUH TIMUR,B,81,6,8,20261,-0.60676,100.12114,village
 69852076,KB Ar-Rafi ah,KB,private,13.77.01,13.77.01.2018,Pauh Timur,JL. Bundo Kanduang Koto Mandakek,B,26,3,4,20261,,,
-69922518,SD IT IBNU ABBAS,SD,private,13.77.01,13.77.01.2018,Pauh Timur,SD IT IBNU ABBAS,C,334,13,14,20261,-0.60927,100.12091,village
-70040980,TK CAHAYA HAFIDZAH,TK,private,13.77.01,13.77.01.2018,Pauh Timur,Perumahan Pauh Garden City Blok A No. 1 Koto Mandakek Pauh Timur,B,18,2,2,20261,-0.60780,100.11890,district
-P9997089,PKBM ABDULLAH BIN ABBAS,PKBM,private,13.77.01,13.77.01.2018,Pauh Timur,,B,135,11,6,20261,,,
-10307303,SMP NEGERI 4 PARIAMAN,SMP,public,13.77.01,13.77.01.2019,Rawang,Jl. Ra. Kartini No. 15 Pariaman,A,396,14,32,20261,-0.62146,100.12354,village
-10307310,SMAN 2 PARIAMAN,SMA,public,13.77.01,13.77.01.2019,Rawang,JL. R.A. KARTINI NO.75 PARIAMAN,A,913,26,50,20261,-0.62035,100.12527,village
-10307424,SDN 04 RAWANG,SD,public,13.77.01,13.77.01.2019,Rawang,Rawang,A,132,6,8,20261,-0.62255,100.12430,village
+69922518,SD IT IBNU ABBAS,SD,private,13.77.01,13.77.01.2018,Pauh Timur,SD IT IBNU ABBAS,C,335,13,15,20261,-0.60927,100.12091,village
+70040980,TK CAHAYA HAFIDZAH,TK,private,13.77.01,13.77.01.2018,Pauh Timur,Perumahan Pauh Garden City Blok A No. 1 Koto Mandakek Pauh Timur,B,17,2,2,20261,-0.60780,100.11890,district
+P9997089,PKBM ABDULLAH BIN ABBAS,PKBM,private,13.77.01,13.77.01.2018,Pauh Timur,,B,137,11,9,20261,,,
+10307303,SMP NEGERI 4 PARIAMAN,SMP,public,13.77.01,13.77.01.2019,Rawang,Jl. Ra. Kartini No. 15 Pariaman,A,399,14,32,20261,-0.62146,100.12354,village
+10307310,SMAN 2 PARIAMAN,SMA,public,13.77.01,13.77.01.2019,Rawang,JL. R.A. KARTINI NO.75 PARIAMAN,A,911,26,50,20261,-0.62035,100.12527,village
+10307424,SDN 04 RAWANG,SD,public,13.77.01,13.77.01.2019,Rawang,Rawang,A,133,6,8,20261,-0.62255,100.12430,village
 69852077,KB Amanah,KB,private,13.77.01,13.77.01.2019,Rawang,Jl. Cut Nyak Dien,A,22,2,2,20261,-0.61360,100.12700,district
-70047596,KB UMMU AIMAN,KB,private,13.77.01,13.77.01.2019,Rawang,Jl Dewi Sartika No. 101,C,25,2,2,20261,,,
+70047596,KB UMMU AIMAN,KB,private,13.77.01,13.77.01.2019,Rawang,Jl Dewi Sartika No. 101,C,27,2,2,20261,,,
 10263759,MAS Ydsi Ic,MA,private,13.77.01,13.77.01.2020,Kampung Baru,Jl. H. Agus Salim No. 08 Desa Kampung Baru,B,,,,20261,-0.63260,100.12820,village
-10307205,SDN 17 KAMPUNG BARU,SD,public,13.77.01,13.77.01.2020,Kampung Baru,Kampung Baru,B,319,12,15,20261,-0.62933,100.12520,village
-10307301,SMP NEGERI 2 PARIAMAN,SMP,public,13.77.01,13.77.01.2020,Kampung Baru,Jl. Dr. M. Djamil No.7a Kampung Baru Pariaman Tengah,A,624,20,42,20261,-0.63000,100.12630,village
-10307309,SMAN 1 PARIAMAN,SMA,public,13.77.01,13.77.01.2020,Kampung Baru,JL. PROF. M. YAMIN SH NO. 38,A,983,27,53,20261,-0.63023,100.12858,village
-10307418,SMAS MANUNGGAL BHAKTI,SMA,private,13.77.01,13.77.01.2020,Kampung Baru,JLN. KI HAJAR DEWANTORO NO. 1,B,54,3,11,20261,-0.63188,100.12821,village
-10307421,SMKN 2 PARIAMAN,SMK,public,13.77.01,13.77.01.2020,Kampung Baru,JL. SAM RATULANGI NO. 11 PARIAMAN,A,1178,36,69,20261,-0.63349,100.12758,village
-10307433,SDN 19 KAMPUNG BARU,SD,public,13.77.01,13.77.01.2020,Kampung Baru,Jl. H. Agus Salim No. 1 Pariaman,A,339,12,16,20261,-0.63316,100.12835,village
+10307205,SDN 17 KAMPUNG BARU,SD,public,13.77.01,13.77.01.2020,Kampung Baru,Kampung Baru,B,318,12,15,20261,-0.62933,100.12520,village
+10307301,SMP NEGERI 2 PARIAMAN,SMP,public,13.77.01,13.77.01.2020,Kampung Baru,Jl. Dr. M. Djamil No.7a Kampung Baru Pariaman Tengah,A,622,20,42,20261,-0.63000,100.12630,village
+10307309,SMAN 1 PARIAMAN,SMA,public,13.77.01,13.77.01.2020,Kampung Baru,JL. PROF. M. YAMIN SH NO. 38,A,982,27,53,20261,-0.63023,100.12858,village
+10307418,SMAS MANUNGGAL BHAKTI,SMA,private,13.77.01,13.77.01.2020,Kampung Baru,JLN. KI HAJAR DEWANTORO NO. 1,B,59,3,13,20261,-0.63188,100.12821,village
+10307421,SMKN 2 PARIAMAN,SMK,public,13.77.01,13.77.01.2020,Kampung Baru,JL. SAM RATULANGI NO. 11 PARIAMAN,A,1171,36,69,20261,-0.63349,100.12758,village
+10307433,SDN 19 KAMPUNG BARU,SD,public,13.77.01,13.77.01.2020,Kampung Baru,Jl. H. Agus Salim No. 1 Pariaman,A,337,12,16,20261,-0.63316,100.12835,village
 69852147,KB Simungil Tersenyum,SPS,private,13.77.01,13.77.01.2020,Kampung Baru,H. Agussalim No. 60 A,C,11,2,3,20261,-0.63520,100.13070,village
 69918497,TK Ananda,TK,private,13.77.01,13.77.01.2020,Kampung Baru,Jl. Syamratulangi No. 28,C,7,1,1,20261,-0.63560,100.12850,village
 69918976,TK Kartika 1 - 59,TK,private,13.77.01,13.77.01.2020,Kampung Baru,Jl. M. Yamin No. 36,A,59,5,5,20261,-0.63016,100.12540,village
 70029803,RA Al Ikhlas DWP Kankemenag Kota Pariaman,RA,private,13.77.01,13.77.01.2020,Kampung Baru,Jl. Rohana Kudus No. 1,C,,,,20261,,,
 K5665316,LKP Cahaya Komputer,Kursus,private,13.77.01,13.77.01.2020,Kampung Baru,Jl. Syamratulangi No. 1 Kp. Baru Kota Pariaman,B,,,,20261,,,
-10107206,SDN 16 CIMPARUH,SD,public,13.77.01,13.77.01.2021,Cimparuh,Jl.Muh Ali,B,45,6,8,20261,-0.63177,100.14129,village
+10107206,SDN 16 CIMPARUH,SD,public,13.77.01,13.77.01.2021,Cimparuh,Jl.Muh Ali,B,46,6,8,20261,-0.63177,100.14129,village
 10307175,SDN 06 CIMPARUH,SD,public,13.77.01,13.77.01.2021,Cimparuh,Lapai,B,87,6,8,20261,-0.62747,100.14563,village
 10307197,SDN 12 CIMPARUH,SD,public,13.77.01,13.77.01.2021,Cimparuh,"Jl. Imam Bonjol, Cimparuh lapai , kota Pariaman",B,57,6,8,20261,-0.62740,100.14540,village
 10308523,TK RAUDHATUL JANNAH,TK,private,13.77.01,13.77.01.2021,Cimparuh,IMAM BONJOL NO. 88,B,16,2,2,20261,-0.62579,100.14588,village
-10310879,SLB AUTIS BIMA PARIAMAN,SLB,private,13.77.01,13.77.01.2021,Cimparuh,Jalan Imam Bonjol no 22,C,21,8,5,20261,-0.62810,100.13970,village
-69852058,KB Primadona,KB,private,13.77.01,13.77.01.2021,Cimparuh,Jl. Imam Bonjol Dusun Kp. Tangah Desa Cimparuh,B,11,2,3,20261,,,
+10310879,SLB AUTIS BIMA PARIAMAN,SLB,private,13.77.01,13.77.01.2021,Cimparuh,Jalan Imam Bonjol no 22,C,20,8,5,20261,-0.62810,100.13970,village
+69852058,KB Primadona,KB,private,13.77.01,13.77.01.2021,Cimparuh,Jl. Imam Bonjol Dusun Kp. Tangah Desa Cimparuh,B,10,2,3,20261,,,
 70013981,KB Taman Firdaus,KB,private,13.77.01,13.77.01.2021,Cimparuh,Jl. Ir Soekarno Hatta No. 121 Lapai Cimparuh,C,20,2,2,20261,,,
-70014424,SDIT Chadidjah,SD,private,13.77.01,13.77.01.2021,Cimparuh,Jl. Imam Bonjol No. 15 Desa Cimparuh Pariaman,B,160,8,10,20261,-0.62912,100.14466,village
+70014424,SDIT Chadidjah,SD,private,13.77.01,13.77.01.2021,Cimparuh,Jl. Imam Bonjol No. 15 Desa Cimparuh Pariaman,B,159,8,10,20261,-0.62912,100.14466,village
 P2964974,PKBM Primadona,PKBM,private,13.77.01,13.77.01.2021,Cimparuh,Dusun Kp. Tangah Desa Cimparuh,C,50,6,7,20261,-0.62910,100.14460,village
-69852079,KB Cahaya Ibu,KB,private,13.77.01,13.77.01.2025,Jati Mudik,Jl. Sisingamangaraja No.44,C,34,3,3,20261,-0.61443,100.14144,village
+69852079,KB Cahaya Ibu,KB,private,13.77.01,13.77.01.2025,Jati Mudik,Jl. Sisingamangaraja No.44,C,33,3,3,20261,-0.61443,100.14144,village
 70051640,TK Quran Brilliant School,TK,private,13.77.01,13.77.01.2025,Jati Mudik,Jl. Wolter Monginsidi,B,12,1,1,20261,,,
 10307193,SDN 15 AMPALU,SD,public,13.77.02,13.77.02.2005,Ampalu,Ampalu,A,217,10,15,20261,-0.60346,100.11541,village
 69899616,SMKS Global Pariaman,SMK,private,13.77.02,13.77.02.2005,Ampalu,Jl. Syech Abdul Arief,C,34,3,7,20261,-0.60813,100.11372,village
-70014657,SMPIT ATTIN SUMBAR,SMP,private,13.77.02,13.77.02.2005,Ampalu,Jl. WR. Supratman Komp. Mesjid An-Nur,A,162,6,10,20261,-0.60679,100.11597,village
+70014657,SMPIT ATTIN SUMBAR,SMP,private,13.77.02,13.77.02.2005,Ampalu,Jl. WR. Supratman Komp. Mesjid An-Nur,A,161,6,11,20261,-0.60679,100.11597,village
 70030703,KB AR-RUM,KB,private,13.77.02,13.77.02.2005,Ampalu,Jl. Syech Abdul Arief,B,36,3,3,20261,,,
 70041828,TK AR-RUM,TK,private,13.77.02,13.77.02.2005,Ampalu,Jl. Syekh Abdul Arief Desa Ampalu,B,29,2,1,20261,-0.60720,100.11360,village
-70056909,SEKOLAH MENENGAH ATAS ISLAM TERPADU (SMA IT) ATTIN SUMBAR,SMA,private,13.77.02,13.77.02.2005,Ampalu,JL. WR. Supratman Komplek Mesjid An-Nur,,29,2,2,20261,,,
+70056909,SEKOLAH MENENGAH ATAS ISLAM TERPADU (SMA IT) ATTIN SUMBAR,SMA,private,13.77.02,13.77.02.2005,Ampalu,JL. WR. Supratman Komplek Mesjid An-Nur,,29,2,3,20261,,,
 70063781,TK Cahaya Arafah,TK,private,13.77.02,13.77.02.2005,Ampalu,Jl. Cindur Mato,,14,1,1,20261,,,
-10307163,SDN 08 APAR,SD,public,13.77.02,13.77.02.2006,Apar,Jln. Siti Manggopoh,B,141,6,7,20261,-0.59597,100.11101,village
+10307163,SDN 08 APAR,SD,public,13.77.02,13.77.02.2006,Apar,Jln. Siti Manggopoh,B,142,6,7,20261,-0.59597,100.11101,village
 10308542,TK AISYIYAH SIMPANG APAR,TK,private,13.77.02,13.77.02.2006,Apar,WAHIDIN,B,26,2,2,20261,-0.59875,100.11267,village
 10307194,SDN 14 CUBADAK AIR SELATAN,SD,public,13.77.02,13.77.02.2008,Cubadak Air Selatan,Cubadak Air Selatan,B,37,6,9,20261,-0.58820,100.12465,village
 69852100,KB Sehati,KB,private,13.77.02,13.77.02.2008,Cubadak Air Selatan,Jl. Desa Alai,C,23,2,2,20261,-0.58640,100.12880,village
@@ -118,50 +118,50 @@ P2964974,PKBM Primadona,PKBM,private,13.77.01,13.77.01.2021,Cimparuh,Dusun Kp. T
 10307204,SDN 21 SIKAPAK BARAT,SD,public,13.77.02,13.77.02.2009,Sikapak Barat,Sikapak,B,29,6,8,20261,-0.58371,100.12556,village
 10308540,TK HARAPAN BANGSA,TK,private,13.77.02,13.77.02.2009,Sikapak Barat,SYAMSUDIN MANGAN,B,32,3,3,20261,-0.57730,100.12840,village
 69852121,KB Buah Hati Mama,KB,private,13.77.02,13.77.02.2009,Sikapak Barat,Sikapak Mudik,B,30,3,3,20261,,,
-69948910,SMP IT Al FURQAN,SMP,private,13.77.02,13.77.02.2009,Sikapak Barat,JL. SYAMSUDDIN MANGAN,C,14,3,10,20261,-0.57650,100.12720,village
+69948910,SMP IT Al FURQAN,SMP,private,13.77.02,13.77.02.2009,Sikapak Barat,JL. SYAMSUDDIN MANGAN,C,15,3,10,20261,-0.57650,100.12720,village
 10307196,SDN 16 SIKAPAK TIMUR,SD,public,13.77.02,13.77.02.2010,Sikapak Timur,JALAN GANDORIAH PADANG KUNIK,B,53,6,8,20261,-0.57680,100.13716,village
 69852151,SPS Babussalam,SPS,private,13.77.02,13.77.02.2010,Sikapak Timur,Padang Kunik,B,19,2,2,20261,,,
 70050351,TK PKK Sikatim,TK,private,13.77.02,13.77.02.2010,Sikapak Timur,Jalan Gandoriah,B,19,2,2,20261,,,
 10307181,SDN 22 MANGGUNG,SD,public,13.77.02,13.77.02.2011,Manggung,Jl. Siti Manggopoh,A,104,6,8,20261,-0.58817,100.10358,village
-10307306,SMP NEGERI 7 PARIAMAN,SMP,public,13.77.02,13.77.02.2011,Manggung,Jl.Siti Manggopoh,A,425,14,29,20261,-0.58871,100.10507,village
-10307439,SMKN 3 PARIAMAN,SMK,public,13.77.02,13.77.02.2011,Manggung,JL. SITI MANGGOPOH,A,1306,41,85,20261,-0.59525,100.10731,village
-69852098,KB Ma arif Azzarah Manggung,KB,private,13.77.02,13.77.02.2011,Manggung,Jl. Siti Manggopoh Desa Manggung Kec.Pariaman Utara Kota Pariaman,B,21,4,4,20261,-0.58920,100.10460,village
-10307178,SDN 11 CUBADAK AIR UTARA,SD,public,13.77.02,13.77.02.2012,Cubadak Air Utara,Sirambang,B,57,6,7,20261,-0.56925,100.11391,village
+10307306,SMP NEGERI 7 PARIAMAN,SMP,public,13.77.02,13.77.02.2011,Manggung,Jl.Siti Manggopoh,A,428,14,29,20261,-0.58871,100.10507,village
+10307439,SMKN 3 PARIAMAN,SMK,public,13.77.02,13.77.02.2011,Manggung,JL. SITI MANGGOPOH,A,1303,41,85,20261,-0.59525,100.10731,village
+69852098,KB Ma arif Azzarah Manggung,KB,private,13.77.02,13.77.02.2011,Manggung,Jl. Siti Manggopoh Desa Manggung Kec.Pariaman Utara Kota Pariaman,B,22,4,4,20261,-0.58920,100.10460,village
+10307178,SDN 11 CUBADAK AIR UTARA,SD,public,13.77.02,13.77.02.2012,Cubadak Air Utara,Sirambang,B,59,6,7,20261,-0.56925,100.11391,village
 10307200,SDN 19 CUBADAK AIR UTARA,SD,public,13.77.02,13.77.02.2012,Cubadak Air Utara,Sirambang,C,36,6,8,20261,-0.57090,100.11767,village
 69852153,SPS As Salam,SPS,private,13.77.02,13.77.02.2012,Cubadak Air Utara,Kasik Putih Cubadak Air Utara,B,13,1,1,20261,-0.58070,100.11580,village
 70026450,PPS. NURUL YAQIN DARUSSALAM,Pondok Pesantren,private,13.77.02,13.77.02.2012,Cubadak Air Utara,JL. MUNGGU PANJANG,A,,,,20261,,,
 10307191,SDN 13 TUNGKAL SELATAN,SD,public,13.77.02,13.77.02.2013,Tungkal Selatan,Hulu Banda,B,64,6,8,20261,-0.56989,100.12448,village
 69852116,KB Al-Iqra,KB,private,13.77.02,13.77.02.2013,Tungkal Selatan,Durian Gadang,A,35,4,3,20261,-0.56120,100.12830,village
 70031522,RA Darussaadah Chaidir Adam,RA,private,13.77.02,13.77.02.2013,Tungkal Selatan,Durian Gadang Desa Tungkal Selatan,B,,,,20261,,,
-10307156,SDN 03 NARAS HILIR,SD,public,13.77.02,13.77.02.2014,Naras Hilir,Naras Hilir,B,121,6,8,20261,-0.58520,100.10129,village
+10307156,SDN 03 NARAS HILIR,SD,public,13.77.02,13.77.02.2014,Naras Hilir,Naras Hilir,B,125,6,8,20261,-0.58520,100.10129,village
 10307312,SMAN 4 PARIAMAN,SMA,public,13.77.02,13.77.02.2014,Naras Hilir,JL. SITI MANGGOPOH,A,691,20,42,20261,-0.58760,100.10240,village
-10307190,SDN 12 NARAS I,SD,public,13.77.02,13.77.02.2015,Naras I,Naras I,B,108,6,8,20261,-0.58453,100.10105,district
-69962014,KB RESTU BUNDA,KB,private,13.77.02,13.77.02.2015,Naras I,Jl. Siti Manggopoh Naras I,C,42,4,4,20261,,,
+10307190,SDN 12 NARAS I,SD,public,13.77.02,13.77.02.2015,Naras I,Naras I,B,107,6,8,20261,-0.58453,100.10105,district
+69962014,KB RESTU BUNDA,KB,private,13.77.02,13.77.02.2015,Naras I,Jl. Siti Manggopoh Naras I,C,41,4,4,20261,,,
 70005283,KB MUARA KASIH IBU,KB,private,13.77.02,13.77.02.2015,Naras I,Jl. Pasir Permai No.176 Desa Naras I Kecamatan Pariaman Utara Kota Pariaman,B,43,3,2,20261,-0.58130,100.09760,village
-70028319,TK Negeri 01 Kecamatan Pariaman Utara,TK,public,13.77.02,13.77.02.2015,Naras I,Jl. Siti Manggopoh Naras I,B,50,3,3,20261,-0.58360,100.10220,district
+70028319,TK Negeri 01 Kecamatan Pariaman Utara,TK,public,13.77.02,13.77.02.2015,Naras I,Jl. Siti Manggopoh Naras I,B,52,3,3,20261,-0.58360,100.10220,district
 10307147,SDN 01 BALAI NARAS,SD,public,13.77.02,13.77.02.2016,Balai Naras,Balai Naras,A,148,6,7,20261,-0.57916,100.09989,village
-10307425,SDN 23 BALAI NARAS,SD,public,13.77.02,13.77.02.2016,Balai Naras,Jalan Hiu Pasir Permai Desa Balai Naras,B,125,6,8,20261,-0.57703,100.09631,village
+10307425,SDN 23 BALAI NARAS,SD,public,13.77.02,13.77.02.2016,Balai Naras,Jalan Hiu Pasir Permai Desa Balai Naras,B,123,6,8,20261,-0.57703,100.09631,village
 10308537,TK PUTI RENO LASIEH 2,TK,private,13.77.02,13.77.02.2016,Balai Naras,PARI PASIR PERMAI,B,18,2,1,20261,-0.57530,100.09710,village
 69852127,KB Puti Deso Az-Zahra,KB,private,13.77.02,13.77.02.2016,Balai Naras,Kampung Dobi,C,14,2,2,20261,-0.57300,100.09910,village
 69918622,TK Aisyiyah Naras,TK,private,13.77.02,13.77.02.2016,Balai Naras,Jl. Siti Manggopoh,C,7,1,,20261,-0.58115,100.10054,district
 70059226,KB Insan Kamil,KB,private,13.77.02,13.77.02.2016,Balai Naras,Balai Naras,,15,1,2,20261,,,
-70060211,KB Nan Caredek,KB,private,13.77.02,13.77.02.2016,Balai Naras,Jl. Pasir Permai Balai Naras,,,,2,20261,,,
-P2964934,PKBM Ar- Raudah,PKBM,private,13.77.02,13.77.02.2016,Balai Naras,Jl. Siti Manggopoh No. 2A Balai Naras,A,58,5,5,20261,-0.57453,100.11105,district
+70060211,KB Nan Caredek,KB,private,13.77.02,13.77.02.2016,Balai Naras,Jl. Pasir Permai Balai Naras,,35,2,2,20261,,,
+P2964934,PKBM Ar- Raudah,PKBM,private,13.77.02,13.77.02.2016,Balai Naras,Jl. Siti Manggopoh No. 2A Balai Naras,A,58,6,5,20261,-0.57453,100.11105,district
 10108660,SDN 06 PADANG BIRIK BIRIK,SD,public,13.77.02,13.77.02.2017,Padang Birik-Birik,Padang Birik Birik,A,140,6,7,20261,-0.57094,100.09726,village
 69852122,KB Cikal Bangsa,KB,private,13.77.02,13.77.02.2017,Padang Birik-Birik,Prof. Dr Hamka,B,22,2,2,20261,,,
 69969402,KB NUR FATIMAH,KB,private,13.77.02,13.77.02.2017,Padang Birik-Birik,Perum Grya Harapan Blok I No. 1 Padang Birik-Birik,B,19,2,1,20261,,,
 70006727,TK KASIAH BUNDO,TK,private,13.77.02,13.77.02.2017,Padang Birik-Birik,Jln. Samudra Pantai Belibis,B,43,4,4,20261,-0.57110,100.09630,village
-70031343,SDIT DAI QURAN,SD,private,13.77.02,13.77.02.2017,Padang Birik-Birik,JL. TONGKOL KOMPLEKS MUSHALLA TAQWA DESA PADANG BIRIK-BIRIK,B,118,6,8,20261,-0.57240,100.09700,district
+70031343,SDIT DAI QURAN,SD,private,13.77.02,13.77.02.2017,Padang Birik-Birik,JL. TONGKOL KOMPLEKS MUSHALLA TAQWA DESA PADANG BIRIK-BIRIK,B,115,6,8,20261,-0.57240,100.09700,district
 70059860,TKIT Nur Fatimah,TK,private,13.77.02,13.77.02.2017,Padang Birik-Birik,Jl. Sidi Tukar Arif,,16,1,1,20261,,,
 10307201,SDN 20 SINTUK,SD,public,13.77.02,13.77.02.2018,Sintuk,Sintuk,B,78,6,8,20261,-0.56482,100.10577,village
 69852124,KB Nurtajiddid,KB,private,13.77.02,13.77.02.2018,Sintuk,Nan Ceredek Sintuk,B,26,3,3,20261,,,
 10307174,SDN 07 Sungai Rambai,SD,public,13.77.02,13.77.02.2019,Sungai Rambai,Sungai Rambai,B,47,6,7,20261,-0.56202,100.11276,village
-10311405,SMAN 6 PARIAMAN,SMA,public,13.77.02,13.77.02.2019,Sungai Rambai,JL. SIDI TUKAR ARIF,B,217,7,19,20261,-0.55906,100.11334,village
+10311405,SMAN 6 PARIAMAN,SMA,public,13.77.02,13.77.02.2019,Sungai Rambai,JL. SIDI TUKAR ARIF,B,216,7,19,20261,-0.55906,100.11334,village
 69852130,KB Ar Rahman,KB,private,13.77.02,13.77.02.2019,Sungai Rambai,Jl. Sungai Rambai,C,18,1,2,20261,,,
 10307186,SDN 05 TUNGKAL UTARA,SD,public,13.77.02,13.77.02.2020,Tungkal Utara,Sungai Batung,B,112,6,8,20261,-0.55601,100.12693,village
-10307307,SMP NEGERI 8 PARIAMAN,SMP,public,13.77.02,13.77.02.2020,Tungkal Utara,Tungkal Utara,A,144,6,16,20261,-0.55353,100.12850,village
+10307307,SMP NEGERI 8 PARIAMAN,SMP,public,13.77.02,13.77.02.2020,Tungkal Utara,Tungkal Utara,A,145,6,16,20261,-0.55353,100.12850,village
 10307429,SDN 17 TUNGKAL UTARA,SD,public,13.77.02,13.77.02.2020,Tungkal Utara,Jalan Kayu Putih,B,53,6,8,20261,-0.56106,100.12007,village
-69852118,KB Cahaya Arafah,KB,private,13.77.02,13.77.02.2020,Tungkal Utara,Tungkal,B,58,3,2,20261,-0.55560,100.12070,village
+69852118,KB Cahaya Arafah,KB,private,13.77.02,13.77.02.2020,Tungkal Utara,Tungkal,B,58,3,3,20261,-0.55560,100.12070,village
 69852152,SPS Syafa atul Husna,SPS,private,13.77.02,13.77.02.2020,Tungkal Utara,Taji-Taji,B,9,4,6,20261,,,
 K5669901,LKP Justin and Friends English,Kursus,private,13.77.02,13.77.02.2020,Tungkal Utara,Dusun Taji-Taji Tungkal Utara,,,,,20261,,,
 10307169,SDN 04 CUBADAK AIR,SD,public,13.77.02,13.77.02.2021,Cubadak Air,Cubadak Air,A,150,6,8,20261,-0.58591,100.11907,village
@@ -173,42 +173,42 @@ K5669901,LKP Justin and Friends English,Kursus,private,13.77.02,13.77.02.2020,Tu
 60727786,MTSS MUHAMMADIYAH KURAI TAJI,MTs,private,13.77.03,13.77.03.2007,Balai Kurai Taji,JALAN SAMAUN BAKRI DESA BALAI KURAI TAJI KECAMATAN PARIAMAN SELATAN KOTA PARIAM,B,,,,20261,-0.63244,100.16948,village
 69852139,SPS Bina Insani,SPS,private,13.77.03,13.77.03.2007,Balai Kurai Taji,Zini No. 11 B,B,10,1,1,20261,,,
 69925707,TK Aisyiyah Kurai Taji,TK,private,13.77.03,13.77.03.2007,Balai Kurai Taji,Jl. Samaun Bakri,B,34,3,3,20261,-0.63284,100.16690,village
-10307157,SDN 01 PAUH KURAI TAJI,SD,public,13.77.03,13.77.03.2008,Pauh Kurai Taji,Jl. Zaini Pauh Kurai Taji,A,315,12,16,20261,-0.62948,100.16899,village
+10307157,SDN 01 PAUH KURAI TAJI,SD,public,13.77.03,13.77.03.2008,Pauh Kurai Taji,Jl. Zaini Pauh Kurai Taji,A,317,12,16,20261,-0.62948,100.16899,village
 10308517,TK BINA INSANI,TK,private,13.77.03,13.77.03.2008,Pauh Kurai Taji,ZAINI NO. 11 B,B,34,3,3,20261,-0.62941,100.16849,village
 70009744,TK Negeri 01 Pariaman Selatan,TK,public,13.77.03,13.77.03.2008,Pauh Kurai Taji,Jl. Zaini Pauh Kurai Taji Kec. Pariaman Selatan,B,39,3,3,20261,-0.63290,100.16968,district
 70034081,KB WADI FATIMAH PARIAMAN,KB,private,13.77.03,13.77.03.2009,Simpang,Jl. M Rasyid No.16 A,B,5,2,1,20261,-0.62410,100.16790,village
-P2964933,PKBM Bina Saiyo,PKBM,private,13.77.03,13.77.03.2009,Simpang,Jl.M Zaini No. 11 Simpang Kurai Taji Kec.Pariaman Selatan Kota Pariaman,A,66,7,4,20261,-0.62720,100.16490,village
-10307168,SDN 07 TOBOH PALABAH,SD,public,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Soekarno Hatta,B,136,6,8,20261,-0.62741,100.15964,village
-10307302,SMP NEGERI 3 PARIAMAN,SMP,public,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Soekarno Hatta,A,654,21,42,20261,-0.62650,100.16333,village
-10307436,SMKS KARYA PARIAMAN,SMK,private,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Kolonel Ismael Lengah,C,88,6,11,20261,-0.62480,100.16060,village
+P2964933,PKBM Bina Saiyo,PKBM,private,13.77.03,13.77.03.2009,Simpang,Jl.M Zaini No. 11 Simpang Kurai Taji Kec.Pariaman Selatan Kota Pariaman,A,69,7,4,20261,-0.62720,100.16490,village
+10307168,SDN 07 TOBOH PALABAH,SD,public,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Soekarno Hatta,B,138,6,8,20261,-0.62741,100.15964,village
+10307302,SMP NEGERI 3 PARIAMAN,SMP,public,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Soekarno Hatta,A,653,21,42,20261,-0.62650,100.16333,village
+10307436,SMKS KARYA PARIAMAN,SMK,private,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Kolonel Ismael Lengah,C,91,6,11,20261,-0.62480,100.16060,village
 69852086,KB Muazarah,KB,private,13.77.03,13.77.03.2010,Toboh Palabah,Toboh Palabah,C,28,2,2,20261,,,
 69975529,KB AZZAHRA MAARIF,KB,private,13.77.03,13.77.03.2010,Toboh Palabah,Jl. Kompi Bakipeh Desa Toboh Palabah,C,23,2,2,20261,-0.62820,100.15530,village
 10307159,SDN 05 MARABAU,SD,public,13.77.03,13.77.03.2011,Marabau,JL.Kompi Bakipeh,C,146,6,8,20261,-0.63506,100.15038,village
 69852047,KB Cambung Marabau,KB,private,13.77.03,13.77.03.2011,Marabau,Jl. Kompi Bakipeh Marabau,B,23,3,3,20261,-0.63530,100.15090,village
 10307164,SDN 04 BATANG TAJONGKEK,SD,public,13.77.03,13.77.03.2012,Batang Tajongkek,Batang Tajongkek,B,158,6,7,20261,-0.63733,100.16841,village
-10307311,SMAN 3 PARIAMAN,SMA,public,13.77.03,13.77.03.2013,Sikabu,JL. SAMAUN BAKRI NO.78,A,944,27,56,20261,-0.64460,100.16572,village
-10307435,SLB SABILUNA,SLB,private,13.77.03,13.77.03.2013,Sikabu,Jl.Samaun Bhakri,C,22,10,5,20261,-0.64390,100.16800,village
+10307311,SMAN 3 PARIAMAN,SMA,public,13.77.03,13.77.03.2013,Sikabu,JL. SAMAUN BAKRI NO.78,A,937,27,56,20261,-0.64460,100.16572,village
+10307435,SLB SABILUNA,SLB,private,13.77.03,13.77.03.2013,Sikabu,Jl.Samaun Bhakri,C,20,10,4,20261,-0.64390,100.16800,village
 70013287,KB KASIH BUNDA,KB,private,13.77.03,13.77.03.2013,Sikabu,Desa Sikabu,B,38,3,3,20261,,,
 69852048,KB Al-Hidayah,KB,private,13.77.03,13.77.03.2014,Sungai Kasai,Dusun Sato,B,11,2,2,20261,,,
 70033236,KB HIDAYATULLAH,KB,private,13.77.03,13.77.03.2014,Sungai Kasai,Jl. Puti Andam Dewi,C,26,3,3,20261,-0.63500,100.16200,village
-10307176,SDN 10 PALAK ANEH,SD,public,13.77.03,13.77.03.2015,Palak Aneh,Jl. PUTI ANDAM DEWI,B,123,6,9,20261,-0.64601,100.16025,village
+10307176,SDN 10 PALAK ANEH,SD,public,13.77.03,13.77.03.2015,Palak Aneh,Jl. PUTI ANDAM DEWI,B,124,6,9,20261,-0.64601,100.16025,village
 69852044,KB Ceria Anak Pintar,KB,private,13.77.03,13.77.03.2015,Palak Aneh,Palak aneh,C,42,4,4,20261,-0.64660,100.15950,village
-10307173,SDN 09 KAMPUNG APA,SD,public,13.77.03,13.77.03.2016,Kampung Apar,Jl. Puti Lenggogeni,B,56,6,8,20261,-0.65010,100.16773,village
+10307173,SDN 09 KAMPUNG APA,SD,public,13.77.03,13.77.03.2016,Kampung Apar,Jl. Puti Lenggogeni,B,57,6,8,20261,-0.65010,100.16773,village
 10308503,TK AISYIYAH KAMPUNG APAR,TK,private,13.77.03,13.77.03.2016,Kampung Apar,Jalan Puti Lenggo Geni,B,19,2,2,20261,,,
 10303981,MTSS TAPUZ,MTs,private,13.77.03,13.77.03.2017,Marunggi,Jl. Syekh Burhanuddin Desa Marunggi,C,,,,20261,-0.66060,100.14570,village
 10307154,SDN 02 MARUNGGI,SD,public,13.77.03,13.77.03.2017,Marunggi,JALAN PUTI LINDUNG BULAN,B,67,6,7,20261,-0.65520,100.15980,village
-10307170,SDN 08 MARUNGGI,SD,public,13.77.03,13.77.03.2017,Marunggi,Pasar Ganting Marunggi,A,131,6,9,20261,-0.65845,100.14992,village
+10307170,SDN 08 MARUNGGI,SD,public,13.77.03,13.77.03.2017,Marunggi,Pasar Ganting Marunggi,A,130,6,9,20261,-0.65845,100.14992,village
 10307184,SDN 11 MARUNGGI,SD,public,13.77.03,13.77.03.2017,Marunggi,Jln. Syekh Burhanuddin,A,86,6,8,20261,-0.66433,100.14893,village
-10307308,SMP NEGERI 9 PARIAMAN,SMP,public,13.77.03,13.77.03.2017,Marunggi,Marunggi,A,325,12,24,20261,-0.65943,100.14954,village
+10307308,SMP NEGERI 9 PARIAMAN,SMP,public,13.77.03,13.77.03.2017,Marunggi,Marunggi,A,331,12,24,20261,-0.65943,100.14954,village
 10308516,TK AISYIYAH MARUNGGI,TK,private,13.77.03,13.77.03.2017,Marunggi,DUKU GADANG,B,21,2,2,20261,-0.65630,100.16000,village
 69788121,MAS TAPUZ,MA,private,13.77.03,13.77.03.2017,Marunggi,JL SYEKH BURHANUDDIN DESA MARUNGGI,B,,,,20261,-0.66050,100.14570,village
 69852042,KB Al-Qadri,KB,private,13.77.03,13.77.03.2017,Marunggi,Dusun Padang Tempat,C,29,2,2,20261,-0.65320,100.15592,village
 69852136,SPS Albana,SPS,private,13.77.03,13.77.03.2017,Marunggi,Syekh Burhanuddin Pasir Sigadondong,C,7,1,1,20261,-0.66270,100.14760,village
 70058012,TK IT Albana,TK,private,13.77.03,13.77.03.2017,Marunggi,"Jl. Syekh Burhanuddin, Dusun Pasir Sigadondong",,11,1,1,20261,,,
-10307162,SDN 03 TALUK,SD,public,13.77.03,13.77.03.2018,Taluk,Jl. Syekh Burhanuddin,B,148,6,9,20261,-0.64840,100.13510,village
+10307162,SDN 03 TALUK,SD,public,13.77.03,13.77.03.2018,Taluk,Jl. Syekh Burhanuddin,B,149,6,9,20261,-0.64840,100.13510,village
 10307187,SDN 12 TALUK,SD,public,13.77.03,13.77.03.2018,Taluk,Jl. Syekh Burhanuddin,B,84,6,7,20261,-0.64535,100.13389,village
 69852060,KB Buah Hati Ibu,KB,private,13.77.03,13.77.03.2018,Taluk,"Komplek Perumahan Griya Taluk Permai Bolok K1, Dusun Pasa ilalang",B,27,4,4,20261,,,
-69926042,KB Cerdas Ceria,KB,private,13.77.03,13.77.03.2018,Taluk,Jln syech Burhanuddin no 8,B,25,2,2,20261,-0.65240,100.13850,village
+69926042,KB Cerdas Ceria,KB,private,13.77.03,13.77.03.2018,Taluk,Jln syech Burhanuddin no 8,B,26,2,2,20261,-0.65240,100.13850,village
 70047482,TKIT BUAH HATI IBU,TK,private,13.77.03,13.77.03.2018,Taluk,"Komplek Perumahan Griya Taluk Permai Bolok K1, Dusun Pasa ilalang",B,32,2,2,20261,,,
 70057016,TK Cendikia Islamic School,TK,private,13.77.03,13.77.03.2018,Taluk,Komplek Griya Kenzata Residence,,23,2,1,20261,,,
 69970598,SD IT Unggulan Aisyiyah Pariaman,SD,private,13.77.03,13.77.03.2019,Padang Cakur,Jl. Sidi M. Ilyas Padang Cakur Pariaman Selatan,B,87,6,8,20261,-0.64330,100.15170,village
@@ -217,7 +217,7 @@ P2964933,PKBM Bina Saiyo,PKBM,private,13.77.03,13.77.03.2009,Simpang,Jl.M Zaini 
 60704219,MIN 1 Kota Pariaman,MI,public,13.77.03,13.77.03.2020,Punggung Lading,JL. TUANGKU NAN RENCEH PUNGGUNG LADING,A,,,,20261,-0.61592,100.16879,village
 69852054,KB Rajawali,KB,private,13.77.03,13.77.03.2020,Punggung Lading,St. Muhammad Rasyid,C,32,4,4,20261,-0.61170,100.18020,village
 69888760,MTsN 2 Kota Pariaman,MTs,public,13.77.03,13.77.03.2020,Punggung Lading,Jl. Tuanku Nan Renceh,A,,,,20261,-0.61756,100.16893,village
-69960749,KB Al-Hidayah,KB,private,13.77.03,13.77.03.2020,Punggung Lading,Dusun Sampan Desa Punggung Lading,C,3,2,3,20261,,,
+69960749,KB Al-Hidayah,KB,private,13.77.03,13.77.03.2020,Punggung Lading,Dusun Sampan Desa Punggung Lading,C,5,2,3,20261,,,
 70037455,PPS. NURUL YAQIN HASANIYYAH,Pondok Pesantren,private,13.77.03,13.77.03.2020,Punggung Lading,JLN TUANGKU NAN RENCEH DESA PUNGGUNG LADING,B,,,,20261,,,
 60704220,MIS MUHAMMADIYAH,MI,private,13.77.03,13.77.03.2021,Rambai,JL. RAMBAI,B,,,,20261,-0.62142,100.16649,village
 69918486,TK ABA Rambai,TK,private,13.77.03,13.77.03.2021,Rambai,Jl. Bagindo Tulabiah Gang Mesjid Nurul Huda,B,23,2,1,20261,-0.62574,100.16650,district
@@ -225,12 +225,12 @@ P2964933,PKBM Bina Saiyo,PKBM,private,13.77.03,13.77.03.2009,Simpang,Jl.M Zaini 
 10308543,TK THAWALIB PADUSUNAN,TK,private,13.77.04,13.77.04.2001,Talago Sarik,RASUL TELUR TALAGO SARIK,B,44,4,4,20261,-0.60240,100.13660,village
 60725144,MTsN 3 Kota Pariaman,MTs,public,13.77.04,13.77.04.2001,Talago Sarik,JL. RASUL TELUR NO. 1 DESA TALAGO SARIK PADUSUNAN,A,,,,20261,-0.61130,100.14248,district
 69852082,KB Talago Abadi,KB,private,13.77.04,13.77.04.2001,Talago Sarik,Jl. Kayu Belanti Talago Sarik,C,29,2,2,20261,,,
-69970521,SD IT ATTIN SUMBAR,SD,private,13.77.04,13.77.04.2001,Talago Sarik,Jalan Kayu Belanti Dusun Tangah Desa Talago Sariak Kecamatan Pariaman Timur,A,465,18,20,20261,-0.60200,100.13620,village
+69970521,SD IT ATTIN SUMBAR,SD,private,13.77.04,13.77.04.2001,Talago Sarik,Jalan Kayu Belanti Dusun Tangah Desa Talago Sariak Kecamatan Pariaman Timur,A,465,18,25,20261,-0.60200,100.13620,village
 69995078,RA AINI ARTA BIRU,RA,private,13.77.04,13.77.04.2001,Talago Sarik,Komp. Perum Arta Bilru Blok C2 No. 9,C,,,,20261,,,
 70062839,KB Permata Hati Ibu,KB,private,13.77.04,13.77.04.2001,Talago Sarik,Komplek Perumahan Perli Permai No. 513 Desa Talago Sariak,,,,1,20261,,,
-P2970677,PKBM Al Khawarizmi,PKBM,private,13.77.04,13.77.04.2001,Talago Sarik,Jl.H. Rasul Telur Dusun Simpang Raya No.166,C,45,6,1,20261,,,
+P2970677,PKBM Al Khawarizmi,PKBM,private,13.77.04,13.77.04.2001,Talago Sarik,Jl.H. Rasul Telur Dusun Simpang Raya No.166,C,46,6,1,20261,,,
 10307428,SDN 15 PAKASAI,SD,public,13.77.04,13.77.04.2002,Pakasai,Pakasai,C,52,6,8,20261,-0.58355,100.13956,village
-10308546,SMAN 5 PARIAMAN,SMA,public,13.77.04,13.77.04.2002,Pakasai,JL. Kayu Gadang Pakasai,A,559,17,33,20261,-0.59210,100.13500,village
+10308546,SMAN 5 PARIAMAN,SMA,public,13.77.04,13.77.04.2002,Pakasai,JL. Kayu Gadang Pakasai,A,557,17,33,20261,-0.59210,100.13500,village
 60727203,MIS MUHAMMADIYAH PAKASAI,MI,private,13.77.04,13.77.04.2002,Pakasai,JL. TENGKU M. RADIK PAKASAI,B,,,,20261,-0.59773,100.13584,district
 69852092,KB Amanah Pakasai,KB,private,13.77.04,13.77.04.2002,Pakasai,Pakasai,C,18,2,1,20261,-0.59340,100.13420,village
 69960559,KB Alifah,KB,private,13.77.04,13.77.04.2002,Pakasai,Desa Pakasai,C,23,2,1,20261,-0.58400,100.13800,village
@@ -241,44 +241,44 @@ P2970677,PKBM Al Khawarizmi,PKBM,private,13.77.04,13.77.04.2001,Talago Sarik,Jl.
 10307161,SDN 08 KAMPUNG GADANG,SD,public,13.77.04,13.77.04.2004,Kampung Gadang,Jalan Gandoriah,B,134,6,8,20261,-0.59202,100.13105,village
 10307305,SMP NEGERI 6 PARIAMAN,SMP,public,13.77.04,13.77.04.2004,Kampung Gadang,Jl.Gandoriah No.70 Pariaman,A,323,12,24,20261,-0.59772,100.13096,village
 69980901,TKIT KHALIFATUL FAJAR,TK,private,13.77.04,13.77.04.2004,Kampung Gadang,JALAN WOLTER MONGINSIDI NO 512 BY PASS PARIAMAN,C,27,2,2,20261,,,
-70000384,SDIT Khalifatul Fajar,SD,private,13.77.04,13.77.04.2004,Kampung Gadang,Jl. Kolonel H. Anas Malik By Pass Tigo Jerong,B,63,7,9,20261,-0.62573,100.15600,district
+70000384,SDIT Khalifatul Fajar,SD,private,13.77.04,13.77.04.2004,Kampung Gadang,Jl. Kolonel H. Anas Malik By Pass Tigo Jerong,B,63,7,10,20261,-0.62573,100.15600,district
 10307149,SDN 01 KOTO MARAPAK,SD,public,13.77.04,13.77.04.2005,Koto Marapak,Jl.Sisinga Mangaraja,B,147,6,8,20261,-0.59170,100.14925,village
-10307430,SDN 11 KOTO MARAPAK,SD,public,13.77.04,13.77.04.2005,Koto Marapak,Koto Marapak,B,132,6,8,20261,-0.59390,100.14130,village
+10307430,SDN 11 KOTO MARAPAK,SD,public,13.77.04,13.77.04.2005,Koto Marapak,Koto Marapak,B,131,6,8,20261,-0.59390,100.14130,village
 69960785,KB Karya Bunda Maarif,KB,private,13.77.04,13.77.04.2005,Koto Marapak,jl. sisingamangaraja,C,33,3,3,20261,,,
 70042309,TK HABIBI BAROQAH,TK,private,13.77.04,13.77.04.2005,Koto Marapak,Jl. Abdullah Syafei Dusun Bungo,B,16,2,1,20261,,,
-10307165,SDN 07 BATANG KABUNG,SD,public,13.77.04,13.77.04.2006,Batang Kabung,Batang Kabung,A,150,6,8,20261,-0.61129,100.14252,village
-10310437,TK AL-IKHLAS,TK,private,13.77.04,13.77.04.2006,Batang Kabung,JL. SISINGAMANGARAJA,B,15,1,1,20261,-0.61060,100.14320,village
+10307165,SDN 07 BATANG KABUNG,SD,public,13.77.04,13.77.04.2006,Batang Kabung,Batang Kabung,A,149,6,8,20261,-0.61129,100.14252,village
+10310437,TK AL-IKHLAS,TK,private,13.77.04,13.77.04.2006,Batang Kabung,JL. SISINGAMANGARAJA,B,14,1,1,20261,-0.61060,100.14320,village
 69960499,KB AL - IKHLAS,KB,private,13.77.04,13.77.04.2006,Batang Kabung,Desa Batang Kabung,C,8,1,2,20261,,,
-10307185,SDN 09 BATO,SD,public,13.77.04,13.77.04.2007,Bato,Bato,B,94,6,8,20261,-0.60831,100.13810,village
+10307185,SDN 09 BATO,SD,public,13.77.04,13.77.04.2007,Bato,Bato,B,95,6,8,20261,-0.60831,100.13810,village
 10308529,TK AISYIYAH BUSTANUL ATHFAL BATO,TK,private,13.77.04,13.77.04.2007,Bato,JL. H.RASUL TELUR NO. 15 BATO PARIAMAN,A,41,3,3,20261,-0.60943,100.13900,village
 69960505,KB Batovia,KB,private,13.77.04,13.77.04.2007,Bato,Desa Bato,C,30,2,2,20261,-0.61079,100.14129,village
-10307153,SDN 05 AIR SANTOK,SD,public,13.77.04,13.77.04.2008,Air Santok,Jln. Husni Thamrin Air Santok,A,147,6,8,20261,-0.59992,100.16213,village
-10307420,SMKN 1 PARIAMAN,SMK,public,13.77.04,13.77.04.2008,Air Santok,"JL. KOL. AHMAD HOSEN, AIR SANTOK",B,1129,42,73,20261,-0.60646,100.16867,village
+10307153,SDN 05 AIR SANTOK,SD,public,13.77.04,13.77.04.2008,Air Santok,Jln. Husni Thamrin Air Santok,A,149,6,8,20261,-0.59992,100.16213,village
+10307420,SMKN 1 PARIAMAN,SMK,public,13.77.04,13.77.04.2008,Air Santok,"JL. KOL. AHMAD HOSEN, AIR SANTOK",B,1105,42,73,20261,-0.60646,100.16867,village
 69918658,TK ABA Air Santok,TK,private,13.77.04,13.77.04.2008,Air Santok,Jl. H. Samanhudi,A,59,4,3,20261,-0.60177,100.15349,district
-69985578,SD IT ALAM DARUL FURQAN,SD,private,13.77.04,13.77.04.2008,Air Santok,Jl. SAMAN HUDI NO. 58,A,130,6,7,20261,-0.59976,100.16212,village
-70059181,KB BUAH HATI,KB,private,13.77.04,13.77.04.2008,Air Santok,JL Husni Thamrin,,,,2,20261,,,
-P9998130,PKBM DARUL FURQAN PARIAMAN,PKBM,private,13.77.04,13.77.04.2008,Air Santok,Jl.H. Samanhudi No. 58,B,65,8,3,20261,,,
-10307431,SDN 12 CUBADAK MENTAWAI,SD,public,13.77.04,13.77.04.2009,Cubadak Mentawai,Cubadak Mentawai,B,104,6,8,20261,-0.60299,100.16675,village
+69985578,SD IT ALAM DARUL FURQAN,SD,private,13.77.04,13.77.04.2008,Air Santok,Jl. SAMAN HUDI NO. 58,A,131,6,7,20261,-0.59976,100.16212,village
+70059181,KB BUAH HATI,KB,private,13.77.04,13.77.04.2008,Air Santok,JL Husni Thamrin,,6,1,2,20261,,,
+P9998130,PKBM DARUL FURQAN PARIAMAN,PKBM,private,13.77.04,13.77.04.2008,Air Santok,Jl.H. Samanhudi No. 58,B,65,7,3,20261,,,
+10307431,SDN 12 CUBADAK MENTAWAI,SD,public,13.77.04,13.77.04.2009,Cubadak Mentawai,Cubadak Mentawai,B,105,6,8,20261,-0.60299,100.16675,village
 69852150,SPS Mutiara Hati,SPS,private,13.77.04,13.77.04.2009,Cubadak Mentawai,Jl. Kompi Barantai Cubadak Mentawai,B,25,2,2,20261,,,
 69947357,KB Bina Karakter,KB,private,13.77.04,13.77.04.2009,Cubadak Mentawai,Perumahan Tata Bakri,B,8,1,,20261,,,
 69947906,TK Bina Karakter,TK,private,13.77.04,13.77.04.2009,Cubadak Mentawai,Perumahan Tata Bakri Cubadak Mentawai,B,17,1,1,20261,-0.59820,100.16390,village
 70062248,TK Mutiara Hati,TK,private,13.77.04,13.77.04.2009,Cubadak Mentawai,Jl. Kompi Barantai,,12,2,1,20261,,,
 10307427,SDN 16 SUNGAI SIRAH,SD,public,13.77.04,13.77.04.2010,Sungai Sirah,Sungai Sirah,B,42,6,8,20261,-0.61282,100.14560,village
 10307195,SDN 10 SUNGAI PASAK,SD,public,13.77.04,13.77.04.2011,Sungai Pasak,Sungai Pasak,B,66,6,8,20261,-0.60437,100.15139,village
-10307203,SDN 14 SUNGAI PASAK,SD,public,13.77.04,13.77.04.2011,Sungai Pasak,"Jl. Moh. Yusuf, Tanjung Bungaran",B,27,6,8,20261,-0.60225,100.14600,village
+10307203,SDN 14 SUNGAI PASAK,SD,public,13.77.04,13.77.04.2011,Sungai Pasak,"Jl. Moh. Yusuf, Tanjung Bungaran",B,28,6,8,20261,-0.60225,100.14600,village
 69852090,KB Diva Kartika,KB,private,13.77.04,13.77.04.2011,Sungai Pasak,Jl. Siti Baheram No. 3,B,22,2,2,20261,,,
 70029482,TK Negeri 01 Kecamatan Pariaman Timur,TK,public,13.77.04,13.77.04.2011,Sungai Pasak,Jl. H. Saman Hudi Desa Sungai Pasak Kecamatan Pariaman Timur,B,33,3,3,20261,-0.59590,100.15340,district
-10307148,SDN 03 BUNGO TANJUNG,SD,public,13.77.04,13.77.04.2012,Bungo Tanjung,Bungo Tanjung,A,90,6,7,20261,-0.61971,100.14938,village
-10308518,TK ABA BUNGO TANJUNG,TK,private,13.77.04,13.77.04.2012,Bungo Tanjung,HUSNI THAMRIN,B,57,4,4,20261,-0.62090,100.14760,village
+10307148,SDN 03 BUNGO TANJUNG,SD,public,13.77.04,13.77.04.2012,Bungo Tanjung,Bungo Tanjung,A,89,6,7,20261,-0.61971,100.14938,village
+10308518,TK ABA BUNGO TANJUNG,TK,private,13.77.04,13.77.04.2012,Bungo Tanjung,HUSNI THAMRIN,B,58,4,4,20261,-0.62090,100.14760,village
 69852085,KB Aisyiyah Bunga Tanjung,KB,private,13.77.04,13.77.04.2012,Bungo Tanjung,Husni Thamrin,B,23,2,2,20261,-0.62440,100.15158,village
 70046211,KB KASIH HATI,KB,private,13.77.04,13.77.04.2013,Kampung Tangah,Jl. Husni Thamrin,B,36,2,2,20261,-0.61150,100.15920,district
-10307179,SDN 13 KAMPUNG KANDANG,SD,public,13.77.04,13.77.04.2014,Kampung Kandang,Jl.Kompi Barayun Desa Kampung Kandang,A,75,6,8,20261,,,
+10307179,SDN 13 KAMPUNG KANDANG,SD,public,13.77.04,13.77.04.2014,Kampung Kandang,Jl.Kompi Barayun Desa Kampung Kandang,A,76,6,8,20261,,,
 69951054,PPS Syekh Burhanudin Al Muhajirin,Pondok Pesantren,private,13.77.04,13.77.04.2014,Kampung Kandang,Jl. Kompi Barayun Desa Kp. Kandang,B,,,,20261,,,
 69960563,KB Sayang Bunda,KB,private,13.77.04,13.77.04.2014,Kampung Kandang,Desa Kampung Kandang,C,5,1,3,20261,-0.62050,100.15770,village
 70063676,TK SAYANG BUNDA,TK,private,13.77.04,13.77.04.2014,Kampung Kandang,Jl. Tuanku Mukadam Desa Kampung Kandang,,19,1,1,20261,,,
-P9998444,PKBM ALIF SYAFA TIMUR,PKBM,private,13.77.04,13.77.04.2014,Kampung Kandang,Kompleks Perumahan Villa Fakhrisindo 13 Dusun Bakung Indah,B,302,14,3,20261,-0.61360,100.16000,village
-10307304,SMP NEGERI 5 PARIAMAN,SMP,public,13.77.04,13.77.04.2015,Kaluat,Jln. Tuanku Nan Renceh,A,325,12,28,20261,-0.60944,100.16563,village
+P9998444,PKBM ALIF SYAFA TIMUR,PKBM,private,13.77.04,13.77.04.2014,Kampung Kandang,Kompleks Perumahan Villa Fakhrisindo 13 Dusun Bakung Indah,B,297,13,3,20261,-0.61360,100.16000,village
+10307304,SMP NEGERI 5 PARIAMAN,SMP,public,13.77.04,13.77.04.2015,Kaluat,Jln. Tuanku Nan Renceh,A,324,12,28,20261,-0.60944,100.16563,village
 69852088,KB Humaira,KB,private,13.77.04,13.77.04.2015,Kaluat,Desa Kaluat,B,25,3,3,20261,-0.60589,100.16894,district
 10307150,SDN 04 KAJAI,SD,public,13.77.04,13.77.04.2016,Kajai,husni thambrin,A,99,6,7,20261,-0.60791,100.16200,village
 60725100,MIN 2 Kota Pariaman,MI,public,13.77.04,13.77.04.2016,Kajai,JL. HUSNI THAMRIN DESA KAJAI,A,,,,20261,-0.61313,100.15650,village
-69962201,SPS KASIH BUNDA,SPS,private,13.77.04,13.77.04.2016,Kajai,Jl. M.H. Thamrin,C,10,2,2,20261,,,
+69962201,SPS KASIH BUNDA,SPS,private,13.77.04,13.77.04.2016,Kajai,Jl. M.H. Thamrin,C,9,2,2,20261,,,

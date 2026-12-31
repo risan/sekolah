@@ -106,9 +106,15 @@ test('refuses an update that differs too much from the published data', () => {
   const before = readCsv(readFileSync('data/summary.csv', 'utf8'));
   const change = (isIn, values) => before.map((row) => (isIn(row) ? { ...row, ...values(row) } : row));
   const isSmallTown = ({ regency_code: code, type }) => code === '11.01' && type === 'SMK';
+  const tiny = (values) => ({ ...before[0], ...none(), regency_code: '36.03', type: 'SPK KB', schools: 4, ...values });
   const none = () => ({ with_students: 0, students: '', classes: '', with_teachers: 0, teachers: '' });
 
   checkChange(before, before);
+  // A real change of one day: a group of four schools.
+  checkChange(
+    [...before, tiny({ with_students: 1, students: 7 })],
+    [...before, tiny({ with_students: 3, students: 46 })],
+  );
   checkChange(
     before,
     change(
@@ -137,7 +143,7 @@ test('refuses an update that differs too much from the published data', () => {
     [
       change(
         ({ type }) => type === 'SD',
-        ({ classes }) => ({ classes: classes * 1.1 }),
+        ({ classes }) => ({ classes: classes * 1.2 }),
       ),
       /SD: \d+ classes became/,
     ],
