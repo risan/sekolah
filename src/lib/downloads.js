@@ -19,6 +19,7 @@ export function allZip() {
     Object.fromEntries([
       ...FILES.map((name) => [`sekolah/${name}.csv`, bytesOf(name)]),
       ...REGION_FILES.map((name) => [`sekolah/schools/${name}.csv`, bytesOf(name)]),
+      ['sekolah/about.json', readFileSync(path.join(DATA_DIR, 'about.json'))],
       ['sekolah/README.md', readFileSync('README.md')],
     ]),
     { level: 6, mtime: new Date('2026-01-01T00:00:00') },

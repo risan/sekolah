@@ -34,6 +34,11 @@ for (const file of ['404.html', 'en/404.html']) {
 // Every download has the bytes of `data/`.
 const zip = unzipSync(read('download/sekolah.zip'));
 
+check(
+  ['about.json', 'README.md'].every((name) => zip[`sekolah/${name}`]?.length),
+  'The zip does not say what the data is',
+);
+
 for (const name of [...FILES, ...REGION_FILES]) {
   const bytes = bytesOf(name);
   const inZip = zip[`sekolah/${REGION_FILES.includes(name) ? 'schools/' : ''}${name}.csv`];

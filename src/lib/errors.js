@@ -1,9 +1,9 @@
 import { captureException, init } from '../vendor/pagepatrol/index.js';
 
 export const ORIGIN = 'https://sekolah.datatins.com';
-const ENDPOINT = 'https://patrol.risanb.com/api/ingest';
+export const ENDPOINT = 'https://patrol.risanb.com/api/ingest';
 // Public: it can only send errors.
-const KEY = '05517dd14067d68092e428d630521494';
+export const KEY = '05517dd14067d68092e428d630521494';
 
 // Errors go to PagePatrol, the site owner's own error tracker, and only from the live site.
 export function startErrorReports({

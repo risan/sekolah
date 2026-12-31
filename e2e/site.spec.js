@@ -1,11 +1,12 @@
 import { readFileSync } from 'node:fs';
 import { parseCsv } from '../src/lib/csv.js';
-import { allStats, regions } from '../src/lib/data.js';
-import { formatNumber, formatRatio } from '../src/lib/format.js';
+import { allStats, MADRASAH_DATE, regions, schoolsOf } from '../src/lib/data.js';
+import { formatDate, formatNumber, formatRatio } from '../src/lib/format.js';
 import { checkSelect, choose, expect, PHONE, test } from './fixtures.js';
 
 const cimahi = parseCsv(readFileSync('data/schools/32.77.csv', 'utf8'));
 const osm = parseCsv(readFileSync('data/osm-positions.csv', 'utf8'));
+const bogor = parseCsv(readFileSync('data/schools/32.01.csv', 'utf8'));
 
 // Before the scripts start, a choice does nothing.
 async function open(page, path) {
@@ -145,16 +146,32 @@ test('an open school stays in view in another order, and a link never shows thou
   await page.getByRole('button', { name: 'Sekolah', exact: true }).click();
   await expect(openRow(page)).toContainText(biggest.name);
   await expect(details(page)).toContainText(biggest.npsn);
-  await open(page, '/daerah/kab-bogor/?npsn=69947633');
-  await expect(details(page)).toContainText('69947633');
+
+  // The most students come first, so this one is far down.
+  const last = bogor.findLast(({ students }) => !students);
+
+  await open(page, `/daerah/kab-bogor/?npsn=${last.npsn}`);
+  await expect(details(page)).toContainText(last.npsn);
   await expect(rowsOf(page)).toHaveCount(51);
 });
 
 test('a school with letters in its number opens from the search', async ({ page }) => {
   await open(page, '/');
-  await page.getByRole('searchbox').fill('NP822818');
-  await page.getByRole('link', { name: 'SMK PERTANIAN KANDIS' }).click();
-  await expect(details(page)).toContainText('NP822818');
+
+  // One regency at a time, because all schools together take a lot of memory.
+  let npsn;
+
+  for (const { code } of regions) {
+    npsn = schoolsOf(code).find((school) => /[A-Z]/.test(school.npsn))?.npsn;
+
+    if (npsn) {
+      break;
+    }
+  }
+
+  await page.getByRole('searchbox').fill(npsn);
+  await page.locator('.results a').click();
+  await expect(details(page)).toContainText(npsn);
 });
 
 test('a wrong address opens the page as usual', async ({ page }) => {
@@ -206,13 +223,13 @@ test('the other schools at the same point can be opened too', async ({ page }) =
 });
 
 test('a page says how many schools are behind the number of students', async ({ page }) => {
-  const sd = cimahi.filter(({ type }) => type === 'SD');
-  const counted = sd.filter(({ students }) => students).length;
+  const { slug, types } = regions
+    .map((region) => ({ ...region, types: allStats().get(region.code) }))
+    .find((region) => region.types.SD.withStudents < region.types.SD.schools);
 
-  expect(counted).toBeLessThan(sd.length);
-  await open(page, '/daerah/kota-cimahi/');
-  await expect(page.locator('.compared')).toContainText(`di ${counted} sekolah`);
-  await expect(page.locator('.note')).toContainText('16 Desember 2025');
+  await open(page, `/daerah/${slug}/`);
+  await expect(page.locator('.compared')).toContainText(`di ${formatNumber(types.SD.withStudents, 'id')} sekolah`);
+  await expect(page.locator('.note')).toContainText(formatDate(MADRASAH_DATE, 'id'));
 });
 
 test('the lists of choices work without a mouse', async ({ page }) => {

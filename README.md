@@ -1,6 +1,6 @@
 # Sekolah
 
-Every open school in Indonesia, from preschool to senior high school and courses: 557,880 schools in 514 regencies, with their students and teachers. Collected on 30 and 31 December 2026. The website is https://sekolah.datatins.com.
+Every open school in Indonesia, from preschool to senior high school and courses: about 558,000 schools in 514 regencies, with their students and teachers. `data/about.json` has the day of the data. The website is https://sekolah.datatins.com.
 
 ## Data
 
@@ -15,27 +15,38 @@ Every open school in Indonesia, from preschool to senior high school and courses
 | `district_code`, `village_code` | The codes of [Wilayah ID](https://wilayah.datatins.com). Empty when the name fits no official one, or when it is only close to one and the points of its schools do not prove it |
 | `village` | The village as the register writes it |
 | `accreditation` | `A`, `B`, `C`, or empty |
-| `students`, `classes`, `teachers` | Empty when the ministry has no number, or when it cannot be right. `classes` is also empty when there are no students |
-| `semester` | `20261` is the first semester of 2026/2027 |
+| `students`, `classes`, `teachers` | Empty when the ministry has no number, when it cannot be right, or when it is from another semester than nearly all others. `classes` is also empty when there are no students |
+| `semester` | The last one in which the school reported. `20261` is the first semester of 2026/2027 |
 | `lat`, `lng` | Empty when the point is outside the district of the school, or when schools of other villages have the same point |
 | `position` | `village` when the point is in the village of the school, `district` when it is only in its district |
 
 The other files:
 
-- `data/summary.csv` has the totals of each regency and type. `with_students` and `with_teachers` are the numbers of schools behind `students` and `teachers`: a sum covers only those. It is empty when no school has a number.
+- `data/summary.csv` has the totals of each regency and type. `with_students` and `with_teachers` are the numbers of schools behind `students`, `classes` and `teachers`: a sum covers only those. It is empty when no school has a number. `with_position` counts the schools with a point of the ministry.
 - `data/hidden.csv` has the numbers that were taken out, and why.
 - `data/madrasah.csv` has the number of RA, MI, MTs and MA in each regency and all their students, from the Ministry of Religious Affairs. An empty cell means that the ministry has no number.
-- `data/osm-positions.csv` has better points for 1,724 schools, from OpenStreetMap: 750 schools without a point above, and 974 that only have one in their district. Each of these points is in the village of the school. Use them in place of `lat` and `lng`. This file has [its own licence](#licence), so it stays apart from the data of the ministry.
+- `data/osm-positions.csv` has better points for about 1,700 schools, from OpenStreetMap: for schools without a point above, and for schools that only have one in their district. Each of these points is in the village of the school. Use them in place of `lat` and `lng`. This file has [its own licence](#licence), so it stays apart from the data of the ministry.
+- `data/about.json` has the semester of the numbers, the last day of the download, the day of the OpenStreetMap data, and `closed`: how many schools of the list are inactive or merged.
 - `data/regencies.csv` has the code of each regency in the register of the ministry.
 - `data/district-names.csv` has the districts that the register calls by another name.
 
 ## Collect
 
-You need Node 24 and the [Wilayah ID](https://github.com/risan/wilayah-id) repository next to this one, in `../wilayah-id`.
+[`update.yml`](.github/workflows/update.yml) collects everything again on the first Sunday of each month, and the site follows by itself. It publishes nothing when:
+
+- a regency is missing after two tries;
+- a source answers with something unknown, such as another status or a number that is no number;
+- fewer than 98% of the schools with students are in the same semester, because the ministry is then moving to a new one, or when that semester is older than the published one;
+- a total changed more than schools do in a few months: of students, teachers, classes, accreditation, public schools or points, for the country, a type, or a type in one regency (`checkChange` in `scrapers/build.js`). When the change is real, delete `data/summary.csv` and build by hand;
+- a test of the data or of the site fails.
+
+The job then fails, and [PagePatrol](https://github.com/risan/pagepatrol) sends an email when a week passes without a good run. The Ministry of Religious Affairs does not answer GitHub, so `npm run download:madrasah` only works from Indonesia. Its numbers did not change in 2026. The site shows their date.
+
+To collect by hand, you need Node 24 and the [Wilayah ID](https://github.com/risan/wilayah-id) repository next to this one, in `../wilayah-id`.
 
 ```bash
 npm ci
-npm run download             # about 2 hours, into raw/
+npm run download             # about 2 hours from Indonesia, into raw/
 npm run download -- 32.77    # only this regency
 npm run download:madrasah
 npm run download:osm         # less than a minute
@@ -69,7 +80,7 @@ node scripts/images.js    # after a change of the logo or the name
 - [Data Referensi](https://referensi.data.kemendikdasmen.go.id), the register of the same ministry: the village of each school, and which ones are open. Its district pages leave out some open schools, such as all with the type `Sekolah Rakyat`. So each school of the list that is not on the district pages of its regency is looked up on its own page. It stays out unless that page says that it is active and not merged. When the two put a school in different regencies, the register decides.
 - [Satu Data Kemenag](https://satudata.kemenag.go.id/sebaran), Ministry of Religious Affairs: the totals of the madrasah.
 
-- [OpenStreetMap](https://www.openstreetmap.org/copyright): the points in `data/osm-positions.csv`, of 30 December 2026. It has about 52,400 schools with a name in Indonesia, too few to look for missing schools.
+- [OpenStreetMap](https://www.openstreetmap.org/copyright): the points in `data/osm-positions.csv`, of the `osm_date` in `data/about.json`. It has about 52,400 schools with a name in Indonesia, too few to look for missing schools.
 
 ## Licence
 
@@ -78,7 +89,7 @@ node scripts/images.js    # after a change of the logo or the name
 ## What the Data Cannot Tell
 
 - **Religious schools** (RA, MI, MTs, MA, PAUDQ, pesantren and others) have no students or teachers per school. They belong to the Ministry of Religious Affairs, which only has totals. Never show them as 0, and never call a sum "all students".
-- **Positions** are missing for a quarter of the schools, because the point was outside the district or not there. For SD, SMP, SMA and SMK this is one in ten. OpenStreetMap fills only 750 of these 139,336 gaps.
+- **Positions** are missing for a quarter of the schools, because the point was outside the district or not there. For SD, SMP, SMA and SMK this is one in ten. OpenStreetMap fills fewer than 1% of these gaps.
 - **PKBM and SKB** (courses for a school diploma) often have more than 100 students per teacher. The numbers are kept, because these are not day schools, but nothing proves them.
 - **Accreditation** can be older than what [BAN-PDM and BSANP](https://akreditasi.bsanp.go.id) have now.
 - **Contact details** are left out on purpose: many are private phone numbers and email addresses.

@@ -4,7 +4,17 @@ import { gunzipSync } from 'node:zlib';
 import { bbox, feature } from 'topojson-client';
 import { writeWhole } from './files.js';
 import { checkMatches, matchSchools, readName, toOsmRows } from './osm.js';
-import { findPlace, guessPlace, hideDoubtful, isInside, mostCommon, readCsv, toCsv, toRow } from './schools.js';
+import {
+  SEMESTER,
+  findPlace,
+  guessPlace,
+  hideDoubtful,
+  isInside,
+  mostCommon,
+  readCsv,
+  toCsv,
+  toRow,
+} from './schools.js';
 
 const WILAYAH = '../wilayah-id/data';
 
@@ -100,17 +110,13 @@ export function onlyOpen(schools, code) {
   return schools.filter(({ registered }) => registered);
 }
 
-function readSchools(code) {
-  const lines = gunzipSync(readFileSync(`raw/${code}.ndjson.gz`))
+const readDownload = (code) =>
+  gunzipSync(readFileSync(`raw/${code}.ndjson.gz`))
     .toString()
     .trimEnd()
-    .split('\n');
-
-  return onlyOpen(
-    lines.map((line) => JSON.parse(line)),
-    code,
-  );
-}
+    .split('\n')
+    .map((line) => JSON.parse(line));
+const readSchools = (code) => onlyOpen(readDownload(code), code);
 
 const isElsewhere = ({ registered }, regency) => registered.regency && registered.regency !== regency.name;
 
@@ -168,8 +174,12 @@ export function summarize(regency, rows) {
       public: schools.filter(({ status }) => status === 'public').length,
       with_students: schools.filter(({ students }) => students).length,
       students: sum(schools, 'students'),
+      classes: sum(schools, 'classes'),
       with_teachers: schools.filter(({ teachers }) => teachers).length,
       teachers: sum(schools, 'teachers'),
+      with_accreditation: schools.filter(({ accreditation }) => accreditation).length,
+      accreditation_a: schools.filter(({ accreditation }) => accreditation === 'A').length,
+      with_position: schools.filter(({ position }) => position).length,
     }));
 }
 
@@ -189,6 +199,82 @@ function mapBorders(regencies) {
   }
 
   return JSON.stringify(topology);
+}
+
+/**
+ * The semester of the numbers, from those of the schools with students. Throws while the ministry moves to a new one,
+ * because then many schools have not reported yet, and when it is not `published` or one of the two after that.
+ */
+export function findSemester(semesters, published) {
+  const semester = mostCommon(semesters) ?? '';
+  const share = semesters.filter((other) => other === semester).length / semesters.length;
+  const age = (code) => Number(code.slice(0, 4)) * 2 + Number(code.slice(4));
+  const steps = age(semester) - age(published);
+
+  if (!SEMESTER.test(semester) || !(steps >= 0 && steps <= 2)) {
+    throw new Error(`The numbers are of semester "${semester}", and the published ones of ${published}`);
+  }
+
+  if (share < 0.98) {
+    throw new Error(
+      `Only ${(share * 100).toFixed(1)}% of the schools have numbers of semester ${semester}. Wait a month`,
+    );
+  }
+
+  return semester;
+}
+
+const SUMS = ['students', 'classes', 'teachers'];
+
+/**
+ * Throws when a total differs more from the published one than schools change in a few months: for the country, for each
+ * type, and for each type in each regency. A small group can change by a few schools.
+ */
+export function checkChange(before, after) {
+  const problems = [];
+  const columns = Object.keys(after[0]).filter((column) => !['regency_code', 'type'].includes(column));
+  const groupsOf = (rows, keyOf) => {
+    const groups = new Map();
+
+    for (const row of rows) {
+      const group = groups.get(keyOf(row)) ?? Object.fromEntries(columns.map((column) => [column, 0]));
+
+      columns.forEach((column) => {
+        group[column] += Number(row[column]);
+      });
+      groups.set(keyOf(row), group);
+    }
+
+    return groups;
+  };
+  const compare = (keyOf, share, fewSchools) => {
+    const [old, now] = [before, after].map((rows) => groupsOf(rows, keyOf));
+
+    for (const key of new Set([...old.keys(), ...now.keys()])) {
+      for (const column of columns) {
+        const [was, is] = [old, now].map((groups) => groups.get(key)?.[column] ?? 0);
+        // A total of people or classes counts in average schools of its group.
+        const one = SUMS.includes(column) ? old.get(key)?.[column] / old.get(key)?.with_students || 1 : 1;
+        const isGone = is === 0 && was >= 3 * one;
+
+        if (isGone || Math.abs(is - was) > Math.max(was * share, fewSchools * one)) {
+          problems.push(`${key}: ${was} ${column} became ${is}`);
+        }
+      }
+    }
+  };
+
+  compare(() => 'Indonesia', 0.02, 0);
+  compare(({ type }) => type, 0.05, 10);
+  compare(({ regency_code: code, type }) => `${code} ${type}`, 0.2, 5);
+
+  if (problems.length) {
+    const more = problems.length > 40 ? `\nand ${problems.length - 40} more` : '';
+
+    throw new Error(
+      `The data changed too much:\n${problems.slice(0, 40).join('\n')}${more}\nWhen this is right, delete data/summary.csv first`,
+    );
+  }
 }
 
 /** Throws when a school is in two regencies, for example because it moved during the download. */
@@ -222,11 +308,23 @@ function build() {
   const summary = [];
   const hidden = [];
   const seen = new Set();
+  // The semester of each school with students, and the numbers of the schools that are not open.
+  const semesters = [];
+  const closed = new Set();
+  // The day of the download of each regency.
+  const collected = [];
   const counts = { schools: 0, noDistrict: 0, noVillage: 0, inVillage: 0, inDistrict: 0, moved: 0 };
 
-  const moved = regencies.flatMap((regency) =>
-    readSchools(regency.code).filter((school) => isElsewhere(school, regency)),
-  );
+  const moved = regencies.flatMap((regency) => {
+    const schools = readDownload(regency.code);
+
+    schools.filter((school) => school.closed).forEach(({ npsn }) => closed.add(npsn));
+    collected.push(schools[0].collected);
+    semesters.push(...schools.filter(({ detail }) => detail?.students).map(({ detail }) => detail.semester));
+
+    return onlyOpen(schools, regency.code).filter((school) => isElsewhere(school, regency));
+  });
+  const semester = findSemester(semesters, JSON.parse(readFileSync('data/about.json', 'utf8')).semester);
   const unknown = moved.find(({ registered }) => !regencies.some(({ name }) => name === registered.regency));
 
   if (unknown) {
@@ -245,7 +343,9 @@ function build() {
       rows.map(({ npsn }) => npsn),
       seen,
     );
-    hidden.push(...rows.flatMap(hideDoubtful).map((entry) => ({ regency_code: regency.code, ...entry })));
+    hidden.push(
+      ...rows.flatMap((row) => hideDoubtful(row, semester)).map((entry) => ({ regency_code: regency.code, ...entry })),
+    );
     summary.push(...summarize(regency, rows));
     files.set(`data/schools/${regency.code}.csv`, toCsv(rows));
 
@@ -260,6 +360,26 @@ function build() {
   const osmPositions = toOsmRows(matches);
 
   counts.moved = moved.length;
+
+  if (existsSync('data/summary.csv')) {
+    checkChange(readCsv(readFileSync('data/summary.csv', 'utf8')), summary);
+  }
+
+  const located = (counts.inVillage + counts.inDistrict) / counts.schools;
+
+  if (located < 0.7 || located > 0.8) {
+    throw new Error(
+      `${(located * 100).toFixed(1)}% of the schools have a point, but the site says about three of four`,
+    );
+  }
+
+  if (!collected.every((day) => /^20\d\d-\d\d-\d\d$/.test(day))) {
+    throw new Error('A download in raw/ does not say its day. Delete it and download it again');
+  }
+
+  // What the texts of the site say about the data.
+  const about = { semester, date: collected.sort().at(-1), osm_date: osm.date.slice(0, 10), closed: closed.size };
+  files.set('data/about.json', `${JSON.stringify(about, null, 2)}\n`);
   files.set('data/summary.csv', toCsv(summary));
   // The site has no Wilayah ID next to it.
   files.set('data/provinces.csv', toCsv(readRegions('provinces'), ['code', 'name']));

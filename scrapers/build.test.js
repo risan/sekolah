@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { buildDistrict, checkOnce, moveSchools, onlyOpen, summarize } from './build.js';
+import { buildDistrict, checkChange, checkOnce, findSemester, moveSchools, onlyOpen, summarize } from './build.js';
+import { readCsv } from './schools.js';
 
 const box = (code, west, east) => ({
   properties: { c: code },
@@ -79,6 +81,70 @@ test('leaves a total empty when no school has a number', () => {
 
   assert.deepEqual([mi.schools, mi.with_students, mi.students, mi.with_teachers, mi.teachers], [1, 0, '', 0, '']);
   assert.deepEqual([sd.schools, sd.with_students, sd.students, sd.with_teachers, sd.teachers], [2, 2, 150, 1, 9]);
+});
+
+test('waits while the ministry moves to a new semester', () => {
+  const published = '20261';
+  const semesters = (old, now) => [...Array(old).fill('20261'), ...Array(now).fill('20262')];
+
+  assert.equal(findSemester(semesters(99, 1), published), '20261');
+  assert.equal(findSemester(semesters(2, 98), published), '20262');
+  assert.throws(
+    () => findSemester(semesters(40, 60), published),
+    /Only 60.0% of the schools have numbers of semester 20262/,
+  );
+
+  for (const wrong of ['', '20263', '2026-1', '20252', '20281']) {
+    assert.throws(() => findSemester(Array(9).fill(wrong), published), /the published ones of 20261/);
+  }
+
+  assert.throws(() => findSemester([], published), /the published ones of 20261/);
+});
+
+test('refuses an update that differs too much from the published data', () => {
+  // As the CSV gives them: every number is a text.
+  const before = readCsv(readFileSync('data/summary.csv', 'utf8'));
+  const change = (isIn, values) => before.map((row) => (isIn(row) ? { ...row, ...values(row) } : row));
+  const isSmallTown = ({ regency_code: code, type }) => code === '11.01' && type === 'SMK';
+  const none = () => ({ with_students: 0, students: '', classes: '', with_teachers: 0, teachers: '' });
+
+  checkChange(before, before);
+  checkChange(
+    before,
+    change(
+      () => true,
+      ({ students, teachers }) => ({ students: students * 1.01, teachers: teachers * 0.99 }),
+    ),
+  );
+
+  for (const [after, problem] of [
+    [change(({ type }) => type === 'TK', none), /TK: \d+ students became 0/],
+    [change(isSmallTown, none), /11.01 SMK: \d+ students became 0/],
+    [
+      change(
+        () => true,
+        () => ({ public: 0 }),
+      ),
+      /Indonesia: \d+ public became 0/,
+    ],
+    [
+      change(
+        () => true,
+        () => ({ with_accreditation: 0 }),
+      ),
+      /Indonesia: \d+ with_accreditation became 0/,
+    ],
+    [
+      change(
+        ({ type }) => type === 'SD',
+        ({ classes }) => ({ classes: classes * 1.1 }),
+      ),
+      /SD: \d+ classes became/,
+    ],
+    [before.filter(({ regency_code: code }) => code !== '32.77'), /32.77 SD: \d+ schools became 0/],
+  ]) {
+    assert.throws(() => checkChange(before, after), problem);
+  }
 });
 
 test('refuses a school that is in two regencies', () => {

@@ -1,0 +1,165 @@
+name: Update schools
+
+on:
+  schedule:
+    # Every Sunday, 01:10 in Jakarta. Only the first one of a month downloads the schools. The others only tell PagePatrol
+    # that GitHub still starts this job: it stops the schedule of a repository without changes for 60 days.
+    - cron: '10 18 * * 6'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  ASTRO_TELEMETRY_DISABLED: 1
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      download: ${{ steps.plan.outputs.download }}
+      commit: ${{ steps.plan.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - id: plan
+        run: |
+          # All jobs use this commit, also when one of them runs again later. So a push with old downloads fails when
+          # `main` got newer schools in the meantime.
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$(TZ=Asia/Jakarta date +%-d)" -le 7 ]; then
+            echo 'download=true' >> "$GITHUB_OUTPUT"
+          fi
+
+  # Four parts, because all schools take about 9 hours from GitHub, and a job may take 6. Together they ask as much of the
+  # ministry as one download from Indonesia.
+  download:
+    needs: plan
+    if: needs.plan.outputs.download
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.plan.outputs.commit }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+
+      - name: Download a quarter of the regencies
+        run: |
+          codes=$(awk -F, -v part=${{ matrix.part }} 'NR > 1 && NR % 4 == part { print $1 }' data/regencies.csv)
+          # The second time only downloads what failed.
+          node scrapers/download.js $codes || { sleep 600; node scrapers/download.js $codes; }
+
+      # Has no phone numbers or email addresses.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: raw-${{ matrix.part }}
+          path: raw
+          retention-days: 3
+
+  update:
+    needs: [plan, download]
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.plan.outputs.commit }}
+          path: sekolah
+
+      - uses: actions/checkout@v7
+        with:
+          repository: risan/wilayah-id
+          path: wilayah-id
+          sparse-checkout: data
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: sekolah/.node-version
+
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: raw-*
+          path: sekolah/raw
+          merge-multiple: true
+
+      - name: Build the data and test the site with it
+        working-directory: sekolah
+        run: |
+          npm ci
+          npm run download:osm
+          # Stops when a school is missing, or when the numbers changed more than they can.
+          npm run build:data
+          npm test
+          npm run build
+          npm run test:e2e
+
+      # Cloudflare builds the site after the push.
+      - name: Commit the new data
+        working-directory: sekolah
+        run: |
+          git add data
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update schools $(TZ=Asia/Jakarta date +%F)"
+          # Fails when main has a newer commit, because these tests did not see it. Then start the workflow again.
+          git push origin HEAD:main
+
+      - name: Wait until the site has the new data
+        working-directory: sekolah
+        run: |
+          revision=$(node --input-type=module -e "import { REVISION } from './src/lib/data.js'; console.log(REVISION)")
+          timeout 1500 bash -c "until curl -sf https://sekolah.datatins.com/ | grep -q '$revision'; do sleep 20; done"
+
+  # Wilayah ID rarely changes, so GitHub would stop a schedule there. A failure means that there is a newer decree.
+  wilayah-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: risan/wilayah-id
+          persist-credentials: false
+
+      - run: python3 pipeline/news.py
+
+  report:
+    needs: [plan, download, update]
+    # In a week without a download, both are skipped. After a failed download, only the update is.
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+
+      - run: node scripts/report-run.js

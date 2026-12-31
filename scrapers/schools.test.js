@@ -44,6 +44,16 @@ test('refuses a register page that lost schools', () => {
   assert.throws(() => parseRegister('<p>Just a moment...</p>'), /does not say/);
 });
 
+test('refuses an unknown status in a register page, and keeps no contacts', () => {
+  const page = (status) =>
+    `<p>Menampilkan 1 sekolah</p>${row('1', '1', 'SD A 081234567890', 'SD', status, 'Jl. A', 'Melong someone@example.com')}`;
+
+  assert.deepEqual(parseRegister(page('SWASTA')), [
+    { npsn: '1', name: 'SD A', type: 'SD', status: 'SWASTA', village: 'Melong' },
+  ]);
+  assert.throws(() => parseRegister(page('Negeri')), /the status "Negeri"/);
+});
+
 test('knows if a point is inside a village', () => {
   assert.equal(isInside(ring, 2, 2), true);
   assert.equal(isInside(ring, 5, 5), false);
@@ -110,6 +120,21 @@ test('hides numbers that cannot be right', () => {
   assert.deepEqual(numbers('PKBM', 1618, 36, 14), [1618, 36, 14, []]);
   assert.deepEqual(numbers('SD', 251, 8, 10), [251, 8, 10, []]);
   assert.deepEqual(numbers('MI', '', '', ''), ['', '', '', []]);
+});
+
+test('hides the numbers of another semester', () => {
+  const school = (semester) => ({ npsn: '1', type: 'SD', semester, students: 251, classes: 8, teachers: '' });
+  const old = school('20252');
+
+  assert.deepEqual(hideDoubtful(school('20261'), '20261'), []);
+  assert.deepEqual(
+    hideDoubtful(old, '20261').map(({ column, reason }) => [column, reason]),
+    [
+      ['students', 'from another semester'],
+      ['classes', 'from another semester'],
+    ],
+  );
+  assert.deepEqual([old.students, old.classes, old.teachers], ['', '', '']);
 });
 
 test('reads the districts of a register page, and refuses a page that misses one', () => {
@@ -291,6 +316,18 @@ test('saves no contacts, and refuses the page of another school', () => {
   assert.doesNotMatch(saved, /@|0812/);
   assert.throws(() => pickDetail(answer, { ...listed, npsn: '2' }), /Asked for 2, but got 1/);
   assert.throws(() => pickDetail({ sekolah: [] }, listed), /got undefined/);
+
+  for (const wrong of [
+    { rasio_siswa: [{ jml_pd: '251', jml_rombel: 8 }] },
+    { rasio_siswa: [{ jml_pd: 251, jml_rombel: -8 }] },
+    { ptk: [{ ptk_guru_l: '4', ptk_guru_p: '6' }] },
+  ]) {
+    assert.throws(() => pickDetail({ ...answer, ...wrong }, listed), /is not a number of people or classes/);
+  }
+
+  const { semester_id: _, ...school } = answer.sekolah[0];
+
+  assert.throws(() => pickDetail({ ...answer, sekolah: [school] }, listed), /in the semester ""/);
 });
 
 test('makes a row', () => {
