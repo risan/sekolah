@@ -1,0 +1,237 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SchoolExplorer from '../../../components/SchoolExplorer.vue';
+import { allStats, districtsOf, madrasahOf, osmOf, regions, REVISION, schoolsOf, summary } from '../../../lib/data.js';
+import { formatDate, formatMeasure, formatNumber } from '../../../lib/format.js';
+import { anchor, localePaths, localizeHref } from '../../../lib/i18n.js';
+import { icon } from '../../../lib/icons.js';
+import { COMPARED, levelOf, LEVELS } from '../../../lib/levels.js';
+import { MEASURES } from '../../../lib/measures.js';
+import * as m from '../../../paraglide/messages.js';
+
+export const getStaticPaths = () => localePaths(regions.map((region) => ({ params: { region: region.slug }, props: { region } })));
+
+const locale = Astro.currentLocale ?? 'id';
+const { code, name, province } = Astro.props.region;
+const number = (value) => (value === null ? '–' : formatNumber(value, locale));
+const schools = schoolsOf(code);
+const stats = allStats().get(code);
+const country = allStats().get('all');
+const sumOf = (field) => COMPARED.reduce((total, type) => total + (stats[type][field] ?? 0), 0);
+const madrasah = madrasahOf(code);
+const osm = osmOf(code).map(({ npsn, lat, lng }) => ({ npsn, lat, lng }));
+const points = [...schools, ...osm].filter(({ lat }) => lat);
+const edge = (pick, field) => pick(...points.map((point) => Number(point[field])));
+const levels = {
+  paud: m.level_paud(),
+  sd: m.level_sd(),
+  smp: m.level_smp(),
+  sma: m.level_sma(),
+  slb: m.level_slb(),
+  other: m.level_other(),
+};
+const inLevel = (level) =>
+  summary.get(code).filter(({ type }) => levelOf(type) === level).reduce((total, row) => total + Number(row.schools), 0);
+const figures = Object.keys(LEVELS).map((level) => [levels[level], inLevel(level)]).filter(([, count]) => count);
+const lede = m.region_lede({ name, province, count: number(schools.length), compared: number(sumOf('schools')), counted: number(sumOf('withStudents')), students: number(sumOf('students')) });
+const types = COMPARED.filter((type) => stats[type].schools);
+const names = { perClass: m.per_class(), perTeacher: m.per_teacher(), gradeA: m.grade_a_of(), private: m.private_share() };
+const count = '{count}';
+const labels = {
+  locale,
+  revision: REVISION,
+  bounds: [edge(Math.min, 'lng'), edge(Math.min, 'lat'), edge(Math.max, 'lng'), edge(Math.max, 'lat')],
+  search: m.search_here(),
+  level: m.type_label(),
+  levels,
+  allLevels: m.all_levels(),
+  status: m.status_label(),
+  statuses: { public: m.status_public(), private: m.status_private() },
+  allStatuses: m.all_statuses(),
+  grade: m.accreditation(),
+  gradeShort: m.accreditation_short(),
+  allGrades: m.all_grades(),
+  noGrade: m.no_grade(),
+  district: m.district_label(),
+  allDistricts: m.all_districts(),
+  count: m.search_count({ count }),
+  onMap: m.on_map({ count }),
+  clear: m.clear_filters(),
+  unknown: m.unknown_school(),
+  loading: m.loading(),
+  columns: {
+    name: m.col_school(),
+    students: m.col_students(),
+    classes: m.col_classes(),
+    teachers: m.col_teachers(),
+    perClass: names.perClass,
+    perTeacher: names.perTeacher,
+  },
+  address: m.address(),
+  noStudents: m.no_students(),
+  places: { village: m.place_village(), district: m.place_district(), osm: m.place_osm(), none: m.place_none() },
+  together: m.same_point(),
+  dotExact: m.dot_exact(),
+  dotDistrict: m.dot_district(),
+  ministry: m.ministry_page(),
+  noMatches: m.search_none(),
+  more: m.show_more({ count }),
+  failed: m.load_failed(),
+  retry: m.retry(),
+  noMap: m.no_map(),
+  mapLabel: m.map_schools_label({ name }),
+  zoomIn: m.zoom_in(),
+  zoomOut: m.zoom_out(),
+  attribution: '',
+};
+---
+
+<Base title={m.region_title({ name })} description={lede} section="regions">
+  <div class="head">
+    <div>
+      <h1 class="page-title">{m.region_title({ name })}</h1>
+      <p class="lede">{lede}</p>
+    </div>
+    <p class="actions">
+      <a class="btn" href={localizeHref(`/?daerah=${code}`, locale)}><Fragment set:html={icon('map-pin', { size: 15 })} />{m.view_map()}</a>
+      <a class="btn" href={`/csv/${code}.csv`} download data-pagepulse-click="Download data"><Fragment set:html={icon('download', { size: 15 })} />CSV</a>
+    </p>
+  </div>
+  <dl class="figures">
+    {figures.map(([label, value]) => (
+      <div>
+        <dt>{label}</dt>
+        <dd>{number(value)}</dd>
+      </div>
+    ))}
+  </dl>
+  <div class="table-scroll">
+    <table class="tbl compared">
+      <caption class="visually-hidden">{m.compare_caption({ name })}</caption>
+      <thead>
+        <tr>
+          <th scope="col"><span class="visually-hidden">{m.measures_label()}</span></th>
+          {types.map((type) => <th scope="col" class="num">{type}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">{m.col_schools()}</th>
+          {types.map((type) => <td class="num">{number(stats[type].schools)}</td>)}
+        </tr>
+        <tr>
+          <th scope="row">{m.col_students()}</th>
+          {types.map((type) => (
+            <td class="num">
+              {number(stats[type].students)}
+              {stats[type].withStudents < stats[type].schools && <small>{m.of_schools({ count: number(stats[type].withStudents) })}</small>}
+            </td>
+          ))}
+        </tr>
+        {Object.entries(MEASURES).map(([measure, { isShare }]) => (
+          <tr>
+            <th scope="row">{names[measure]}<small>{m.all_indonesia()}</small></th>
+            {types.map((type) => (
+              <td class="num">
+                {formatMeasure(stats[type][measure], isShare, locale)}
+                <small>{formatMeasure(country[type][measure], isShare, locale)}</small>
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small note">
+    {madrasah.students && `${m.madrasah_note({ count: number(Number(madrasah.students)), name, date: formatDate(madrasah.date, locale) })} `}
+    <Fragment set:html={m.numbers_note({ link: anchor(localizeHref('/sources/', locale), m.sources_title()) })} />
+  </p>
+
+  <h2>{m.all_schools({ name })}</h2>
+  <SchoolExplorer client:load code={code} districts={districtsOf(code)} osm={osm} labels={labels} />
+</Base>
+
+<style>
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: var(--s-3) var(--s-6);
+  }
+
+  .head .lede {
+    margin: var(--s-2) 0 0;
+  }
+
+  .head .actions {
+    margin: 0;
+  }
+
+  .figures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    margin: var(--s-4) 0;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-2);
+    background: var(--rule);
+  }
+
+  .figures > div {
+    padding: 8px 12px;
+    background: var(--surface);
+  }
+
+  .figures dt {
+    color: var(--muted);
+    font-size: var(--fs-xs);
+  }
+
+  .figures dd {
+    margin: 1px 0 0;
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-strong);
+  }
+
+  .compared {
+    table-layout: fixed;
+  }
+
+  .compared th:first-child {
+    width: 34%;
+  }
+
+  .compared tbody th {
+    color: var(--ink);
+    font-weight: var(--fw-label);
+    white-space: normal;
+  }
+
+  .compared small {
+    display: block;
+    color: var(--muted);
+    font-size: var(--fs-xs);
+  }
+
+  .note {
+    max-width: 110ch;
+    margin: var(--s-3) 0 0;
+  }
+
+  @media (max-width: 719px) {
+    .figures {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .figures > div {
+      padding: 6px 8px;
+    }
+
+    .compared :is(th, td) {
+      padding-right: var(--s-3);
+      padding-left: var(--s-3);
+    }
+  }
+</style>

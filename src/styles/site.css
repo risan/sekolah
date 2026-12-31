@@ -1,0 +1,35 @@
+/* Styles of this site only. global.css and explorer.css are shared with the sister sites. */
+main.wrap h2 {
+  margin: var(--s-7) 0 var(--s-3);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin: var(--s-4) 0;
+}
+
+/* A bar in one colour, with the number beside it. */
+.bar {
+  display: block;
+  height: 8px;
+  overflow: hidden;
+}
+.bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 0 var(--r-1) var(--r-1) 0;
+  background: var(--accent);
+}
+
+/* Chrome before 108 has no svh. Without a height, the map of a phone is not there at all. */
+@supports not (height: 1svh) {
+  .map-page {
+    height: calc(100vh - var(--header-h));
+  }
+
+  .map-view {
+    min-height: 300px;
+  }
+}

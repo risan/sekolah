@@ -75,7 +75,7 @@ test('takes every kind of contact out of an address', () => {
     'BLOK K.9 93231 (0401)-1234567': 'BLOK K.9 93231',
     'Jl. Petarani No. 9 (0422) 12345 Majene': 'Jl. Petarani No. 9 Majene',
     'Jl. Tuparev Telp/fax 0231 123456': 'Jl. Tuparev',
-    'Desa Candi email:sdn.1-candi@mail.co.id': 'Desa Candi',
+    'Desa Candi email:sdn.1-satu@example.com': 'Desa Candi',
     'BOJONEGORO, EMAIL : someone@YA': 'BOJONEGORO,',
     'Jl. Test 0812 3456 7890': 'Jl. Test',
     'Jl. Test +62 812-3456-7890 Cimahi': 'Jl. Test Cimahi',

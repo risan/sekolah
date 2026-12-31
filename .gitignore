@@ -1,2 +1,9 @@
 node_modules/
 raw
+dist/
+.astro/
+.cloudflare/
+src/paraglide/
+test-results/
+project.inlang/cache/
+*.tmp

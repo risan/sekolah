@@ -1,0 +1,74 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { countOf, regions } from '../../../lib/data.js';
+import { formatNumber } from '../../../lib/format.js';
+import { localePaths, localizeHref } from '../../../lib/i18n.js';
+import * as m from '../../../paraglide/messages.js';
+
+export const getStaticPaths = () => localePaths();
+
+const locale = Astro.currentLocale ?? 'id';
+const provinces = [...Map.groupBy(regions, ({ province }) => province)];
+---
+
+<Base title={m.regions_title()} description={m.regions_lede()} section="regions">
+  <h1 class="page-title">{m.regions_title()}</h1>
+  <p class="lede">{m.regions_lede()}</p>
+  <div class="provinces">
+    {provinces.map(([province, inProvince]) => (
+      <section>
+        <h2>{province}</h2>
+        <ul>
+          {inProvince.map(({ code, name, slug }) => (
+            <li><a href={localizeHref(`/daerah/${slug}/`, locale)}>{name}</a><span>{formatNumber(countOf(code), locale)}</span></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .provinces {
+    margin-top: var(--s-5);
+    columns: 260px;
+    column-gap: var(--s-6);
+  }
+
+  section {
+    margin-bottom: var(--s-5);
+  }
+
+  .provinces h2 {
+    margin: 0 0 var(--s-2);
+    font-size: var(--fs-md);
+    break-after: avoid;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-3);
+    min-height: 24px;
+    font-size: var(--fs-sm);
+  }
+
+  span {
+    color: var(--muted);
+    font-size: var(--fs-xs);
+    font-variant-numeric: tabular-nums;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+  }
+</style>
