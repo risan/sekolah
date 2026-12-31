@@ -91,6 +91,21 @@ for (const { file, html } of pages.filter((page) => page.html.includes('rel="can
   check(html.includes('OpenStreetMap contributors'), `${file} does not name OpenStreetMap`);
 }
 
+// PagePatrol counts each page once, without holding up the other scripts, and lists the broken links that lead to a 404 page.
+for (const { file, html } of pages) {
+  const tags = html.match(/<script[^>]*patrol\.risanb\.com[^>]*>/g) ?? [];
+  const isMissing = path.basename(file) === '404.html';
+
+  check(
+    tags.length === 1 &&
+      /\sasync\b/.test(tags[0]) &&
+      tags[0].includes('data-site="sekolah.datatins.com"') &&
+      tags[0].includes('data-missing') === isMissing &&
+      tags[0].includes('data-auto="false"') === isMissing,
+    `${file} does not have the right PagePatrol script`,
+  );
+}
+
 // See `older-phones` in astro.config.mjs. Pages have scripts and styles inside too.
 const NEWER_CODE = /\bstatic\s*\{|@media[^{]*[<>]/;
 

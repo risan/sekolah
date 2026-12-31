@@ -142,5 +142,7 @@
   "source_merged": "4,047 schools that merged with another school, says the ministry. 655 of them still report students, many in Jakarta.",
   "source_missing": "Indonesian schools abroad, colleges, and schools that neither site of the ministry has.",
   "source_contacts": "Phone numbers and email addresses, because many are private.",
-  "all_indonesia": "all of Indonesia"
+  "all_indonesia": "all of Indonesia",
+  "card_schools": "Schools",
+  "card_per_class": "Students per class in primary school"
 }

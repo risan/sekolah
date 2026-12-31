@@ -142,5 +142,7 @@
   "source_merged": "4.047 sekolah yang menurut kementerian sudah bergabung dengan sekolah lain. 655 di antaranya masih melaporkan siswa, banyak di Jakarta.",
   "source_missing": "Sekolah Indonesia di luar negeri, perguruan tinggi, dan sekolah yang tidak ada di kedua situs kementerian.",
   "source_contacts": "Nomor telepon dan alamat email, karena banyak yang milik pribadi.",
-  "all_indonesia": "seluruh Indonesia"
+  "all_indonesia": "seluruh Indonesia",
+  "card_schools": "Jumlah sekolah",
+  "card_per_class": "Siswa per kelas di SD"
 }

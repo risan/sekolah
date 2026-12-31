@@ -92,7 +92,7 @@ const labels = {
     </div>
     <p class="actions">
       <a class="btn" href={localizeHref(`/?daerah=${code}`, locale)}><Fragment set:html={icon('map-pin', { size: 15 })} />{m.view_map()}</a>
-      <a class="btn" href={`/csv/${code}.csv`} download><Fragment set:html={icon('download', { size: 15 })} />CSV</a>
+      <a class="btn" href={`/csv/${code}.csv`} download data-pagepulse-click="Download data"><Fragment set:html={icon('download', { size: 15 })} />CSV</a>
     </p>
   </div>
   <dl class="figures">

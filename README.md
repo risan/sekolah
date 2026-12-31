@@ -58,6 +58,9 @@ node scripts/images.js    # after a change of the logo or the name
 
 - **No page per school:** Cloudflare allows 20,000 files. A school opens on the page of its regency, with `?npsn=`.
 - **Search:** `/cari/` has one file for each start of a word, so a search loads a few small files and not all schools. `src/lib/search.js` makes and reads them.
+- **Wilayah ID:** `/api/wilayah/<regency>.json` has the numbers that [Wilayah ID](https://wilayah.datatins.com) shows of each regency.
+- **Deploy:** Cloudflare builds and deploys every push to `main`.
+- **Visits and errors** go to [PagePatrol](https://github.com/risan/pagepatrol), the site owner's own server, and only from the live site. A build of `main` uploads the source maps with the build secret `OOOPS_UPLOAD_TOKEN`, and every build deletes them. Do not edit `src/vendor/pagepatrol`.
 - **Points of OpenStreetMap:** the site takes them from their own file and names the source on every page, because of [the licence](#licence).
 
 ## Sources

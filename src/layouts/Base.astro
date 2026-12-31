@@ -8,8 +8,9 @@ import { LOCALES, localizeHref, unlocalizedPath } from '../lib/i18n.js';
 import { icon } from '../lib/icons.js';
 import PageData from './PageData.astro';
 import * as m from '../paraglide/messages.js';
+import { buildRelease } from '../vendor/pagepatrol/upload-maps.mjs';
 
-const { title, description = m.site_description(), section, indexable = true, isWide = false, alternatePath, zips } = Astro.props;
+const { title, description = m.site_description(), section, indexable = true, isWide = false, missing = false, alternatePath, zips } = Astro.props;
 
 const locale = Astro.currentLocale ?? 'id';
 const pagePath = unlocalizedPath(Astro.url.pathname);
@@ -40,7 +41,7 @@ const themeLabel = (mode) => m.theme_label({ mode });
 ---
 
 <!doctype html>
-<html lang={locale}>
+<html lang={locale} data-release={buildRelease()}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -58,6 +59,9 @@ const themeLabel = (mode) => m.theme_label({ mode });
         }
       } catch {}
     </script>
+    <script>
+      import '../lib/errors.js';
+    </script>
     {indexable && <link rel="canonical" href={absoluteUrl(locale)} />}
     {indexable && LOCALES.map((alternate) => <link rel="alternate" hreflang={alternate} href={absoluteUrl(alternate)} />)}
     {indexable && <link rel="alternate" hreflang="x-default" href={absoluteUrl('id')} />}
@@ -68,6 +72,19 @@ const themeLabel = (mode) => m.theme_label({ mode });
     <link rel="preload" href={mainFont} as="font" type="font/woff2" crossorigin />
     <title>{pageTitle}</title>
     {indexable && <PageData siteName={m.site_name()} title={pageTitle} pageName={title} description={description} url={absoluteUrl(locale)} homeUrl={new URL(localizeHref('/', locale), Astro.site).href} zips={zips} />}
+    {
+      // Not `defer`: the scripts of the page would then wait for it.
+      import.meta.env.PROD && (
+        <script
+          is:inline
+          async
+          src="https://patrol.risanb.com/script.js"
+          data-site="sekolah.datatins.com"
+          data-auto={missing ? 'false' : undefined}
+          data-missing={missing ? '' : undefined}
+        />
+      )
+    }
   </head>
   <body>
     <a class="skip-link" href="#main">{m.skip_to_content()}</a>
