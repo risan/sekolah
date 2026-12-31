@@ -102,7 +102,7 @@
   "show_more": "Tampilkan lagi ({count} tersisa)",
   "map_schools_label": "Peta sekolah di {name}",
   "download_title": "Unduh data sekolah (CSV)",
-  "download_lede": "Semua sekolah, dengan siswa, guru, akreditasi, dan titik di peta jika ada datanya.",
+  "download_lede": "Semua sekolah dalam CSV. Jika ada datanya: siswa, guru, akreditasi, dan titik di peta.",
   "download_archive": "Berkas",
   "download_contents": "Isi",
   "download_rows": "Baris",
