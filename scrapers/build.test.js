@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildDistrict, checkOnce, moveSchools, onlyOpen, summarize } from './build.js';
+import { buildDistrict, checkChange, checkOnce, findSemester, moveSchools, onlyOpen, summarize } from './build.js';
 
 const box = (code, west, east) => ({
   properties: { c: code },
@@ -79,6 +79,34 @@ test('leaves a total empty when no school has a number', () => {
 
   assert.deepEqual([mi.schools, mi.with_students, mi.students, mi.with_teachers, mi.teachers], [1, 0, '', 0, '']);
   assert.deepEqual([sd.schools, sd.with_students, sd.students, sd.with_teachers, sd.teachers], [2, 2, 150, 1, 9]);
+});
+
+test('waits while the ministry moves to a new semester', () => {
+  const semesters = (old, now) => [...Array(old).fill('20261'), ...Array(now).fill('20262')];
+
+  assert.equal(findSemester(semesters(99, 1)), '20261');
+  assert.equal(findSemester(semesters(2, 98)), '20262');
+  assert.throws(() => findSemester(semesters(40, 60)), /Only 60.0% of the schools have numbers of semester 20262/);
+  assert.throws(() => findSemester([]), /Wait a month/);
+});
+
+test('refuses an update that differs too much from the published data', () => {
+  const row = { regency_code: '11.01', type: 'SD', schools: 200, with_students: 200, students: 40000, teachers: 3000 };
+  // As a CSV gives it: every number is a text.
+  const before = Array.from({ length: 50 }, (_, index) => ({ ...row, regency_code: `11.${index}`, students: '40000' }));
+  const change = (index, values) => before.map((old, other) => (other === index ? { ...old, ...values } : old));
+
+  checkChange(before, change(3, { schools: 205, students: 41000 }));
+  assert.throws(() => checkChange(before, change(3, { students: 20000 })), /11.3: 40000 students became 20000/);
+  assert.throws(() => checkChange(before, before.slice(1)), /11.0: 200 schools became 0/);
+  assert.throws(
+    () =>
+      checkChange(
+        before,
+        before.map((old) => ({ ...old, with_students: 190, students: 37000 })),
+      ),
+    /SD: 10000 with_students became 9500\nSD: 2000000 students became 1850000/,
+  );
 });
 
 test('refuses a school that is in two regencies', () => {

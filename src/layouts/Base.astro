@@ -6,6 +6,7 @@ import '../styles/site.css';
 import mainFont from '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2?url';
 import { LOCALES, localizeHref, unlocalizedPath } from '../lib/i18n.js';
 import { icon } from '../lib/icons.js';
+import { semesterName } from '../lib/semester.js';
 import PageData from './PageData.astro';
 import * as m from '../paraglide/messages.js';
 import { buildRelease } from '../vendor/pagepatrol/upload-maps.mjs';
@@ -97,7 +98,7 @@ const themeLabel = (mode) => m.theme_label({ mode });
           ))}
         </nav>
         <div class="header-actions">
-          <span class="site-freshness">{m.freshness()}</span>
+          <span class="site-freshness">{semesterName(Astro.currentLocale ?? 'id')}</span>
           <button
             class="icon-btn theme-toggle"
             type="button"

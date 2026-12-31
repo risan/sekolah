@@ -45,6 +45,10 @@ const hash = createHash('sha256');
 );
 export const REVISION = hash.digest('hex').slice(0, 10);
 
+// The semester of the numbers, the day of the download, and how many listed schools are not open.
+export const ABOUT = JSON.parse(readFileSync(path.join(DATA_DIR, 'about.json'), 'utf8'));
+export const HIDDEN_COUNT = read('hidden.csv').length;
+
 export const TOTAL = regions.reduce((total, { code }) => total + countOf(code), 0);
 
 let stats;

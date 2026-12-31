@@ -3,6 +3,7 @@ import * as m from '../paraglide/messages.js';
 import { countOf } from './data.js';
 import { formatNumber, formatRatio } from './format.js';
 import { LOCALES, localizeHref } from './i18n.js';
+import { semesterName } from './semester.js';
 
 const ORIGIN = 'https://sekolah.datatins.com';
 const inEach = (textOf) => Object.fromEntries(LOCALES.map((locale) => [locale, textOf(locale)]));
@@ -10,7 +11,7 @@ const inEach = (textOf) => Object.fromEntries(LOCALES.map((locale) => [locale, t
 export const cardJson = ({ code, slug }, stats) => ({
   code,
   url: inEach((locale) => ORIGIN + localizeHref(`/daerah/${slug}/`, locale)),
-  note: inEach((locale) => m.freshness({}, { locale })),
+  note: inEach((locale) => semesterName(locale)),
   figures: [
     {
       label: inEach((locale) => m.card_schools({}, { locale })),

@@ -453,11 +453,16 @@ const mapHref = ({ lat, lng }) => `https://www.google.com/maps/search/?api=1&que
   top: calc(var(--header-h) + var(--s-4));
   display: block;
   grid-column: 2;
-  height: calc(100svh - var(--header-h) - 2 * var(--s-4));
+  height: calc(100vh - var(--header-h) - 2 * var(--s-4));
   max-height: 760px;
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: var(--r-2);
+}
+@supports (height: 1svh) {
+  .school-map {
+    height: calc(100svh - var(--header-h) - 2 * var(--s-4));
+  }
 }
 .school-map .map-view {
   height: 100%;

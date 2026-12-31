@@ -2,6 +2,9 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { cardJson } from './card.js';
 import { allStats, regions, schoolsOf } from './data.js';
+import { formatRatio } from './format.js';
+
+const { SD } = allStats().get('32.77');
 
 test('the card on Wilayah ID has ready texts', () => {
   const region = regions.find(({ slug }) => slug === 'kota-cimahi');
@@ -11,6 +14,6 @@ test('the card on Wilayah ID has ready texts', () => {
   assert.equal(card.figures[0].value.id, String(schoolsOf(region.code).length));
   assert.deepEqual(card.figures[1], {
     label: { id: 'Siswa per kelas di SD', en: 'Students per class in primary school' },
-    value: { id: '29,9', en: '29.9' },
+    value: { id: formatRatio(SD.perClass, 'id'), en: SD.perClass.toFixed(1) },
   });
 });
