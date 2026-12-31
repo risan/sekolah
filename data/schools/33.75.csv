@@ -1,28 +1,28 @@
 npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
-20329510,SMK Baitussalam,SMK,private,33.75.01,33.75.01.1002,Medono,Jl. Darma Bakti No. 3 Pekalongan,A,407,14,26,20261,-6.90700,109.67220,district
-20329563,SD Negeri Medono 01,SD,public,33.75.01,33.75.01.1002,Medono,Jl. Dharma Bakti No. 23 Pekalongan,A,260,11,15,20261,-6.90420,109.67360,village
+20329510,SMK Baitussalam,SMK,private,33.75.01,33.75.01.1002,Medono,Jl. Darma Bakti No. 3 Pekalongan,A,408,14,28,20261,-6.90700,109.67220,district
+20329563,SD Negeri Medono 01,SD,public,33.75.01,33.75.01.1002,Medono,Jl. Dharma Bakti No. 23 Pekalongan,A,260,11,14,20261,-6.90420,109.67360,village
 20329564,SD Negeri Medono 04,SD,public,33.75.01,33.75.01.1002,Medono,Jl. Yudha Bakti No. 2 Kota Pekalongan,A,134,6,8,20261,-6.90080,109.67190,village
 20329566,SD Negeri Medono 07,SD,public,33.75.01,33.75.01.1002,Medono,Bina Griya Blok B.VI Pekalongan,A,174,6,8,20261,-6.89270,109.65210,district
-20329568,SD Negeri Medono 08,SD,public,33.75.01,33.75.01.1002,Medono,Jl. Kapulogo No. 1 Binagriya Blok A Pekalongan,A,168,6,8,20261,-6.90030,109.66070,village
-20331629,SMP Negeri 11 Pekalongan,SMP,public,33.75.01,33.75.01.1002,Medono,Jl. Setia Bhakti Pekalongan,A,657,21,33,20261,-6.90330,109.66960,village
+20329568,SD Negeri Medono 08,SD,public,33.75.01,33.75.01.1002,Medono,Jl. Kapulogo No. 1 Binagriya Blok A Pekalongan,A,167,6,9,20261,-6.90030,109.66070,village
+20331629,SMP Negeri 11 Pekalongan,SMP,public,33.75.01,33.75.01.1002,Medono,Jl. Setia Bhakti Pekalongan,A,655,21,33,20261,-6.90330,109.66960,village
 20342772,TK ABA Binagriya,TK,private,33.75.01,33.75.01.1002,Medono,Jalan Sekar Jagad Raya Perum Medono Indah,B,109,7,8,20261,-6.89833,109.65901,village
 20342784,TK Muslimat NU Masyithoh 10 Medono,TK,private,33.75.01,33.75.01.1002,Medono,Jl. Dharma Bakti No. 86 Pekalongan,B,91,7,7,20261,-6.90500,109.67360,village
 20342788,TK Islam Bakti III,TK,private,33.75.01,33.75.01.1002,Medono,Jl. Molek No. 2 Binagriya Indah Pekalongan,B,12,2,2,20261,-6.90287,109.66118,village
 20342794,TK Sudirman 01,TK,private,33.75.01,33.75.01.1002,Medono,Binagriya Blok B II Pekalongan,B,17,2,2,20261,-6.90085,109.65902,village
-20342799,TK Islam Terpadu Al Fikri,TK,private,33.75.01,33.75.01.1002,Medono,"Jl. Karya Bakti Gg Sunan Muria, Medono. Kota Pekalongan",A,107,8,10,20261,-6.90810,109.66850,village
+20342799,TK Islam Terpadu Al Fikri,TK,private,33.75.01,33.75.01.1002,Medono,"Jl. Karya Bakti Gg Sunan Muria, Medono. Kota Pekalongan",A,106,8,10,20261,-6.90810,109.66850,village
 20363028,MAN 1 KOTA PEKALONGAN,MA,public,33.75.01,33.75.01.1002,Medono,Jl. Jenderal Urip Sumoharjo,A,,,,20261,-6.90270,109.66230,village
 20364856,MTS SALAFIYAH AL MUTTAQIN,MTs,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti Gg. MTs Medono,B,,,,20261,-6.90460,109.66490,village
 60713922,MI MSI VIII MEDONO,MI,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti,A,,,,20261,-6.90540,109.66540,village
 60713925,MI MSI 14 MEDONO,MI,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti V/21,A,,,,20261,-6.90620,109.66690,village
-69879221,KBIT AL FIKRI,KB,private,33.75.01,33.75.01.1002,Medono,JL. KARYA BAKTI NO.8,A,19,2,5,20261,-6.90580,109.66700,village
+69879221,KBIT AL FIKRI,KB,private,33.75.01,33.75.01.1002,Medono,JL. KARYA BAKTI NO.8,A,20,2,5,20261,-6.90580,109.66700,village
 69879222,KB Kenanga Medono,KB,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti No. 32B RT 05 RW 02 Medono Pekalongan,B,38,4,4,20261,-6.90614,109.66839,village
-69879225,KB Addarma Kusuma,KB,private,33.75.01,33.75.01.1002,Medono,JALAN JAYA BAKTHI GANG III NO 17 MEDONO,B,54,3,3,20261,-6.90540,109.66920,village
+69879225,KB Addarma Kusuma,KB,private,33.75.01,33.75.01.1002,Medono,JALAN JAYA BAKTHI GANG III NO 17 MEDONO,B,55,3,3,20261,-6.90540,109.66920,village
 69879231,KB Al-Madani Medono,KB,private,33.75.01,33.75.01.1002,Medono,JL. Darma Bakti,B,28,2,1,20261,-6.90713,109.67126,village
-69879329,TPA IT AL FIKRI,TPA,private,33.75.01,33.75.01.1002,Medono,JL. KARYA BAKTI NO.8 MEDONO,A,57,6,13,20261,-6.90564,109.66706,village
-69879330,PAUD ASRI MANDIRI,SPS,private,33.75.01,33.75.01.1002,Medono,JL. KARYA BAKTI,C,63,5,8,20261,-6.90840,109.66630,district
+69879329,TPA IT AL FIKRI,TPA,private,33.75.01,33.75.01.1002,Medono,JL. KARYA BAKTI NO.8 MEDONO,A,58,6,13,20261,-6.90564,109.66706,village
+69879330,PAUD ASRI MANDIRI,SPS,private,33.75.01,33.75.01.1002,Medono,JL. KARYA BAKTI,C,63,5,7,20261,-6.90840,109.66630,district
 69879332,PAUD FLAMBOYAN MEDONO,SPS,private,33.75.01,33.75.01.1002,Medono,JL. Karya Bakti Gg. 1 No. 71,C,17,3,2,20261,-6.90526,109.66451,village
 69879333,POS PAUD CEMPAKA MEDONO,SPS,private,33.75.01,33.75.01.1002,Medono,JL. Sunan Ampel No. 62 Rt: 05 Rw: 03,C,32,3,2,20261,,,
-69956675,TK Addarma Kusuma,TK,private,33.75.01,33.75.01.1002,Medono,Jl. Jaya Bakti 3 No. 17 Pekalongan,B,96,7,7,20261,-6.90600,109.66930,village
+69956675,TK Addarma Kusuma,TK,private,33.75.01,33.75.01.1002,Medono,Jl. Jaya Bakti 3 No. 17 Pekalongan,B,97,7,7,20261,-6.90600,109.66930,village
 69975398,TK ISLAM NUSANTARA,TK,private,33.75.01,33.75.01.1002,Medono,JL. SRIWIJAYA NO. 2 RT.002 RW.010,B,78,6,7,20261,-6.89660,109.65854,village
 69991421,KB Roudhotunnafilah,KB,private,33.75.01,33.75.01.1002,Medono,Jl. Urip Sumoharjo Medono Sengon Gg.5 No.91 Rt.08/06,C,36,2,1,20261,,,
 70005863,SD ISLAM NUSANTARA,SD,private,33.75.01,33.75.01.1002,Medono,JL. Sriwijaya No.2,A,300,12,19,20261,-6.89699,109.65871,village
@@ -38,7 +38,7 @@ P9998944,PKBM SOGAN,PKBM,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti G
 20331631,SMP Negeri 13 Pekalongan,SMP,public,33.75.01,33.75.01.1003,Podosugih,Jl. Jend.Sudirman No. 26 Pekalongan,A,577,18,29,20261,-6.89890,109.66890,village
 20342773,TK ABA Podosugih,TK,private,33.75.01,33.75.01.1003,Podosugih,Jl. Kurinci Gg. 2 Pekalongan,B,16,2,2,20261,-6.89560,109.66480,village
 20342790,TK Tunas Rimba,TK,private,33.75.01,33.75.01.1003,Podosugih,Jl. Jendral Sudirman Pekalongan,B,10,2,2,20261,-6.89856,109.66666,village
-20342792,TK Kemala Bhayangkari 20,TK,private,33.75.01,33.75.01.1003,Podosugih,Jl. Setia Bakti No. 2 Pekalongan,B,18,2,2,20261,-6.89977,109.67000,village
+20342792,TK Kemala Bhayangkari 20,TK,private,33.75.01,33.75.01.1003,Podosugih,Jl. Setia Bakti No. 2 Pekalongan,B,20,2,2,20261,-6.89977,109.67000,village
 20342793,TK Al-Amanah,TK,private,33.75.01,33.75.01.1003,Podosugih,Jl. Jendral Sudirman No. 20A Pekalongan,A,67,6,5,20261,-6.89848,109.67016,village
 60713933,MI Salafiyah VII Podosugih,MI,private,33.75.01,33.75.01.1003,Podosugih,Jalan Irian No. 1,B,,,,20261,-6.89970,109.67150,village
 69879241,KB Al-Aman,KB,private,33.75.01,33.75.01.1003,Podosugih,Jl. Wilis No. 20A Pekalongan,B,16,3,3,20261,-6.89635,109.66072,village
@@ -46,10 +46,10 @@ P9998944,PKBM SOGAN,PKBM,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti G
 69879350,PAUD AR - ROSYADA,SPS,private,33.75.01,33.75.01.1003,Podosugih,JALAN SETIA BAKTI,C,39,3,3,20261,-6.90210,109.66910,village
 69904474,KB AISYIYAH PODOSUGIH,KB,private,33.75.01,33.75.01.1003,Podosugih,JL. KURINCI GG.2 PODOSUGIH,B,17,1,1,20261,,,
 70006097,TK Muslimat NU Masyithoh 18 Podosugih,TK,private,33.75.01,33.75.01.1003,Podosugih,Jl. Jenderal Sudirman Gang Sikembang RT.05 RW.02 Podosugih,B,68,5,6,20261,-6.90194,109.66796,village
-20329429,SD Negeri Kebulen,SD,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Jendral Sudirman Gg. 7 Pekalongan,B,64,6,8,20261,-6.90250,109.67620,village
-20329572,SD Negeri Sapuro 05,SD,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian No. 8 Pekalongan,A,281,12,14,20261,,,
+20329429,SD Negeri Kebulen,SD,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Jendral Sudirman Gg. 7 Pekalongan,B,66,6,8,20261,-6.90250,109.67620,village
+20329572,SD Negeri Sapuro 05,SD,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian No. 8 Pekalongan,A,282,12,15,20261,,,
 20329588,SD Negeri Sapuro 01,SD,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Kalimantan No. 58 Pekalongan,A,295,12,16,20261,-6.89620,109.66960,village
-20342769,TK Negeri Cempaka Jaya,TK,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian No. 6 Pekalongan,B,55,5,6,20261,-6.89750,109.67330,village
+20342769,TK Negeri Cempaka Jaya,TK,public,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian No. 6 Pekalongan,B,55,5,5,20261,-6.89750,109.67330,village
 60713931,MI Salafiyah 19 Kebulen,MI,private,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Darma Bhakti Gg.12 No.43,B,,,,20261,-6.90810,109.67240,village
 69879226,KB Kana,KB,private,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Sumatra Gg. 8 Utara Sapuro Pekalongan,B,34,3,5,20261,-6.89626,109.66900,village
 69879240,KB CEMPAKA JAYA,KB,private,33.75.01,33.75.01.1004,Sapuro Kebulen,JALAN IRIAN NO. 6,B,12,1,2,20261,-6.89762,109.67332,village
@@ -62,20 +62,20 @@ P9998944,PKBM SOGAN,PKBM,private,33.75.01,33.75.01.1002,Medono,Jl. Karya Bakti G
 69879347,POS PAUD MAWAR SAPURO,SPS,private,33.75.01,33.75.01.1004,Sapuro Kebulen,JL. IRIAN SAPURO GG.1,C,14,2,2,20261,,,
 69899408,TK Muslimat NU Masyithoh 17 Kebulen,TK,private,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian Gg. 2 Kebulen Pekalongan,A,28,2,3,20261,-6.89803,109.67319,village
 70053546,SPS NIRMALA,SPS,private,33.75.01,33.75.01.1004,Sapuro Kebulen,JL. SUMATRA GG. 9 NO. 50 RT.002 RW.003,,27,3,3,20261,,,
-P9985079,PKBM Cerdas,PKBM,private,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian No.85 Rt.01 Rw.04,B,228,7,8,20261,-6.90217,109.67474,village
+P9985079,PKBM Cerdas,PKBM,private,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Irian No.85 Rt.01 Rw.04,B,230,7,8,20261,-6.90217,109.67474,village
 20329471,SD Islam Baitussalam 01,SD,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Hayam Wuruk Gg. 4 No. 24 Pesindon Pekalongan,B,106,6,8,20261,-6.88590,109.67230,village
 20329473,SD Islam Kergon 01,SD,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sulawesi No. 47 Pekalongan,A,163,6,10,20261,-6.89230,109.67180,village
 20329484,SD Islam Kergon 02,SD,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Jawa No. 23 Pekalongan,B,145,6,9,20261,-6.89430,109.66940,village
-20329491,SD Negeri Bendan 01,SD,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Lompobatang No. 3 Pekalongan,A,166,9,12,20261,-6.89360,109.66470,village
-20329492,SD Negeri Bendan 03,SD,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. KHM. Mansyur Gg. 6 No. 24 Pekalongan,B,103,6,8,20261,-6.89250,109.66870,village
+20329491,SD Negeri Bendan 01,SD,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Lompobatang No. 3 Pekalongan,A,165,9,12,20261,-6.89360,109.66470,village
+20329492,SD Negeri Bendan 03,SD,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. KHM. Mansyur Gg. 6 No. 24 Pekalongan,B,102,6,7,20261,-6.89250,109.66870,village
 20329493,SD Negeri Bendan 04,SD,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. KHM. Mansyur Gg. 2 No. 18 Pekalongan,B,55,6,9,20261,-6.89080,109.66980,village
 20329494,SD Negeri Bendan 08,SD,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 12 Pekalongan,B,87,6,9,20261,-6.89220,109.66080,district
 20329499,SD Masehi,SD,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Kurinci No.34,C,28,6,7,20261,,,
-20329515,SMK Dwija Praja,SMK,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 9 Pekalongan,B,298,14,22,20261,-6.89500,109.66090,district
+20329515,SMK Dwija Praja,SMK,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 9 Pekalongan,B,299,14,22,20261,-6.89500,109.66090,district
 20329518,SLB Negeri Kota Pekalongan,SLB,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Muria No. 14 Pekalongan,B,196,39,17,20261,-6.89250,109.66380,village
 20329535,SMP Negeri 4 Pekalongan,SMP,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 5 Pekalongan,A,562,18,27,20261,-6.89275,109.66020,village
 20329539,SMK Perikanan Irma,SMK,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 16 Pekalongan 51113,C,25,4,8,20261,-6.89270,109.66080,district
-20332004,SD Muhammadiyah 02 Bendan,SD,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Kurinci No. 2 Pekalongan,A,260,12,15,20261,-6.89220,109.66660,village
+20332004,SD Muhammadiyah 02 Bendan,SD,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Kurinci No. 2 Pekalongan,A,262,12,15,20261,-6.89220,109.66660,village
 20342768,TK Negeri Pembina Kota Pekalongan,TK,public,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Merapi No. 2 Pekalongan,A,34,4,6,20261,-6.89320,109.66440,village
 20342770,TK ABA Bendan,TK,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Kurinci No. 4 Pekalongan,B,43,4,5,20261,-6.89170,109.66610,village
 20342771,TK ABA Pesindon,TK,private,33.75.01,33.75.01.1006,Bendan Kergon,"Jl. Hayam Wuruk, Pesindon Gg. 3B No. 6 Pekalongan",B,34,3,3,20261,-6.88630,109.67230,village
@@ -86,29 +86,29 @@ P9985079,PKBM Cerdas,PKBM,private,33.75.01,33.75.01.1004,Sapuro Kebulen,Jl. Iria
 60713920,MI MSI IX BENDAN,MI,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. KH. M. Mansyur No 20 Gg 7,B,,,,20261,-6.89330,109.66420,village
 69743469,RA NUR SALAM,RA,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. KHM. Mansyur Bendan Gg.7 No.20,B,,,,20261,-6.89265,109.66882,village
 69743471,RA ISLAM TERPADU ULUL ALBAB,RA,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Hayam Wuruk Gg.1 No.14,B,,,,20261,-6.89370,109.66110,district
-69759184,SMK Medika,SMK,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 7 Pekalongan,B,565,18,31,20261,-6.89380,109.66010,village
+69759184,SMK Medika,SMK,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Sriwijaya No. 7 Pekalongan,B,562,18,31,20261,-6.89380,109.66010,village
 69854213,MI MANBA`UL `ULUM,MI,private,33.75.01,33.75.01.1006,Bendan Kergon,Jalan Hayam Wuruk Gang III,C,,,,20261,-6.88900,109.67020,village
 69879228,KB MASEHI,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Kurinci No. 34,B,9,1,1,20261,-6.88993,109.66792,village
 69879244,KB MASYITHOH KERGON,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,JL SULAWESI GG 3 NO 15,A,10,2,,20261,-6.89092,109.66481,village
 69879245,KB Mutiara Aida,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,"Jl. Sulawesi, Kergon Gg. 9 No. 10 Pekalongan",C,6,1,1,20261,,,
-69879248,KB MAWAR BENDAN,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,jl slamet no 14b pekalongan,C,2,1,1,20261,-6.88970,109.66433,village
-69879249,KB Al-Falah Bendan,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Brawijaya No. 13 Gama Permai Pekalongan,C,34,3,2,20261,-6.89427,109.65835,village
+69879248,KB MAWAR BENDAN,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,jl slamet no 14b pekalongan,C,2,1,,20261,-6.88970,109.66433,village
+69879249,KB Al-Falah Bendan,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Brawijaya No. 13 Gama Permai Pekalongan,C,34,3,3,20261,-6.89427,109.65835,village
 69879250,KB. MANBA UL ULUM,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,JL. HAYAM WURUK GG.3,B,12,1,1,20261,-6.89086,109.67042,village
 69879251,KB Rainbow Pre-School,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. KHM. Mansyur Gg. 7 Timur No. 12 Bendan Pekalongan,A,61,5,8,20261,-6.89236,109.66800,village
 69879351,PAUD Aisyiyah Pesindon,SPS,private,33.75.01,33.75.01.1006,Bendan Kergon,"Jl. Hayam Wuruk, Pesindon Gg. 1 No. 3 Pekalongan",B,14,1,1,20261,-6.88781,109.67148,village
 69881389,KB AISYIYAH BENDAN,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,JL. KURINCI NO. 04,B,18,2,3,20261,,,
 69968437,KB Cahaya Asri,KB,private,33.75.01,33.75.01.1006,Bendan Kergon,Jl. Batik Tulis No.1 Gama Asri Pekalongan,B,24,3,3,20261,-6.89230,109.65940,village
-P2964650,PKBM BENDAN JAYA,PKBM,private,33.75.01,33.75.01.1006,Bendan Kergon,JL. RINJANI NO. 3 PEKALONGAN,B,198,8,5,20261,-6.89360,109.66430,village
+P2964650,PKBM BENDAN JAYA,PKBM,private,33.75.01,33.75.01.1006,Bendan Kergon,JL. RINJANI NO. 3 PEKALONGAN,B,220,8,4,20261,-6.89360,109.66430,village
 20329451,SD Negeri Kraton Kidul,SD,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Bahagia Utara No. 45A Pekalongan,B,87,6,8,20261,-6.88360,109.66690,village
 20329454,SD Negeri Kramatsari 01,SD,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Angkatan 66 No. 1 Pekalongan,A,296,11,15,20261,-6.88620,109.65850,village
 20329485,SD Muhammadiyah Kramatsari,SD,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Kramatsari II Gg. 8 No. 74 Pekalongan,B,87,6,9,20261,-6.88870,109.66270,village
-20329512,SMK Negeri 2 Pekalongan,SMK,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Perintis Kemerdekaan No. 29 Pekalongan,A,1339,38,63,20261,-6.88510,109.66430,village
-20329514,SMK Negeri 1 Pekalongan,SMK,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Angkatan 66 No. 90 Pekalongan,A,1219,35,69,20261,-6.88630,109.66080,village
-20329526,SMK Muhammadiyah,SMK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. AMD No. 1 Pekalongan,A,547,23,35,20261,-6.88290,109.66370,village
-20329528,SMK Negeri 3 Pekalongan,SMK,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Perintis Kemerdekaan No. 30 Pekalongan,A,1223,35,67,20261,-6.88590,109.66350,village
-20329546,SMP Muhammadiyah,SMP,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Pramuka No. 1 Pekalongan,A,94,3,9,20261,-6.88197,109.66372,village
-20329554,SD Negeri Pasirsari 01,SD,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. KH. Samanhudi No. 56 Pekalongan,A,65,6,8,20261,-6.88440,109.65290,village
-20332010,SD Negeri Pasirsari 02,SD,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Sutan Syahrir No. 16 Pekalongan,B,58,6,8,20261,-6.88310,109.65590,village
+20329512,SMK Negeri 2 Pekalongan,SMK,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Perintis Kemerdekaan No. 29 Pekalongan,A,1335,38,63,20261,-6.88510,109.66430,village
+20329514,SMK Negeri 1 Pekalongan,SMK,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Angkatan 66 No. 90 Pekalongan,A,1213,35,69,20261,-6.88630,109.66080,village
+20329526,SMK Muhammadiyah,SMK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. AMD No. 1 Pekalongan,A,543,23,36,20261,-6.88290,109.66370,village
+20329528,SMK Negeri 3 Pekalongan,SMK,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Perintis Kemerdekaan No. 30 Pekalongan,A,1218,35,67,20261,-6.88590,109.66350,village
+20329546,SMP Muhammadiyah,SMP,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Pramuka No. 1 Pekalongan,A,92,3,9,20261,-6.88197,109.66372,village
+20329554,SD Negeri Pasirsari 01,SD,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. KH. Samanhudi No. 56 Pekalongan,A,65,6,7,20261,-6.88440,109.65290,village
+20332010,SD Negeri Pasirsari 02,SD,public,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Sutan Syahrir No. 16 Pekalongan,B,57,6,8,20261,-6.88310,109.65590,village
 20342775,TK ABA Kramatsari,TK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Angkatan 66 Kav. 11-12 Pekalongan,B,30,2,2,20261,-6.88530,109.65970,village
 20342782,TK Muslimat NU Masyithoh 08 Kramatsari,TK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. AMD Kramatsari Pekalongan,A,72,5,7,20261,-6.88390,109.66070,village
 20342785,TK Islam Bakti I,TK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Gajah Mada No. 5 Pekalongan,B,67,4,5,20261,-6.88890,109.66440,village
@@ -118,7 +118,7 @@ P2964650,PKBM BENDAN JAYA,PKBM,private,33.75.01,33.75.01.1006,Bendan Kergon,JL. 
 60713929,MI SALAFIYAH PASIRSARI 02,MI,private,33.75.01,33.75.01.1008,Pasirkratonkramat,JL. SUTAN SAHRIR PASIRSARI,B,,,,20261,-6.88600,109.65610,village
 69743470,RA MUSLIMAT NU MASYITHOH 03 PASIRSARI,RA,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Sutan Syahrir,B,,,,20261,-6.88506,109.65519,village
 69879211,TK Anugerah,TK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Angkatan 66 No. 6 Pekalongan,B,85,5,4,20261,-6.88642,109.66069,village
-69879232,TK Mutiara Paradise,TK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Veteran No. 108 Pekalongan,B,2,2,1,20261,,,
+69879232,TK Mutiara Paradise,TK,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Veteran No. 108 Pekalongan,B,3,2,1,20261,,,
 69879254,KB Muslimat NU Masyithoh Pasirsari,KB,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Sutan Syahrir Pekalongan,A,20,2,3,20261,-6.88522,109.65552,village
 69879259,KB Muslimat NU Masyithoh Kramatsari,KB,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. AMD Kramatsari Pekalongan,B,25,2,2,20261,-6.88390,109.66070,village
 69879300,KB Mutiara Paradise,KB,private,33.75.01,33.75.01.1008,Pasirkratonkramat,Jl. Veteran No. 108 Pekalongan,B,6,1,1,20261,,,
@@ -134,18 +134,18 @@ P2964650,PKBM BENDAN JAYA,PKBM,private,33.75.01,33.75.01.1006,Bendan Kergon,JL. 
 69743473,RA MUSLIMAT NU MASYITHOH 19 TIRTO,RA,private,33.75.01,33.75.01.1009,Tirto,Jl. KH. Ahmad Dahlan Gg.9,A,,,,20261,-6.89210,109.65030,village
 69879247,KB HOLISTIC INKLUSI PELANGI PEKALONGAN,KB,private,33.75.01,33.75.01.1009,Tirto,JL. TARUMANEGARA NO. 18 GAMA PERMAI 3 KOTA PEKALONGAN,A,16,3,3,20261,-6.89362,109.65588,village
 69879252,KB Islam Bakti I,KB,private,33.75.01,33.75.01.1009,Tirto,"Jl. Gajah Mada Barat, Tirto Gg. 2 Pekalongan",B,12,1,1,20261,,,
-69879253,KB GREEN SCHOOL,KB,private,33.75.01,33.75.01.1009,Tirto,DUKUH PETUREN,B,60,4,5,20261,-6.89730,109.65300,village
+69879253,KB GREEN SCHOOL,KB,private,33.75.01,33.75.01.1009,Tirto,DUKUH PETUREN,B,59,4,5,20261,-6.89730,109.65300,village
 69879256,KB Muslimat NU Tirto,KB,private,33.75.01,33.75.01.1009,Tirto,"Jl. KH. Ahmad Dahlan, Tirto Gg. 9 Pekalongan",B,38,3,3,20261,-6.89208,109.65045,village
 69879354,Pos PAUD Insan Harapan,SPS,private,33.75.01,33.75.01.1009,Tirto,"Jl. KH. Ahmad Dahlan, Tirto Gg. 16 No. 1 Pekalongan",B,5,2,1,20261,,,
 69879357,PAUD FLAMBOYAN TIRTO,SPS,private,33.75.01,33.75.01.1009,Tirto,KH. AHMAD DAHLAN GG.14 NO.2 TIRTO PEKALONGAN,B,8,1,,20261,-6.89618,109.64879,village
-69879358,PAUD ALQUR AN AN-NAJAH,SPS,private,33.75.01,33.75.01.1009,Tirto,KH.Ahmad Dahlan Gang 16 RT.04 RT.04,B,15,2,1,20261,-6.89440,109.64400,village
+69879358,PAUD ALQUR AN AN-NAJAH,SPS,private,33.75.01,33.75.01.1009,Tirto,KH.Ahmad Dahlan Gang 16 RT.04 RT.04,B,16,2,1,20261,-6.89440,109.64400,village
 K9981196,LKP Holistic Inklusi Nimas Srikandi,Kursus,private,33.75.01,33.75.01.1009,Tirto,Jl. Tarumanegara No. 18 Perum Gama Permai,,,,,20261,,,
-K9999990,LKP PUSPA PATRA KEMBALA,Kursus,private,33.75.01,33.75.01.1009,Tirto,Jl. Supriyadi No.56 RT.03 RW.05 Tirto Kecamatan Pekalongan Barat,,4,1,,20261,,,
+K9999990,LKP PUSPA PATRA KEMBALA,Kursus,private,33.75.01,33.75.01.1009,Tirto,Jl. Supriyadi No.56 RT.03 RW.05 Tirto Kecamatan Pekalongan Barat,,13,2,,20261,,,
 P9996724,PKBM Bunga Bangsa,PKBM,private,33.75.01,33.75.01.1009,Tirto,"Perum Gama Permai 3, Jl. Tarumanegara No.21",A,164,11,9,20261,-6.90445,109.66195,district
-20329487,SD Islam Terpadu Ulul Albab,SD,private,33.75.01,33.75.01.1012,Pringrejo,Jl. K.H Ahmad Dahlan RT 3 RW 6 Kel. Pringrejo Kec. Pekalongan Barat,A,642,24,46,20261,-6.89840,109.64810,village
+20329487,SD Islam Terpadu Ulul Albab,SD,private,33.75.01,33.75.01.1012,Pringrejo,Jl. K.H Ahmad Dahlan RT 3 RW 6 Kel. Pringrejo Kec. Pekalongan Barat,A,641,24,50,20261,-6.89840,109.64810,village
 20329505,SD Negeri Bumirejo,SD,public,33.75.01,33.75.01.1012,Pringrejo,Jl. KH. Ahmad Dahlan No. 26A Pekalongan,B,124,6,8,20261,-6.89920,109.66960,district
 20329532,SMP Negeri 15 Pekalongan,SMP,public,33.75.01,33.75.01.1012,Pringrejo,Jl. KH. Ahmad Dahlan Pekalongan,A,473,15,24,20261,-6.91047,109.64502,village
-20329575,SD Negeri Tegalrejo,SD,public,33.75.01,33.75.01.1012,Pringrejo,Jl. KH. Ahmad Dahlan No. 29A Pekalongan,A,172,6,8,20261,-6.89360,109.66390,district
+20329575,SD Negeri Tegalrejo,SD,public,33.75.01,33.75.01.1012,Pringrejo,Jl. KH. Ahmad Dahlan No. 29A Pekalongan,A,171,6,7,20261,-6.89360,109.66390,district
 20329585,SD Negeri Pringlangu,SD,public,33.75.01,33.75.01.1012,Pringrejo,Jl. Urip Sumoharjo Gg. 3 No. 27 Pekalongan,A,128,6,10,20261,-6.90890,109.66460,village
 20342779,TK Muslimat NU Masyithoh 06 Tegalrejo,TK,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Untung Suropati No. 14 Pekalongan,B,33,2,2,20261,-6.90112,109.65128,village
 20342798,TK Yaa Bunayya,TK,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Jenggala No. 135 Gama Permai Pekalongan,B,61,4,4,20261,-6.89753,109.65652,village
@@ -160,10 +160,10 @@ P9996724,PKBM Bunga Bangsa,PKBM,private,33.75.01,33.75.01.1009,Tirto,"Perum Gama
 69879205,TK Wiji,TK,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Kh. Masyhuri No.17A Rt.03 Rw.06 Pekalongan,B,25,2,2,20261,-6.89918,109.64924,village
 69879223,KB Wiji,KB,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Untung Suropati No. 10 Tegalrejo Pekalongan,B,4,1,,20261,,,
 69879234,KB ASSYAFI IYYAH,KB,private,33.75.01,33.75.01.1012,Pringrejo,JL. URIP SUMOHARJO NO 56 C,B,54,3,5,20261,-6.90870,109.66110,village
-69879235,KB Aisyiyah Qurrota A`yun 03,KB,private,33.75.01,33.75.01.1012,Pringrejo,Binagriya Blok B VI No. 507 Pekalongan,B,25,3,3,20261,-6.89951,109.65707,village
+69879235,KB Aisyiyah Qurrota A`yun 03,KB,private,33.75.01,33.75.01.1012,Pringrejo,Binagriya Blok B VI No. 507 Pekalongan,B,26,3,3,20261,-6.89951,109.65707,village
 69879237,KB Yaa Bunayya,KB,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Jenggala No. 135 Gama Permai Pekalongan,B,20,2,3,20261,-6.89753,109.65652,village
 69879318,TPA Thukul,TPA,private,33.75.01,33.75.01.1012,Pringrejo,Binagriya Gg. Mangga No.315,B,4,1,1,20261,-6.90050,109.65790,village
-69879319,TPA Aisyiyah Qurrota A`yun 03,TPA,private,33.75.01,33.75.01.1012,Pringrejo,Binagriya Blok B VI No. 507 Pekalongan,B,20,3,2,20261,-6.89951,109.65707,village
+69879319,TPA Aisyiyah Qurrota A`yun 03,TPA,private,33.75.01,33.75.01.1012,Pringrejo,Binagriya Blok B VI No. 507 Pekalongan,B,22,3,2,20261,-6.89951,109.65707,village
 69879320,TPA Yaa Bunayya,TPA,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Jenggala No. 135 Gama Permai Pekalongan,B,10,1,1,20261,-6.89753,109.65652,village
 69879321,TPA KI HAJAR DEWANTARA,TPA,private,33.75.01,33.75.01.1012,Pringrejo,"Jl Pesona IV No 457 Kel Pringrejo Kec, Pekalongan Barat",B,17,3,3,20261,-6.90358,109.65562,village
 69881391,PAUD SAIDAH KURNIASIH,SPS,private,33.75.01,33.75.01.1012,Pringrejo,PERUM BRD RESIDENCE,B,32,3,2,20261,,,
@@ -174,14 +174,14 @@ K5665400,LKP Satria Jaya,Kursus,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Gaj
 K5668832,LKP Calista,Kursus,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Pelita II No. 4 Pekalongan,C,,,,20261,,,
 K9998668,Lembaga Kursus Dan Pelatihan Tax Training Pekalongan,Kursus,private,33.75.01,33.75.01.1012,Pringrejo,"Jl. Prambanan No.561, Pringrejo",,,,,20261,,,
 P9984696,PKBM Al-Ternatif,PKBM,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Prambanan No.561 Binagriya Indah,B,202,11,6,20261,-6.88768,109.66148,district
-20329501,SD Muhammadiyah 02 Noyontaan,SD,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Dr. Wahidin No. 85 Pekalongan,A,219,11,16,20261,-6.89950,109.68040,village
-20329521,SMA Hasyim Asy`ari,SMA,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Dr. Wahidin No. 104 Kota Pekalongan,B,174,6,14,20261,-6.89690,109.68070,village
-20329548,SD Negeri Landungsari 01,SD,public,33.75.02,33.75.02.1002,Noyontaansari,Jl. Ki Hajar Dewantoro No. 38 Pekalongan,A,407,18,22,20261,-6.90360,109.68040,village
+20329501,SD Muhammadiyah 02 Noyontaan,SD,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Dr. Wahidin No. 85 Pekalongan,A,217,11,16,20261,-6.89950,109.68040,village
+20329521,SMA Hasyim Asy`ari,SMA,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Dr. Wahidin No. 104 Kota Pekalongan,B,173,6,14,20261,-6.89690,109.68070,village
+20329548,SD Negeri Landungsari 01,SD,public,33.75.02,33.75.02.1002,Noyontaansari,Jl. Ki Hajar Dewantoro No. 38 Pekalongan,A,407,18,23,20261,-6.90360,109.68040,village
 20329561,SD Negeri Landungsari 04,SD,public,33.75.02,33.75.02.1002,Noyontaansari,Jl. HOS Cokroaminoto No. 90 Pekalongan,A,166,6,7,20261,-6.90030,109.69120,district
 20329562,SD Negeri Landungsari 05,SD,public,33.75.02,33.75.02.1002,Noyontaansari,Jl. Trikora No. 36 Pekalongan,B,69,6,8,20261,,,
-20331635,SMP Negeri 5 Pekalongan,SMP,public,33.75.02,33.75.02.1002,Noyontaansari,Jl. Kalisari Pekalongan,B,548,18,27,20261,-6.89780,109.68560,village
+20331635,SMP Negeri 5 Pekalongan,SMP,public,33.75.02,33.75.02.1002,Noyontaansari,Jl. Kalisari Pekalongan,B,545,18,27,20261,-6.89780,109.68560,village
 20342803,TK ABA Landungsari,TK,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. HOS Cokroaminoto Gg. 13 No. 1 Landungsari Pekalongan,B,55,4,5,20261,-6.90356,109.67513,village
-20342805,TK ABA Noyontaan,TK,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Dr. Wahidin No. 28 Pekalongan,B,29,3,3,20261,-6.89217,109.68052,village
+20342805,TK ABA Noyontaan,TK,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Dr. Wahidin No. 28 Pekalongan,B,28,2,3,20261,-6.89217,109.68052,village
 20342813,TK Muslimat NU Masyithoh 09 Landungsari,TK,private,33.75.02,33.75.02.1002,Noyontaansari,"Jl. Dr. Soetomo, Landungsari Gg. 1 No. 31 Pekalongan",B,138,9,7,20261,-6.90317,109.68174,village
 20342820,TK Batik PPIP,TK,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. RA Kartini No. 50 Pekalongan,B,82,5,5,20261,-6.89834,109.67892,village
 20363032,MA SALAFIYAH,MA,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Purnasari No. 100 Kalibanger,B,,,,20261,-6.89830,109.68540,village
@@ -192,35 +192,35 @@ P9984696,PKBM Al-Ternatif,PKBM,private,33.75.01,33.75.01.1012,Pringrejo,Jl. Pram
 69879257,KB ANGGREK LANDUNGSARI,KB,private,33.75.02,33.75.02.1002,Noyontaansari,JL. HOS COKROAMINOTO NO. 72 B,B,72,5,6,20261,,,
 69879258,KB AISYIYAH LANDUNGSARI,KB,private,33.75.02,33.75.02.1002,Noyontaansari,Jl.HOS COKROAMINOTO GG.13 NO.1,B,20,2,2,20261,,,
 69879260,KB AISYIYAH NOYONTAAN,KB,private,33.75.02,33.75.02.1002,Noyontaansari,JL.Dr WAHIDIN NO.28,,3,1,1,20261,,,
-69879261,KB MASYITHOH LANDUNGSARI,KB,private,33.75.02,33.75.02.1002,Noyontaansari,JL. DR SUTOMO LANDUNGSARI GG.1 NO.31,B,26,2,4,20261,-6.90303,109.68165,village
+69879261,KB MASYITHOH LANDUNGSARI,KB,private,33.75.02,33.75.02.1002,Noyontaansari,JL. DR SUTOMO LANDUNGSARI GG.1 NO.31,B,26,2,3,20261,-6.90303,109.68165,village
 69879353,POS PAUD AL-FIRDAUS,SPS,private,33.75.02,33.75.02.1002,Noyontaansari,Noyontaan Gg.13 NO.933,C,11,1,3,20261,,,
-69879365,PQ. AL-FALAH,SPS,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. BUDHI BHAKTI II NO. 4,B,27,2,3,20261,-6.90036,109.68129,village
+69879365,PQ. AL-FALAH,SPS,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. BUDHI BHAKTI II NO. 4,B,26,2,3,20261,-6.90036,109.68129,village
 69879366,POS PAUD AMANAH NOYONTAAN,SPS,private,33.75.02,33.75.02.1002,Noyontaansari,JALAN DR WAHIDIN,C,12,1,3,20261,,,
-K5665390,LKP ANur,Kursus,private,33.75.02,33.75.02.1002,Noyontaansari,"Jl. Tembus Pasar Grogolan No. 201,Landungsari Kota Pekalongan",C,34,4,,20261,-6.90404,109.67639,village
+K5665390,LKP ANur,Kursus,private,33.75.02,33.75.02.1002,Noyontaansari,"Jl. Tembus Pasar Grogolan No. 201,Landungsari Kota Pekalongan",C,60,7,,20261,-6.90404,109.67639,village
 K5665393,LKP Omah Moesik Idang Rasjidi Syndicote,Kursus,private,33.75.02,33.75.02.1002,Noyontaansari,Toba 21 B Pekalongan Jawa Tengah,,2,2,,20261,,,
 K5665408,LKP Salon Utami,Kursus,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Jendral Sudirmanno.9 Pekalongan Jawa Tengah 51111,,,,,20261,,,
 K5665416,LPK Aquarius,Kursus,private,33.75.02,33.75.02.1002,Noyontaansari,"Jl.Dr.Wahidin 88, Pekalongan, Jateng 51121",C,,,,20261,-6.89500,109.68040,village
 K9999441,LEMBAGA KURSUS DAN PELATIHAN BIMBINGAN BELAJAR SCIENCE SOCIETY PEKALONGAN,Kursus,private,33.75.02,33.75.02.1002,Noyontaansari,Jl. Maninjau No.20,,,,,20261,,,
-20329443,SD Negeri Keputran 04,SD,public,33.75.02,33.75.02.1004,Kauman,Jl. Maninjau No. 12 Pekalongan,A,215,12,15,20261,-6.89459,109.67848,village
+20329443,SD Negeri Keputran 04,SD,public,33.75.02,33.75.02.1004,Kauman,Jl. Maninjau No. 12 Pekalongan,A,219,12,15,20261,-6.89459,109.67848,village
 20329455,SD Negeri Keputran 06,SD,public,33.75.02,33.75.02.1004,Kauman,Jl. RA Kartini No. 34 Pekalongan,A,364,12,16,20261,-6.89670,109.67800,village
-20329469,SD Islam 04,SD,private,33.75.02,33.75.02.1004,Kauman,Jl. Kintamani No.11 Pekalongan,A,175,8,13,20261,-6.89170,109.67970,village
+20329469,SD Islam 04,SD,private,33.75.02,33.75.02.1004,Kauman,Jl. Kintamani No.11 Pekalongan,A,176,8,13,20261,-6.89170,109.67970,village
 20329472,SD Islam Kauman,SD,private,33.75.02,33.75.02.1004,Kauman,Jl. KH. Wahid Hasyim Gg. 2 No. 12 Pekalongan,B,146,6,9,20261,-6.88970,109.67520,village
 20329474,SD Al-Irsyad Al-Islamiyyah,SD,private,33.75.02,33.75.02.1004,Kauman,Jl. Bandung No. 49 Pekalongan,A,410,16,34,20261,-6.88610,109.67710,village
 20329504,SD Satyawiguna,SD,private,33.75.02,33.75.02.1004,Kauman,Jl. Salak No. 31 Pekalongan,A,139,6,12,20261,-6.88590,109.67430,village
-20329513,SMK Veteran,SMK,private,33.75.02,33.75.02.1004,Kauman,Jl. Maninjau No. 14 Pekalongan,C,171,9,18,20261,-6.89450,109.67860,village
+20329513,SMK Veteran,SMK,private,33.75.02,33.75.02.1004,Kauman,Jl. Maninjau No. 14 Pekalongan,C,170,9,18,20261,-6.89450,109.67860,village
 20329517,SMA Negeri 1 Pekalongan,SMA,public,33.75.02,33.75.02.1004,Kauman,Jl. RA. Kartini No. 39 Pekalongan,A,960,27,48,20261,-6.89670,109.67790,village
-20329522,SMA Islam,SMA,private,33.75.02,33.75.02.1004,Kauman,Jl. Abdullah Hamid Al Hinduan No. 1 Kota Pekalongan,A,104,4,14,20261,-6.88200,109.67720,village
-20329529,SMP Satyawiguna,SMP,private,33.75.02,33.75.02.1004,Kauman,Jl. Salak No. 31 Pekalongan,B,34,3,4,20261,-6.88590,109.67450,village
-20329536,SMP Negeri 6 Pekalongan,SMP,public,33.75.02,33.75.02.1004,Kauman,Jl. RA Kartini No. 36 Pekalongan,A,695,22,34,20261,-6.89662,109.67856,village
+20329522,SMA Islam,SMA,private,33.75.02,33.75.02.1004,Kauman,Jl. Abdullah Hamid Al Hinduan No. 1 Kota Pekalongan,A,105,4,14,20261,-6.88200,109.67720,village
+20329529,SMP Satyawiguna,SMP,private,33.75.02,33.75.02.1004,Kauman,Jl. Salak No. 31 Pekalongan,B,35,3,4,20261,-6.88590,109.67450,village
+20329536,SMP Negeri 6 Pekalongan,SMP,public,33.75.02,33.75.02.1004,Kauman,Jl. RA Kartini No. 36 Pekalongan,A,693,22,34,20261,-6.89662,109.67856,village
 20329537,SMP Salafiyah,SMP,private,33.75.02,33.75.02.1004,Kauman,Jl. KH. Wahid Hasyim Pekalongan,A,680,21,47,20261,-6.89070,109.67500,village
-20329586,SD Negeri Sampangan 01,SD,public,33.75.02,33.75.02.1004,Kauman,Jl. Jeruk No. 18 Pekalongan,A,173,8,12,20261,-6.88330,109.67370,village
-20342809,TK Muslimat NU Masyithoh 01 Sugihwaras,TK,private,33.75.02,33.75.02.1004,Kauman,"Jl. H. Agus Salim, Sugihwaras Gg. 3 No. 19 Pekalongan",B,73,5,5,20261,-6.88700,109.67717,village
+20329586,SD Negeri Sampangan 01,SD,public,33.75.02,33.75.02.1004,Kauman,Jl. Jeruk No. 18 Pekalongan,A,175,8,12,20261,-6.88330,109.67370,village
+20342809,TK Muslimat NU Masyithoh 01 Sugihwaras,TK,private,33.75.02,33.75.02.1004,Kauman,"Jl. H. Agus Salim, Sugihwaras Gg. 3 No. 19 Pekalongan",B,74,5,5,20261,-6.88700,109.67717,village
 20342811,TK Muslimat NU Masyithoh 02 Kauman,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. KH. Wahid Hasyim Gg. 10A No. 11 Kauman Pekalongan,B,23,2,3,20261,-6.89049,109.67424,village
 20342812,TK Muslimat NU Masyithoh 03 Sampangan,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. Hayam Wuruk gg. 10 RT. 03 RW. 02 Sampangan Pekalongan,B,15,2,3,20261,-6.88811,109.67477,village
 20342814,TK Muslimat NU Masyithoh 11 Keputran,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. RA Kartini Gg. 7 No. 25 Keputran Pekalongan,B,44,3,3,20261,-6.89850,109.67710,village
-20342818,TK Islam Salafiyah Masjid Wakaf,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. Surabaya No. 49 - 51 Pekalongan,A,56,4,9,20261,-6.88360,109.67702,village
-20342821,TK Islam Kauman,TK,private,33.75.02,33.75.02.1004,Kauman,"Jl. KH. Wahid Hasyim, Kauman Gg. 1 No. 14 Pekalongan",B,54,4,4,20261,-6.89189,109.67438,village
-20342822,TK Ma`had Islam,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. Kintamani No. 13 Pekalongan,B,128,10,11,20261,-6.89121,109.67900,village
+20342818,TK Islam Salafiyah Masjid Wakaf,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. Surabaya No. 49 - 51 Pekalongan,A,55,4,9,20261,-6.88360,109.67702,village
+20342821,TK Islam Kauman,TK,private,33.75.02,33.75.02.1004,Kauman,"Jl. KH. Wahid Hasyim, Kauman Gg. 1 No. 14 Pekalongan",B,55,4,4,20261,-6.89189,109.67438,village
+20342822,TK Ma`had Islam,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. Kintamani No. 13 Pekalongan,B,127,10,11,20261,-6.89121,109.67900,village
 20342824,TK Satyawiguna,TK,private,33.75.02,33.75.02.1004,Kauman,Jl. Salak No. 31 Pekalongan,B,27,2,3,20261,-6.88502,109.67392,village
 60713950,MSI 05 SAMPANGAN,MI,private,33.75.02,33.75.02.1004,Kauman,Jl. Hasanudin Gg.8A/3,B,,,,20261,-6.88840,109.67500,village
 60713953,MI MSI III SUGIHWARAS,MI,private,33.75.02,33.75.02.1004,Kauman,Jl. H. Agus Salim Gg.3 No 11. A,A,,,,20261,-6.88770,109.67720,village
@@ -244,29 +244,29 @@ K5665391,LKP Fariz,Kursus,private,33.75.02,33.75.02.1004,Kauman,"Jl. RA. Kartini
 K5665395,LKP IMPRESS ( Ikut Meningkatkan Prestasi Siswa ),Kursus,private,33.75.02,33.75.02.1004,Kauman,Jl. Toba 12-14 Pekalongan Jawa Tengah 51128,,,,,20261,,,
 K9989780,LKP EF English First Pekalongan,Kursus,private,33.75.02,33.75.02.1004,Kauman,Jl. Sultan Agung no. 119,,,,,20261,,,
 20329466,SD Islam 01,SD,private,33.75.02,33.75.02.1007,Poncol,Jl. Dr. Cipto No. 39A Pekalongan,A,150,6,10,20261,-6.89160,109.68040,village
-20329520,SMA Al-Irsyad,SMA,private,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 66A Pekalongan,B,70,3,12,20261,-6.88690,109.68330,village
-20329542,SMP Islam,SMP,private,33.75.02,33.75.02.1007,Poncol,Jl. Dr. Cipto No. 39A Pekalongan,A,530,18,33,20261,-6.89040,109.67990,village
-20329547,SMP Negeri 7 Pekalongan,SMP,public,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 59 Pekalongan,A,570,18,27,20261,-6.88690,109.68282,village
-20329569,SD Negeri Poncol 01,SD,public,33.75.02,33.75.02.1007,Poncol,Jl. Ahmad Yani No. 1 Pekalongan,A,330,15,19,20261,-6.89500,109.68180,village
+20329520,SMA Al-Irsyad,SMA,private,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 66A Pekalongan,B,71,3,12,20261,-6.88690,109.68330,village
+20329542,SMP Islam,SMP,private,33.75.02,33.75.02.1007,Poncol,Jl. Dr. Cipto No. 39A Pekalongan,A,531,18,33,20261,-6.89040,109.67990,village
+20329547,SMP Negeri 7 Pekalongan,SMP,public,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 59 Pekalongan,A,566,18,27,20261,-6.88690,109.68282,village
+20329569,SD Negeri Poncol 01,SD,public,33.75.02,33.75.02.1007,Poncol,Jl. Ahmad Yani No. 1 Pekalongan,A,330,15,18,20261,-6.89500,109.68180,village
 20329570,SD Negeri Poncol 02,SD,public,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 57 Pekalongan,A,425,18,23,20261,-6.88710,109.68270,village
 20329571,SD Negeri Poncol 03,SD,public,33.75.02,33.75.02.1007,Poncol,Jl. Tondano No. 15 Pekalongan,B,79,6,9,20261,-6.89440,109.68230,village
-20332001,SD Islam 05,SD,private,33.75.02,33.75.02.1007,Poncol,Jl. Dr. Cipto No. 39A Pekalongan,B,138,6,10,20261,-6.89040,109.67990,village
+20332001,SD Islam 05,SD,private,33.75.02,33.75.02.1007,Poncol,Jl. Dr. Cipto No. 39A Pekalongan,B,139,6,10,20261,-6.89040,109.67990,village
 20342806,TK ABA Poncol,TK,private,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 3 Pekalongan,B,23,2,4,20261,-6.88630,109.68030,village
 20342817,TK Muslimat NU Masyithoh 16 Poncol,TK,private,33.75.02,33.75.02.1007,Poncol,"Jl. Terate, Poncol Gg. 10A Pekalongan",B,100,7,7,20261,-6.89033,109.68393,village
 69879274,KB Muslimat NU Aku Anak Sholeh,KB,private,33.75.02,33.75.02.1007,Poncol,"Jl. Terate, Poncol Gg. 10A Pekalongan",B,14,1,1,20261,,,
 69879282,KB Robi`atul Adawiyah,KB,private,33.75.02,33.75.02.1007,Poncol,"Jl. Cempaka, Poncol Gg. 8 No. 7 Pekalongan",B,14,3,2,20261,-6.88866,109.67967,village
 69879374,POS PAUD ANGGUN,SPS,private,33.75.02,33.75.02.1007,Poncol,Jl. A. Yani Dalam Gg. 16 RT 01 RW 07 Kelurahan Poncol,B,23,3,2,20261,-6.90121,109.68312,district
 69959917,KB Bahtera As-Salam,KB,private,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No. 66A Pekalongan,B,20,2,2,20261,-6.88638,109.68262,village
-70026567,TK ROUDLOTUL ULUM,TK,private,33.75.02,33.75.02.1007,Poncol,Jl. Tondano Rt.02/Rw.09,B,37,4,5,20261,-6.89194,109.68393,village
+70026567,TK ROUDLOTUL ULUM,TK,private,33.75.02,33.75.02.1007,Poncol,Jl. Tondano Rt.02/Rw.09,B,36,4,5,20261,-6.89194,109.68393,village
 K5665389,LKP INTAN,Kursus,private,33.75.02,33.75.02.1007,Poncol,Jl. Seruni No.6 RT 04 RW 01 Pekalongan Jawa Tengah 51122,,,,,20261,,,
 K5665392,LKP INASABA,Kursus,private,33.75.02,33.75.02.1007,Poncol,Jl.Terate no. 94 Pekalongan Jawa Tengah 51122,B,,,,20261,-6.88796,109.68129,village
 K5669500,LKP KUMON HAJI AGUS SALIM PEKALONGAN,Kursus,private,33.75.02,33.75.02.1007,Poncol,JL. H. AGUS SALIM NO. 86 RT 006 RW 004 KEL. PONCOL KEC. PEKALONGAN TIMUR KOTA,,,,,20261,,,
-P2964647,PKBM TONDANO,PKBM,private,33.75.02,33.75.02.1007,Poncol,JL. TAPAK SIRING NO. 19 A PONCOL PEKALONGAN,B,187,7,4,20261,-6.88984,109.67508,district
+P2964647,PKBM TONDANO,PKBM,private,33.75.02,33.75.02.1007,Poncol,JL. TAPAK SIRING NO. 19 A PONCOL PEKALONGAN,B,193,7,4,20261,-6.88984,109.67508,district
 20329460,SD Negeri Klego 01,SD,public,33.75.02,33.75.02.1008,Klego,Jl. Jlamprang No. 23 Pekalongan,A,319,13,16,20261,-6.87986,109.68022,village
 20329461,SD Negeri Klego 04,SD,public,33.75.02,33.75.02.1008,Klego,Jl. Teratai Gg. 4 No. 53 Pekalongan,A,84,6,8,20261,-6.88300,109.68230,village
 20329467,SD Islam 02,SD,private,33.75.02,33.75.02.1008,Klego,Jl. H. Agus Salim No. 14 Pekalongan,A,137,6,10,20261,-6.88350,109.67930,village
 20329540,SMP Al-Irsyad Al-Islamiyyah,SMP,private,33.75.02,33.75.02.1008,Klego,Jl. Terate No. 45 Pekalongan,A,180,6,10,20261,-6.89030,109.68170,district
-20331628,SMP Negeri 10 Pekalongan,SMP,public,33.75.02,33.75.02.1008,Klego,Jl. Umar Saleh Jufri,A,353,12,16,20261,-6.88760,109.68890,district
+20331628,SMP Negeri 10 Pekalongan,SMP,public,33.75.02,33.75.02.1008,Klego,Jl. Umar Saleh Jufri,A,352,12,16,20261,-6.88760,109.68890,district
 20342823,TK Al-Irsyad Al-Islamiyyah,TK,private,33.75.02,33.75.02.1008,Klego,Jl. Terate No. 47 Pekalongan,A,92,7,10,20261,-6.88480,109.68170,village
 20342827,TK Al-Amien,TK,private,33.75.02,33.75.02.1008,Klego,"Jl. Truntum, Klego Gg. 2B Pekalongan",B,20,2,3,20261,,,
 69879276,KB ALIKHLAS,KB,private,33.75.02,33.75.02.1008,Klego,JALAN TERATAI,B,43,3,5,20261,,,
@@ -276,26 +276,26 @@ P2964647,PKBM TONDANO,PKBM,private,33.75.02,33.75.02.1007,Poncol,JL. TAPAK SIRIN
 69879378,POS PAUD BOUGENVILLE KELURAHAN KLEGO,SPS,private,33.75.02,33.75.02.1008,Klego,JL. JLAMPRANG KLEGO GG. 1 NO. 6 RT 001 RW 001 KELURAHAN KLEGO,B,18,2,2,20261,-6.87850,109.68102,village
 70026691,TPA Amanah,TPA,private,33.75.02,33.75.02.1008,Klego,Jl. Truntum Gang 3B No.5,B,55,4,5,20261,-6.88030,109.68300,village
 K5665422,LKP Nisfisano,Kursus,private,33.75.02,33.75.02.1008,Klego,"JL. JLAMPRANG KLEGO GANG 2 NO 4, KOTA PEKALONGAN, JAWA TENGAH, 51124",C,,,,20261,-6.87899,109.68093,village
-P9984641,PKBM Ummi Aminah,PKBM,private,33.75.02,33.75.02.1008,Klego,Jalan Teratai Klego Gang 4,B,327,14,8,20261,-6.89448,109.68180,district
-20329438,SD Negeri Gamer 01,SD,public,33.75.02,33.75.02.1009,Gamer,Jl. Kapten Patimura Pekalongan,B,152,6,8,20261,-6.90140,109.68290,district
+P9984641,PKBM Ummi Aminah,PKBM,private,33.75.02,33.75.02.1008,Klego,Jalan Teratai Klego Gang 4,B,345,14,8,20261,-6.89448,109.68180,district
+20329438,SD Negeri Gamer 01,SD,public,33.75.02,33.75.02.1009,Gamer,Jl. Kapten Patimura Pekalongan,B,154,6,8,20261,-6.90140,109.68290,district
 20329439,SD Negeri Gamer 02,SD,public,33.75.02,33.75.02.1009,Gamer,Jl. Pangeran Antasari No. 1 Pekalongan,A,165,6,7,20261,-6.89300,109.70530,village
 20331634,SMP Negeri 17 Pekalongan,SMP,public,33.75.02,33.75.02.1009,Gamer,Jl. Ki Mangun Sarkoro No. 1 Pekalongan,A,507,16,24,20261,-6.89200,109.70590,village
-20342815,TK Muslimat NU Masyithoh 12 Gamer,TK,private,33.75.02,33.75.02.1009,Gamer,Jl. Kapitan Pattimura No. 53 Pekalongan,B,49,3,3,20261,-6.89576,109.70056,village
+20342815,TK Muslimat NU Masyithoh 12 Gamer,TK,private,33.75.02,33.75.02.1009,Gamer,Jl. Kapitan Pattimura No. 53 Pekalongan,B,50,3,3,20261,-6.89576,109.70056,village
 60713957,MI GAMER,MI,private,33.75.02,33.75.02.1009,Gamer,Jl. Kapitan Patimura No 53,B,,,,20261,-6.89630,109.70120,village
 69879379,PAUD BINA RIA,SPS,private,33.75.02,33.75.02.1009,Gamer,JALAN PANGERAN ANTASARI II NO. I A,B,20,1,1,20261,-6.89277,109.70535,village
 69879386,PAUD Flamboyan Gamer,SPS,private,33.75.02,33.75.02.1009,Gamer,"Perum Taman Seruni, Jl. Flamboyan No. 27/29 Pekalongan",B,10,4,4,20261,-6.88961,109.70022,village
-69970637,SMP Darul Ikhsan,SMP,private,33.75.02,33.75.02.1009,Gamer,Jl. Pangeran Antasari No. 2 Pekalongan,A,144,6,4,20261,-6.89280,109.70460,village
+69970637,SMP Darul Ikhsan,SMP,private,33.75.02,33.75.02.1009,Gamer,Jl. Pangeran Antasari No. 2 Pekalongan,A,143,6,4,20261,-6.89280,109.70460,village
 69978201,TK NEGERI PEMBINA KECAMATAN PEKALONGAN TIMUR,TK,public,33.75.02,33.75.02.1009,Gamer,JL. PANGERAN ANTASARI NO. 02,B,42,4,5,20261,-6.89256,109.70541,village
 70039913,Taman Kanak-Kanak Al Madinah,TK,private,33.75.02,33.75.02.1009,Gamer,Jl. Kapten Patimura RT.03 RW.04,A,31,3,3,20261,-6.89781,109.70022,village
 70039998,SMA DARUL IKHSAN,SMA,private,33.75.02,33.75.02.1009,Gamer,Jl. Pangeran Antasari No. 2,A,66,3,7,20261,-6.89296,109.70501,village
-P9984264,PKBM Nidaus Salam,PKBM,private,33.75.02,33.75.02.1009,Gamer,"Jl. Patimura, RT.03/04",B,319,16,11,20261,-6.89770,109.69980,village
+P9984264,PKBM Nidaus Salam,PKBM,private,33.75.02,33.75.02.1009,Gamer,"Jl. Patimura, RT.03/04",B,322,16,11,20261,-6.89770,109.69980,village
 20329428,SD Negeri Karangmalang,SD,public,33.75.02,33.75.02.1010,Setono,Jl. Karangsari No. 21 Pekalongan,B,136,6,8,20261,-6.89930,109.68090,district
-20329435,SD Negeri Dekoro,SD,public,33.75.02,33.75.02.1010,Setono,Jl. Ki Surontoko No. 10 Pekalongan,B,126,6,9,20261,-6.89950,109.69060,village
-20329486,SD Islam Setono 01,SD,private,33.75.02,33.75.02.1010,Setono,Jl. KH. Hasyim Asyari No. 86 Pekalongan,B,294,13,16,20261,-6.89160,109.68870,village
+20329435,SD Negeri Dekoro,SD,public,33.75.02,33.75.02.1010,Setono,Jl. Ki Surontoko No. 10 Pekalongan,B,127,6,9,20261,-6.89950,109.69060,village
+20329486,SD Islam Setono 01,SD,private,33.75.02,33.75.02.1010,Setono,Jl. KH. Hasyim Asyari No. 86 Pekalongan,B,294,13,17,20261,-6.89160,109.68870,village
 20329497,SD Islam Setono 02,SD,private,33.75.02,33.75.02.1010,Setono,Jl. Ki Mangun Sarkoro No. 10 Pekalongan,B,135,6,9,20261,-6.88820,109.68950,village
-20342808,TK ABA Setono,TK,private,33.75.02,33.75.02.1010,Setono,Jl. KH. Hasyim Asy'ari No. 4 Pekalongan,B,27,3,4,20261,-6.88961,109.68916,village
+20342808,TK ABA Setono,TK,private,33.75.02,33.75.02.1010,Setono,Jl. KH. Hasyim Asy'ari No. 4 Pekalongan,B,28,3,4,20261,-6.88961,109.68916,village
 20342819,TK Batik Setono,TK,private,33.75.02,33.75.02.1010,Setono,Jl. Ki Mangun Sarkoro No. 11 Pekalongan,B,22,2,3,20261,-6.88771,109.68944,village
-20342826,TK Kemala Bhayangkari 21,TK,private,33.75.02,33.75.02.1010,Setono,Jl. Dr. Sutomo No. 59 Pekalongan,B,22,2,3,20261,-6.90214,109.68574,village
+20342826,TK Kemala Bhayangkari 21,TK,private,33.75.02,33.75.02.1010,Setono,Jl. Dr. Sutomo No. 59 Pekalongan,B,26,3,3,20261,-6.90214,109.68574,village
 60713951,MI ISLAMIYAH DEKORO,MI,private,33.75.02,33.75.02.1010,Setono,Jl. Kh. Hasyim Asy`ari No.26,A,,,,20261,-6.90160,109.69020,village
 69743486,RA MUSLIMAT NU MASYITHOH 12 DEKORO,RA,private,33.75.02,33.75.02.1010,Setono,Jl. KH. Hasyim Asy`ari No. 26,B,,,,20261,-6.90054,109.68966,village
 69879265,KB Cempakasari,KB,private,33.75.02,33.75.02.1010,Setono,Jl. Karangsari No. 16 Pekalongan,B,39,3,3,20261,-6.90251,109.69383,village
@@ -305,28 +305,28 @@ P9984264,PKBM Nidaus Salam,PKBM,private,33.75.02,33.75.02.1009,Gamer,"Jl. Patimu
 69879383,PAUD AL QUR AN SABDA DUA,SPS,private,33.75.02,33.75.02.1010,Setono,JL KI MANGUNSARKORO,B,18,2,2,20261,-6.88960,109.69720,district
 69968939,KB Rainbow Pre-School 2,KB,private,33.75.02,33.75.02.1010,Setono,"Jl. KH. Hasyim Asy'ari, Dekoro Gg. 7 No. 3 Pekalongan",A,69,5,10,20261,-6.89318,109.68310,district
 69973467,PAUD Qur`an Al Mar`atus Sholikhah,SPS,private,33.75.02,33.75.02.1010,Setono,"Jl. Sehati Wali, Setono Gg. 4 Barat Pekalongan",C,49,3,1,20261,,,
-P9984766,PKBM Unggulan,PKBM,private,33.75.02,33.75.02.1010,Setono,Jl. Ki Mangun Sarkoro Rt. 01 Rw. 01,B,221,9,4,20261,-6.89399,109.68537,district
+P9984766,PKBM Unggulan,PKBM,private,33.75.02,33.75.02.1010,Setono,Jl. Ki Mangun Sarkoro Rt. 01 Rw. 01,B,226,9,4,20261,-6.89399,109.68537,district
 20329490,SD Negeri Baros,SD,public,33.75.02,33.75.02.1012,Kali Baros,Jl. Randusari No. 13 Pekalongan,B,69,6,9,20261,-6.90750,109.69840,village
-20329574,SD Negeri Sokorejo,SD,public,33.75.02,33.75.02.1012,Kali Baros,Jl. Otto Iskandardinatta Gg 2 (masjid) No. 8 Sokorejo Kali Baros Pekalongan,A,150,6,8,20261,-6.91050,109.69260,village
-20342816,TK Muslimat NU Masyithoh 15 Sokorejo,TK,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Otto Iskandardinata Gg. 2 Sokorejo Pekalongan,B,66,4,4,20261,-6.91034,109.69246,village
+20329574,SD Negeri Sokorejo,SD,public,33.75.02,33.75.02.1012,Kali Baros,Jl. Otto Iskandardinatta Gg 2 (masjid) No. 8 Sokorejo Kali Baros Pekalongan,A,151,6,8,20261,-6.91050,109.69260,village
+20342816,TK Muslimat NU Masyithoh 15 Sokorejo,TK,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Otto Iskandardinata Gg. 2 Sokorejo Pekalongan,B,67,4,4,20261,-6.91034,109.69246,village
 20342825,TK Bintang Harapan,TK,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Raya Baros No. 2 Pekalongan,B,60,4,4,20261,-6.90423,109.69720,village
 20342828,TK Al Bukhori,TK,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Otto Iskandardinata Gg. 4 No. 21 Sokorejo Pekalongan,A,28,3,3,20261,-6.90870,109.69124,village
 60713952,MI NAHDLATUL ULAMA BAROS,MI,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Raya Baros No 2 Rt 01 Rw 02,A,,,,20261,-6.90430,109.69710,village
 60713956,MI MIFTAHUL HUDA,MI,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Otto Iskandardinata Gg.2 Rt.005 Rw.008,A,,,,20261,,,
-69774626,SMP Islam Terpadu Assalaam Boarding School,SMP,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Ir. Sutami Km. 1 Pekalongan,A,365,12,20,20261,-6.90800,109.68810,village
+69774626,SMP Islam Terpadu Assalaam Boarding School,SMP,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Ir. Sutami Km. 1 Pekalongan,A,364,12,19,20261,-6.90800,109.68810,village
 69879263,KB Harapan Bunda,KB,private,33.75.02,33.75.02.1012,Kali Baros,"Jl. Otto Iskandardinata, Sokorejo Gg. 1 No. 3 Pekalongan",C,25,2,4,20261,-6.91152,109.69326,village
 69879364,PAUD Tunas Bangsa,SPS,private,33.75.02,33.75.02.1012,Kali Baros,Jl Ir Sutami no 6,B,16,1,3,20261,,,
 69879368,PAUD Cahaya Baros,SPS,private,33.75.02,33.75.02.1012,Kali Baros,"Jl. Dr. Sutomo, Baros Gg. Randusari No. 13 Pekalongan",C,14,2,1,20261,-6.90774,109.69827,village
 70039092,SMA IT ASSALAAM,SMA,private,33.75.02,33.75.02.1012,Kali Baros,Jl. Ir. Sutami KM 1,A,105,4,9,20261,-6.90799,109.68810,village
 20329445,SD Negeri Krapyak Kidul 02,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 6 Pekalongan,B,102,6,8,20261,-6.87720,109.68180,village
 20329446,SD Negeri Krapyak Lor 01,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang No. 36 Pekalongan,A,161,6,8,20261,-6.87160,109.68300,village
-20329447,SD Negeri Krapyak Lor 02,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 5 Pekalongan,B,111,6,7,20261,-6.87370,109.67920,village
+20329447,SD Negeri Krapyak Lor 02,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 5 Pekalongan,B,112,6,7,20261,-6.87370,109.67920,village
 20329448,SD Negeri Krapyak Lor 04,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang No. 39 Pekalongan,A,133,6,8,20261,-6.86950,109.68980,village
-20329449,SD Negeri Krapyak Lor 05,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Damar Dalam II Slamaran Pekalongan,A,133,6,8,20261,-6.86830,109.69360,village
-20329468,SD Islam 03,SD,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 5 No. 21 Pekalongan,B,151,7,11,20261,-6.87654,109.67950,village
+20329449,SD Negeri Krapyak Lor 05,SD,public,33.75.03,33.75.03.1002,Krapyak,Jl. Damar Dalam II Slamaran Pekalongan,A,134,6,8,20261,-6.86830,109.69360,village
+20329468,SD Islam 03,SD,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 5 No. 21 Pekalongan,B,150,7,11,20261,-6.87654,109.67950,village
 20329470,SD Islam 06,SD,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 6 No. 31 Pekalongan,B,165,7,11,20261,-6.87530,109.68240,village
-20331637,SMP Negeri 9 Pekalongan,SMP,public,33.75.03,33.75.03.1002,Krapyak,Jl. Mahoni Raya Slamaran Pekalongan,B,227,9,14,20261,-6.86690,109.69220,village
-20342840,TK ABA Krapyak,TK,private,33.75.03,33.75.03.1002,Krapyak,"Jl. Jlamprang, Krapyak Lor Gg. 4 No. 22 Pekalongan",B,75,5,6,20261,-6.87420,109.68210,village
+20331637,SMP Negeri 9 Pekalongan,SMP,public,33.75.03,33.75.03.1002,Krapyak,Jl. Mahoni Raya Slamaran Pekalongan,B,225,9,14,20261,-6.86690,109.69220,village
+20342840,TK ABA Krapyak,TK,private,33.75.03,33.75.03.1002,Krapyak,"Jl. Jlamprang, Krapyak Lor Gg. 4 No. 22 Pekalongan",B,76,5,6,20261,-6.87420,109.68210,village
 20342846,TK Mina Bahari II,TK,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Gg. 1 No. 21 Krapyak Lor Pekalongan,B,25,3,3,20261,-6.87160,109.68070,village
 20342847,TK Sudirman 03,TK,private,33.75.03,33.75.03.1002,Krapyak,Jl. Kruing Raya Slamaran Pekalongan,B,10,2,2,20261,-6.86799,109.69488,village
 20342852,TK Islam Plus Dhiyaul Fatihin,TK,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang No. 109 Pekalongan,A,139,10,10,20261,-6.87330,109.68190,village
@@ -339,41 +339,41 @@ P9984766,PKBM Unggulan,PKBM,private,33.75.02,33.75.02.1010,Setono,Jl. Ki Mangun 
 69879414,SPS AISYIYAH KRAPYAK KIDUL,SPS,private,33.75.03,33.75.03.1002,Krapyak,JLAMPRANG KRAPYAK KIDUL GG 8,B,22,2,1,20261,,,
 69879415,POS PAUD LIMAS,SPS,private,33.75.03,33.75.03.1002,Krapyak,LIMAS RAYA NO.2 PERUMAHAN LIMAS INDAH,B,4,1,,20261,-6.87787,109.68336,village
 69879416,SPS MUTIARA KELURAHAN KRAPYAK KIDUL,SPS,private,33.75.03,33.75.03.1002,Krapyak,JALAN JLAMPRANG NO 35,C,76,4,4,20261,,,
-69879417,PAUD ALMUSLIMAH,SPS,private,33.75.03,33.75.03.1002,Krapyak,JLAMPRANG KRAPYAK KIDUL,B,66,4,4,20261,-6.87643,109.68196,village
+69879417,PAUD ALMUSLIMAH,SPS,private,33.75.03,33.75.03.1002,Krapyak,JLAMPRANG KRAPYAK KIDUL,B,65,4,4,20261,-6.87643,109.68196,village
 69948694,PAUD Aisyiyah Krapyak Lor,SPS,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Krapyak Lor Gg. 4 No. 22 Pekalongan,C,27,2,1,20261,,,
-69950311,SD Islam Plus Dhiyaul Fatihin,SD,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Ampel Gading Krapyak Lor Pekalongan,B,174,8,15,20261,-6.87030,109.68867,village
+69950311,SD Islam Plus Dhiyaul Fatihin,SD,private,33.75.03,33.75.03.1002,Krapyak,Jl. Jlamprang Ampel Gading Krapyak Lor Pekalongan,B,171,8,15,20261,-6.87030,109.68867,village
 69952766,TK Alam Ma`had Islam,TK,private,33.75.03,33.75.03.1002,Krapyak,Jl. Truntum Krapyak Pekalongan,B,26,2,3,20261,-6.87620,109.68320,village
 69975114,KB ISLAM AHFA,KB,private,33.75.03,33.75.03.1002,Krapyak,JL JLAMPRANG NO. 402 KRAPYAK PEKALONGAN,B,47,4,7,20261,-6.87517,109.68104,village
-69975118,SD ALAM MA`HAD ISLAM PEKALONGAN,SD,private,33.75.03,33.75.03.1002,Krapyak,JL.TRUNTUM KRAPYAK PEKALONGAN,B,79,6,9,20261,-6.87590,109.68310,village
+69975118,SD ALAM MA`HAD ISLAM PEKALONGAN,SD,private,33.75.03,33.75.03.1002,Krapyak,JL.TRUNTUM KRAPYAK PEKALONGAN,B,78,6,9,20261,-6.87590,109.68310,village
 69987258,KB Alam Ma`had Islam Pekalongan,KB,private,33.75.03,33.75.03.1002,Krapyak,Jl. Truntum,A,,,,20261,,,
 70029030,SMP Islam Dhiyaul Fatihin,SMP,private,33.75.03,33.75.03.1002,Krapyak,"Jl. Jlamprang, Krapyak Lor, Stembok, Ampel Gadeng No.01",A,37,3,7,20261,-6.87070,109.68900,village
 70044950,TK Tahfizhul Quran Imam Asy-Syafii Kota Pekalongan,TK,private,33.75.03,33.75.03.1002,Krapyak,Jl. Truntum Perum Sapphire Townhouse,A,71,5,7,20261,-6.87920,109.68440,village
 K5667656,LKP Rafika,Kursus,private,33.75.03,33.75.03.1002,Krapyak,Jl. Trapesium III No. 1 Perum Limas Indah Pekalongan,C,,,,20261,,,
-20329422,SD Negeri Kandang Panjang 02,SD,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 10F Pekalongan,A,418,18,23,20261,-6.87630,109.67280,village
-20329431,SD Negeri Kandang Panjang 01,SD,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 10F Pekalongan,A,274,12,17,20261,-6.87640,109.67260,village
+20329422,SD Negeri Kandang Panjang 02,SD,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 10F Pekalongan,A,418,18,22,20261,-6.87630,109.67280,village
+20329431,SD Negeri Kandang Panjang 01,SD,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 10F Pekalongan,A,274,12,16,20261,-6.87640,109.67260,village
 20329432,SD Negeri Kandang Panjang 10,SD,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Apollo No. 55 Pekalongan,A,288,12,16,20261,-6.87200,109.67270,village
-20329530,SMP Wahid Hasyim,SMP,private,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 12 Pekalongan,B,104,5,9,20261,-6.87870,109.67030,village
-20329531,SMP Negeri 1 Pekalongan,SMP,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. WR. Supratman No. 8 Pekalongan,A,575,18,27,20261,-6.87680,109.67490,village
-20329533,SMP Negeri 2 Pekalongan,SMP,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Cendrawasih No. 11 Pekalongan,A,597,19,31,20261,-6.87703,109.67268,village
-20329534,SMP Negeri 3 Pekalongan,SMP,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Merak No. 3 Pekalongan,A,383,12,20,20261,-6.87660,109.67440,village
-20332003,SD Muhammadiyah 01 Kandang Panjang,SD,private,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 73A Pekalongan,A,277,12,17,20261,-6.87570,109.67260,village
-20342836,TK Negeri Pembina Kec. Pekalongan Utara,TK,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Apollo No. 75A Pekalongan,B,86,6,6,20261,-6.87080,109.67290,village
+20329530,SMP Wahid Hasyim,SMP,private,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 12 Pekalongan,B,102,5,9,20261,-6.87870,109.67030,village
+20329531,SMP Negeri 1 Pekalongan,SMP,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. WR. Supratman No. 8 Pekalongan,A,576,18,26,20261,-6.87680,109.67490,village
+20329533,SMP Negeri 2 Pekalongan,SMP,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Cendrawasih No. 11 Pekalongan,A,596,19,31,20261,-6.87703,109.67268,village
+20329534,SMP Negeri 3 Pekalongan,SMP,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Merak No. 3 Pekalongan,A,382,12,19,20261,-6.87660,109.67440,village
+20332003,SD Muhammadiyah 01 Kandang Panjang,SD,private,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Tentara Pelajar No. 73A Pekalongan,A,278,12,17,20261,-6.87570,109.67260,village
+20342836,TK Negeri Pembina Kec. Pekalongan Utara,TK,public,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Apollo No. 75A Pekalongan,B,90,6,5,20261,-6.87080,109.67290,village
 20342838,TK ABA Kandang Panjang,TK,private,33.75.03,33.75.03.1003,Kandang Panjang,"Jl. Tentara Pelajar, Kandang Panjang Gg. 7 No. 2B Pekalongan",A,81,6,7,20261,-6.87810,109.67074,village
-69879309,KB NURUL HUDA,KB,private,33.75.03,33.75.03.1003,Kandang Panjang,TENTARA PELAJAR,C,21,2,2,20261,-6.87401,109.67067,village
+69879309,KB NURUL HUDA,KB,private,33.75.03,33.75.03.1003,Kandang Panjang,TENTARA PELAJAR,C,23,2,2,20261,-6.87401,109.67067,village
 69879411,PAUD Aisyiyah Kandang Panjang,SPS,private,33.75.03,33.75.03.1003,Kandang Panjang,"Jl. Tentara Pelajar, Kandang Panjang Gg. 7 No. 2 Pekalongan",B,24,2,2,20261,-6.87782,109.67082,village
-69881393,KB Pembina Kecamatan Pekalongan Utara,KB,private,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Apolo No. 75A Pekalongan,C,32,2,2,20261,-6.87317,109.67068,village
-20329550,SD Negeri Panjang Wetan 03,SD,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Kusuma Bangsa No. 10 Pekalongan,A,184,6,8,20261,-6.86490,109.68140,village
-20329551,SD Negeri Panjang Wetan 04,SD,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Pantaisari II No. 8 Pekalongan,A,289,12,17,20261,-6.86140,109.68760,village
-20329558,SD Negeri Panjang Wetan 01,SD,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR Supratman No. 3 Pekalongan,A,220,12,13,20261,-6.87680,109.67580,village
+69881393,KB Pembina Kecamatan Pekalongan Utara,KB,private,33.75.03,33.75.03.1003,Kandang Panjang,Jl. Apolo No. 75A Pekalongan,C,30,2,2,20261,-6.87317,109.67068,village
+20329550,SD Negeri Panjang Wetan 03,SD,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Kusuma Bangsa No. 10 Pekalongan,A,182,6,8,20261,-6.86490,109.68140,village
+20329551,SD Negeri Panjang Wetan 04,SD,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Pantaisari II No. 8 Pekalongan,A,288,12,17,20261,-6.86140,109.68760,village
+20329558,SD Negeri Panjang Wetan 01,SD,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR Supratman No. 3 Pekalongan,A,219,12,12,20261,-6.87680,109.67580,village
 20331630,SMP Negeri 12 Pekalongan,SMP,public,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Pantaisari II Pekalongan,A,424,14,23,20261,-6.86200,109.68700,village
-20332002,SD Islam 07,SD,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR Supratman No. 167 Pekalongan,A,295,12,19,20261,-6.87070,109.68050,village
+20332002,SD Islam 07,SD,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR Supratman No. 167 Pekalongan,A,297,12,19,20261,-6.87070,109.68050,village
 20342841,TK Kutilang 01,TK,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Rajawali Utara No. 2 Pekalongan,B,52,4,3,20261,-6.87940,109.67650,village
 20342842,TK Kutilang 02,TK,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR Supratman No. 188 Pekalongan,A,54,4,3,20261,-6.87170,109.67840,village
 60713963,MI SUDIRMAN,MI,private,33.75.03,33.75.03.1004,Panjang Wetan,JL. KUSUMA BANGSA NO 237,A,,,,20261,-6.86870,109.67720,village
 69743493,RA MUSLIMAT NU MASYITHOH 23,RA,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. Kusuma Bangsa No 36,B,,,,20261,,,
 69743494,RA MUSLIMAT NU MASYITHOH 24,RA,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR. Supratman Gg.6 No.31,A,,,,20261,-6.87209,109.67657,village
-69879308,KB BHAKTI ANANDA,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,JL.WR.SUPRATMAN GG.HIU,C,24,2,3,20261,-6.86511,109.68391,village
-69879310,KB ANWARUL HUDA,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,Jalan WR.Supratman Gang 6 No. 31,B,27,2,3,20261,-6.87100,109.67700,village
+69879308,KB BHAKTI ANANDA,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,JL.WR.SUPRATMAN GG.HIU,C,25,2,3,20261,-6.86511,109.68391,village
+69879310,KB ANWARUL HUDA,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,Jalan WR.Supratman Gang 6 No. 31,B,25,2,3,20261,-6.87100,109.67700,village
 69879314,KB Nur Rizqi,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,Jl. WR. Supratman Gg. 3 No. 19 Pekalongan,B,18,2,2,20261,-6.87066,109.67818,village
 69879409,SPS DARUL ISHLAH,SPS,private,33.75.03,33.75.03.1004,Panjang Wetan,JL. WR. SUPRATMAN PISANG SARI,B,8,1,2,20261,-6.86761,109.68437,village
 69904441,KB MAWAR MELATI,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,JL. WR. SUPRATMAN GG.12,C,22,2,2,20261,-6.87439,109.67641,village
@@ -381,20 +381,20 @@ K5667656,LKP Rafika,Kursus,private,33.75.03,33.75.03.1002,Krapyak,Jl. Trapesium 
 69984515,KB Kutilang 01,KB,private,33.75.03,33.75.03.1004,Panjang Wetan,Jalan Rajawali Utara No. 2,A,15,1,1,20261,,,
 20329436,SD Negeri Dukuh,SD,public,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 32 Pekalongan,A,62,6,8,20261,-6.87660,109.66730,village
 20329450,SD Negeri Kraton,SD,public,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Veteran No. 30 Pekalongan,A,358,13,16,20261,-6.87987,109.66814,village
-20329503,SD Pius,SD,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo No. 16 Pekalongan,A,315,13,21,20261,-6.87960,109.67130,village
+20329503,SD Pius,SD,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo No. 16 Pekalongan,A,317,13,21,20261,-6.87960,109.67130,village
 20329508,SMA Negeri 3 Pekalongan,SMA,public,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo No. 28 Pekalongan,A,749,21,37,20261,-6.87840,109.67200,village
-20329511,SMK Gatra Praja,SMK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Perintis Kemerdekaan No. 9 Kota Pekalongan,B,196,9,14,20261,-6.87880,109.66520,village
-20329525,SMA Santo Bernardus,SMA,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 14 Pekalongan,A,144,6,15,20261,-6.87700,109.66810,village
+20329511,SMK Gatra Praja,SMK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Perintis Kemerdekaan No. 9 Kota Pekalongan,B,197,9,14,20261,-6.87880,109.66520,village
+20329525,SMA Santo Bernardus,SMA,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 14 Pekalongan,A,146,6,15,20261,-6.87700,109.66810,village
 20329538,SMP Pius,SMP,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 12 Pekalongan,A,211,8,18,20261,-6.87696,109.66833,village
-20329559,SD Negeri Pabean,SD,public,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. H. Usman No. 27 Pekalongan,B,265,11,14,20261,-6.87340,109.65570,village
+20329559,SD Negeri Pabean,SD,public,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. H. Usman No. 27 Pekalongan,B,264,11,14,20261,-6.87340,109.65570,village
 20331636,SMP Negeri 8 Pekalongan,SMP,public,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Perintis Kemerdekaan Pekalongan,A,663,21,35,20261,-6.87990,109.66510,village
-20342837,TK Santo Yosep,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo No. 16 Pekalongan,A,56,4,5,20261,-6.87920,109.67140,village
+20342837,TK Santo Yosep,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo No. 16 Pekalongan,A,55,4,5,20261,-6.87920,109.67140,village
 20342839,TK ABA Kraton,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Veteran Gang 3A No. 10,B,68,4,4,20261,-6.88240,109.66700,village
 20342843,TK Islam Bakti II,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 28 Pekalongan,B,37,3,3,20261,-6.87680,109.66780,village
 20342848,TK Pelita Ananda,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Manunggal No. 1A Pekalongan,C,4,1,,20261,-6.87678,109.67033,district
 20342849,TK Dharma Handayani,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Diponegoro No. 7 Pekalongan,B,3,2,2,20261,,,
 20342851,TK Islam Terpadu Ulul Albab 2,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Manunggal Gg. 2 No. 5-6 Pekalongan,A,53,4,4,20261,-6.87950,109.66710,village
-20362576,SD Aisyiyah Qurrota A`yun,SD,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo Gg. 2 No. 22 Pekalongan,B,63,6,8,20261,-6.87890,109.66970,village
+20362576,SD Aisyiyah Qurrota A`yun,SD,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Progo Gg. 2 No. 22 Pekalongan,B,61,6,8,20261,-6.87890,109.66970,village
 20362603,TK Qurrota Ayun 01 Aisyiyah,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,"Jl. Progo, Dukuh Gg. 2 No. 22 Pekalongan",A,47,4,8,20261,-6.87900,109.66980,village
 60713961,MSI 12 PABEAN,MI,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Kyai Buchori,B,,,,20261,-6.88000,109.65820,village
 60713964,MI MSI 17 PABEAN,MI,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Kyai Buchori Rt.03 Rw.04,A,,,,20261,-6.87990,109.65810,village
@@ -407,23 +407,23 @@ K5667656,LKP Rafika,Kursus,private,33.75.03,33.75.03.1002,Krapyak,Jl. Trapesium 
 69879302,KB An Nafi`u,KB,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Veteran No. 27 Pekalongan,B,27,2,3,20261,-6.88050,109.66790,village
 69879303,KB QURROTA A YUN 01 AISYIYAH,KB,private,33.75.03,33.75.03.1006,Padukuhan Kraton,JL. PROGO DUKUH GANG II NO. 19 PEKALONGAN,A,31,3,1,20261,-6.88194,109.67039,village
 69879304,KB Dharma Handayani,KB,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Diponegoro No. 7 Pekalongan,B,5,1,1,20261,-6.88020,109.67265,village
-69879305,KB Melati Dukuh,KB,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 21 Pekalongan,B,61,4,6,20261,,,
+69879305,KB Melati Dukuh,KB,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 21 Pekalongan,B,61,4,5,20261,,,
 69879307,KB Islam Bakti II,KB,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Patriot No. 28 Dukuh Pekalongan,,8,1,1,20261,,,
 69879322,TPA SANTO YOSEP PEKALONGAN,TPA,private,33.75.03,33.75.03.1006,Padukuhan Kraton,PROGO NO 16,A,7,2,3,20261,-6.87923,109.67147,village
 69879323,TPA QURROTA A YUN 01 AISYIYAH,TPA,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Progo Dukuh Gang II No. 22,A,9,1,1,20261,-6.88169,109.67014,village
 69879324,tpa ulul albab,TPA,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Manunggal gang 3 No. 2,A,16,2,,20261,-6.87924,109.66668,village
-69879401,PAUD ALQUR AN MAMBA UL ULUM,SPS,private,33.75.03,33.75.03.1006,Padukuhan Kraton,JL. H. USMAN RT 01 RW I PABEAN PEKALONGAN,A,22,2,2,20261,,,
+69879401,PAUD ALQUR AN MAMBA UL ULUM,SPS,private,33.75.03,33.75.03.1006,Padukuhan Kraton,JL. H. USMAN RT 01 RW I PABEAN PEKALONGAN,A,20,2,2,20261,,,
 69879402,SPS AL AMANAH,SPS,private,33.75.03,33.75.03.1006,Padukuhan Kraton,JL. PRAMUKA NO. 1 KELURAHAN PABEAN,B,13,2,3,20261,,,
 70026621,TK AN-NUUR,TK,private,33.75.03,33.75.03.1006,Padukuhan Kraton,"Jl. Raya Jeruksari Rt.01 Rw.012, Padukuhan Kraton",C,87,6,3,20261,-6.87290,109.65540,village
 K5665410,LKP IPKA,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. P. Diponegoro no.15 Kelurahan Dukuh Pekalongan Utara Jawa Tengah 51116,B,,,,20261,,,
-K5665413,LKP Pembangunan,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Tentara Pelajar No. 15 Pekalongan,B,,,,20261,,,
+K5665413,LKP Pembangunan,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Tentara Pelajar No. 15 Pekalongan,B,6,18,,20261,,,
 K5665950,LKP Modiste Danny,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Veteran No. 31E Pekalongan,,,,,20261,,,
 K5667851,Lembaga Pendidikan Indonesia Amerika,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Veteran No. 22 Pekalongan,,,,,20261,,,
 K5669119,LKP Warda International Floating Hotel Academy,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Indragiri No. 38 Pekalongan,,,,,20261,,,
 K5669611,LKP KUMON PROGO PEKALONGAN,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,JL. PROGO NO. 23D KEL. PADUKUHAN KRATON KEC. PEKALONGAN UTARA KOTA PEKAL,,,,,20261,,,
 K5669889,BIMBINGAN BELAJAR GANESHA OPERATION PEKALONGAN,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,JL. PROGO NO.51,,,,,20261,,,
 K9990033,LKP Cakrawalla,Kursus,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Perintis Kemerdekaan No.9,,,,,20261,,,
-P9984624,PKBM Kingdom,PKBM,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Diponegoro 18 Pekalongan,B,61,9,11,20261,-6.88930,109.70740,district
+P9984624,PKBM Kingdom,PKBM,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. Diponegoro 18 Pekalongan,B,60,9,11,20261,-6.88930,109.70740,district
 20329433,SD Negeri Degayu 01,SD,public,33.75.03,33.75.03.1007,Degayu,Jl. Ki Mangun Sarkoro No. 80 Pekalongan,B,154,6,8,20261,-6.89020,109.70140,village
 20329434,SD Negeri Degayu 02,SD,public,33.75.03,33.75.03.1007,Degayu,Jl. Clumprit No. 123 Pekalongan,B,167,6,10,20261,,,
 60713958,MI ISLAMIYAH DEGAYU 01,MI,private,33.75.03,33.75.03.1007,Degayu,Jl. Labuhan No.54,A,,,,20261,-6.88760,109.70240,village
@@ -435,28 +435,28 @@ P9984624,PKBM Kingdom,PKBM,private,33.75.03,33.75.03.1006,Padukuhan Kraton,Jl. D
 69879317,KB SUKSES DEGAYU,KB,private,33.75.03,33.75.03.1007,Degayu,LABUHAN SLAMARAN PANTAI,B,26,3,2,20261,,,
 69879420,SPS Mawar Degayu,SPS,private,33.75.03,33.75.03.1007,Degayu,Jl. Labuhan Degayu Pekalongan,C,30,2,1,20261,,,
 20329488,SD Negeri Bandengan 01,SD,public,33.75.03,33.75.03.1009,Bandengan,Jl. Selat Karimata Pekalongan,A,169,6,7,20261,-6.87460,109.66850,village
-20332005,SD Negeri Bandengan 02,SD,public,33.75.03,33.75.03.1009,Bandengan,Jl. Selat Karimata III Pekalongan,B,133,6,8,20261,-6.87740,109.67680,district
+20332005,SD Negeri Bandengan 02,SD,public,33.75.03,33.75.03.1009,Bandengan,Jl. Selat Karimata III Pekalongan,B,131,6,8,20261,-6.87740,109.67680,district
 60713960,MI MSI 04 BANDENGAN,MI,private,33.75.03,33.75.03.1009,Bandengan,Jl. Selat Karimata No.13 Rt.05 Rw. 03,B,,,,20261,-6.87490,109.66750,village
 69743490,RA MUSLIMAT NU MASYITHOH 18 BANDENGAN,RA,private,33.75.03,33.75.03.1009,Bandengan,Jl. Selat Karimata Rt 02 Rw 05,B,,,,20261,-6.87282,109.66419,village
 70039830,SPS Cerdas Mandiri,SPS,private,33.75.03,33.75.03.1009,Bandengan,Jl. Selat Karimata No.415 RT.04 RW.05,B,27,2,1,20261,,,
-20329516,SMA Negeri 2 Pekalongan,SMA,public,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa Pekalongan,A,832,24,45,20261,-6.86604,109.67854,village
+20329516,SMA Negeri 2 Pekalongan,SMA,public,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa Pekalongan,A,830,24,45,20261,-6.86604,109.67854,village
 20342844,TK Islam Bakti IV,TK,private,33.75.03,33.75.03.1010,Panjang Baru,"Jl. Kusuma Bangsa, Boyongsari Gg. 2 Pekalongan",B,30,3,3,20261,-6.86470,109.68110,village
 20342845,TK Mina Bahari I,TK,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Pantaisari I Pekalongan,B,29,2,3,20261,-6.86070,109.68590,village
 20360341,SD Islam Baitussalam 02,SD,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa Gg. 3 Boyongsari Pekalongan,B,70,6,7,20261,-6.86300,109.67890,village
 69879422,PAUD Kospin Jasa,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,"Jl. Kusuma Bangsa, Perumsos Boyongsari Pekalongan",B,38,3,4,20261,-6.86290,109.67750,village
-69879424,PAUD AL-QUR AN MASJID WALISONGO,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,JALAN KUSUMA BANGSA NO.9A,C,6,2,,20261,-6.86817,109.67695,village
-69879427,PAUD Ananda,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa Dk. Gedangan Gg. Cemara Boyongsari Pekalongan,C,18,2,2,20261,,,
+69879424,PAUD AL-QUR AN MASJID WALISONGO,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,JALAN KUSUMA BANGSA NO.9A,C,5,2,,20261,-6.86817,109.67695,village
+69879427,PAUD Ananda,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa Dk. Gedangan Gg. Cemara Boyongsari Pekalongan,C,20,2,2,20261,,,
 69904439,PAUD KUSUMA SARI,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,JL. KUSUMA BANGSA BOYONG SARI I NO.25,B,13,2,2,20261,,,
-69904480,SPS ANAK BAHAGIA,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,JL. KUNTI UTARA GG. JERUK 3,B,68,4,4,20261,-6.86169,109.67605,village
+69904480,SPS ANAK BAHAGIA,SPS,private,33.75.03,33.75.03.1010,Panjang Baru,JL. KUNTI UTARA GG. JERUK 3,B,67,4,4,20261,-6.86169,109.67605,village
 69968941,KB Mahardika,KB,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kunti Gg. Sidomulyo I No. 5 Pekalongan,B,58,5,5,20261,-6.86752,109.67415,village
 69969065,KB Lab School IAIN Pekalongan,KB,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa No. 9 Kompleks STAIN Pekalongan,A,2,1,6,20261,,,
 70037620,TK Jasa Insan Amanah,TK,private,33.75.03,33.75.03.1010,Panjang Baru,Jl. Kusuma Bangsa Perumsos Boyongsari RT.01 RW.07,B,43,3,4,20261,-6.86286,109.67749,village
-P2964648,PKBM JETAYU,PKBM,private,33.75.03,33.75.03.1010,Panjang Baru,JL. Kunti Gg. Sidomulyo 2 Panjang Baru,C,64,6,3,20261,-6.86720,109.67480,village
-20329489,SD Negeri Banyurip Ageng,SD,public,33.75.04,33.75.04.1002,Banyurip,Jl. Kelurahan Banyurip Gg. 2A No. 30 Pekalongan,B,141,6,8,20261,-6.91760,109.65330,village
+P2964648,PKBM JETAYU,PKBM,private,33.75.03,33.75.03.1010,Panjang Baru,JL. Kunti Gg. Sidomulyo 2 Panjang Baru,C,68,6,3,20261,-6.86720,109.67480,village
+20329489,SD Negeri Banyurip Ageng,SD,public,33.75.04,33.75.04.1002,Banyurip,Jl. Kelurahan Banyurip Gg. 2A No. 30 Pekalongan,B,142,6,8,20261,-6.91760,109.65330,village
 20329498,SD Islam YPI Buaran,SD,private,33.75.04,33.75.04.1002,Banyurip,Jl. Gatot Subroto No. 21A Pekalongan,B,76,6,7,20261,-6.91690,109.65980,district
 20329519,SLB PRI,SLB,private,33.75.04,33.75.04.1002,Banyurip,Jalan Pelita II RT. 06 RW. 09,A,156,25,26,20261,-6.91290,109.65280,village
-20329543,SMP Islam YPI Buaran,SMP,private,33.75.04,33.75.04.1002,Banyurip,Jl. Gatot Subroto No. 21A Pekalongan,B,106,4,10,20261,-6.91680,109.65950,district
-20342831,TK Muslimat NU Masyithoh 05 Banyurip Alit,TK,private,33.75.04,33.75.04.1002,Banyurip,Banyurip Alit Gg. 2A Pekalongan,B,154,11,11,20261,-6.91702,109.65573,village
+20329543,SMP Islam YPI Buaran,SMP,private,33.75.04,33.75.04.1002,Banyurip,Jl. Gatot Subroto No. 21A Pekalongan,B,107,4,10,20261,-6.91680,109.65950,district
+20342831,TK Muslimat NU Masyithoh 05 Banyurip Alit,TK,private,33.75.04,33.75.04.1002,Banyurip,Banyurip Alit Gg. 2A Pekalongan,B,153,11,11,20261,-6.91702,109.65573,village
 20363031,MA HIDAYATUL ATFAL,MA,private,33.75.04,33.75.04.1002,Banyurip,Jl. Gatot Subroto Gang II A No 40,B,,,,20261,-6.91740,109.65520,village
 20364859,MTS SALAFIYAH HIDAYATUL ATHFAL,MTs,private,33.75.04,33.75.04.1002,Banyurip,Jl. Gatot Subroto Gg. 2A No. 32,A,,,,20261,-6.91410,109.65370,village
 20364860,MTS ISHTHIFAIYAH NAHDLIYAH,MTs,private,33.75.04,33.75.04.1002,Banyurip,Banyurip Ageng Rt. 04 Rw. 01,B,,,,20261,-6.91960,109.65260,village
@@ -470,17 +470,17 @@ P2964648,PKBM JETAYU,PKBM,private,33.75.03,33.75.03.1010,Panjang Baru,JL. Kunti 
 69879385,PAUD ALQURAN AZ-ZAHRA,SPS,private,33.75.04,33.75.04.1002,Banyurip,BANYURIP ALIT,A,56,6,6,20261,,,
 69941723,MAN INSAN CENDEKIA PEKALONGAN,MA,public,33.75.04,33.75.04.1002,Banyurip,Jalan H. Mochamad Chaeron,A,,,,20261,-6.91570,109.64500,village
 69950817,SMK Ishthifaiyah Nahdliyah,SMK,private,33.75.04,33.75.04.1002,Banyurip,Jl. Banyurip Ageng IV Pekalongan,C,,,1,20261,-6.92347,109.68546,district
-69988270,Sekolah Dasar Islam Al Azhar 60 Pekalongan,SD,private,33.75.04,33.75.04.1002,Banyurip,Jl. Pelita II,A,509,18,19,20261,-6.91230,109.65150,village
-69989401,TK Islam Al Azhar 63 Pekalongan,TK,private,33.75.04,33.75.04.1002,Banyurip,Jl. Pelita II,A,94,6,5,20261,-6.91234,109.65160,village
+69988270,Sekolah Dasar Islam Al Azhar 60 Pekalongan,SD,private,33.75.04,33.75.04.1002,Banyurip,Jl. Pelita II,A,510,18,19,20261,-6.91230,109.65150,village
+69989401,TK Islam Al Azhar 63 Pekalongan,TK,private,33.75.04,33.75.04.1002,Banyurip,Jl. Pelita II,A,96,6,5,20261,-6.91234,109.65160,village
 69992627,PP Raudlatul Huffadh Al Malikiyah,Pondok Pesantren,private,33.75.04,33.75.04.1002,Banyurip,Banyurip Ageng Gg. 4,A,,,,20261,-6.91970,109.65160,village
 70026684,KB Islam Al Azhar 63 Pekalongan,KB,private,33.75.04,33.75.04.1002,Banyurip,Jl. Pelita II,A,22,2,2,20261,,,
 70041162,SMP Islam Al Azhar 60,SMP,private,33.75.04,33.75.04.1002,Banyurip,Jl. Pelita II Banyurip,A,200,6,8,20261,,,
 70043313,MAS HISHNA,MA,private,33.75.04,33.75.04.1002,Banyurip,Jl. Gatot Subroto Gg 4,A,,,,20261,-6.91917,109.64398,village
 20329462,SD Negeri Kradenan 01,SD,public,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Urip Sumoharjo No. 268 Pekalongan,A,348,13,18,20261,-6.91450,109.66070,village
-20329463,SD Negeri Kradenan 04,SD,public,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Urip Sumorharjo Gg. 2 Pekalongan,A,144,6,7,20261,-6.91430,109.66680,district
-20332006,SD Negeri Buaran,SD,public,33.75.04,33.75.04.1003,Buaran Kradenan,"Jl. Pelita II, Buaran Gg. 3 Pekalongan",A,167,6,7,20261,-6.91300,109.65480,village
+20329463,SD Negeri Kradenan 04,SD,public,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Urip Sumorharjo Gg. 2 Pekalongan,A,143,6,8,20261,-6.91430,109.66680,district
+20332006,SD Negeri Buaran,SD,public,33.75.04,33.75.04.1003,Buaran Kradenan,"Jl. Pelita II, Buaran Gg. 3 Pekalongan",A,167,6,8,20261,-6.91300,109.65480,village
 20342829,TK ABA Kradenan,TK,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Pelita I No. 311A Pekalongan,B,34,3,3,20261,-6.91240,109.66145,village
-20342833,TK Batik Buaran,TK,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Urip Sumoharjo No. 303 Pekalongan,B,49,5,7,20261,-6.91413,109.65956,village
+20342833,TK Batik Buaran,TK,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Urip Sumoharjo No. 303 Pekalongan,B,50,5,7,20261,-6.91413,109.65956,village
 20342834,TK Raden Ajeng Kartini,TK,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Urip Sumoharjo Gg. 4 Kradenan Pekalongan,B,22,2,2,20261,-6.91436,109.66063,village
 20342835,TK Arridlwaniyah,TK,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Pelita I Gg. 3 Kradenan Pekalongan,B,91,6,8,20261,-6.91263,109.66287,village
 20363030,MA KH. SYAFI`I,MA,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Raya Buaran No.21A,A,,,,20261,-6.91580,109.65970,village
@@ -489,19 +489,19 @@ P2964648,PKBM JETAYU,PKBM,private,33.75.03,33.75.03.1010,Panjang Baru,JL. Kunti 
 69743481,RA MUSLIMAT NU MASYITHOH 06 BUARAN,RA,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Pelita II,A,,,,20261,-6.91330,109.65650,village
 69743482,RA MUSLIMAT NU MASYITHOH 10 KRADENAN,RA,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jln. Urip Sumoharjo Gang: I No.62,A,,,,20261,-6.91020,109.66400,village
 69879272,KB BATIK BUARAN,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,JL URIP SUMOHARJO NO 303,B,20,3,2,20261,-6.91463,109.65940,village
-69879278,KB MASYITHOH BUARAN,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,PELITA 2 BUARAN,B,44,3,2,20261,-6.91515,109.65692,village
+69879278,KB MASYITHOH BUARAN,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,PELITA 2 BUARAN,B,45,3,2,20261,-6.91515,109.65692,village
 69879284,KB AISYIYAH KRADENAN,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,JALAN PELITA I NO 311 A KRADENAN,B,9,1,1,20261,-6.91240,109.66160,village
 69879285,KB Muslimat NU Masyithoh Kradenan,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,"Jl. Urip Sumoharjo, Kradenan Gg. 1 No. 62 Pekalongan",A,27,2,3,20261,-6.91021,109.66399,village
 69879291,PAUD DARUL AMANAH YPI BUARAN,SPS,private,33.75.04,33.75.04.1003,Buaran Kradenan,JL.GATOT SUBROTO NO. 21 A,B,35,2,2,20261,-6.91571,109.65952,village
 69879327,TPA AR-RIDLWANIYAH,TPA,private,33.75.04,33.75.04.1003,Buaran Kradenan,PELITA 1 KRADENAN GANG 3,C,16,2,1,20261,,,
-69879381,POS PAUD KASIH BUNDA,SPS,private,33.75.04,33.75.04.1003,Buaran Kradenan,PELITA 2,A,35,3,3,20261,-6.91277,109.65429,village
+69879381,POS PAUD KASIH BUNDA,SPS,private,33.75.04,33.75.04.1003,Buaran Kradenan,PELITA 2,A,34,3,3,20261,-6.91277,109.65429,village
 69879382,PAUD ALQUR AN YAA MUBIN,SPS,private,33.75.04,33.75.04.1003,Buaran Kradenan,KRADENAN 8,C,26,2,2,20261,-6.91829,109.66008,village
 69881390,KB ARRIDLWANIYAH,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,"JALAN PELITA 1, KRADENAN GANG 3",C,21,2,2,20261,-6.91322,109.66269,village
 69927710,MTS AZZAKY,MTs,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jalan Pelita II Buaran Gg. 3,B,,,,20261,-6.91080,109.65000,village
 69948693,KB Nurun Na`im,KB,private,33.75.04,33.75.04.1003,Buaran Kradenan,Jl. Pelita II Gg. 3 Pekalongan,C,17,2,2,20261,,,
 K5665409,LKP BIC,Kursus,private,33.75.04,33.75.04.1003,Buaran Kradenan,"Buaran Indah B 307 kel. Jenggot, kec. Pekalongan Selatan Pekalongan Jawa Tengah",,,,,20261,,,
-20329440,SD Negeri Jenggot,SD,public,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita III No. 24 Pekalongan,A,160,6,8,20261,-6.91799,109.66852,village
-20329527,SMK Syafi`i Akrom,SMK,private,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita I ( Perum Buaran Indah ) No. 322 Pekalongan,B,1416,40,62,20261,-6.91440,109.66740,village
+20329440,SD Negeri Jenggot,SD,public,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita III No. 24 Pekalongan,A,161,6,8,20261,-6.91799,109.66852,village
+20329527,SMK Syafi`i Akrom,SMK,private,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita I ( Perum Buaran Indah ) No. 322 Pekalongan,B,1413,40,62,20261,-6.91440,109.66740,village
 20364861,MTS SALAFIYAH JENGGOT,MTs,private,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita III No. 20,A,,,,20261,-6.91960,109.66640,village
 60713939,MI SALAFIYAH JENGGOT 01,MI,private,33.75.04,33.75.04.1004,Jenggot,"Jl. Pelita III Gang IV No.8, Rt.03 Rw.03",A,,,,20261,-6.91690,109.66420,village
 60713940,MI SALAFIYAH JENGGOT 02,MI,private,33.75.04,33.75.04.1004,Jenggot,Jl. K. Ahmad Duri No. 19 Rt. 03 Rw. 08,A,,,,20261,-6.91960,109.66620,village
@@ -512,18 +512,18 @@ K5665409,LKP BIC,Kursus,private,33.75.04,33.75.04.1003,Buaran Kradenan,"Buaran I
 69743485,RA MUSLIMAT NU MASYITHOH 17 JENGGOT III,RA,private,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita IV Rt.01 Rw.10,A,,,,20261,,,
 69879286,KB ANNISA MUSLIMAT NU JENGGOT,KB,private,33.75.04,33.75.04.1004,Jenggot,JL. PELITA IV JENGGOT GG. 4,B,136,8,9,20261,-6.91560,109.66818,village
 69927711,MA SALAFIYAH YAPENSA,MA,private,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita IV Rt 01 Rw 10,B,,,,20261,-6.91490,109.66920,village
-69959676,TK Muslimat NU Masyithoh 19 Annisa Jenggot,TK,private,33.75.04,33.75.04.1004,Jenggot,"Jl. Pelita IV, Jenggot Gg. 4 Pekalongan",A,197,13,22,20261,-6.91508,109.66818,village
+69959676,TK Muslimat NU Masyithoh 19 Annisa Jenggot,TK,private,33.75.04,33.75.04.1004,Jenggot,"Jl. Pelita IV, Jenggot Gg. 4 Pekalongan",A,196,13,22,20261,-6.91508,109.66818,village
 69985376,KB Nahdlatul Ulama Yapensa,KB,private,33.75.04,33.75.04.1004,Jenggot,Jalan Pelita III Jenggot Gg IV No 33,B,30,2,2,20261,,,
-69990971,SMP Sains Cahaya Al-Qur`an,SMP,private,33.75.04,33.75.04.1004,Jenggot,Jl. KH Akrom Khasani,B,219,8,18,20261,-6.91570,109.66790,village
+69990971,SMP Sains Cahaya Al-Qur`an,SMP,private,33.75.04,33.75.04.1004,Jenggot,Jl. KH Akrom Khasani,B,215,8,18,20261,-6.91570,109.66790,village
 70041623,KB NU Yapensa 02,KB,private,33.75.04,33.75.04.1004,Jenggot,Jl. Pelita III No.11 Jenggot,B,16,1,2,20261,,,
 70046151,SMA SAINS CAHAYA AL-QURAN,SMA,private,33.75.04,33.75.04.1004,Jenggot,Jl. KH. Akrom Khasani No. 01,A,35,3,8,20261,,,
 P2971410,PKBM AL-MALIKI INDONESIA PEKALONGAN,PKBM,private,33.75.04,33.75.04.1004,Jenggot,JL. PELITA III GG. KYAI AMIRIN NO.53,,,,,20261,,,
 20329452,SD Negeri Kuripan Kidul 02,SD,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 5 Pekalongan,B,101,6,8,20261,-6.92260,109.67930,village
-20329458,SD Negeri Kertoharjo 01,SD,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,"Jl. Pelita V, Kertoharjo Gg. 14 Pekalongan",A,151,6,8,20261,,,
-20329459,SD Negeri Kertoharjo 02,SD,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Pelita V No. 5 Pekalongan,A,103,6,10,20261,-6.92230,109.67240,village
+20329458,SD Negeri Kertoharjo 01,SD,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,"Jl. Pelita V, Kertoharjo Gg. 14 Pekalongan",A,150,6,8,20261,,,
+20329459,SD Negeri Kertoharjo 02,SD,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Pelita V No. 5 Pekalongan,A,105,6,10,20261,-6.92230,109.67240,village
 20329500,SD Muhammadiyah 01 Kuripan Kidul,SD,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 399A Pekalongan,A,94,6,8,20261,-6.93260,109.67840,village
-20329509,SMA Negeri 4 Pekalongan,SMA,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 383A Pekalongan,A,853,24,48,20261,-6.93070,109.67950,village
-20331632,SMP Negeri 14 Pekalongan,SMP,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Letjend Soeprapto No. 2 Pekalongan,A,671,21,35,20261,-6.92740,109.66760,village
+20329509,SMA Negeri 4 Pekalongan,SMA,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 383A Pekalongan,A,848,24,49,20261,-6.93070,109.67950,village
+20331632,SMP Negeri 14 Pekalongan,SMP,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Letjend Soeprapto No. 2 Pekalongan,A,671,21,36,20261,-6.92740,109.66760,village
 20342830,TK ABA Kuripan Kidul,TK,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 399A Pekalongan,B,34,3,3,20261,-6.93147,109.67848,village
 60713942,MI SALAFIYAH KERTOHARJO,MI,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Pelita V No.111,A,,,,20261,-6.93010,109.67640,village
 60713945,MI SALAFIYAH KURIPAN KIDUL,MI,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 430,A,,,,20261,-6.92728,109.67921,village
@@ -534,21 +534,21 @@ P2971410,PKBM AL-MALIKI INDONESIA PEKALONGAN,PKBM,private,33.75.04,33.75.04.1004
 69879388,PAUD MELATI KERTOHARJO,SPS,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,JL.PELITA V NO.5 KERTOHARJO,C,31,2,1,20261,-6.92300,109.67281,village
 69879389,PAUD MAWAR KERTOHARJO,SPS,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,PELITA V GANG 14 KERTOHARJO,B,38,2,2,20261,,,
 69879391,POS PAUD WIJAYA KUSUMA,SPS,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,JALAN PELITA V GG 09 RT 02 RW 02,B,22,3,5,20261,-6.92833,109.67489,village
-69879396,POS PAUD MELATI KURIPAN KIDUL,SPS,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,JLN.HOS COKROAMINOTO GANG SDN KURIPAN KIDUL 02,B,18,2,1,20261,-6.92280,109.67950,village
+69879396,POS PAUD MELATI KURIPAN KIDUL,SPS,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,JLN.HOS COKROAMINOTO GANG SDN KURIPAN KIDUL 02,B,19,2,1,20261,-6.92280,109.67950,village
 70043222,MTSS ALMALIKI CENDEKIA KOTA PEKALONGAN,MTs,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jalan Kyai Ageng Pekalongan Nomor 1,A,,,,20261,,,
-P9984959,PKBM Darussalam,PKBM,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 399A,B,283,12,2,20261,-6.93280,109.67840,village
-P9998037,SKB KOTA PEKALONGAN,SKB,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Hos Cokroaminoto No.354,A,328,18,14,20261,,,
+P9984959,PKBM Darussalam,PKBM,private,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. HOS Cokroaminoto No. 399A,B,287,12,2,20261,-6.93280,109.67840,village
+P9998037,SKB KOTA PEKALONGAN,SKB,public,33.75.04,33.75.04.1006,Kuripan Kertoharjo,Jl. Hos Cokroaminoto No.354,A,336,18,14,20261,,,
 20329464,SD Negeri Kuripan Lor 01,SD,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. HOS Cokroaminoto No. 294 Pekalongan,B,179,6,9,20261,-6.91840,109.67640,village
-20329502,SD Negeri Kuripan Lor 02,SD,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,"Jl. HOS Cokroaminoto, Kuripan Lor Gg. 6 No. 2 Pekalongan",A,152,6,7,20261,-6.91112,109.67581,village
+20329502,SD Negeri Kuripan Lor 02,SD,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,"Jl. HOS Cokroaminoto, Kuripan Lor Gg. 6 No. 2 Pekalongan",A,152,6,8,20261,-6.91112,109.67581,village
 20329507,SD Negeri Yosorejo 02,SD,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. Trikora No. 8 Pekalongan,B,157,6,9,20261,-6.90768,109.68224,village
 20329590,SD Negeri Yosorejo 01,SD,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,"Jl. Dwikora, Yosorejo Gg. 15 Pekalongan",B,113,6,8,20261,-6.91341,109.68276,village
-20342832,TK Dewi Masyithoh,TK,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. Trikora No. 9 Pekalongan,B,12,1,3,20261,-6.90751,109.68207,village
+20342832,TK Dewi Masyithoh,TK,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. Trikora No. 9 Pekalongan,B,32,3,3,20261,-6.90751,109.68207,village
 20363029,MAN 2 KOTA PEKALONGAN,MA,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. Trikora Pragak,A,,,,20261,-6.90580,109.68250,village
 69743476,RA MUSLIMAT NU MASYITHOH XI KURIPAN LOR,RA,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. HOS Cokroaminoto Gang 7 No 34,A,,,,20261,-6.91200,109.67540,village
-69759183,SMK Negeri 4 Pekalongan,SMK,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. Teknopolitan No.1,B,840,25,41,20261,-6.91990,109.67070,district
+69759183,SMK Negeri 4 Pekalongan,SMK,public,33.75.04,33.75.04.1008,Kuripan Yosorejo,Jl. Teknopolitan No.1,B,835,25,41,20261,-6.91990,109.67070,district
 69879293,KB MASYITHOH KURIPAN LOR,KB,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,HOS COKROAMINOTO,B,22,2,3,20261,-6.91232,109.67575,village
-69879296,KB Al Barokah,KB,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,"Jl. HOS Cokroaminoto, Kuripan Lor Gg. 14 No. 29 Pekalongan",B,56,4,3,20261,,,
-69879397,POS PAUD SALSABILA,SPS,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,JALAN TRIKORA NO. 38,B,14,2,1,20261,-6.90862,109.68024,village
+69879296,KB Al Barokah,KB,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,"Jl. HOS Cokroaminoto, Kuripan Lor Gg. 14 No. 29 Pekalongan",B,55,4,3,20261,,,
+69879397,POS PAUD SALSABILA,SPS,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,JALAN TRIKORA NO. 38,B,18,2,1,20261,-6.90862,109.68024,village
 69879400,POS PAUD MELATI KURIPAN LOR,SPS,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,KURIPAN LOR GG. 3,A,17,2,2,20261,-6.91023,109.67705,village
 69904440,PAUD AL ISTIQOMAH YOSOREJO,SPS,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,JL. DWIKORA NO.14 YOSOREJO,B,29,3,2,20261,-6.91270,109.68240,village
 69973390,TK Al Barokah,TK,private,33.75.04,33.75.04.1008,Kuripan Yosorejo,"Jl. HOS Cokroaminoto, Kuripan Lor Gg. 14 No. 29 Pekalongan",B,158,9,9,20261,-6.91839,109.67473,village

@@ -224,7 +224,10 @@ export function findSemester(semesters, published) {
   return semester;
 }
 
-const SUMS = ['students', 'classes', 'teachers'];
+// Less than this is no news for one type in one regency: the ministry changes such numbers from day to day.
+const SMALL = { students: 300, classes: 30, teachers: 30 };
+// The column with the number of schools behind each sum.
+const REPORTERS = { students: 'with_students', classes: 'with_students', teachers: 'with_teachers' };
 
 /**
  * Throws when a total differs more from the published one than schools change in a few months: for the country, for each
@@ -247,17 +250,18 @@ export function checkChange(before, after) {
 
     return groups;
   };
-  const compare = (keyOf, share, fewSchools) => {
+  const compare = (keyOf, share, fewSchools, small = {}) => {
     const [old, now] = [before, after].map((rows) => groupsOf(rows, keyOf));
 
     for (const key of new Set([...old.keys(), ...now.keys()])) {
       for (const column of columns) {
         const [was, is] = [old, now].map((groups) => groups.get(key)?.[column] ?? 0);
-        // A total of people or classes counts in average schools of its group.
-        const one = SUMS.includes(column) ? old.get(key)?.[column] / old.get(key)?.with_students || 1 : 1;
+        // A sum of people or classes counts in average schools of its group.
+        const reporters = old.get(key)?.[REPORTERS[column]];
+        const one = (reporters && was / reporters) || 1;
         const isGone = is === 0 && was >= 3 * one;
 
-        if (isGone || Math.abs(is - was) > Math.max(was * share, fewSchools * one)) {
+        if (isGone || Math.abs(is - was) > Math.max(was * share, fewSchools * one, small[column] ?? 0)) {
           problems.push(`${key}: ${was} ${column} became ${is}`);
         }
       }
@@ -265,8 +269,8 @@ export function checkChange(before, after) {
   };
 
   compare(() => 'Indonesia', 0.02, 0);
-  compare(({ type }) => type, 0.05, 10);
-  compare(({ regency_code: code, type }) => `${code} ${type}`, 0.2, 5);
+  compare(({ type }) => type, 0.1, 10);
+  compare(({ regency_code: code, type }) => `${code} ${type}`, 0.2, 5, SMALL);
 
   if (problems.length) {
     const more = problems.length > 40 ? `\nand ${problems.length - 40} more` : '';

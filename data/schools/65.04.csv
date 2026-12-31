@@ -1,69 +1,69 @@
 npsn,name,type,status,district_code,village_code,village,address,accreditation,students,classes,teachers,semester,lat,lng,position
-30402403,SD Negeri 001 Tana Tidung,SD,public,65.04.01,65.04.01.2001,Tideng Pale,Jl. Jenderal Sudirman no.1,A,438,18,25,20261,3.60606,116.89866,village
-30402550,SMP Negeri Terpadu Unggulan 1 Tana Tidung,SMP,public,65.04.01,65.04.01.2001,Tideng Pale,Jln.Perintis Km.01 RT 06,A,557,19,27,20261,3.60350,116.90830,village
-30402592,SMAN TERPADU UNGGULAN 1 TANA TIDUNG,SMA,public,65.04.01,65.04.01.2001,Tideng Pale,JLN. PERINTIS RT. VI RW. III,A,591,18,38,20261,3.60440,116.90790,village
+30402403,SD Negeri 001 Tana Tidung,SD,public,65.04.01,65.04.01.2001,Tideng Pale,Jl. Jenderal Sudirman no.1,A,441,18,24,20261,3.60606,116.89866,village
+30402550,SMP Negeri Terpadu Unggulan 1 Tana Tidung,SMP,public,65.04.01,65.04.01.2001,Tideng Pale,Jln.Perintis Km.01 RT 06,A,556,19,27,20261,3.60350,116.90830,village
+30402592,SMAN TERPADU UNGGULAN 1 TANA TIDUNG,SMA,public,65.04.01,65.04.01.2001,Tideng Pale,JLN. PERINTIS RT. VI RW. III,A,588,18,38,20261,3.60440,116.90790,village
 30407387,PAUD ST.URSULA,TK,private,65.04.01,65.04.01.2001,Tideng Pale,JL. TANAH ABANG,A,21,2,4,20261,3.60700,116.90700,village
 69854305,MIS alkhairaat,MI,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. Jendral sudirman RT 006,C,,,,20261,3.60990,116.90790,village
-69886959,TK AL-KHAIRAAT,TK,private,65.04.01,65.04.01.2001,Tideng Pale,"Jl. Jend. Sudirman Rt, 6",B,33,3,5,20261,3.60990,116.90780,village
+69886959,TK AL-KHAIRAAT,TK,private,65.04.01,65.04.01.2001,Tideng Pale,"Jl. Jend. Sudirman Rt, 6",B,33,3,4,20261,3.60990,116.90780,village
 69886965,PAUD HARAPAN BUNDA,KB,private,65.04.01,65.04.01.2001,Tideng Pale,KEBUN SAYUR RT. 4 TIDENG PALA,B,43,4,4,20261,3.60525,116.90433,village
 69886966,KB AL AMIN HIDAYATULLAH,KB,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. Kuburan,B,61,7,7,20261,3.60050,116.91140,village
 69886967,KB AL-KHAIRAAT,KB,private,65.04.01,65.04.01.2001,Tideng Pale,Jend. Sudirman RT VI,B,2,1,3,20261,3.60980,116.90780,village
-69886974,TPA PERMATA HATI,TPA,private,65.04.01,65.04.01.2001,Tideng Pale,JL.TANAH ABANG RT.V.TIDENG PALE,B,23,4,3,20261,3.60670,116.90530,village
+69886974,TPA PERMATA HATI,TPA,private,65.04.01,65.04.01.2001,Tideng Pale,JL.TANAH ABANG RT.V.TIDENG PALE,B,22,4,3,20261,3.60670,116.90530,village
 69924951,PAUD NURUL JADID,TPA,private,65.04.01,65.04.01.2001,Tideng Pale,JL. SWADAYA RT. 02 DESA TIDENG PALE,B,42,4,3,20261,3.60650,116.90190,village
-69924956,PAUD PERMATA BUNDA,KB,private,65.04.01,65.04.01.2001,Tideng Pale,JL. AHMAD YANI RT. 02,B,42,3,3,20261,3.60770,116.90250,village
+69924956,PAUD PERMATA BUNDA,KB,private,65.04.01,65.04.01.2001,Tideng Pale,JL. AHMAD YANI RT. 02,B,45,3,3,20261,3.60770,116.90250,village
 69963511,MTsS Al Ma`arif Sesayap,MTs,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. Ahmad Yani RT.002,C,,,,20261,,,
-69984367,SD Al-Amin,SD,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. Kuburan Desa Tideng Pale,A,196,11,19,20261,3.60070,116.91200,village
-69984369,SMP AL-Khairaat,SMP,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. SIS Al-Jufri,B,48,3,5,20261,3.59450,116.90890,village
+69984367,SD Al-Amin,SD,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. Kuburan Desa Tideng Pale,A,195,11,19,20261,3.60070,116.91200,village
+69984369,SMP AL-Khairaat,SMP,private,65.04.01,65.04.01.2001,Tideng Pale,Jl. SIS Al-Jufri,B,49,3,5,20261,3.59450,116.90890,village
 70013937,SMA ALKHAIRAAT TANA TIDUNG,SMA,private,65.04.01,65.04.01.2001,Tideng Pale,"Kompleks Pondok Pesantren Alkhairaat, Jalan SIS Aljufri RT 7, Tideng Pale 77152",B,23,3,6,20261,3.59450,116.90860,village
-P9997290,SANGGAR KEGIATAN BELAJAR KABUPATEN TANA TIDUNG (SPNF SKB KABUPATEN TANA TIDUNG),SKB,public,65.04.01,65.04.01.2001,Tideng Pale,JL. Manunggal Abri,B,321,15,11,20261,3.63837,116.91137,village
+P9997290,SANGGAR KEGIATAN BELAJAR KABUPATEN TANA TIDUNG (SPNF SKB KABUPATEN TANA TIDUNG),SKB,public,65.04.01,65.04.01.2001,Tideng Pale,JL. Manunggal Abri,B,342,15,11,20261,3.63837,116.91137,village
 30402416,SD Negeri 002 Tana Tidung,SD,public,65.04.01,65.04.01.2002,Limbu Sedulun,Limbu Sedulun,B,126,6,9,20261,3.60620,116.89940,district
 69886963,Tunas Anugrah,KB,private,65.04.01,65.04.01.2002,Limbu Sedulun,Jendral Sudirman RT II,B,17,2,2,20261,,,
-30402441,SD Negeri 008 Tana Tidung,SD,public,65.04.01,65.04.01.2003,SEBIDAI,Jl.Padat Karya RT III RW.I,A,124,6,11,20261,3.55490,116.90300,district
+30402441,SD Negeri 008 Tana Tidung,SD,public,65.04.01,65.04.01.2003,SEBIDAI,Jl.Padat Karya RT III RW.I,A,123,6,11,20261,3.55490,116.90300,district
 69886970,KB KASIH BUNDA,KB,private,65.04.01,65.04.01.2003,SEBIDAI,PADAT KARYA RT IV,B,28,2,4,20261,,,
 69930799,Taman Kanak-kanak Negeri Pembina,TK,public,65.04.01,65.04.01.2003,SEBIDAI,JL. Manunggal Abri RT.4,A,78,6,7,20261,3.59170,116.92760,village
 69990863,SLB NEGERI TANA TIDUNG,SLB,public,65.04.01,65.04.01.2003,SEBIDAI,"Jalan Padat Karya, Rt.04 Sebidai Kabupaten Tana Tidung",B,48,13,10,20261,3.60300,116.90750,district
 70026965,SDIT Tidung Ceria,SD,private,65.04.01,65.04.01.2003,SEBIDAI,jl. Linsayung,A,69,6,9,20261,3.59860,116.92020,village
 69886962,PELANGI,KB,private,65.04.01,65.04.01.2004,Sedulun,Jl. Wisma,B,9,2,3,20261,3.60540,116.89540,district
-69981720,TK Trurich 02,TK,private,65.04.01,65.04.01.2004,Sedulun,Komp PT. Usaha Kaltim Mandirib Estate Baiduri Desa Sedulun Kec. sesayap,B,29,2,1,20261,3.63860,116.82360,village
-70063156,SD Swasta Rahmat Al Afiif,SD,private,65.04.01,65.04.01.2004,Sedulun,"Kompleks PT.Usaha Kaltim Mandiri,Estate baiduri",,79,6,6,20261,3.63855,116.82338,village
+69981720,TK Trurich 02,TK,private,65.04.01,65.04.01.2004,Sedulun,Komp PT. Usaha Kaltim Mandirib Estate Baiduri Desa Sedulun Kec. sesayap,B,32,2,1,20261,3.63860,116.82360,village
+70063156,SD Swasta Rahmat Al Afiif,SD,private,65.04.01,65.04.01.2004,Sedulun,"Kompleks PT.Usaha Kaltim Mandiri,Estate baiduri",,77,6,6,20261,3.63855,116.82338,village
 70064103,SMP Al-Amin,SMP,private,65.04.01,65.04.01.2004,Sedulun,Jl. Padat Karya,,,,3,20261,,,
-30402497,SD Negeri 013 Tana Tidung,SD,public,65.04.01,65.04.01.2005,Tideng Pale Timur,Jl. Manunggal No.26 RT.III,A,297,14,19,20261,3.61140,116.91680,village
+30402497,SD Negeri 013 Tana Tidung,SD,public,65.04.01,65.04.01.2005,Tideng Pale Timur,Jl. Manunggal No.26 RT.III,A,295,12,19,20261,3.61140,116.91680,village
 69886960,TKIT TIDUNG CERIA,TK,private,65.04.01,65.04.01.2005,Tideng Pale Timur,MULAWARMAN GANG.PANDAN WANGI RT.02 NO.97,B,23,2,3,20261,3.51010,116.91523,district
 70027120,KB ALAM INDAH,KB,private,65.04.01,65.04.01.2005,Tideng Pale Timur,Jl. Padat Karya RT 1 RW 1 Desa Tideng Pale Timur,C,34,4,4,20261,,,
-70031147,TPA CAHAYA MAHKOTA,TPA,private,65.04.01,65.04.01.2005,Tideng Pale Timur,JL. Manunggal RT.004/RW.001,B,22,4,5,20261,3.61000,116.91800,village
+70031147,TPA CAHAYA MAHKOTA,TPA,private,65.04.01,65.04.01.2005,Tideng Pale Timur,JL. Manunggal RT.004/RW.001,B,21,4,5,20261,3.61000,116.91800,village
 K5659877,LKP Primajaya Educare,Kursus,private,65.04.01,65.04.01.2005,Tideng Pale Timur,"Jl. Jend. Sudirman Rt.001/Rw.001 Desa Tideng Pale Kab. Tana Tidung, Kalimantan U",,,,,20261,,,
-30402477,SD Negeri 021 Tana Tidung,SD,public,65.04.01,65.04.01.2006,Gunawan,Jl. Slamet Riyadi,C,71,6,9,20261,,,
-69925113,PAUD MELATI,KB,private,65.04.01,65.04.01.2006,Gunawan,KM.10 DESA GUNAWAN,B,20,4,5,20261,,,
+30402477,SD Negeri 021 Tana Tidung,SD,public,65.04.01,65.04.01.2006,Gunawan,Jl. Slamet Riyadi,C,68,6,9,20261,,,
+69925113,PAUD MELATI,KB,private,65.04.01,65.04.01.2006,Gunawan,KM.10 DESA GUNAWAN,B,19,4,5,20261,,,
 30402505,SD Negeri 012 Tana Tidung,SD,public,65.04.01,65.04.01.2007,Sebawang,Jalan Jumbun,B,46,6,8,20261,3.58150,116.95680,village
 69925842,PAUD BAGU TUMU,KB,private,65.04.01,65.04.01.2007,Sebawang,DESA SEBAWANG,B,13,3,3,20261,,,
-30402468,SD Negeri 010 Tana Tidung,SD,public,65.04.02,65.04.02.2001,Sesayap,Sesayap Hilir,B,140,6,15,20261,3.58360,117.00510,village
-30402587,SMA NEGERI 1 TANA TIDUNG,SMA,public,65.04.02,65.04.02.2001,Sesayap,Jl. Aji Putra,A,231,8,26,20261,3.58223,117.00712,village
-60725308,SD Negeri 025 Tana Tidung,SD,public,65.04.02,65.04.02.2001,Sesayap,Selor Sesayap Hilir,B,126,6,8,20261,3.57345,117.00493,district
-69924953,PAUD TUBUS SEPALA,KB,private,65.04.02,65.04.02.2001,Sesayap,DESA SESAYAP INDUK,B,83,8,8,20261,3.58450,117.00550,village
+30402468,SD Negeri 010 Tana Tidung,SD,public,65.04.02,65.04.02.2001,Sesayap,Sesayap Hilir,B,141,6,15,20261,3.58360,117.00510,village
+30402587,SMA NEGERI 1 TANA TIDUNG,SMA,public,65.04.02,65.04.02.2001,Sesayap,Jl. Aji Putra,A,230,8,26,20261,3.58223,117.00712,village
+60725308,SD Negeri 025 Tana Tidung,SD,public,65.04.02,65.04.02.2001,Sesayap,Selor Sesayap Hilir,B,124,6,8,20261,3.57345,117.00493,district
+69924953,PAUD TUBUS SEPALA,KB,private,65.04.02,65.04.02.2001,Sesayap,DESA SESAYAP INDUK,B,81,8,8,20261,3.58450,117.00550,village
 30402430,SD Negeri 017 Tana Tidung,SD,public,65.04.02,65.04.02.2002,Sengkong,Sengkong,C,40,6,7,20261,3.61850,117.15450,village
 69925269,PAUD NURUL HUDA,KB,private,65.04.02,65.04.02.2002,Sengkong,DESA SENGKONG SESAYAP,C,10,3,2,20261,,,
 30402417,SD Negeri 023 Tana Tidung,SD,public,65.04.02,65.04.02.2003,Bebatu,Jl. Artabuana Gg. SD RT. 002,B,90,6,8,20261,3.54210,117.19020,village
 69886973,TK TUNAS MEKAR 02,TK,private,65.04.02,65.04.02.2003,Bebatu,DESA BEBATU SUPA,B,6,2,2,20261,3.54330,117.19160,village
 69924952,PAUD AMIR ABDUL ROHIM,KB,private,65.04.02,65.04.02.2003,Bebatu,DESA BEBATU,B,18,2,4,20261,3.54220,117.19250,village
 30402455,SD Negeri 006 Tana Tidung,SD,public,65.04.02,65.04.02.2004,BANDAN BIKIS,Jl. SD Kecil RT.01 Bebatu Kebun,B,83,6,7,20261,3.55880,117.20090,village
-30402579,SMPN 2 Tana Tidung,SMP,public,65.04.02,65.04.02.2004,BANDAN BIKIS,Sesayap Hilir,B,72,3,10,20261,3.56570,117.20060,village
+30402579,SMPN 2 Tana Tidung,SMP,public,65.04.02,65.04.02.2004,BANDAN BIKIS,Sesayap Hilir,B,74,3,11,20261,3.56570,117.20060,village
 69886961,TK.TUNAS MEKAR O3 SESAYAP HILIR,TK,private,65.04.02,65.04.02.2004,BANDAN BIKIS,JL.PEMBANGUNAN RT.4,B,24,3,4,20261,,,
 69924955,PAUD TUNAS HARAPAN,KB,private,65.04.02,65.04.02.2004,BANDAN BIKIS,DESA BANDAN BIKIS,C,11,3,4,20261,3.56010,117.20000,village
 30407382,SD Negeri 015 Tana Tidung,SD,public,65.04.02,65.04.02.2005,Sepala Dalung,Sepala Dalung,B,65,6,8,20261,3.58330,117.01240,village
-69886972,KB KASIH IBU,KB,private,65.04.02,65.04.02.2005,Sepala Dalung,MEMBANGAN RT 1 SEPALA DALUNG,B,25,5,4,20261,,,
-69969297,SD Swasta Trurich 01,SD,private,65.04.02,65.04.02.2005,Sepala Dalung,SD Swasta Trurich 01,B,89,6,5,20261,3.67090,117.02950,village
-69969325,TK TRURICH,TK,private,65.04.02,65.04.02.2005,Sepala Dalung,Komplek PT. Teknik Utama Mandiri Estate Intan,C,36,3,2,20261,3.66890,117.02910,village
+69886972,KB KASIH IBU,KB,private,65.04.02,65.04.02.2005,Sepala Dalung,MEMBANGAN RT 1 SEPALA DALUNG,B,24,5,4,20261,,,
+69969297,SD Swasta Trurich 01,SD,private,65.04.02,65.04.02.2005,Sepala Dalung,SD Swasta Trurich 01,B,92,6,5,20261,3.67090,117.02950,village
+69969325,TK TRURICH,TK,private,65.04.02,65.04.02.2005,Sepala Dalung,Komplek PT. Teknik Utama Mandiri Estate Intan,C,37,3,2,20261,3.66890,117.02910,village
 30402488,SD Negeri 011 Tana Tidung,SD,public,65.04.02,65.04.02.2006,Seludau,JL. GANG AKI YASING RT.01,C,56,6,9,20261,3.57730,117.00130,district
 70031854,KB HARAPAN TAKAU,KB,private,65.04.02,65.04.02.2006,Seludau,Jl. Aki Iyung RT.001,C,36,3,3,20261,3.57100,116.99900,village
-30402478,SD Negeri 022 Tana Tidung,SD,public,65.04.02,65.04.02.2007,Menjelutung,Jl. Sekolah RT.01,B,137,6,8,20261,3.64220,117.19150,village
+30402478,SD Negeri 022 Tana Tidung,SD,public,65.04.02,65.04.02.2007,Menjelutung,Jl. Sekolah RT.01,B,138,6,9,20261,3.64220,117.19150,village
 69925112,PAUD NUR ILMI,KB,private,65.04.02,65.04.02.2007,Menjelutung,JL. AKI MANINJOM DESA MANJULUTUNG,C,33,3,4,20261,,,
-70003148,SMPN 7 Tana Tidung,SMP,public,65.04.02,65.04.02.2007,Menjelutung,"Jl. Sekolah RT.01, Menjelutung",B,53,3,9,20261,3.64180,117.19130,village
-30402404,SD Negeri Terpadu Unggulan 2 Tana Tidung,SD,public,65.04.02,65.04.02.2008,Sesayap Selor,Kompleks SD Terpadu Unggulan 2 Tana Tidung,A,278,12,16,20261,3.56950,116.98540,village
+70003148,SMPN 7 Tana Tidung,SMP,public,65.04.02,65.04.02.2007,Menjelutung,"Jl. Sekolah RT.01, Menjelutung",B,54,3,9,20261,3.64180,117.19130,village
+30402404,SD Negeri Terpadu Unggulan 2 Tana Tidung,SD,public,65.04.02,65.04.02.2008,Sesayap Selor,Kompleks SD Terpadu Unggulan 2 Tana Tidung,A,280,12,16,20261,3.56950,116.98540,village
 30402551,SMP Negeri Terpadu Unggulan 2 Tana Tidung,SMP,public,65.04.02,65.04.02.2008,Sesayap Selor,Jl. Haji Anang Dahlan Rt.02,A,299,10,26,20261,3.54330,117.04230,district
-69955535,SMK NEGERI 1 TANA TIDUNG,SMK,public,65.04.02,65.04.02.2008,Sesayap Selor,"Jl. H. Anang Dachlan RT. II Kec. Sesayap Hilir, Desa Selor",B,91,9,16,20261,3.57080,116.98850,village
-70050173,KB CINTA IBU,KB,private,65.04.02,65.04.02.2008,Sesayap Selor,Desa Sesayap Selor,B,21,2,3,20261,3.56520,116.97690,village
-30402405,SD Negeri Terpadu Unggulan 1 Tana Tidung,SD,public,65.04.03,65.04.03.2001,Tanah Merah,Jalan Tarakan Jaya Rt. 3 Desa Sambungan,A,316,14,19,20261,3.67360,117.54240,district
-30402589,SMA NEGERI 2 TANA TIDUNG,SMA,public,65.04.03,65.04.03.2001,Tanah Merah,Jalan Pendidikan,A,166,6,16,20261,3.66990,117.53170,village
+69955535,SMK NEGERI 1 TANA TIDUNG,SMK,public,65.04.02,65.04.02.2008,Sesayap Selor,"Jl. H. Anang Dachlan RT. II Kec. Sesayap Hilir, Desa Selor",B,88,9,16,20261,3.57080,116.98850,village
+70050173,KB CINTA IBU,KB,private,65.04.02,65.04.02.2008,Sesayap Selor,Desa Sesayap Selor,B,23,2,3,20261,3.56520,116.97690,village
+30402405,SD Negeri Terpadu Unggulan 1 Tana Tidung,SD,public,65.04.03,65.04.03.2001,Tanah Merah,Jalan Tarakan Jaya Rt. 3 Desa Sambungan,A,317,14,19,20261,3.67360,117.54240,district
+30402589,SMA NEGERI 2 TANA TIDUNG,SMA,public,65.04.03,65.04.03.2001,Tanah Merah,Jalan Pendidikan,A,165,6,16,20261,3.66990,117.53170,village
 30405097,SD Negeri 009 Tana Tidung,SD,public,65.04.03,65.04.03.2001,Tanah Merah,Tanah Merah,B,28,6,10,20261,3.71610,117.54570,village
 70042645,KB KASIH BUNDA LESTARI,KB,private,65.04.03,65.04.03.2001,Tanah Merah,Jl Pendidikan RT 04,B,38,3,3,20261,3.67011,117.53186,village
 30402418,SD Negeri 003 Tana Tidung,SD,public,65.04.03,65.04.03.2002,Tengku Dacing,Tengku Dacing,B,49,6,9,20261,3.73300,117.64990,village
@@ -74,25 +74,25 @@ K5659877,LKP Primajaya Educare,Kursus,private,65.04.01,65.04.01.2005,Tideng Pale
 30402552,SMPN 1 Tana Tidung,SMP,public,65.04.03,65.04.03.2004,Tanah Merah Barat,Jln.Maharaja Dinda RT.05,A,140,6,14,20261,3.67464,117.52706,village
 69925109,PAUD TUNAS INDAH,KB,private,65.04.03,65.04.03.2004,Tanah Merah Barat,JL. PANGERAN TEMANGGUNG DESA TANA MERAH,C,24,2,2,20261,3.67220,117.52670,village
 69990235,KB TUNAS HARAPAN,KB,private,65.04.03,65.04.03.2005,Sambungan Selatan,JL. CENDRAWASIH RT. 02,C,12,2,2,20261,,,
-30402442,SD Negeri 019 Tana Tidung,SD,public,65.04.04,65.04.04.2001,Buong Baru,Jl.Pangeran Temanggung Rt.01,B,74,6,10,20261,3.49430,117.01870,village
+30402442,SD Negeri 019 Tana Tidung,SD,public,65.04.04,65.04.04.2001,Buong Baru,Jl.Pangeran Temanggung Rt.01,B,72,6,10,20261,3.49430,117.01870,village
 69925271,PAUD CAHAYA KAMIL,KB,private,65.04.04,65.04.04.2001,Buong Baru,DESA BUANG BARU KEC. BETAYAU,C,21,4,4,20261,3.49330,117.01580,village
-30402487,SD Negeri 007 Tana Tidung,SD,public,65.04.04,65.04.04.2002,Bebakung,Jl. Ahmad Yani Rt.01 Desa Bebakung,B,72,6,10,20261,3.48940,116.99390,village
-30402578,SMPN 3 Tana Tidung,SMP,public,65.04.04,65.04.04.2002,Bebakung,Jl. Trans Kaltara Rt.02 Desa Bebakung,B,200,8,21,20261,3.48980,116.99410,village
+30402487,SD Negeri 007 Tana Tidung,SD,public,65.04.04,65.04.04.2002,Bebakung,Jl. Ahmad Yani Rt.01 Desa Bebakung,B,73,6,10,20261,3.48940,116.99390,village
+30402578,SMPN 3 Tana Tidung,SMP,public,65.04.04,65.04.04.2002,Bebakung,Jl. Trans Kaltara Rt.02 Desa Bebakung,B,197,8,21,20261,3.48980,116.99410,village
 69886971,KB TUNAS MEKAR,KB,private,65.04.04,65.04.04.2002,Bebakung,JALAN POROS TRANS KALTIM,B,33,3,4,20261,,,
 30402467,SD Negeri 018 Tana Tidung,SD,public,65.04.04,65.04.04.2003,Kujau,Jl. Paket A RT.01,B,51,6,10,20261,3.47360,116.99340,village
-30407377,SD Negeri 020 Tana Tidung,SD,public,65.04.04,65.04.04.2003,Kujau,Jln. Soekarno Hatta RT. 5,A,157,6,10,20261,3.46570,117.00630,village
+30407377,SD Negeri 020 Tana Tidung,SD,public,65.04.04,65.04.04.2003,Kujau,Jln. Soekarno Hatta RT. 5,A,156,6,10,20261,3.46570,117.00630,village
 69924950,PAUD TUNAS BAKTI,KB,private,65.04.04,65.04.04.2003,Kujau,"Jl.Trans.Kaltim RT.05,Ds.Kujau,Kec.Betayau Kab.Tana Tidung",B,43,6,5,20261,3.43570,117.01210,village
-70050667,SMAN 3 Tana Tidung,SMA,public,65.04.04,65.04.04.2003,Kujau,"Jalan Paket A ,RT. 001",,92,3,9,20261,3.47360,116.99340,village
+70050667,SMAN 3 Tana Tidung,SMA,public,65.04.04,65.04.04.2003,Kujau,"Jalan Paket A ,RT. 001",,93,3,9,20261,3.47360,116.99340,village
 30402510,SD Negeri 014 Tana Tidung,SD,public,65.04.04,65.04.04.2004,Mendupo,Jl. Sd Mendupo,B,60,6,8,20261,3.50500,116.92900,district
 70036638,KB TUNAS ANGGREK,KB,private,65.04.04,65.04.04.2004,Mendupo,Jl. Yaki Agoy RT.001,C,31,3,3,20261,,,
 70039556,KB INTIMUNG TAKAU,KB,private,65.04.04,65.04.04.2005,Maning,Jl. Sungai Ali-ali RT.001 Desa Maning,C,44,3,2,20261,,,
-P9954109,PKBM MANDIRI,PKBM,private,65.04.04,65.04.04.2005,Maning,"Jl.Poros Kaltim RT.03 Ds.Maning, Kec. Betayau,Kab. Tana Tidung",B,122,8,2,20261,,,
+P9954109,PKBM MANDIRI,PKBM,private,65.04.04,65.04.04.2005,Maning,"Jl.Poros Kaltim RT.03 Ds.Maning, Kec. Betayau,Kab. Tana Tidung",B,126,8,2,20261,,,
 30402454,SD Negeri 004 Tana Tidung,SD,public,65.04.05,65.04.05.2001,Seputuk,Jl. Gereja RT.2 Seputuk,B,57,6,8,20261,3.52520,116.73890,village
 69925849,PAUD PERINTIS,KB,private,65.04.05,65.04.05.2001,Seputuk,DESA SEPUTUK,B,21,3,3,20261,,,
-30407379,SMPN 6 Tana Tidung,SMP,public,65.04.05,65.04.05.2002,Rian,"Jl. Aki Asar, RT. 2",A,148,6,22,20261,3.57480,116.81910,village
+30407379,SMPN 6 Tana Tidung,SMP,public,65.04.05,65.04.05.2002,Rian,"Jl. Aki Asar, RT. 2",A,147,6,22,20261,3.57480,116.81910,village
 69925272,PAUD MULIA,KB,private,65.04.05,65.04.05.2002,Rian,JL. Pantai Indah RT.02,B,16,2,3,20261,,,
 70029549,KB PELITA,KB,private,65.04.05,65.04.05.2003,Balayan Ari,Jl.Poros Kalimantan RT.001,C,14,2,3,20261,,,
-60725300,SD Negeri 024 Tana Tidung,SD,public,65.04.05,65.04.05.2004,Rian Rayo,jl. Trans kaltim Desa Rian Rayo Rt.02,B,45,6,9,20261,3.51760,116.79530,village
+60725300,SD Negeri 024 Tana Tidung,SD,public,65.04.05,65.04.05.2004,Rian Rayo,jl. Trans kaltim Desa Rian Rayo Rt.02,B,46,6,9,20261,3.51760,116.79530,village
 69974808,KB SINAR KASIH,KB,private,65.04.05,65.04.05.2004,Rian Rayo,Jl. Trans Kalimantan RT. 02,B,26,4,4,20261,3.51660,116.79510,village
 30402429,SD Negeri 005 Tana Tidung,SD,public,65.04.05,65.04.05.2005,Kapuak,Jl Pelajar,B,67,6,10,20261,3.57260,116.81510,village
 69976963,KB MUTIARA HATI,KB,private,65.04.05,65.04.05.2005,Kapuak,Jl. Pelajar RT.02 Desa Kapuak,B,25,2,2,20261,,,
