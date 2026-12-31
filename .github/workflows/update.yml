@@ -23,9 +23,19 @@ jobs:
     timeout-minutes: 5
     outputs:
       download: ${{ steps.plan.outputs.download }}
+      commit: ${{ steps.plan.outputs.commit }}
     steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
       - id: plan
         run: |
+          # All jobs use this commit, also when one of them runs again later. So a push with old downloads fails when
+          # `main` got newer schools in the meantime.
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
           if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$(TZ=Asia/Jakarta date +%-d)" -le 7 ]; then
             echo 'download=true' >> "$GITHUB_OUTPUT"
           fi
@@ -43,6 +53,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ needs.plan.outputs.commit }}
           persist-credentials: false
 
       - uses: actions/setup-node@v7
@@ -63,15 +74,15 @@ jobs:
           retention-days: 3
 
   update:
-    needs: download
+    needs: [plan, download]
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: main
+          ref: ${{ needs.plan.outputs.commit }}
           path: sekolah
 
       - uses: actions/checkout@v7
@@ -107,30 +118,34 @@ jobs:
         working-directory: sekolah
         run: |
           git add data
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Update schools $(TZ=Asia/Jakarta date +%F)"
-          # Fails when main has a newer commit, because these tests did not see it. Then run this job again.
+          # Fails when main has a newer commit, because these tests did not see it. Then start the workflow again.
           git push origin HEAD:main
 
-  # Wilayah ID rarely changes, so GitHub would stop a schedule there. A failure means that a source has something newer.
+      - name: Wait until the site has the new data
+        working-directory: sekolah
+        run: |
+          revision=$(node --input-type=module -e "import { REVISION } from './src/lib/data.js'; console.log(REVISION)")
+          timeout 1500 bash -c "until curl -sf https://sekolah.datatins.com/ | grep -q '$revision'; do sleep 20; done"
+
+  # Wilayah ID rarely changes, so GitHub would stop a schedule there. A failure means that there is a newer decree.
   wilayah-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
         with:
           repository: risan/wilayah-id
           persist-credentials: false
 
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: requirements.txt
-
-      - run: pip install -r requirements.txt
-      - run: python pipeline/news.py
+      - run: python3 pipeline/news.py
 
   report:
     needs: [plan, download, update]

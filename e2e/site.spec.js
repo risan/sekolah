@@ -158,7 +158,16 @@ test('an open school stays in view in another order, and a link never shows thou
 test('a school with letters in its number opens from the search', async ({ page }) => {
   await open(page, '/');
 
-  const { npsn } = regions.flatMap(({ code }) => schoolsOf(code)).find((school) => school.npsn.startsWith('NP'));
+  // One regency at a time, because all schools together take a lot of memory.
+  let npsn;
+
+  for (const { code } of regions) {
+    npsn = schoolsOf(code).find((school) => /[A-Z]/.test(school.npsn))?.npsn;
+
+    if (npsn) {
+      break;
+    }
+  }
 
   await page.getByRole('searchbox').fill(npsn);
   await page.locator('.results a').click();

@@ -14,6 +14,8 @@ function plainText(html) {
     .trim();
 }
 
+const STATUSES = ['NEGERI', 'SWASTA'];
+
 /** The schools on the register page of one district. */
 export function parseRegister(html) {
   const announced = plainText(html).match(/Menampilkan ([\d.]+) (?:satuan pendidikan|sekolah)/);
@@ -25,10 +27,23 @@ export function parseRegister(html) {
   const schools = [...html.matchAll(/<tr[\s\S]*?<\/tr>/g)]
     .map(([row]) => [...row.matchAll(/<td[\s\S]*?<\/td>/g)].map(([cell]) => plainText(cell)))
     .filter((cells) => cells.length === 7)
-    .map(([, npsn, name, type, status, , village]) => ({ npsn, name, type, status, village }));
+    .map(([, npsn, name, type, status, , village]) => ({
+      npsn,
+      name: withoutContacts(name),
+      type,
+      status,
+      village: withoutContacts(village),
+    }));
+  const unknown = schools.find(({ npsn, type, status }) => !npsn || !type || !STATUSES.includes(status));
 
   if (schools.length !== Number(announced[1].replaceAll('.', ''))) {
     throw new Error(`The register page says ${announced[1]} schools, but has ${schools.length}`);
+  }
+
+  if (unknown) {
+    throw new Error(
+      `The register page has a school with the status "${unknown.status}" and the type "${unknown.type}"`,
+    );
   }
 
   return schools;
@@ -67,7 +82,7 @@ export function parseSchoolPage(html, npsn) {
     regency: fields.get('Kabupaten/Kota'),
   };
 
-  if (Object.values(school).some((value) => !value) || !['NEGERI', 'SWASTA'].includes(school.status)) {
+  if (Object.values(school).some((value) => !value) || !STATUSES.includes(school.status)) {
     throw new Error(`The register page of ${npsn} is not complete`);
   }
 
@@ -108,7 +123,7 @@ export function byNumber(schools, describe) {
 
 /** The listed schools by number. The ministry lists a few schools twice; then the one with the name in the register counts. */
 export function chooseListed(listed, register) {
-  const isOther = ({ npsn, nama }) => register.has(npsn) && register.get(npsn).name !== plainText(nama);
+  const isOther = ({ npsn, nama }) => register.has(npsn) && register.get(npsn).name !== withoutContacts(nama);
   const numbers = new Set(listed.map(({ npsn }) => npsn));
   const twice = new Set(listed.filter(({ npsn }) => !numbers.delete(npsn)).map(({ npsn }) => npsn));
 
@@ -130,6 +145,17 @@ export function pickListed({ npsn, sekolah_id, nama, kecamatan, akreditasi, alam
   };
 }
 
+export const SEMESTER = /^20\d\d[12]$/;
+
+/** A number of people or classes, or null. */
+function readCount(value) {
+  if (value !== null && value !== undefined && !(Number.isInteger(value) && value >= 0)) {
+    throw new Error(`"${value}" is not a number of people or classes`);
+  }
+
+  return value ?? null;
+}
+
 /** What we keep from the page of a school. */
 export function pickDetail({ sekolah, rasio_siswa, ptk }, listed) {
   const school = sekolah?.[0];
@@ -138,14 +164,21 @@ export function pickDetail({ sekolah, rasio_siswa, ptk }, listed) {
     throw new Error(`Asked for ${listed.npsn}, but got ${school?.npsn}`);
   }
 
+  const students = readCount(rasio_siswa?.[0]?.jml_pd);
+  const semester = school.semester_id ?? '';
+
+  if (students && !SEMESTER.test(semester)) {
+    throw new Error(`${school.npsn} has students in the semester "${semester}"`);
+  }
+
   return {
     npsn: school.npsn,
-    semester: school.semester_id ?? '',
+    semester,
     lat: school.lintang ?? null,
     lng: school.bujur ?? null,
-    students: rasio_siswa?.[0]?.jml_pd ?? null,
-    classes: rasio_siswa?.[0]?.jml_rombel ?? null,
-    teachers: ptk?.[0] ? ptk[0].ptk_guru_l + ptk[0].ptk_guru_p : null,
+    students,
+    classes: readCount(rasio_siswa?.[0]?.jml_rombel),
+    teachers: ptk?.[0] ? readCount(ptk[0].ptk_guru_l) + readCount(ptk[0].ptk_guru_p) : null,
   };
 }
 
@@ -330,8 +363,10 @@ export function toRow({ npsn, registered, listed, detail }, { district, village,
 
 const PART_TIME = ['PKBM', 'SKB', 'Kursus'];
 
-/** Empties the numbers that cannot be right, and returns what it took out. */
-export function hideDoubtful(row) {
+const OTHER_SEMESTER = 'from another semester';
+
+/** Empties the numbers that cannot be right or are of another semester, and returns what it took out. */
+export function hideDoubtful(row, semester) {
   const hide = (columns, reason) =>
     columns.map((column) => {
       const value = row[column];
@@ -339,6 +374,14 @@ export function hideDoubtful(row) {
 
       return { npsn: row.npsn, name: row.name, type: row.type, column, value, reason };
     });
+
+  // `semester` is the one that nearly all schools have. The totals of the site are of that one only.
+  if (row.semester !== semester && (row.students || row.teachers)) {
+    return hide(
+      ['students', 'classes', 'teachers'].filter((column) => row[column]),
+      OTHER_SEMESTER,
+    );
+  }
 
   if (row.classes && row.students / row.classes > 60) {
     return hide(['students', 'classes'], 'more than 60 students per class');

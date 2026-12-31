@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { buildDistrict, checkChange, checkOnce, findSemester, moveSchools, onlyOpen, summarize } from './build.js';
+import { readCsv } from './schools.js';
 
 const box = (code, west, east) => ({
   properties: { c: code },
@@ -82,31 +84,67 @@ test('leaves a total empty when no school has a number', () => {
 });
 
 test('waits while the ministry moves to a new semester', () => {
+  const published = '20261';
   const semesters = (old, now) => [...Array(old).fill('20261'), ...Array(now).fill('20262')];
 
-  assert.equal(findSemester(semesters(99, 1)), '20261');
-  assert.equal(findSemester(semesters(2, 98)), '20262');
-  assert.throws(() => findSemester(semesters(40, 60)), /Only 60.0% of the schools have numbers of semester 20262/);
-  assert.throws(() => findSemester([]), /Wait a month/);
+  assert.equal(findSemester(semesters(99, 1), published), '20261');
+  assert.equal(findSemester(semesters(2, 98), published), '20262');
+  assert.throws(
+    () => findSemester(semesters(40, 60), published),
+    /Only 60.0% of the schools have numbers of semester 20262/,
+  );
+
+  for (const wrong of ['', '20263', '2026-1', '20252', '20281']) {
+    assert.throws(() => findSemester(Array(9).fill(wrong), published), /the published ones of 20261/);
+  }
+
+  assert.throws(() => findSemester([], published), /the published ones of 20261/);
 });
 
 test('refuses an update that differs too much from the published data', () => {
-  const row = { regency_code: '11.01', type: 'SD', schools: 200, with_students: 200, students: 40000, teachers: 3000 };
-  // As a CSV gives it: every number is a text.
-  const before = Array.from({ length: 50 }, (_, index) => ({ ...row, regency_code: `11.${index}`, students: '40000' }));
-  const change = (index, values) => before.map((old, other) => (other === index ? { ...old, ...values } : old));
+  // As the CSV gives them: every number is a text.
+  const before = readCsv(readFileSync('data/summary.csv', 'utf8'));
+  const change = (isIn, values) => before.map((row) => (isIn(row) ? { ...row, ...values(row) } : row));
+  const isSmallTown = ({ regency_code: code, type }) => code === '11.01' && type === 'SMK';
+  const none = () => ({ with_students: 0, students: '', classes: '', with_teachers: 0, teachers: '' });
 
-  checkChange(before, change(3, { schools: 205, students: 41000 }));
-  assert.throws(() => checkChange(before, change(3, { students: 20000 })), /11.3: 40000 students became 20000/);
-  assert.throws(() => checkChange(before, before.slice(1)), /11.0: 200 schools became 0/);
-  assert.throws(
-    () =>
-      checkChange(
-        before,
-        before.map((old) => ({ ...old, with_students: 190, students: 37000 })),
-      ),
-    /SD: 10000 with_students became 9500\nSD: 2000000 students became 1850000/,
+  checkChange(before, before);
+  checkChange(
+    before,
+    change(
+      () => true,
+      ({ students, teachers }) => ({ students: students * 1.01, teachers: teachers * 0.99 }),
+    ),
   );
+
+  for (const [after, problem] of [
+    [change(({ type }) => type === 'TK', none), /TK: \d+ students became 0/],
+    [change(isSmallTown, none), /11.01 SMK: \d+ students became 0/],
+    [
+      change(
+        () => true,
+        () => ({ public: 0 }),
+      ),
+      /Indonesia: \d+ public became 0/,
+    ],
+    [
+      change(
+        () => true,
+        () => ({ with_accreditation: 0 }),
+      ),
+      /Indonesia: \d+ with_accreditation became 0/,
+    ],
+    [
+      change(
+        ({ type }) => type === 'SD',
+        ({ classes }) => ({ classes: classes * 1.1 }),
+      ),
+      /SD: \d+ classes became/,
+    ],
+    [before.filter(({ regency_code: code }) => code !== '32.77'), /32.77 SD: \d+ schools became 0/],
+  ]) {
+    assert.throws(() => checkChange(before, after), problem);
+  }
 });
 
 test('refuses a school that is in two regencies', () => {

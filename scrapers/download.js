@@ -143,10 +143,12 @@ export async function collect(regency) {
 
 async function download(regency) {
   const schools = await collect(regency);
+  // The site shows the day in Jakarta.
+  const collected = new Date(Date.now() + 7 * 3_600_000).toISOString().slice(0, 10);
 
   writeWhole(
     `raw/${regency.code}.ndjson.gz`,
-    gzipSync(schools.map((school) => `${JSON.stringify(school)}\n`).join('')),
+    gzipSync(schools.map((school) => `${JSON.stringify({ ...school, collected })}\n`).join('')),
   );
 
   return schools;

@@ -11,9 +11,9 @@ test('the card on Wilayah ID has ready texts', () => {
   const card = cardJson(region, allStats().get(region.code));
 
   assert.equal(card.url.en, 'https://sekolah.datatins.com/en/daerah/kota-cimahi/');
-  assert.equal(card.figures[0].value.id, String(schoolsOf(region.code).length));
+  assert.equal(card.figures[0].value.id, new Intl.NumberFormat('id').format(schoolsOf(region.code).length));
   assert.deepEqual(card.figures[1], {
     label: { id: 'Siswa per kelas di SD', en: 'Students per class in primary school' },
-    value: { id: formatRatio(SD.perClass, 'id'), en: SD.perClass.toFixed(1) },
+    value: { id: formatRatio(SD.perClass, 'id'), en: formatRatio(SD.perClass, 'en') },
   });
 });
