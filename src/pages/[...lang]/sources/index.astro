@@ -1,0 +1,47 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { OSM_COUNT, TOTAL } from '../../../lib/data.js';
+import { formatNumber } from '../../../lib/format.js';
+import { anchor, localePaths } from '../../../lib/i18n.js';
+import * as m from '../../../paraglide/messages.js';
+
+export const getStaticPaths = () => localePaths();
+
+const locale = Astro.currentLocale ?? 'id';
+const count = formatNumber(TOTAL, locale);
+const kita = anchor('https://sekolah.data.kemendikdasmen.go.id/', 'Sekolah Kita');
+const register = anchor('https://referensi.data.kemendikdasmen.go.id/', 'Data Referensi');
+const kemenag = anchor('https://satudata.kemenag.go.id/sebaran', 'Satu Data Kemenag');
+const osm = anchor('https://www.openstreetmap.org/copyright', 'OpenStreetMap');
+const odbl = anchor('https://opendatacommons.org/licenses/odbl/1-0/', 'ODbL');
+const wilayah = anchor('https://wilayah.datatins.com/', 'Wilayah ID');
+const totals = anchor('https://data.kemendikdasmen.go.id/', 'data.kemendikdasmen.go.id');
+const agencies = anchor('https://akreditasi.bsanp.go.id/', 'akreditasi.bsanp.go.id');
+---
+
+<Base title={m.sources_title()} description={m.sources_lede()} section="sources">
+  <h1 class="page-title">{m.sources_title()}</h1>
+  <p class="lede">{m.sources_lede()}</p>
+  <div class="prose">
+    <h2>{m.source_data_title()}</h2>
+    <p set:html={m.source_data({ kita, register, count })} />
+    <p set:html={m.source_madrasah({ link: kemenag })} />
+    <p set:html={m.source_regions({ link: wilayah })} />
+    <h2>{m.source_meaning_title()}</h2>
+    <p>{m.source_ratios()}</p>
+    <p set:html={m.source_grades({ link: agencies })} />
+    <p>{m.source_empty()}</p>
+    <h2>{m.source_places_title()}</h2>
+    <p>{m.source_places()}</p>
+    <p set:html={m.source_osm({ osm, odbl, count: formatNumber(OSM_COUNT, locale) })} />
+    <h2>{m.source_checks_title()}</h2>
+    <p set:html={m.source_checks({ link: totals })} />
+    <p>{m.source_hidden()}</p>
+    <h2>{m.source_missing_title()}</h2>
+    <ul>
+      <li>{m.source_merged()}</li>
+      <li>{m.source_missing()}</li>
+      <li>{m.source_contacts()}</li>
+    </ul>
+  </div>
+</Base>

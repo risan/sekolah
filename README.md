@@ -1,6 +1,6 @@
 # Sekolah
 
-Every open school in Indonesia, from preschool to senior high school and courses: 557,880 schools in 514 regencies, with their students and teachers. Collected on 30 and 31 December 2026. There is no website yet.
+Every open school in Indonesia, from preschool to senior high school and courses: 557,880 schools in 514 regencies, with their students and teachers. Collected on 30 and 31 December 2026. The website is https://sekolah.datatins.com.
 
 ## Data
 
@@ -39,11 +39,26 @@ npm run download             # about 2 hours, into raw/
 npm run download -- 32.77    # only this regency
 npm run download:madrasah
 npm run download:osm         # less than a minute
-npm run build                # about 1 minute
+npm run build:data            # about 1 minute
 npm test
 ```
 
 The download skips the regencies that are already in `raw/`, so it can go on after a stop. Delete `raw/` to collect everything again. `raw/` is not in git, and holds no phone numbers or email addresses. The build changes nothing in `data/` when something is wrong with any regency.
+
+## Website
+
+A static site of Astro and Vue in `src/`, in Indonesian and English. The build makes it from `data/`, without the internet.
+
+```bash
+npm run dev
+npm run build        # about 1 minute, also checks the result
+npm run test:e2e     # in a browser, on the result of the build
+node scripts/images.js    # after a change of the logo or the name
+```
+
+- **No page per school:** Cloudflare allows 20,000 files. A school opens on the page of its regency, with `?npsn=`.
+- **Search:** `/cari/` has one file for each start of a word, so a search loads a few small files and not all schools. `src/lib/search.js` makes and reads them.
+- **Points of OpenStreetMap:** the site takes them from their own file and names the source on every page, because of [the licence](#licence).
 
 ## Sources
 

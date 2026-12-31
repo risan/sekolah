@@ -9,16 +9,33 @@
     "download": "node scrapers/download.js",
     "download:madrasah": "node scrapers/madrasah.js",
     "download:osm": "node scrapers/osm.js",
-    "build": "node scrapers/build.js",
-    "test": "node --test 'scrapers/*.test.js'",
-    "lint": "oxlint --threads=2 scrapers",
-    "format": "oxfmt --threads=2 package.json .oxlintrc.json .oxfmtrc.json scrapers",
-    "format:check": "npm run format -- --check"
+    "build:data": "node scrapers/build.js",
+    "dev": "astro dev",
+    "build": "astro build && node scripts/check-dist.js",
+    "pretest": "paraglide-js compile --project ./project.inlang --outdir ./src/paraglide --strategy globalVariable baseLocale --silent",
+    "test": "node --test --test-concurrency=2 'src/lib/*.test.js' 'scrapers/*.test.js'",
+    "test:e2e": "playwright test",
+    "lint": "oxlint --threads=2 src scripts scrapers e2e astro.config.mjs playwright.config.js",
+    "format": "oxfmt --threads=2 .oxlintrc.json .oxfmtrc.json astro.config.mjs playwright.config.js e2e scripts scrapers package.json 'src/components/**/*.vue' 'src/{lib,pages}/**/*.js' '!src/lib/icons.js'",
+    "format:check": "npm run format -- --check",
+    "cf:deploy": "cf deploy ./dist"
   },
   "dependencies": {
-    "topojson-client": "^3.1.0"
+    "@astrojs/vue": "^7.1.7",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "@fontsource/fragment-mono": "^6.0.0",
+    "@inlang/paraglide-js": "^3.5.1",
+    "astro": "^7.5.4",
+    "fflate": "^0.8.4",
+    "maplibre-gl": "^6.23.1",
+    "reka-ui": "^2.13.1",
+    "topojson-client": "^3.1.0",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
+    "@inlang/plugin-message-format": "^4.6.4",
+    "@playwright/test": "^1.66.1",
+    "cf": "^1.4.0",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0"
   }

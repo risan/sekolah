@@ -237,6 +237,9 @@ function build() {
 
   counts.moved = moved.length;
   files.set('data/summary.csv', toCsv(summary));
+  // The site has no Wilayah ID next to it.
+  files.set('data/provinces.csv', toCsv(readRegions('provinces'), ['code', 'name']));
+  files.set('data/districts.csv', toCsv(readRegions('districts'), ['code', 'name']));
   files.set('data/osm-positions.csv', toCsv(osmPositions, ['npsn', 'village_code', 'lat', 'lng', 'osm_id']));
   files.set('data/hidden.csv', toCsv(hidden, ['regency_code', 'npsn', 'name', 'type', 'column', 'value', 'reason']));
 

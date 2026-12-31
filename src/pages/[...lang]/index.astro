@@ -1,0 +1,75 @@
+---
+import Base from '../../layouts/Base.astro';
+import RegionExplorer from '../../components/RegionExplorer.vue';
+import { allStats, regions, TOTAL } from '../../lib/data.js';
+import { formatNumber } from '../../lib/format.js';
+import { anchor, localePaths, localizeHref } from '../../lib/i18n.js';
+import * as m from '../../paraglide/messages.js';
+
+export const getStaticPaths = () => localePaths();
+
+const locale = Astro.currentLocale ?? 'id';
+const FIELDS = ['schools', 'perClass', 'perTeacher', 'gradeA', 'private'];
+const round = (value) => (value === null ? null : Math.round(value * 10) / 10);
+// Lists without names, because this is a part of the page.
+const listsOf = (types) =>
+  Object.fromEntries(Object.entries(types).map(([type, facts]) => [type, FIELDS.map((field) => round(facts[field]))]));
+const { all, ...stats } = Object.fromEntries([...allStats()].map(([code, types]) => [code, listsOf(types)]));
+const type = '{type}';
+const value = '{value}';
+const labels = {
+  locale,
+  title: m.home_title(),
+  lede: m.home_lede({ count: formatNumber(TOTAL, locale), regions: regions.length }),
+  measures: { perClass: m.per_class(), perTeacher: m.per_teacher(), gradeA: m.grade_a(), private: m.private_share() },
+  measuresLabel: m.measures_label(),
+  typeLabel: m.type_label(),
+  legends: {
+    perClass: m.legend_per_class({ type }),
+    perTeacher: m.legend_per_teacher({ type }),
+    gradeA: m.legend_grade_a({ type }),
+    private: m.legend_private({ type }),
+  },
+  totals: {
+    perClass: m.total_per_class({ type, value }),
+    perTeacher: m.total_per_teacher({ type, value }),
+    gradeA: m.total_grade_a({ type, value }),
+    private: m.total_private({ type, value }),
+  },
+  explain: {
+    perClass: m.explain_per_class(),
+    perTeacher: m.explain_per_teacher(),
+    gradeA: m.explain_grade_a(),
+    private: m.explain_private(),
+  },
+  schools: m.schools_of({ type }),
+  search: m.search_all(),
+  searchRegions: m.search_regions(),
+  searchSchools: m.search_schools(),
+  searchCount: m.search_count({ count: '{count}' }),
+  searchFirst: m.search_first({ shown: '{shown}', count: '{count}' }),
+  searchPartial: m.search_partial(),
+  searchMore: m.search_more(),
+  searchNone: m.search_none(),
+  loading: m.loading(),
+  open: m.open_page(),
+  failed: m.load_failed(),
+  retry: m.retry(),
+  noMap: m.no_map(),
+  mapLabel: m.map_label(),
+  zoomIn: m.zoom_in(),
+  zoomOut: m.zoom_out(),
+  attribution: anchor('https://wilayah.datatins.com/', 'Wilayah ID'),
+};
+---
+
+<Base title={m.site_title()} description={labels.lede} section="map" isWide>
+  <RegionExplorer
+    client:load
+    regions={regions.map(({ code, name, province, slug }) => ({ code, name, province, href: localizeHref(`/daerah/${slug}/`, locale) }))}
+    fields={FIELDS}
+    stats={stats}
+    country={all}
+    labels={labels}
+  />
+</Base>

@@ -1,0 +1,272 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { regions, TOTAL } from '../../../lib/data.js';
+import { allZip, bytesOf, FILES } from '../../../lib/downloads.js';
+import { formatBytes, formatNumber } from '../../../lib/format.js';
+import { anchor, localePaths, localizeHref } from '../../../lib/i18n.js';
+import { icon } from '../../../lib/icons.js';
+import * as m from '../../../paraglide/messages.js';
+
+export const getStaticPaths = () => localePaths();
+
+const locale = Astro.currentLocale ?? 'id';
+const downloadIcon = icon('download', { size: 16 });
+const TEXTS = {
+  summary: m.csv_summary(),
+  'osm-positions': m.csv_osm(),
+  madrasah: m.csv_madrasah(),
+  regencies: m.csv_regencies(),
+  districts: m.csv_districts(),
+  hidden: m.csv_hidden(),
+};
+const files = [
+  { name: 'sekolah.zip', href: '/download/sekolah.zip', contents: m.download_zip(), rows: TOTAL, bytes: allZip().length },
+  ...FILES.map((name) => {
+    const bytes = bytesOf(name);
+
+    return {
+      name: `${name}.csv`,
+      href: `/csv/${name}.csv`,
+      contents: TEXTS[name],
+      rows: bytes.toString().trim().split('\n').length - 1,
+      bytes: bytes.length,
+    };
+  }),
+];
+const example = regions.find(({ slug }) => slug === 'kota-bandung');
+const odbl = anchor('https://opendatacommons.org/licenses/odbl/1-0/', 'ODbL');
+const osm = anchor('https://www.openstreetmap.org/copyright', '© OpenStreetMap contributors');
+---
+
+<Base title={m.download_title()} description={m.download_lede()} section="download" zips={['/download/sekolah.zip']}>
+  <div class="download-page">
+    <header class="download-header">
+      <h1 class="page-title">{m.download_title()}</h1>
+      <p class="lede">{m.download_lede()}</p>
+    </header>
+    <div class="archive-head" aria-hidden="true">
+      <span>{m.download_archive()}</span>
+      <span>{m.download_contents()}</span>
+      <span>{m.download_rows()}</span>
+      <span>{m.download_size()}</span>
+    </div>
+    <ul class="archive-grid">
+      {files.map((file) => (
+        <li class="archive-card">
+          <a class="archive-download" href={file.href} download>
+            <span class="archive-filename mono">{file.name}</span>
+            <span class="download-mark" aria-hidden="true"><Fragment set:html={downloadIcon} /></span>
+          </a>
+          <div class="archive-description">{file.contents}</div>
+          <dl class="archive-facts">
+            <div>
+              <dt>{m.download_rows()}</dt>
+              <dd class="mono">{formatNumber(file.rows, locale)}</dd>
+            </div>
+            <div>
+              <dt>{m.download_size()}</dt>
+              <dd class="mono">{formatBytes(file.bytes, locale)}</dd>
+            </div>
+          </dl>
+        </li>
+      ))}
+    </ul>
+    <p class="muted small" set:html={m.download_region({ link: anchor(localizeHref('/daerah/', locale), m.nav_regions()), file: anchor(`/csv/${example.code}.csv`, `/csv/${example.code}.csv`), name: example.name })} />
+    <p class="muted small">{m.download_codes()}</p>
+    <p class="muted small" set:html={m.download_osm({ osm, odbl })} />
+    <p class="muted small">{m.download_terms()}</p>
+  </div>
+</Base>
+
+<style>
+  .download-page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: var(--s-4) 0 var(--s-5);
+  }
+
+  .download-header {
+    margin-bottom: var(--s-7);
+  }
+
+  .download-header .page-title {
+    margin-bottom: var(--s-3);
+  }
+
+  .download-header .lede {
+    max-width: none;
+    margin: 0;
+  }
+
+  .archive-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .archive-card {
+    display: grid;
+    align-items: center;
+    gap: var(--s-3);
+    min-width: 0;
+    padding: var(--s-4);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-2);
+    background: var(--surface);
+  }
+
+  .archive-download {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: var(--s-3);
+    min-width: 0;
+    color: var(--ink);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-strong);
+  }
+
+  .archive-download:hover {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .archive-filename {
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+
+  .download-mark {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-1);
+    background: var(--accent-wash);
+    color: var(--accent);
+  }
+
+  .download-mark :global(.icon) {
+    display: block;
+  }
+
+  .archive-description {
+    color: var(--ink-2);
+    font-size: var(--fs-sm);
+    line-height: 1.45;
+  }
+
+  .archive-facts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s-3);
+    margin: var(--s-1) 0 0;
+    padding-top: var(--s-3);
+    border-top: 1px solid var(--rule);
+  }
+
+  .archive-facts > div {
+    display: grid;
+    gap: var(--s-1);
+    min-width: 0;
+  }
+
+  .archive-facts dt {
+    color: var(--muted);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-strong);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .archive-facts dd {
+    margin: 0;
+    color: var(--ink);
+    font-size: var(--fs-sm);
+    overflow-wrap: anywhere;
+  }
+
+  .archive-grid ~ p {
+    margin: var(--s-3) 0 0;
+  }
+
+  .archive-head {
+    display: none;
+  }
+
+  @media (min-width: 760px) {
+    .archive-head {
+      display: grid;
+      grid-template-columns: 235px 1fr 71px 96px;
+      gap: var(--s-3);
+      padding: var(--s-3) var(--s-4);
+      border: 1px solid var(--rule);
+      border-bottom: 0;
+      border-radius: var(--r-2) var(--r-2) 0 0;
+      background: var(--panel);
+      color: var(--muted);
+      font-size: var(--fs-xs);
+      font-weight: var(--fw-strong);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .archive-head span:nth-last-child(-n+2) {
+      text-align: right;
+    }
+
+    .archive-facts dt {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    .archive-grid {
+      gap: 0;
+      border: 1px solid var(--rule);
+      border-radius: 0 0 var(--r-2) var(--r-2);
+      overflow: hidden;
+    }
+
+    .archive-card {
+      grid-template-columns: 235px 1fr 175px;
+      padding: var(--s-3) var(--s-4);
+      border: 0;
+      border-radius: 0;
+    }
+
+    .archive-card + .archive-card {
+      border-top: 1px solid var(--rule);
+    }
+
+    .archive-card:hover {
+      background: var(--panel);
+    }
+
+    .archive-facts {
+      text-align: right;
+      margin: 0;
+      border: 0;
+      padding: 0;
+      grid-template-columns: 1fr 96px;
+    }
+
+    .archive-facts > div {
+      gap: 0;
+    }
+  }
+
+  @media (max-width: 719px) {
+    .download-page {
+      padding-top: var(--s-5);
+    }
+  }
+</style>
