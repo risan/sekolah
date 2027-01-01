@@ -1,4 +1,5 @@
 // Downloads the schools of OpenStreetMap into raw/osm.json. They only give positions: too many schools are missing there.
+import './browser.js';
 import { mkdirSync } from 'node:fs';
 import { writeWhole } from './files.js';
 import { mapInTurn } from './pool.js';
@@ -185,7 +186,6 @@ async function askBox(box, triesLeft = 4) {
   try {
     const response = await fetch(API, {
       method: 'POST',
-      headers: { 'User-Agent': 'sekolah-data/1.0' },
       body: new URLSearchParams({ data: query }),
       signal: AbortSignal.timeout(200_000),
     });

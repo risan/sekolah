@@ -1,4 +1,5 @@
 // Collects the number of madrasah and their students in each regency from the Ministry of Religious Affairs.
+import './browser.js';
 import { readFileSync } from 'node:fs';
 import { writeWhole } from './files.js';
 import { readCsv, toCsv } from './schools.js';
@@ -54,7 +55,6 @@ export function toRows(answers, regencies, newCodes) {
 
 async function fetchModule(id) {
   const response = await fetch(`${API}?modul_id=${id}`, {
-    headers: { 'User-Agent': 'sekolah-data/1.0' },
     signal: AbortSignal.timeout(60_000),
   });
 

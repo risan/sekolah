@@ -40,7 +40,7 @@ The other files:
 - a total changed more than schools do in a few months: of students, teachers, classes, accreditation, public schools or points, for the country, a type, or a type in one regency (`checkChange` in `scrapers/build.js`). When the change is real, delete `data/summary.csv` and build by hand;
 - a test of the data or of the site fails.
 
-The job then fails, and [PagePatrol](https://github.com/risan/pagepatrol) sends an email when a week passes without a good run. The Ministry of Religious Affairs does not answer GitHub, so `npm run download:madrasah` only works from Indonesia. Its numbers did not change in 2026. The site shows their date.
+The job then fails, and [PagePatrol](https://github.com/risan/pagepatrol) sends an email when a week passes without a good run. The Ministry of Religious Affairs does not answer GitHub, so `npm run download:madrasah` only works from Indonesia. The container at home runs `scripts/home-fetch.sh` every month with `sekolah-fetch` from Home Fetcher, which writes `data/madrasah.csv` and pushes it. Its numbers did not change in 2026. The site shows their date.
 
 To collect by hand, you need Node 24 and the [Wilayah ID](https://github.com/risan/wilayah-id) repository next to this one, in `../wilayah-id`.
 
