@@ -5,6 +5,7 @@ import '../styles/global.css';
 import '../styles/site.css';
 import mainFont from '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2?url';
 import { LOCALES, localizeHref, unlocalizedPath } from '../lib/i18n.js';
+import SiteFamily from '../components/SiteFamily.astro';
 import { icon } from '../lib/icons.js';
 import { semesterName } from '../lib/semester.js';
 import PageData from './PageData.astro';
@@ -131,6 +132,7 @@ const themeLabel = (mode) => m.theme_label({ mode });
     </main>
     <footer class="site-footer">
       <div class="wrap footer-body">
+        <SiteFamily host="sekolah.datatins.com" locale={locale} />
         <div class="footer-top">
           <p>{m.footer_disclaimer()}</p>
           <nav class="footer-links" aria-label={m.nav_footer()}>
