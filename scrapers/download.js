@@ -1,5 +1,6 @@
 // Downloads the schools of every regency in data/regencies.csv into raw/, or only of the codes given as arguments.
 // A regency that is already in raw/ is skipped, so a run that stopped can go on.
+import './browser.js';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { writeWhole } from './files.js';
@@ -28,7 +29,7 @@ async function request(url, body, read) {
     try {
       const response = await fetch(url, {
         method: body ? 'POST' : 'GET',
-        headers: { 'User-Agent': 'sekolah-data/1.0', 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json' },
         body: body && JSON.stringify(body),
         signal: AbortSignal.timeout(30_000),
       });
