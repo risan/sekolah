@@ -60,6 +60,8 @@ jobs:
         with:
           node-version-file: .node-version
 
+      - run: npm ci --ignore-scripts
+
       - name: Download a quarter of the regencies
         run: |
           codes=$(awk -F, -v part=${{ matrix.part }} 'NR > 1 && NR % 4 == part { print $1 }' data/regencies.csv)
